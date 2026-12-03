@@ -28,7 +28,7 @@ Deep ink-navy stage (`#0A0F24`), warm off-white type (`#F4F1EA`), three accents 
 ## Voice (full spec: `docs/VOICE.md`, config: `channel/voice.json`)
 
 - **Draft:** Kokoro `af_heart`, speed 1.05 (free, local).
-- **Final:** ElevenLabs **Nichalia Schwartz – Bright and Friendly**, voice id `XfNU2rGpBa01ckF309OY`, model `eleven_v4`, stability 0.45, similarity 0.75, about 1 credit per character (~700 credits per Short). It is a library voice: it must be added to the account by the owner (or with the owner's yes) before first use.
+- **Final:** ElevenLabs **Nichalia Schwartz – Bright and Friendly**, voice id `XfNU2rGpBa01ckF309OY`, model `eleven_v4`, stability 0.45, similarity 0.75, about 1 credit per character (~700 credits per Short). It is saved in the ElevenLabs account as "Nichalia Schwartz (Lobe & Behold)" (added with the owner's yes on 2026-12-03). Paid audio is cached per video, so re-rendering an unchanged script costs nothing.
 - Narrator persona: a curious, quick, friendly guide. Second person, present tense, short sentences, American spelling. **Never claims to be a doctor, psychologist or any expert**, never gives advice.
 
 ## Accuracy and policy (full spec: `docs/FACTCHECK.md`)

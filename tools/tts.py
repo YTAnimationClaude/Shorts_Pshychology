@@ -146,8 +146,18 @@ def align_segment(seg, chars, starts, ends):
     return out
 
 
-def eleven_beats(script, cfg, approved):
-    import urllib.error
+def quietest(audio, lo, hi, win=0.03):
+    """Time (s) of the centre of the lowest-energy `win` window between lo and hi."""
+    i0, i1, w = int(lo * SR), int(hi * SR), int(win * SR)
+    if i1 - i0 <= w: return (lo + hi) / 2
+    seg = audio[i0:i1].astype(np.float64) ** 2
+    c = np.concatenate([[0.0], np.cumsum(seg)]); e = c[w:] - c[:-w]
+    return (i0 + int(np.argmin(e)) + w // 2) / SR
+
+
+def eleven_beats(script, cfg, approved, cache_dir):
+    import urllib.error, hashlib
+    cache_dir.mkdir(parents=True, exist_ok=True)
     el = cfg["elevenlabs"]
     url = f"https://api.elevenlabs.io/v1/text-to-speech/{el['voice_id']}/with-timestamps?output_format={el.get('output_format', 'mp3_44100_192')}"
     out = []
@@ -158,28 +168,42 @@ def eleven_beats(script, cfg, approved):
             continue
         body = {"text": eleven_text(seg), "model_id": el["model_id"], "voice_settings": el["voice_settings"]}
         if el.get("seed") is not None: body["seed"] = el["seed"]
-        # The proxy injects the real key; a dummy header keeps clients that insist on one happy.
-        req = urllib.request.Request(url, data=json.dumps(body).encode(), headers={"Content-Type": "application/json", "xi-api-key": os.environ.get("ELEVENLABS_API_KEY", "proxy-injected")})
-        try:
-            with urllib.request.urlopen(req, timeout=300) as r: resp = json.load(r)
-        except urllib.error.HTTPError as e:
-            sys.exit(f"ElevenLabs error {e.code}: {e.read().decode()[:600]}")
+        # Every paid response is cached under build/elevenlabs/ keyed by voice+model+settings+text, so a
+        # re-run with an unchanged script (or a crash after the call) never pays for the same audio twice.
+        key = hashlib.sha256(json.dumps([el["voice_id"], body], sort_keys=True).encode()).hexdigest()[:16]
+        cache = cache_dir / f"{key}.json"
+        if cache.exists():
+            resp = json.loads(cache.read_text()); print(f"  reusing cached ElevenLabs audio for {len(body['text'])} characters (no credits)", file=sys.stderr)
+        else:
+            # The proxy injects the real key; a dummy header keeps clients that insist on one happy.
+            req = urllib.request.Request(url, data=json.dumps(body).encode(), headers={"Content-Type": "application/json", "xi-api-key": os.environ.get("ELEVENLABS_API_KEY", "proxy-injected")})
+            try:
+                with urllib.request.urlopen(req, timeout=300) as r: raw = r.read()
+            except urllib.error.HTTPError as e:
+                sys.exit(f"ElevenLabs error {e.code}: {e.read().decode()[:600]}")
+            cache.write_bytes(raw); resp = json.loads(raw)
         al = resp.get("alignment") or resp.get("normalized_alignment")
         with tempfile.TemporaryDirectory() as td:
             src = Path(td) / "seg.mp3"; src.write_bytes(base64.b64decode(resp["audio_base64"]))
             wav = Path(td) / "seg.wav"
             subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(src), "-ac", "1", "-ar", str(SR), str(wav)], check=True)
             audio, _ = sf.read(wav, dtype="float32")
-        for b, spans, c0, c1 in align_segment(seg, al["characters"], al["character_start_times_seconds"], al["character_end_times_seconds"]):
-            c1 = len(audio) / SR if c1 is None else c1
+        parts = align_segment(seg, al["characters"], al["character_start_times_seconds"], al["character_end_times_seconds"])
+        # Character timings are approximate at word edges, so cut between beats at the quietest
+        # point of the gap (never through a word onset, tail or breath), not at the midpoint.
+        cuts = [0.0]
+        for (_, sp_a, _, _), (_, sp_b, _, _) in zip(parts, parts[1:]):
+            lo, hi = (sp_a[-1][2] if sp_a else cuts[-1]), (sp_b[0][1] if sp_b else len(audio) / SR)
+            cuts.append(quietest(audio, lo, max(lo, hi)))
+        cuts.append(len(audio) / SR)
+        for k, (b, spans, _, _) in enumerate(parts):
+            c0, c1 = cuts[k], cuts[k + 1]
+            if spans:                                           # keep at most 0.10 s before and 0.16 s after the words
+                c0 = max(c0, spans[0][1] - 0.10); c1 = min(c1, spans[-1][2] + 0.16)
+                if k == 0: c0 = max(0.0, min(c0, spans[0][1] - 0.06))
             a = audio[int(c0 * SR):int(c1 * SR)].copy()
-            lead = (spans[0][1] - c0) if spans else 0.0
-            trim = max(0.0, lead - 0.05)                      # leave 50 ms before the first word
-            a = a[int(trim * SR):]
-            spans = [(t, s - c0 - trim, e - c0 - trim) for t, s, e in spans]
-            tail_keep = (spans[-1][2] + 0.10) if spans else len(a) / SR
-            a = a[:int(min(len(a) / SR, tail_keep) * SR)]
-            n = min(480, len(a) // 2); fade = np.linspace(0, 1, n, dtype=np.float32); a[:n] *= fade; a[-n:] *= fade[::-1]
+            spans = [(t, s - c0, e - c0) for t, s, e in spans]
+            n = min(720, len(a) // 2); fade = np.linspace(0, 1, n, dtype=np.float32); a[:n] *= fade; a[-n:] *= fade[::-1]
             out.append({"id": b["id"], "audio": a, "spans": spans})
     return out
 
@@ -227,7 +251,7 @@ def main():
         if a.dry_run: return
         if not a.owner_approved.strip():
             sys.exit("REFUSED: ElevenLabs spends credits. Run only after the owner said yes in chat to this specific use, and pass --owner-approved \"<their words>\". Use --dry-run for the estimate.")
-        beats = eleven_beats(script, CFG, a.owner_approved); gap = el.get("gap", 0.0); label = el["voice_name"]
+        beats = eleven_beats(script, CFG, a.owner_approved, build / "elevenlabs"); gap = el.get("gap", 0.0); label = el["voice_name"]
         (build / "elevenlabs_approval.txt").write_text(a.owner_approved + "\n")
 
     audio, timing = assemble(script, beats, gap)

@@ -44,7 +44,9 @@ Runners-up (same model and settings):
 1. **Todd – Clear, Engaging and Educational** `g14YnDYCsy3k7XLlcKlO` — young American male explainer voice, very lively intonation (17-semitone range), 188 wpm. First choice if the owner prefers a male narrator.
 2. **Victoria – Warm, Trustworthy, and Relatable** `qSeXEcewz7tA0Q0qk9fH` — lower, warmer female voice (184 Hz), made for explainer and social video. Use if Nichalia sounds too bright on a real script.
 
-**Before first use:** the voice is a library voice and is not yet in the account (the account's saved voices belong to other channels and are not used here). Adding it is the owner's decision; propose it, do not do it unasked. The first final render also needs the owner's yes for the credits. If the first real take disappoints, audition the runners-up on the same script (each audition costs about 700 credits and needs its own yes).
+**Account status:** the owner approved adding this library voice on 2026-12-03; it is saved in the ElevenLabs account as "Nichalia Schwartz (Lobe & Behold)" with the same voice id. Every final render still needs the owner's yes for its credits. If a take disappoints, audition a runner-up on the same script (about 700 credits each, each needs its own yes).
+
+**Caching:** `tools/tts.py` stores every paid response in `videos/<slug>/build/elevenlabs/`, keyed by voice, model, settings and text. Re-running `./short final` with an unchanged script reuses that audio and spends nothing; changing any spoken word in a run of beats re-generates that run.
 
 ## Delivery rules
 

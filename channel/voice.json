@@ -7,7 +7,7 @@
     "model_id": "eleven_v4",
     "voice_settings": { "stability": 0.45, "similarity_boost": 0.75 },
     "output_format": "mp3_44100_192",
-    "gap": 0.06,
+    "gap": 0.04,
     "credits_per_char": 1.0,
     "runners_up": [
       { "voice_name": "Todd - Clear, Engaging and Educational", "voice_id": "g14YnDYCsy3k7XLlcKlO" },
