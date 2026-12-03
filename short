@@ -1,0 +1,45 @@
+#!/usr/bin/env bash
+# Lobe & Behold pipeline — one command per stage. Full guide: docs/PIPELINE.md
+set -euo pipefail
+ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"; cd "$ROOT"
+PY="$ROOT/.venv/bin/python"; export HF_HUB_DISABLE_XET=1
+cmd="${1:-help}"; shift || true
+need_slug() { [ -n "${1:-}" ] && [ -d "videos/$1" ] || { echo "unknown video '${1:-}' (see videos/)"; exit 2; }; }
+build() { # build <slug> <engine> <fps> <outfile> [tts args...]
+  local slug="$1" engine="$2" fps="$3" out="$4"; shift 4
+  "$PY" tools/check.py "$slug"
+  "$PY" tools/tts.py "$slug" --engine "$engine" "$@" 2> >(grep -v -i -E "warn|super\(\)|WeightNorm" >&2)
+  node tools/render.cjs "$slug" --fps "$fps"
+  "$PY" tools/mix.py "$slug" --out "videos/$slug/out/$out"
+  "$PY" tools/qa.py "$slug" "videos/$slug/out/$out"
+}
+case "$cmd" in
+  setup)   bash tools/setup.sh ;;
+  new)     node tools/new.cjs "$@" ;;
+  check)   need_slug "${1:-}"; "$PY" tools/check.py "$1" ;;
+  preview) need_slug "${1:-}"; node tools/preview.cjs "$@" ;;
+  draft)   need_slug "${1:-}"; build "$1" kokoro 30 draft.mp4 ;;
+  final)   need_slug "${1:-}"; slug="$1"; shift
+           if [ "${1:-}" = "--free-voice" ]; then build "$slug" kokoro 60 final.mp4
+           elif [ "${1:-}" = "--owner-approved" ] && [ -n "${2:-}" ]; then build "$slug" elevenlabs 60 final.mp4 --owner-approved "$2"
+           else echo 'final needs either  --owner-approved "<the owner'"'"'s yes, quoted>"  (ElevenLabs, spends credits)  or  --free-voice  (Kokoro)'; "$PY" tools/tts.py "$slug" --engine elevenlabs --dry-run; exit 2; fi ;;
+  thumb)   need_slug "${1:-}"; node tools/render.cjs "$1" --thumb ;;
+  qa)      need_slug "${1:-}"; "$PY" tools/qa.py "$@" ;;
+  cost)    need_slug "${1:-}"; "$PY" tools/tts.py "$1" --engine elevenlabs --dry-run ;;
+  assets)  node tools/assets.cjs ;;
+  *) cat <<'H'
+usage: ./short <stage> ...
+  setup                      one-time install (Python venv + Kokoro, npm deps)
+  new <slug> "<topic>"       scaffold videos/<slug>/ (script.json, scene.js, sources.md, post.md)
+  check <slug>               validate script, sources, post texts against the channel rules
+  preview <slug> [t,t,...]   contact sheet of stills, no audio needed (fast layout check)
+  draft <slug>               FREE Kokoro voice -> 30 fps render -> mix -> out/draft.mp4 -> QA
+  cost <slug>                ElevenLabs character/credit estimate (spends nothing)
+  final <slug> --owner-approved "<quote>"   ElevenLabs voice -> 60 fps -> out/final.mp4 -> QA
+  final <slug> --free-voice  same quality render with the Kokoro voice
+  thumb <slug>               out/thumb.png (1080x1920)
+  qa <slug> [file]           technical + transcript + loudness QA, contact sheet
+  assets                     re-render channel art into channel/
+H
+  ;;
+esac

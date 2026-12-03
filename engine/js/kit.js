@@ -4,7 +4,9 @@ import { W, H, C, EASE, SAFE, el, svg, rng, clamp, ease, lerp } from './core.js'
 
 // ---------------------------------------------------------------- background
 // Deep ink gradient, slow-drifting dot grid, two soft colour glows, vignette, film grain.
-export function background(ctx, { glowA = C.violet, glowB = C.cyan, grid = true, grain = 0.07 } = {}) {
+// In video mode the film grain is added by ffmpeg at encode time (tools/render.cjs): CSS grain makes
+// every PNG frame incompressible and halves render speed. Stills and thumbnails get the CSS grain.
+export function background(ctx, { glowA = C.violet, glowB = C.cyan, grid = true, grain = ctx.mode === 'video' ? 0 : 0.07 } = {}) {
   const L = ctx.layer('bg', 0);
   L.style.background = `radial-gradient(1200px 1100px at 50% 34%, ${C.ink3} 0%, ${C.ink2} 38%, ${C.ink} 78%)`;
   // soft glows as plain radial gradients (no CSS blur: blur filters make frame capture ~5x slower)
@@ -202,6 +204,16 @@ export function Lobe(parent, { x = SAFE.cx, y = 700, size = 320, color = C.coral
 export function wordmark(parent, { x = SAFE.cx, y = 1290, size = 40, color = C.paper } = {}) {
   const n = el('div', 't-display', { fontSize: size + 'px', color, whiteSpace: 'nowrap', letterSpacing: '0' }, `LOBE <span style="color:${C.coral}">&amp;</span> BEHOLD`);
   parent.appendChild(n); place(n, x, y); return n;
+}
+
+// Thumbnail template: the hook frame + one promise line + Lobe peeking in from the bottom.
+// Called by the engine in thumb mode with the scene's `export const thumb = { line, lobe }`.
+export function thumbOverlay(ctx, { line = '', lobe = true, y = 1400, size = 124 } = {}) {
+  const T = ctx.layer('thumb', 800);
+  T.appendChild(el('div', 'abs', { left: 0, top: '1180px', width: W + 'px', height: '740px', background: 'linear-gradient(180deg, rgba(10,15,36,0) 0%, rgba(10,15,36,.92) 30%, rgba(10,15,36,.98) 100%)' }));
+  if (line) { const h = headline(T, line, { y, size }); h.style.textShadow = '0 8px 0 rgba(4,7,20,.6)'; }
+  if (lobe) { const l = Lobe(T, { x: 540, y: 1700, size: 300, shadow: false }); l.look(0, -1); l.wide(0.6); }
+  return T;
 }
 
 export { W, H, C, EASE, SAFE, el, svg, clamp, ease, lerp, rng };

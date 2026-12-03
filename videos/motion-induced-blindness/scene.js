@@ -5,9 +5,10 @@ import { background, headline, label, kicker, chip, fx, canvas, arrow, Lobe, pla
 
 export const tail = 0.3;
 export const thumbAt = 0;
-export const captionPos = { y: 1240, yQuiet: 1222 };   // just under the aperture
+export const thumb = { line: 'THE YELLOW DOTS\nWILL *VANISH*' };
+export const captionPos = { y: 1310, yQuiet: 1290 };   // just under the aperture
 
-const CX = 540, CY = 722, R = 392;
+const CX = 540, CY = 770, R = 400;
 const BLUE = '#5468FF';
 const OMEGA = 62;                       // deg/s rotation of the mask
 
@@ -17,6 +18,7 @@ function stimulus(parent, { x, y, r, dots = true }) {
   s.style.overflow = 'visible';
   const id = 'clip' + Math.round(x) + '_' + Math.round(y) + '_' + Math.round(r);
   s.appendChild(svg('defs', {}, [svg('clipPath', { id }, [svg('circle', { cx: 0, cy: 0, r: R - 4 })])]));
+  s.appendChild(svg('circle', { cx: 0, cy: 0, r: R + 70, fill: 'url(#halo)' }));
   s.appendChild(svg('circle', { cx: 0, cy: 0, r: R, fill: '#04060F' }));
   const grid = svg('g', { stroke: BLUE, 'stroke-width': 9, 'stroke-linecap': 'round' });
   const sp = 106, a = 22;
@@ -59,6 +61,8 @@ function ringPulse(tl, rings, at, { stagger = 0.12, r1 = 22, r2 = 74, dur = 0.55
 
 export default function build(ctx) {
   const { tl, cue } = ctx;
+  // one shared SVG gradient for the soft halo behind every aperture
+  document.body.appendChild(svg('svg', { width: 0, height: 0, style: 'position:absolute' }, [svg('defs', {}, [svg('radialGradient', { id: 'halo' }, [svg('stop', { offset: '80%', 'stop-color': '#5468FF', 'stop-opacity': 0.34 }), svg('stop', { offset: '100%', 'stop-color': '#5468FF', 'stop-opacity': 0 })])])]));
   const END = ctx.dur + tail;
   background(ctx, { glowA: C.violet, glowB: C.cyan });
   const L = ctx.layer('main', 10);
@@ -77,9 +81,9 @@ export default function build(ctx) {
 
   // ---------------------------------------------------------- phase 1: the test
   const stim = stimulus(L, { x: CX, y: CY, r: R });
-  const h1 = headline(L, 'STARE AT THE *WHITE* *DOT*', { y: 246, size: 86 });
-  const stareArrow = arrow(over, 868, 400, 596, 684, { color: C.coral, width: 11, bend: -0.22 });
-  const stareLbl = label(L, 'eyes here', { x: 880, y: 356, size: 46, color: C.coral, cls: 't-display' });
+  const h1 = headline(L, 'STARE AT THE *WHITE* *DOT*', { y: 262, size: 88 });
+  const stareArrow = arrow(over, 872, 452, 594, 736, { color: C.coral, width: 11, bend: 0.2 });
+  const stareLbl = label(L, 'eyes here', { x: 884, y: 404, size: 46, color: C.coral, cls: 't-display' });
   const rings1 = targetRings(over, stim, CX, CY, 1);
 
   // progress arc around the aperture during the stare
@@ -101,7 +105,7 @@ export default function build(ctx) {
   ctx.sfx('rise', cue('gone') - 3.2, { gain: 0.5 });
 
   // reveal
-  const h2 = headline(L, 'THEY NEVER *LEFT*', { y: 246, size: 96 });
+  const h2 = headline(L, 'THEY NEVER *LEFT*', { y: 262, size: 98 });
   gsap.set(h2, { autoAlpha: 0 });
   fx.out(tl, h1, cue('gone') - 0.05);
   fx.words(tl, h2, cue('never:never') - 0.12);
@@ -115,11 +119,11 @@ export default function build(ctx) {
   // ---------------------------------------------------------- phase 2: the name
   const tName = cue('name');
   fx.out(tl, h2, tName - 0.2);
-  tl.to(stim, { scale: 0.46, y: 505, duration: 0.65, ease: ctx.EASE.move }, tName - 0.15);
+  tl.to(stim, { scale: 0.55, y: 560, duration: 0.65, ease: ctx.EASE.move }, tName - 0.15);
   ctx.sfx('whoosh', tName - 0.15, { gain: 0.7 });
-  const k1 = kicker(L, 'IT HAS A NAME', { y: 752 });
-  const h3 = headline(L, 'MOTION-INDUCED\n*BLINDNESS*', { y: 892, size: 122 });
-  const c1 = chip(L, 'Bonneh, Cooperman &amp; Sagi · Nature · 2001', { y: 1086 });
+  const k1 = kicker(L, 'IT HAS A NAME', { y: 846 });
+  const h3 = headline(L, 'MOTION-INDUCED\n*BLINDNESS*', { y: 982, size: 122 });
+  const c1 = chip(L, 'Bonneh, Cooperman &amp; Sagi · Nature · 2001', { y: 1172 });
   fx.in(tl, k1, cue('name:called') - 0.1);
   fx.words(tl, h3, cue('name:motion-induced') - 0.1, { stagger: 0.16 });
   fx.in(tl, c1, cue('name:Nature') - 0.15);
@@ -128,16 +132,15 @@ export default function build(ctx) {
   ctx.sfx('tick', cue('name:Nature') - 0.15, { gain: 0.8 });
 
   // ---------------------------------------------------------- phase 3: eyes vs brain
-  const tEyes = cue('eyes');
+  const tEyes = cue('eyes'), SC = 0.55;
   for (const n of [k1, h3, c1]) fx.out(tl, n, tEyes - 0.22);
-  tl.to(stim, { scale: 0.5, x: 292, y: 650, duration: 0.6, ease: ctx.EASE.move }, tEyes - 0.2);
+  tl.to(stim, { scale: SC, x: 284, y: 690, duration: 0.6, ease: ctx.EASE.move }, tEyes - 0.2);
   ctx.sfx('swish', tEyes - 0.2, { gain: 0.6 });
-  const SC = 0.5;
-  const lblA = kicker(L, 'ON YOUR SCREEN', { x: 292, y: 406, color: C.sun });
-  const lblB = kicker(L, 'IN YOUR HEAD', { x: 788, y: 406, color: C.coral });
-  const stim2 = stimulus(L, { x: 788, y: 650, r: R * SC });
-  const ringsA = targetRings(over, stim, 292, 650, SC);
-  const lobe = Lobe(L, { x: 540, y: 1000, size: 230 });
+  const lblA = kicker(L, 'ON YOUR SCREEN', { x: 284, y: 428, color: C.sun });
+  const lblB = kicker(L, 'IN YOUR HEAD', { x: 796, y: 428, color: C.coral });
+  const stim2 = stimulus(L, { x: 796, y: 690, r: R * SC });
+  const ringsA = targetRings(over, stim, 284, 690, SC);
+  const lobe = Lobe(L, { x: 540, y: 1062, size: 240 });
   lobe.idle(ctx);
   fx.in(tl, lblA, tEyes + 0.1);
   ringPulse(tl, ringsA, cue('eyes:hitting'), { r1: 12, r2: 44 });
@@ -157,10 +160,10 @@ export default function build(ctx) {
   // ---------------------------------------------------------- phase 4: the lens idea
   const tWhy = cue('why');
   for (const n of [lblA, lblB, stim2, stim]) fx.out(tl, n, tWhy - 0.22);
-  tl.to(lobe, { x: 208, y: 948, scale: 0.8, duration: 0.55, ease: ctx.EASE.move }, tWhy - 0.2);
+  tl.to(lobe, { x: 200, y: 1010, scale: 0.8, duration: 0.55, ease: ctx.EASE.move }, tWhy - 0.2);
   ctx.sfx('whoosh', tWhy - 0.2, { gain: 0.7 });
-  const k2 = kicker(L, 'ONE LEADING IDEA', { y: 330 });
-  const LX = 560, LY = 690, LR = 300;
+  const k2 = kicker(L, 'ONE LEADING IDEA', { y: 372 });
+  const LX = 560, LY = 750, LR = 310;
   const lens = svg('svg', { width: 2 * LR + 60, height: 2 * LR + 60, viewBox: `${-LR - 30} ${-LR - 30} ${2 * LR + 60} ${2 * LR + 60}` });
   lens.style.overflow = 'visible';
   lens.appendChild(svg('defs', {}, [svg('clipPath', { id: 'lensclip' }, [svg('circle', { cx: 0, cy: 0, r: LR - 6 })])]));
@@ -178,7 +181,7 @@ export default function build(ctx) {
   ctx.onFrame((t) => rows.forEach((g, j) => g.setAttribute('transform', `translate(${(-(((t - tWhy) * (70 + (j % 3) * 14)) % WSP)).toFixed(2)} 0)`)));
   const still = label(L, 'never moves', { x: LX + speckX + 110, y: LY + speckY - 150, size: 50, color: C.sun, cls: 't-display' });
   const stillArrow = arrow(over, LX + speckX + 100, LY + speckY - 112, LX + speckX + 22, LY + speckY - 36, { color: C.sun, width: 8, bend: 0.2 });
-  const c2 = chip(L, 'New &amp; Scholl · Psychological Science · 2008', { y: 1100, tag: 'THEORY' });
+  const c2 = chip(L, 'New &amp; Scholl · Psychological Science · 2008', { y: 1172, tag: 'THEORY' });
   gsap.set(stroke, { strokeDasharray: 1, strokeDashoffset: 1 }); stroke.setAttribute('pathLength', 1);
   fx.in(tl, k2, tWhy + 0.05); fx.in(tl, lens, tWhy + 0.1, { from: 0.8 });
   fx.in(tl, still, cue('why:still') - 0.1); fx.fadeIn(tl, stillArrow, cue('why:still') - 0.05, 0.2);
@@ -197,21 +200,21 @@ export default function build(ctx) {
   // ---------------------------------------------------------- phase 5: the line
   const tEdit = cue('edit');
   for (const n of [k2, lens, c2]) fx.out(tl, n, tEdit - 0.22);
-  tl.to(lobe, { x: 540, y: 470, scale: 1.05, duration: 0.55, ease: ctx.EASE.move }, tEdit - 0.2);
+  tl.to(lobe, { x: 540, y: 520, scale: 1.05, duration: 0.55, ease: ctx.EASE.move }, tEdit - 0.2);
   lobe.lookTo(tl, tEdit, 0, 0.7, 0.3);
   ctx.sfx('swish', tEdit - 0.2, { gain: 0.6 });
-  const h4 = headline(L, "YOU DON'T SEE\nTHE WORLD.", { y: 745, size: 104, color: C.mute });
-  const h5 = headline(L, "YOU SEE YOUR\nBRAIN'S *EDIT.*", { y: 1000, size: 124 });
+  const h4 = headline(L, "YOU DON'T SEE\nTHE WORLD.", { y: 800, size: 104, color: C.mute });
+  const h5 = headline(L, "YOU SEE YOUR\nBRAIN'S *VERSION.*", { y: 1062, size: 120 });
   fx.words(tl, h4, tEdit, { stagger: 0.09 });
   fx.words(tl, h5, cue('edit:You#2') - 0.08, { stagger: 0.1 });
-  ctx.sfx('thud', cue('edit:edit') - 0.05, { gain: 0.9 });
-  lobe.blink(tl, cue('edit:edit') + 0.25);
+  ctx.sfx('thud', cue('edit:version') - 0.05, { gain: 0.9 });
+  lobe.blink(tl, cue('edit:version') + 0.3);
 
   // ---------------------------------------------------------- loop back to frame 0
   for (const n of [h4, h5, lobe]) fx.out(tl, n, tLoop - 0.1);
   tl.set(stim, { x: CX, y: CY, scale: 0.6 }, tLoop - 0.05);
   tl.to(stim, { autoAlpha: 1, scale: 1, duration: 0.5, ease: 'power3.out' }, tLoop);
-  tl.to(h1, { autoAlpha: 1, scale: 1, y: 246, duration: 0.3 }, tLoop + 0.25);
+  tl.to(h1, { autoAlpha: 1, scale: 1, y: 262, duration: 0.3 }, tLoop + 0.25);
   tl.to([stareArrow, stareLbl], { autoAlpha: 1, duration: 0.25 }, END - 0.32);
   ctx.sfx('whoosh', tLoop - 0.05, { gain: 0.6 });
 

@@ -39,8 +39,8 @@ export function mountCaptions(ctx) {
   const chunks = buildChunks(ctx.script, ctx.timing);
   let shown = -1, spans = [];
   ctx.captionChunks = chunks;
-  // Scenes can move the caption band: ctx.captions.y = 1150 (default); tween it with gsap if needed.
-  ctx.captions = { y: 1150, yQuiet: 1235, opacity: 1 };
+  // Scenes can move the caption band: ctx.captions.y = 1300 (default); tween it with gsap if needed.
+  ctx.captions = { y: 1300, yQuiet: 1285, opacity: 1 };
 
   ctx.onFrame((t) => {
     let idx = -1;

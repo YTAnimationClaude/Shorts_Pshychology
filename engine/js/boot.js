@@ -30,6 +30,7 @@ async function getJSON(url) { const r = await fetch(url); if (!r.ok) return null
       for (const fn of ctx._frameFns) fn(t, ctx);
     };
     window.__seek(0);
+    if (mode === 'thumb') { const { thumbOverlay } = await import('./kit.js'); window.__seek(scene.thumbAt != null ? ctx.cue(scene.thumbAt) : 0); thumbOverlay(ctx, scene.thumb || {}); }
     window.__info = { duration, estimated: !!timing.estimated, sfx: ctx._sfx, thumbAt: scene.thumbAt != null ? ctx.cue(scene.thumbAt) : 0, chunks: (ctx.captionChunks || []).length };
     window.__ready = true;
   } catch (e) {

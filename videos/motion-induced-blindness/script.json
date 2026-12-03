@@ -6,16 +6,16 @@
   "beats": [
     { "id": "hook",   "say": "Stare at the white dot. Don't look away.", "captions": "quiet", "pause": 0.25 },
     { "id": "promise","say": "In a few seconds, these three yellow dots will start to vanish.", "captions": "quiet", "emph": ["vanish"], "pause": 0.5 },
-    { "id": "keep",   "say": "Don't chase them. Eyes on the centre.", "captions": "quiet" },
+    { "id": "keep",   "say": "Don't chase them. Eyes on the center.", "captions": "quiet" },
     { "id": "stare",  "hold": 4.6 },
     { "id": "gone",   "say": "Gone? Here's the strange part.", "captions": "quiet", "pause": 0.1 },
-    { "id": "never",  "say": "They never left the screen.", "emph": ["never"], "pause": 0.2 },
+    { "id": "never",  "say": "They never left the screen.", "captions": "off", "pause": 0.2 },
     { "id": "stop",   "say": "Watch what happens when the motion stops.", "emph": ["stops"], "pause": 0.9 },
     { "id": "name",   "say": "It's called motion-induced blindness, first described in the journal Nature in 2001.", "emph": ["blindness"], "pause": 0.15 },
     { "id": "eyes",   "say": "The dots are still hitting your eyes. Your brain just stopped showing them to you.", "emph": ["eyes", "brain"], "pause": 0.15 },
     { "id": "why",    "say": "One leading idea: something that stays perfectly still while everything around it moves looks like a flaw in the eye itself.", "emph": ["flaw"], "pause": 0.05 },
     { "id": "speck",  "say": "Like a speck on a lens. So your brain paints over it.", "emph": ["speck", "paints"], "pause": 0.2 },
-    { "id": "edit",   "say": "You don't see the world. You see your brain's edit.", "captions": "off", "pause": 0.25 },
+    { "id": "edit",   "say": "You don't see the world. You see your brain's version of it.", "captions": "off", "pause": 0.25 },
     { "id": "loop",   "say": "Don't believe me?", "pause": 0.0 }
   ]
 }

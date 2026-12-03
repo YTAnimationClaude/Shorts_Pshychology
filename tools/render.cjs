@@ -113,10 +113,10 @@ async function shoot(page, t, file) {
     }));
     process.stderr.write('\n');
     const out = o.out ? path.resolve(o.out) : path.join(build, 'video.mp4');
-    const crf = o.crf || '15';
+    const crf = o.crf || '17';       // capped at 12 Mbps: keeps a 59 s Short under ~90 MB
     const ff = spawnSync('ffmpeg', ['-y', '-loglevel', 'error', '-framerate', String(fps), '-i', path.join(frames, '%06d.png'),
-      '-vf', 'scale=out_color_matrix=bt709:out_range=tv,format=yuv420p',
-      '-c:v', 'libx264', '-preset', 'slow', '-crf', String(crf), '-profile:v', 'high', '-level', '4.2',
+      '-vf', `scale=out_color_matrix=bt709:out_range=tv,format=yuv420p${o['no-grain'] ? '' : ',noise=c0s=3:c0f=t+u'}`,
+      '-c:v', 'libx264', '-preset', 'medium', '-crf', String(crf), '-maxrate', '12M', '-bufsize', '24M', '-profile:v', 'high', '-level', '4.2',
       '-color_primaries', 'bt709', '-color_trc', 'bt709', '-colorspace', 'bt709', '-color_range', 'tv',
       '-movflags', '+faststart', '-an', out], { stdio: 'inherit' });
     if (ff.status !== 0) throw new Error('ffmpeg encode failed');

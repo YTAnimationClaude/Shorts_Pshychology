@@ -1,0 +1,15 @@
+{
+  "slug": "__SLUG__",
+  "topic": "__TOPIC__",
+  "format": "try-it",
+  "title": "working title",
+  "beats": [
+    { "id": "hook", "say": "First line: an instruction, a scene or a you-moment.", "pause": 0.2 },
+    { "id": "promise", "say": "What is about to happen." },
+    { "id": "reveal", "say": "The reveal.", "emph": ["reveal"] },
+    { "id": "name", "say": "It's called the effect name, first described by Author in 1999." },
+    { "id": "why", "say": "One leading idea: the mechanism in plain words." },
+    { "id": "payoff", "say": "The one-line takeaway." },
+    { "id": "loop", "say": "A half-line that leads back into the first line." }
+  ]
+}

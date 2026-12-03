@@ -4,9 +4,9 @@
 
 export const W = 1080, H = 1920;
 
-// Shorts UI safe zones (see docs/STYLE.md). Keep payload inside SAFE;
+// Shorts UI safe zones (see docs/STYLE.md). Stage: y top..stageBottom, captions below it, nothing that matters under `bottom`;
 // below SAFE.railTop also keep clear of x > SAFE.railX (like/comment rail).
-export const SAFE = { left: 70, right: 1010, top: 290, bottom: 1320, railX: 900, railTop: 960, cx: 540 };
+export const SAFE = { left: 70, right: 1010, top: 290, bottom: 1400, stageBottom: 1200, railX: 900, railTop: 960, cx: 540 };
 
 export const C = {
   ink: '#0A0F24', ink2: '#131A3A', ink3: '#1C2550', line: '#2A3468',

@@ -1,0 +1,8 @@
+# Python 3.10-3.12 (Kokoro does not install on 3.13). Installed into .venv by tools/setup.sh
+kokoro>=0.9.4
+soundfile
+numpy
+scipy
+librosa
+faster-whisper
+pillow
