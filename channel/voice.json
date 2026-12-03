@@ -1,0 +1,17 @@
+{
+  "_comment": "Single source of truth for narration. Drafts: Kokoro (free, local). Finals: ElevenLabs, only after the owner's yes in chat. See docs/VOICE.md.",
+  "kokoro": { "voice": "af_heart", "speed": 1.05, "gap": 0.16 },
+  "elevenlabs": {
+    "voice_name": "Nichalia Schwartz - Bright and Friendly",
+    "voice_id": "XfNU2rGpBa01ckF309OY",
+    "model_id": "eleven_v4",
+    "voice_settings": { "stability": 0.45, "similarity_boost": 0.75 },
+    "output_format": "mp3_44100_192",
+    "gap": 0.06,
+    "credits_per_char": 1.0,
+    "runners_up": [
+      { "voice_name": "Todd - Clear, Engaging and Educational", "voice_id": "g14YnDYCsy3k7XLlcKlO" },
+      { "voice_name": "Victoria - Warm, Trustworthy, and Relatable", "voice_id": "qSeXEcewz7tA0Q0qk9fH" }
+    ]
+  }
+}

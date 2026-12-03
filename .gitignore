@@ -1,0 +1,8 @@
+node_modules/
+.venv/
+__pycache__/
+*.pyc
+videos/*/build/
+videos/*/out/
+.cache/
+*.log

@@ -1,0 +1,53 @@
+/* Lobe & Behold — base stage styles. Design tokens live in engine/js/core.js (C, FONT). */
+@font-face { font-family: "Bricolage"; src: url("../fonts/BricolageGrotesque.ttf") format("truetype"); font-weight: 200 800; font-stretch: 75% 100%; font-display: block; }
+@font-face { font-family: "InterV"; src: url("../fonts/Inter.ttf") format("truetype"); font-weight: 100 900; font-display: block; }
+@font-face { font-family: "JBMono"; src: url("../fonts/JetBrainsMono.ttf") format("truetype"); font-weight: 100 800; font-display: block; }
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { width: 1080px; height: 1920px; overflow: hidden; background: #0A0F24; }
+body { -webkit-font-smoothing: antialiased; text-rendering: geometricPrecision; }
+
+#stage {
+  position: relative; width: 1080px; height: 1920px; overflow: hidden;
+  background: #0A0F24; color: #F4F1EA;
+  font-family: "Bricolage", "InterV", sans-serif;
+}
+.layer { position: absolute; inset: 0; pointer-events: none; }
+.abs { position: absolute; left: 0; top: 0; will-change: transform, opacity; }
+
+/* ---------- typography ---------- */
+.t-display { font-family: "Bricolage"; font-weight: 800; font-stretch: 85%; letter-spacing: -0.02em; line-height: 0.98; font-variation-settings: "opsz" 96; }
+.t-body    { font-family: "InterV"; font-weight: 600; letter-spacing: -0.01em; line-height: 1.2; }
+.t-mono    { font-family: "JBMono"; font-weight: 600; letter-spacing: 0.02em; }
+
+/* ---------- captions ---------- */
+#captions { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; z-index: 900; }
+.cap-line {
+  position: absolute; left: 540px; top: 1150px; transform: translate(-50%, -50%);
+  white-space: nowrap; text-align: center;
+  font-family: "Bricolage"; font-weight: 800; font-stretch: 82%; font-variation-settings: "opsz" 96;
+  font-size: 92px; letter-spacing: -0.01em; line-height: 1; text-transform: uppercase;
+  color: #F4F1EA;
+  -webkit-text-stroke: 14px #070B1C; paint-order: stroke fill;
+  text-shadow: 0 7px 0 rgba(4,7,20,.6);
+}
+.cap-line .w { display: inline-block; margin: 0 0.13em; transform-origin: 50% 70%; }
+.cap-line .w.on  { color: #FFD23F; }
+.cap-line .w.em  { color: #FF5A4E; }
+.cap-line .w.em.on { color: #FFD23F; }
+.cap-line.quiet { font-size: 54px; -webkit-text-stroke-width: 9px; opacity: .78; top: 1235px; }
+
+/* ---------- kit ---------- */
+.chip {
+  display: inline-flex; align-items: center; gap: 14px; white-space: nowrap;
+  padding: 14px 24px 14px 18px; border-radius: 999px;
+  background: #1B2348; border: 2px solid rgba(244,241,234,.22);
+  font-family: "JBMono"; font-weight: 600; font-size: 30px; color: #F4F1EA; letter-spacing: .01em;
+}
+.chip .tag { font-size: 20px; font-weight: 800; letter-spacing: .12em; padding: 6px 10px; border-radius: 8px; background: #3DDCFF; color: #0A0F24; }
+.kicker { font-family: "JBMono"; font-weight: 700; font-size: 30px; letter-spacing: .22em; text-transform: uppercase; color: #3DDCFF; white-space: nowrap; }
+.headline { white-space: pre-line; text-align: center; color: #F4F1EA; }
+.headline .hl { color: #FFD23F; }
+.headline .hc { color: #FF5A4E; }
+.headline .hy { color: #3DDCFF; }
+.headline .word { display: inline-block; }

@@ -1,0 +1,244 @@
+#!/usr/bin/env python3
+"""Narration for a video: script.json -> build/voice.wav (48 kHz mono) + build/timing.json.
+
+  .venv/bin/python tools/tts.py <slug> --engine kokoro                  free local draft voice (default)
+  .venv/bin/python tools/tts.py <slug> --engine elevenlabs --dry-run    prints characters / credits, spends nothing
+  .venv/bin/python tools/tts.py <slug> --engine elevenlabs --owner-approved "<quote of the owner's yes>"
+
+ElevenLabs costs credits. It is only ever run after the owner has said yes in chat to
+that specific use (see CLAUDE.md). Without --owner-approved the tool refuses.
+
+timing.json = { engine, voice, duration, beats: [{ id, start, end, words: [{ w, s, e, p }] }] }
+`w` is the caption word exactly as written in script.json, `p` its trailing punctuation.
+"""
+import argparse, base64, json, os, re, subprocess, sys, tempfile, urllib.request
+from pathlib import Path
+
+import numpy as np
+import soundfile as sf
+
+ROOT = Path(__file__).resolve().parent.parent
+CFG = json.loads((ROOT / "channel" / "voice.json").read_text())
+SR = 48000
+PUNCT = ".,!?;:…—"
+
+
+def split_words(text):
+    """Caption words: whitespace tokens, trailing punctuation split off."""
+    out = []
+    for raw in text.split():
+        m = re.match(r"^(.*?)([%s]*)$" % re.escape(PUNCT), raw)
+        w, p = m.group(1), m.group(2)
+        if not w:                      # a lone dash etc. attaches to the previous word
+            if out: out[-1]["p"] += raw
+            continue
+        out.append({"w": w, "p": p})
+    return out
+
+
+def norm(s):
+    return re.sub(r"[^a-z0-9']", "", s.lower())
+
+
+def spread(words, spans, t0, t1):
+    """Assign (s, e) to caption words from a list of spoken spans [(text, s, e)].
+    1:1 when counts match, otherwise proportional to length across [t0, t1]."""
+    if len(spans) == len(words):
+        for w, (_, s, e) in zip(words, spans):
+            w["s"], w["e"] = round(s, 3), round(e, 3)
+        return words
+    total = sum(len(w["w"]) + 1 for w in words) or 1
+    t = t0
+    for w in words:
+        d = (t1 - t0) * (len(w["w"]) + 1) / total
+        w["s"], w["e"] = round(t, 3), round(t + d, 3)
+        t += d
+    return words
+
+
+# ----------------------------------------------------------------------------- Kokoro (free)
+def kokoro_beats(script, voice, speed):
+    os.environ.setdefault("HF_HUB_DISABLE_XET", "1")       # plain HTTPS download works behind the proxy
+    import warnings; warnings.filterwarnings("ignore")
+    from kokoro import KPipeline
+    from scipy.signal import resample_poly
+    pipe = KPipeline(lang_code=voice[0], repo_id="hexgrad/Kokoro-82M")
+    out = []
+    for b in script["beats"]:
+        if not b.get("say"):
+            out.append({"id": b["id"], "audio": np.zeros(int(SR * float(b.get("hold", 0))), np.float32), "spans": [], "hold": True})
+            continue
+        text = b.get("tts", b["say"])
+        chunks, spans, off = [], [], 0.0
+        for r in pipe(text, voice=voice, speed=float(b.get("speed", speed)), split_pattern=None):
+            a = r.audio.numpy().astype(np.float32)
+            cur = None
+            for tk in (r.tokens or []):
+                if tk.start_ts is None or tk.end_ts is None:
+                    continue
+                if re.search(r"[A-Za-z0-9]", tk.text):
+                    if cur is None: cur = [tk.text, off + tk.start_ts, off + tk.end_ts]
+                    else: cur[0] += tk.text; cur[2] = off + tk.end_ts
+                if tk.whitespace and cur is not None:
+                    spans.append(tuple(cur)); cur = None
+            if cur is not None: spans.append(tuple(cur))
+            chunks.append(a); off += len(a) / 24000
+        a = np.concatenate(chunks) if chunks else np.zeros(1, np.float32)
+        # trim to just around the speech so beat gaps are controlled by the script
+        if spans:
+            s0 = max(0.0, spans[0][1] - 0.04); s1 = min(len(a) / 24000, spans[-1][2] + 0.10)
+            a = a[int(s0 * 24000):int(s1 * 24000)]
+            spans = [(t, s - s0, e - s0) for t, s, e in spans]
+        fade = np.linspace(0, 1, 240, dtype=np.float32); a[:240] *= fade; a[-240:] *= fade[::-1]
+        out.append({"id": b["id"], "audio": resample_poly(a, 2, 1).astype(np.float32), "spans": spans})
+    return out
+
+
+# ----------------------------------------------------------------------------- ElevenLabs (credits!)
+def eleven_segments(script):
+    """Group consecutive spoken beats into one request each (keeps prosody); holds split segments."""
+    segs, cur = [], []
+    for b in script["beats"]:
+        if b.get("say"): cur.append(b)
+        else:
+            if cur: segs.append(cur); cur = []
+            segs.append([b])
+    if cur: segs.append(cur)
+    return segs
+
+
+def eleven_text(seg):
+    return " ".join(b.get("tts", b["say"]).strip() for b in seg)
+
+
+def align_segment(seg, chars, starts, ends):
+    """Map character-level alignment of one request back to beats.
+    Returns [(beat, spans[(text, s, e)], cut_start, cut_end)] in segment time."""
+    text = "".join(chars)
+    res, pos = [], 0
+    for b in seg:
+        bt = b.get("tts", b["say"]).strip()
+        i = text.find(bt, pos)
+        if i < 0:                                   # model normalised the text: fall back to proportional split
+            i = pos
+        j = min(len(text), i + len(bt)); pos = j
+        spans, cur = [], None
+        for k in range(i, j):
+            ch = chars[k]
+            if ch.strip() and re.search(r"[A-Za-z0-9']", ch):
+                if cur is None: cur = [ch, starts[k], ends[k]]
+                else: cur[0] += ch; cur[2] = ends[k]
+            elif ch.isspace() and cur is not None:
+                spans.append(tuple(cur)); cur = None
+            elif cur is not None and ch in "-‑":      # hyphenated words stay one caption word
+                cur[0] += ch
+        if cur is not None: spans.append(tuple(cur))
+        res.append([b, spans])
+    out = []
+    for n, (b, spans) in enumerate(res):
+        first = spans[0][1] if spans else 0.0
+        last = spans[-1][2] if spans else first
+        prev_last = res[n - 1][1][-1][2] if n and res[n - 1][1] else None
+        next_first = res[n + 1][1][0][1] if n + 1 < len(res) and res[n + 1][1] else None
+        c0 = 0.0 if prev_last is None else (prev_last + first) / 2
+        c1 = None if next_first is None else (last + next_first) / 2
+        out.append((b, spans, c0, c1))
+    return out
+
+
+def eleven_beats(script, cfg, approved):
+    import urllib.error
+    el = cfg["elevenlabs"]
+    url = f"https://api.elevenlabs.io/v1/text-to-speech/{el['voice_id']}/with-timestamps?output_format={el.get('output_format', 'mp3_44100_192')}"
+    out = []
+    for seg in eleven_segments(script):
+        if not seg[0].get("say"):
+            b = seg[0]
+            out.append({"id": b["id"], "audio": np.zeros(int(SR * float(b.get("hold", 0))), np.float32), "spans": [], "hold": True})
+            continue
+        body = {"text": eleven_text(seg), "model_id": el["model_id"], "voice_settings": el["voice_settings"]}
+        if el.get("seed") is not None: body["seed"] = el["seed"]
+        # The proxy injects the real key; a dummy header keeps clients that insist on one happy.
+        req = urllib.request.Request(url, data=json.dumps(body).encode(), headers={"Content-Type": "application/json", "xi-api-key": os.environ.get("ELEVENLABS_API_KEY", "proxy-injected")})
+        try:
+            with urllib.request.urlopen(req, timeout=300) as r: resp = json.load(r)
+        except urllib.error.HTTPError as e:
+            sys.exit(f"ElevenLabs error {e.code}: {e.read().decode()[:600]}")
+        al = resp.get("alignment") or resp.get("normalized_alignment")
+        with tempfile.TemporaryDirectory() as td:
+            src = Path(td) / "seg.mp3"; src.write_bytes(base64.b64decode(resp["audio_base64"]))
+            wav = Path(td) / "seg.wav"
+            subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(src), "-ac", "1", "-ar", str(SR), str(wav)], check=True)
+            audio, _ = sf.read(wav, dtype="float32")
+        for b, spans, c0, c1 in align_segment(seg, al["characters"], al["character_start_times_seconds"], al["character_end_times_seconds"]):
+            c1 = len(audio) / SR if c1 is None else c1
+            a = audio[int(c0 * SR):int(c1 * SR)].copy()
+            lead = (spans[0][1] - c0) if spans else 0.0
+            trim = max(0.0, lead - 0.05)                      # leave 50 ms before the first word
+            a = a[int(trim * SR):]
+            spans = [(t, s - c0 - trim, e - c0 - trim) for t, s, e in spans]
+            tail_keep = (spans[-1][2] + 0.10) if spans else len(a) / SR
+            a = a[:int(min(len(a) / SR, tail_keep) * SR)]
+            n = min(480, len(a) // 2); fade = np.linspace(0, 1, n, dtype=np.float32); a[:n] *= fade; a[-n:] *= fade[::-1]
+            out.append({"id": b["id"], "audio": a, "spans": spans})
+    return out
+
+
+# ----------------------------------------------------------------------------- assemble
+def assemble(script, beats, gap, lead_in=0.12, lead_out=0.10):
+    by = {b["id"]: b for b in script["beats"]}
+    t = lead_in; parts = [np.zeros(int(SR * lead_in), np.float32)]; timing = []
+    for i, r in enumerate(beats):
+        sb = by[r["id"]]; dur = len(r["audio"]) / SR
+        words = []
+        if sb.get("say"):
+            words = spread(split_words(sb["say"]), [(x, t + s, t + e) for x, s, e in r["spans"]], t, t + dur)
+            if len(r["spans"]) != len(words):
+                print(f"  note: beat '{r['id']}': {len(r['spans'])} spoken tokens vs {len(words)} caption words -> proportional timing", file=sys.stderr)
+        start = words[0]["s"] if words else t
+        end = words[-1]["e"] if words else t + dur
+        timing.append({"id": r["id"], "start": round(start, 3), "end": round(end, 3), "words": words})
+        parts.append(r["audio"]); t += dur
+        pause = float(sb.get("pause", 0)) + (gap if sb.get("say") and i + 1 < len(beats) else 0)
+        if pause > 0: parts.append(np.zeros(int(SR * pause), np.float32)); t += pause
+    parts.append(np.zeros(int(SR * lead_out), np.float32)); t += lead_out
+    return np.concatenate(parts), {"duration": round(t, 3), "beats": timing}
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("slug"); ap.add_argument("--engine", default="kokoro", choices=["kokoro", "elevenlabs"])
+    ap.add_argument("--voice"); ap.add_argument("--speed", type=float)
+    ap.add_argument("--dry-run", action="store_true"); ap.add_argument("--owner-approved", default="")
+    a = ap.parse_args()
+    vdir = ROOT / "videos" / a.slug
+    script = json.loads((vdir / "script.json").read_text())
+    build = vdir / "build"; build.mkdir(exist_ok=True)
+    ids = [b["id"] for b in script["beats"]]
+    assert len(ids) == len(set(ids)), "beat ids must be unique"
+
+    if a.engine == "kokoro":
+        k = CFG["kokoro"]; voice = a.voice or k["voice"]; speed = a.speed or k["speed"]
+        beats = kokoro_beats(script, voice, speed); gap = k.get("gap", 0.16); label = voice
+    else:
+        chars = sum(len(eleven_text(s)) for s in eleven_segments(script) if s[0].get("say"))
+        el = CFG["elevenlabs"]
+        print(f"ElevenLabs: voice {el['voice_name']} ({el['voice_id']}), model {el['model_id']}: {chars} characters ~ {int(chars * el.get('credits_per_char', 1))} credits")
+        if a.dry_run: return
+        if not a.owner_approved.strip():
+            sys.exit("REFUSED: ElevenLabs spends credits. Run only after the owner said yes in chat to this specific use, and pass --owner-approved \"<their words>\". Use --dry-run for the estimate.")
+        beats = eleven_beats(script, CFG, a.owner_approved); gap = el.get("gap", 0.0); label = el["voice_name"]
+        (build / "elevenlabs_approval.txt").write_text(a.owner_approved + "\n")
+
+    audio, timing = assemble(script, beats, gap)
+    timing.update(engine=a.engine, voice=label)
+    peak = float(np.max(np.abs(audio))) or 1.0
+    audio = audio / peak * 0.89
+    sf.write(build / "voice.wav", audio, SR, subtype="PCM_16")
+    (build / "timing.json").write_text(json.dumps(timing, indent=1))
+    n = sum(len(b["words"]) for b in timing["beats"]); speech = sum(b["end"] - b["start"] for b in timing["beats"] if b["words"])
+    print(json.dumps({"voice": label, "duration": timing["duration"], "words": n, "wpm_in_speech": round(n / speech * 60) if speech else 0}))
+
+
+if __name__ == "__main__":
+    main()

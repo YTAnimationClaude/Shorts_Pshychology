@@ -1,0 +1,10 @@
+{
+  "name": "lobe-and-behold-shorts",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Production pipeline for the Lobe & Behold psychology Shorts channel",
+  "license": "UNLICENSED",
+  "dependencies": {
+    "gsap": "^3.13.0"
+  }
+}
