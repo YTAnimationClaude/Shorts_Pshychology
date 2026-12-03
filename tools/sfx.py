@@ -88,6 +88,9 @@ def shimmer(pitch=0, rng=None):
 
 
 SFX = dict(pop=pop, tick=tick, whoosh=whoosh, swish=swish, rise=rise, thud=thud, brake=brake, ding=ding, drop=drop, wipe=wipe, shimmer=shimmer)
+# Peak level (dBFS) each effect is normalised to before the SFX bus gain: broadband noise
+# sounds much louder than a tone at the same peak, so sweeps sit lower.
+LEVEL = dict(pop=-7, tick=-9, whoosh=-13, swish=-15, rise=-15, thud=-5, brake=-11, ding=-9, drop=-9, wipe=-13, shimmer=-13)
 
 
 def render_sfx(events, duration, seed=1):
@@ -97,7 +100,9 @@ def render_sfx(events, duration, seed=1):
         fn = SFX.get(ev["name"])
         if fn is None: raise SystemExit(f"unknown sfx '{ev['name']}' (have: {', '.join(SFX)})")
         rng = np.random.default_rng(seed * 1000 + i)
-        x = _st(fn(pitch=ev.get("pitch", 0), rng=rng) * ev.get("gain", 1.0), ev.get("pan", 0.0))
+        raw = fn(pitch=ev.get("pitch", 0), rng=rng)
+        raw = raw / (np.abs(raw).max() + 1e-9) * 10 ** (LEVEL[ev["name"]] / 20)
+        x = _st(raw * ev.get("gain", 1.0), ev.get("pan", 0.0))
         i0 = max(0, int(ev["t"] * SR)); i1 = min(len(out), i0 + len(x))
         out[i0:i1] += x[: i1 - i0]
     return out[: int(SR * duration)]
@@ -129,29 +134,29 @@ def render_bed(duration, seed=1, energy=None):
         t0 = ci * clen; env = np.clip((t - t0 + 0.6) / 1.2, 0, 1) * np.clip((t0 + clen + 0.6 - t) / 1.2, 0, 1)
         if not env.any(): continue
         for k, m in enumerate(notes):
-            f = _hz(m - 12); d = 0.6 + 0.25 * k
+            f = _hz(m); d = 0.6 + 0.25 * k
             a = 0.5 / (1 + k * 0.35)
             pad += a * env * (np.sin(2 * np.pi * f * t) + 0.3 * np.sin(2 * np.pi * 2 * f * t + 0.5 * np.sin(2 * np.pi * 0.11 * t + k)))
             padR += a * env * (np.sin(2 * np.pi * (f * (1 + d / 400)) * t + 1.3) + 0.3 * np.sin(2 * np.pi * 2 * f * (1 - d / 500) * t))
-        sub = np.sin(2 * np.pi * _hz(root) * t) * env * 0.55
+        sub = (np.sin(2 * np.pi * _hz(root) * t) + 0.5 * np.sin(2 * np.pi * 2 * _hz(root) * t) + 0.2 * np.sin(2 * np.pi * 3 * _hz(root) * t)) * env * 0.1
         L += sub; R += sub
     trem = 1 + 0.12 * np.sin(2 * np.pi * 0.23 * t)
-    L += _lp(pad, 1400) * trem * 0.22; R += _lp(padR, 1400) * trem[::-1] * 0.22
+    L += _lp(pad, 1800) * trem * 0.2; R += _lp(padR, 1800) * trem[::-1] * 0.2
     # arpeggio --------------------------------------------------------------
     arp = np.zeros(n + SR * 3); step = beat / 2
     en = np.ones(n) if energy is None else energy(t)
     for si in range(int(duration / step) + 1):
         t0 = si * step; ci = int(t0 / clen) % len(CHORDS); notes = CHORDS[ci][2]
         if si % 8 in (3, 6) and rng.random() < 0.55: continue             # leave air in the pattern
-        m = notes[si % len(notes)] + (12 if rng.random() < 0.12 else 0)
+        m = notes[si % len(notes)] + 12 + (12 if rng.random() < 0.1 else 0)
         f = _hz(m); d = int(SR * 0.5); tt = np.arange(d) / SR
         vel = (0.55 + 0.45 * rng.random()) * (1.15 if si % 4 == 0 else 0.85) * float(en[min(n - 1, int(t0 * SR))])
-        note = (np.sin(2 * np.pi * f * tt) + 0.35 * np.sin(2 * np.pi * 2 * f * tt) * np.exp(-tt * 18) + 0.12 * np.sin(2 * np.pi * 3 * f * tt) * np.exp(-tt * 30)) * np.exp(-tt * 9) * np.clip(tt * 400, 0, 1) * vel
+        note = (np.sin(2 * np.pi * f * tt) + 0.35 * np.sin(2 * np.pi * 2 * f * tt) * np.exp(-tt * 18) + 0.12 * np.sin(2 * np.pi * 3 * f * tt) * np.exp(-tt * 30)) * np.exp(-tt * 9) * np.clip(tt * 160, 0, 1) * vel
         i0 = int(t0 * SR); arp[i0:i0 + d] += note
     dl = int(SR * beat * 0.75); echo = arp.copy()
     for k in range(1, 4): echo[dl * k:] += arp[:-dl * k] * (0.42 ** k)
     arpL = arp + 0.6 * np.roll(echo - arp, 0); arpR = arp * 0.75 + 0.9 * np.roll(echo - arp, int(SR * 0.012))
-    L += arpL[:n] * 0.16; R += arpR[:n] * 0.16
+    L += arpL[:n] * 0.3; R += arpR[:n] * 0.3
     # shaker ------------------------------------------------------------------
     sh = np.zeros(n + SR)
     for si in range(int(duration / (beat / 2)) + 1):

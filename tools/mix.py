@@ -23,8 +23,8 @@ def rms_db(x): return 20 * np.log10(np.sqrt(np.mean(x ** 2)) + 1e-9)
 
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument("slug"); ap.add_argument("--out", required=True)
-    ap.add_argument("--no-music", action="store_true"); ap.add_argument("--music-db", type=float, default=-21.0)
-    ap.add_argument("--sfx-db", type=float, default=-9.0)
+    ap.add_argument("--no-music", action="store_true"); ap.add_argument("--music-db", type=float, default=-12.0)
+    ap.add_argument("--sfx-db", type=float, default=-4.0)
     a = ap.parse_args()
     b = ROOT / "videos" / a.slug / "build"
     meta = json.loads((b / "sfx.json").read_text()); dur = meta["duration"]
@@ -49,12 +49,11 @@ def main():
             return e
         bed = render_bed(dur, seed, energy)
         bed *= db(v_level + a.music_db) / (np.sqrt(np.mean(bed ** 2)) + 1e-9)
-        # sidechain duck under the voice: -7 dB, 60 ms attack, 450 ms release
-        env = np.zeros(n); lvl = 0.0; aa = np.exp(-1 / (SR * 0.06)); rr = np.exp(-1 / (SR * 0.45)); av = np.abs(v)
-        blk = 64
+        # sidechain duck under the voice: -10 dB, 60 ms attack, 450 ms release
+        blk = 64; env = np.zeros(n); lvl = 0.0; aa = np.exp(-blk / (SR * 0.06)); rr = np.exp(-blk / (SR * 0.45)); av = np.abs(v)
         for i in range(0, n, blk):
             x = av[i:i + blk].max(); c = aa if x > lvl else rr; lvl = c * lvl + (1 - c) * x; env[i:i + blk] = lvl
-        duck = 1 - (1 - db(-7)) * np.clip(env / db(v_level + 3), 0, 1)
+        duck = 1 - (1 - db(-10)) * np.clip(env / db(v_level + 3), 0, 1)
         mix += bed * duck[:, None]
 
     pre = b / "premix.wav"; sf.write(pre, np.clip(mix, -1, 1), SR, subtype="PCM_24")
@@ -66,8 +65,8 @@ def main():
                     f"loudnorm=I={TARGET_I}:TP={TARGET_TP}:LRA=11:measured_I={j['input_i']}:measured_TP={j['input_tp']}:measured_LRA={j['input_lra']}:measured_thresh={j['input_thresh']}:offset={j['target_offset']}:linear=true",
                     "-ar", str(SR), str(final)], check=True)
     out = Path(a.out); out.parent.mkdir(parents=True, exist_ok=True)
-    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(b / "video.mp4"), "-i", str(final), "-c:v", "copy", "-c:a", "aac", "-b:a", "256k",
-                    "-shortest", "-movflags", "+faststart", str(out)], check=True)
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(b / "video.mp4"), "-i", str(final), "-c:v", "copy", "-af", "apad", "-c:a", "aac", "-b:a", "256k",
+                    "-shortest", "-movflags", "+faststart", str(out)], check=True)   # pad audio to the last video frame so the loop is seamless
     print(json.dumps({"out": str(out), "duration": dur, "premix_lufs": float(j["input_i"]), "sfx_events": len(meta["sfx"]), "music": not a.no_music}))
 
 

@@ -66,9 +66,10 @@ def main():
         import numpy as np
         raw = lambda *args: np.frombuffer(subprocess.run(["ffmpeg", "-loglevel", "error", *args, "-frames:v", "1", "-vf", "scale=54:96,format=gray", "-f", "rawvideo", "-"], capture_output=True).stdout, np.uint8).astype(float)
         first = raw("-i", str(f)); last = raw("-ss", f"{max(0, dur - 1.5 / fps):.4f}", "-i", str(f))
+        if not len(last): last = raw("-sseof", "-0.2", "-i", str(f))
         if len(first) == len(last) and len(first):
             rep["loop_seam_diff"] = round(float(np.abs(first - last).mean()), 2)
-            if rep["loop_seam_diff"] > 6: warns.append(f"last frame differs from first (mean abs diff {rep['loop_seam_diff']}): the loop will jump")
+            if rep["loop_seam_diff"] > 4: warns.append(f"last frame differs from first (mean abs diff {rep['loop_seam_diff']}): the loop will jump")
     except Exception as e:
         warns.append(f"loop check skipped: {e}")
     rep["errors"], rep["warnings"] = errors, warns

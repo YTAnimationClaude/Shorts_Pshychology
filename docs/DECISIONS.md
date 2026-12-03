@@ -13,7 +13,7 @@ Set on 2026-12-03 from the four reports in `research/`. Change a decision only w
 | Four rotating formats, bespoke scene per video | YouTube's July 2025 "inauthentic content" rule and its 2026 follow-ups target templated, mass-produced videos; original value per video is what survives. | `research/04` A3, A4 |
 | Never diagnose or advise; hedge and cite; myth-check shaky classics | Medical-misinformation and monetisation rules; AI personas posing as health experts cannot be monetised; half of the top mental-health TikToks contained misinformation. | `research/04` A1–A5, B6; `research/02` §3 |
 | All audio synthesised in the repo | Any Content ID claim blocks a >60 s Short and licensed tracks cut the revenue share. | `research/04` A3; `research/03` audio |
-| −14 LUFS, true peak ≤ −1.5 dBTP, music ~21 dB under voice with ducking | Common platform practice; YouTube publishes no spec. | `research/03` audio |
+| −14 LUFS, true peak ≤ −1.5 dBTP, music ~22 dB under the voice while it speaks (12 dB under in silences) | Common platform practice; YouTube publishes no spec. | `research/03` audio |
 | Final voice: Nichalia Schwartz – Bright and Friendly on `eleven_v4`; draft voice Kokoro `af_heart` | ElevenLabs default voices retire 31 Dec 2026 and are the over-used "AI voice"; a bright conversational educator voice separates the channel from the deep dramatic male TTS of template channels; long notice period. | `research/03`; `docs/VOICE.md` |
 | Name: Lobe & Behold | "Psychology/Brain/Mind + noun" names are saturated; a made-up or mascot name with a free handle was recommended. | `research/02` §5; `channel/README.md` |
 | The channel name is never kept on screen in videos | Owner instruction, 2026-12-03. | — |

@@ -102,7 +102,7 @@ export default function build(ctx) {
   tl.to([stareArrow, stareLbl], { autoAlpha: 0, duration: 0.3 }, cue('promise') - 0.15);
   ringPulse(tl, rings1, cue('promise:three'));
   ['pop', 'pop', 'pop'].forEach((n, i) => ctx.sfx(n, cue('promise:three') + i * 0.12, { pitch: i * 2, gain: 0.7 }));
-  ctx.sfx('rise', cue('gone') - 3.2, { gain: 0.5 });
+  ctx.sfx('rise', cue('gone') - 3.2, { gain: 0.9 });
 
   // reveal
   const h2 = headline(L, 'THEY NEVER *LEFT*', { y: 262, size: 98 });

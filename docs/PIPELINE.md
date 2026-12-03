@@ -49,7 +49,7 @@ Look at the sheet. Check: frame 0 has the hook; nothing important outside the sa
 ./short draft <slug>
 ```
 
-Runs `check` → Kokoro narration (`build/voice.wav`, `build/timing.json`) → 30 fps render → mix (voice + synthesised SFX + music bed, −14 LUFS) → `out/draft.mp4` → QA (`out/qa-draft.json`, `out/qa-draft.png`). About 4 minutes.
+Runs `check` → Kokoro narration (`build/voice.wav`, `build/timing.json`) → 30 fps render → mix (voice + synthesised SFX + music bed, −14 LUFS) → `out/draft.mp4` → QA (`out/qa-draft.json`, `out/qa-draft.png`). About 6 minutes on 4 CPU cores.
 
 Review before sending it to anyone: open the contact sheet, read the QA report (the Whisper transcript diff is the "listen to it" check: any word listed there was mispronounced or mis-timed; fix with a `tts` respelling on that beat). Send `out/draft.mp4` to the owner and wait for approval or changes.
 
@@ -61,7 +61,7 @@ After the owner approves the draft **and** says yes to the ElevenLabs credits (q
 ./short final <slug> --owner-approved "<the owner's yes, quoted>"
 ```
 
-ElevenLabs narration with character-level timestamps → 60 fps render → mix → `out/final.mp4` → QA. Because every visual is timed from narration cues, the new voice re-times the whole video automatically; still check the QA sheet, since a slower or faster read can crowd a beat.
+ElevenLabs narration with character-level timestamps → 60 fps render → mix → `out/final.mp4` → QA (about 12 minutes). Because every visual is timed from narration cues, the new voice re-times the whole video automatically; still check the QA sheet, since a slower or faster read can crowd a beat.
 
 `./short final <slug> --free-voice` makes the same 60 fps render with Kokoro (used for the pilot; spends nothing).
 
@@ -80,11 +80,10 @@ ElevenLabs narration with character-level timestamps → 60 fps render → mix �
 Source goes to `main`. Finished media goes to a `media/<name>` branch (never `main`), each file under 95 MB:
 
 ```
-git checkout --orphan media/<slug> && git rm -rf --cached . >/dev/null
-mkdir -p media && cp videos/<slug>/out/final.mp4 media/<slug>.mp4 && cp videos/<slug>/out/thumb.png media/<slug>-thumb.png
-git add -f media/ && git commit -m "Add <slug> final video and thumbnail" && git push -u origin media/<slug>
-git checkout -f main
+tools/publish-media.sh <slug> [branch]     # default branch: media/<slug>
 ```
+
+The script builds the branch in a temporary git worktree (your checkout of `main` is never touched), copies `out/final.mp4` (or `out/draft.mp4`), `out/thumb.png` and the QA sheet into `media/`, commits and pushes.
 
 If a file is over 95 MB: `ffmpeg -i in.mp4 -c:v libx264 -crf 20 -preset slow -c:a copy out.mp4`.
 
