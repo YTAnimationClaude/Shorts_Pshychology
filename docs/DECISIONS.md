@@ -17,5 +17,6 @@ Set on 2026-12-03 from the four reports in `research/`. Change a decision only w
 | Final voice: Nichalia Schwartz – Bright and Friendly on `eleven_v4`; draft voice Kokoro `af_heart` | ElevenLabs default voices retire 31 Dec 2026 and are the over-used "AI voice"; a bright conversational educator voice separates the channel from the deep dramatic male TTS of template channels; long notice period. | `research/03`; `docs/VOICE.md` |
 | Name: Lobe & Behold | "Psychology/Brain/Mind + noun" names are saturated; a made-up or mascot name with a free handle was recommended. | `research/02` §5; `channel/README.md` |
 | The channel name is never kept on screen in videos | Owner instruction, 2026-12-03. | — |
+| No emojis in titles; a pinned comment text ships with every video | Owner instruction, 2026-12-04. (The research had noted that the biggest channel ends titles with one emoji; the owner's preference overrides it.) | — |
 | Not made for kids; restrained mascot, dark adult palette | Cute cartoon styles push channels into the made-for-kids class. | `research/04` A3 |
 | Safe zone: stage x 70–1010, y 290–1200; captions centred near y 1300; nothing that matters below y 1400 | No official spec; third-party guides disagree, so the conservative box holds everything that matters and the bottom 500 px is background only. | `research/02` §2 |

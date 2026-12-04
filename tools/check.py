@@ -13,6 +13,7 @@ BANNED = [  # medical / clickbait / low-trust wording (research/04)
     r"\bdark psychology\b", r"\bmanipulat\w*", r"\bnarcissis\w*", r"\byou have (adhd|depression|anxiety|autism|ocd)\b", r"\bsigns? (you|he|she|they)\b",
     r"\b100 ?%\b", r"\bguaranteed?\b",
 ]
+EMOJI = re.compile("[\U0001F000-\U0001FAFF\u2600-\u27BF\u2B00-\u2BFF\uFE0F\u200D\u2190-\u21FF\u2300-\u23FF]")
 ABSOLUTES = [r"\beveryone\b", r"\balways\b", r"\bnever fails\b", r"\bnobody\b"]
 
 
@@ -49,6 +50,8 @@ def main():
         title = m.group(1).strip() if m else ""
         if not title: E("post.md: '## Title' section missing")
         elif len(title) > 60: Wn(f"post title is {len(title)} chars; hits average ~40, keep under 60")
+        if EMOJI.search(title): E("post.md: no emojis in titles (owner rule)")
+        if not re.search(r"^## Pinned comment\s*\n+\S", post, re.M): E("post.md: '## Pinned comment' section missing")
         if "not medical advice" not in post.lower(): E("post.md description must include the line 'Educational psychology content, not medical advice.'")
         if not re.search(r"10\.\d{4,9}/", post): E("post.md description must cite at least one DOI")
         if len(re.findall(r"(?<!\w)#\w+", post.split("## Hashtags")[-1])) > 3: Wn("more than 3 hashtags; 0-3 is plenty")

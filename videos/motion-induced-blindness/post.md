@@ -1,5 +1,5 @@
 ## Title
-Stare at the white dot. The yellow dots vanish 👁️
+Stare at the white dot. The yellow dots vanish
 
 ## Description
 Stare at the white dot and three yellow dots disappear, even though they never leave the screen. It's called motion-induced blindness.
@@ -12,6 +12,9 @@ Educational psychology content, not medical advice.
 
 ## Hashtags
 #psychology #illusion #brain
+
+## Pinned comment
+Did the dots vanish for you? One, two, or all three? (It doesn't work for everyone, and it's weaker on a small screen. Try again at arm's length, eyes locked on the white dot.)
 
 ## Notes for upload
 - Audience: not made for kids.

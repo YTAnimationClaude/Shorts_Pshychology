@@ -8,8 +8,9 @@ YouTube Shorts channel about psychology and the brain. **Promise: every Short is
 2. **No ElevenLabs credits without the owner's yes in chat** for that specific use. Say what it is for and roughly how many credits first (`./short cost <slug>`). Free calls (listing voices or models, previews, balance) are fine. Subagents never call ElevenLabs. `./short final` refuses to run ElevenLabs without `--owner-approved "<the owner's words>"`.
 3. **Subagents run on Opus 5.5 at high effort** (`model: "opus"`, `effort: "high"`), always.
 4. **The channel name is not kept on screen during videos.** No persistent wordmark, logo bug or watermark in the frame (owner, 2026-12-03). YouTube's own watermark and channel label do that job. Lobe appearing as a character is fine.
-5. **Do not launch or publish anything** unless the owner asks: no account changes, uploads, scheduled tasks or automation from a production session.
-6. Nothing from the owner's other channels applies here. Do not copy their styles, voices or rules.
+5. **No emojis in video titles** (owner, 2026-12-04). Every video's `post.md` also carries a pinned comment for the owner to post.
+6. **Do not launch or publish anything** unless the owner asks: no account changes, uploads, scheduled tasks or automation from a production session.
+7. Nothing from the owner's other channels applies here. Do not copy their styles, voices or rules.
 
 ## What a video is
 

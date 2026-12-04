@@ -73,7 +73,7 @@ ElevenLabs narration with character-level timestamps → 60 fps render → mix �
 
 ## 7. Post texts
 
-`videos/<slug>/post.md` already holds the title, description and hashtags (validated by `check`). Copy them as they are.
+`videos/<slug>/post.md` already holds the title (no emojis), description, hashtags and the pinned comment (validated by `check`). Copy them as they are.
 
 ## 8. Publish the files for other sessions
 

@@ -82,6 +82,7 @@ End on the payoff line. The final line or half-line should make sense when follo
 
 ## Titles and post texts (`post.md`)
 
-- Title under 60 characters, ideally about 40, promising only what the video shows. Patterns that work: "Why you ___", "Stare at the dot and ___ vanishes", "The ___ experiment". One emoji at the end is fine. No hashtags in the title.
+- Title under 60 characters, ideally about 40, promising only what the video shows. Patterns that work: "Why you ___", "Stare at the dot and ___ vanishes", "The ___ experiment". **No emojis in titles** (owner, 2026-12-04) and no hashtags in the title.
 - Description: one hook sentence, "Sources:" with 1–3 citations and DOIs, then "Educational psychology content, not medical advice."
 - 0–3 hashtags, specific ones (`#psychology #illusion`).
+- Pinned comment (`## Pinned comment` in `post.md`): one question about what the viewer just experienced, so replies are about the experiment, plus one honest caveat or tip (for a try-it: who it may not work for and how to retry). No "subscribe", no links, no emojis needed. The video itself still carries no call to action.

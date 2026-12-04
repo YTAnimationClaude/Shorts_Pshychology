@@ -1,5 +1,5 @@
 ## Title
-TODO under 60 characters, one emoji at the end
+TODO under 60 characters, no emojis
 
 ## Description
 TODO one hook sentence.
@@ -11,6 +11,9 @@ Educational psychology content, not medical advice.
 
 ## Hashtags
 #psychology
+
+## Pinned comment
+TODO one question about what the viewer just experienced, plus one honest caveat or tip. No "subscribe", no links.
 
 ## Notes for upload
 - Audience: not made for kids.
