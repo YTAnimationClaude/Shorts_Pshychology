@@ -58,8 +58,8 @@ def spread(words, spans, t0, t1):
 
 # ----------------------------------------------------------------------------- Kokoro (free)
 def kokoro_beats(script, voice, speed):
-    os.environ.setdefault("HF_HUB_DISABLE_XET", "1")       # plain HTTPS download works behind the proxy
     import warnings; warnings.filterwarnings("ignore")
+    sys.path.insert(0, str(ROOT / "tools")); from kokoro_env import prepare; prepare()   # before importing kokoro
     from kokoro import KPipeline
     from scipy.signal import resample_poly
     pipe = KPipeline(lang_code=voice[0], repo_id="hexgrad/Kokoro-82M")

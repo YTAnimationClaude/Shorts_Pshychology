@@ -21,7 +21,8 @@ command -v ffmpeg >/dev/null || { echo "ffmpeg is required"; exit 1; }
 # A failure here must fail the setup: a container that cannot speak cannot make a draft.
 log="$(mktemp)"
 if ! .venv/bin/python - >"$log" 2>&1 <<'PY'
-import json, pathlib, warnings; warnings.filterwarnings("ignore")
+import json, pathlib, sys, warnings; warnings.filterwarnings("ignore")
+sys.path.insert(0, "tools"); from kokoro_env import prepare; prepare()
 import spacy
 assert spacy.util.is_package("en_core_web_sm"), "en_core_web_sm is not installed (see requirements.txt)"
 from kokoro import KPipeline

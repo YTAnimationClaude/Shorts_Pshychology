@@ -21,7 +21,8 @@ node tools/render.cjs _kit-gallery --info >/dev/null 2>&1; ok "kit gallery build
 d="$(mktemp -d)"; node tools/render.cjs motion-induced-blindness --still 0,20 --still-out "$d" >/dev/null 2>&1
 [ "$(ls "$d" | wc -l)" = 2 ] && [ "$(stat -c %s "$d"/t000.00.png)" -gt 100000 ]; rm -rf "$d"; ok "frames render (1080x1920 stills)"
 "$PY" - <<'PY' 2>/dev/null || { echo "FAILED: Kokoro does not run (try ./short setup; see docs/PLAYBOOK.md, Environment)"; exit 1; }
-import warnings; warnings.filterwarnings("ignore")
+import warnings, sys; warnings.filterwarnings("ignore")
+sys.path.insert(0, "tools"); from kokoro_env import prepare; prepare()
 import json, pathlib, spacy
 assert spacy.util.is_package("en_core_web_sm")
 from kokoro import KPipeline

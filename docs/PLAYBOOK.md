@@ -105,7 +105,8 @@ Audio
 
 Environment
 - Kokoro needs Python 3.10–3.12; the container's default is 3.13, so everything Python runs from `.venv`.
-- Kokoro needs spaCy's `en_core_web_sm`. If it is missing, Kokoro tries to pip-install it, fails silently in a uv-made venv and exits with no traceback (the only output is a harmless espeak "phontab" line). It is pinned in `requirements.txt`/`requirements.lock`, and setup now fails loudly if the voice cannot speak. This was found by testing from a fresh clone: **test setup changes from a fresh clone with empty caches, not in the container you built them in.**
+- espeak-ng (Kokoro's fallback pronouncer) cannot handle a data path longer than 160 characters. In a deep checkout it prints a misleading "phontab" line and exits with no traceback. `tools/kokoro_env.py` copies the data to a short path when needed; import it before `kokoro` in any new tool. This was found by testing from a fresh clone in a deep directory: **test setup changes from a fresh clone with empty caches, not in the container you built them in.**
+- Kokoro needs spaCy's `en_core_web_sm`; it is pinned in `requirements.txt` so nothing is fetched in the middle of a render. Setup and `./short selftest` fail loudly if the voice cannot speak.
 - `requirements.lock` is the exact set of versions the pilot was made with. Setup installs it first.
 - Hugging Face downloads need `HF_HUB_DISABLE_XET=1` (set by the tools).
 - `doi.org`, Crossref, PubMed's API and most publisher sites are blocked by the environment's network list; web search works. Web search has a per-turn budget shared with subagents, so verify citations early, not last.
