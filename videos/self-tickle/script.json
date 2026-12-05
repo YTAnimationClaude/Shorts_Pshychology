@@ -1,0 +1,20 @@
+{
+  "slug": "self-tickle",
+  "topic": "Why you can't tickle yourself: the brain predicts the touch of your own movements and turns it down; a delayed tickle robot brings the tickle back (Blakemore, Frith & Wolpert 1999)",
+  "format": "experiment",
+  "title": "Try to tickle yourself. It won't work",
+  "beats": [
+    { "id": "hook",    "say": "Try to tickle your own palm. Go on, try hard.", "captions": "off", "pause": 0.2 },
+    { "id": "try",     "hold": 2.2 },
+    { "id": "nothing", "say": "Barely anything, right?", "pause": 0.35 },
+    { "id": "lab",     "say": "In 1999, scientists in London built a tickle robot.", "emph": ["robot"], "pause": 0.15 },
+    { "id": "setup",   "say": "You move a handle with one hand. The robot copies you and strokes a soft tip across your other palm.", "emph": ["copies"], "pause": 0.15 },
+    { "id": "same",    "say": "Your own movement, a machine's touch. It still barely tickles.", "emph": ["barely"], "pause": 0.2 },
+    { "id": "delay",   "say": "Then they added a delay. Just a fifth of a second.", "emph": ["delay"], "pause": 0.2 },
+    { "id": "more",    "say": "And it tickled more. On average, the longer the delay, the more it tickled.", "emph": ["more"], "pause": 0.25 },
+    { "id": "why",     "say": "One leading idea: your brain predicts what each of your movements will feel like, and turns that feeling down.", "emph": ["predicts", "down"], "pause": 0.15 },
+    { "id": "miss",    "say": "Delay the touch, and the prediction misses. The tickle comes back.", "emph": ["misses"], "pause": 0.25 },
+    { "id": "edit",    "say": "You can't tickle yourself. Your brain sees it coming.", "captions": "off", "pause": 0.25 },
+    { "id": "loop",    "say": "Don't believe me?" }
+  ]
+}
