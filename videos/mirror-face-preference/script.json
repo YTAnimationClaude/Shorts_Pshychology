@@ -1,0 +1,20 @@
+{
+  "slug": "mirror-face-preference",
+  "topic": "Why your face looks off in photos: you mostly see your mirror image, and familiarity tends to raise liking",
+  "format": "why-you",
+  "title": "Why you hate photos of yourself",
+  "beats": [
+    { "id": "hook",   "say": "You look fine in the mirror. Then someone takes a photo.", "pause": 0.15 },
+    { "id": "off",    "say": "And it looks off.", "emph": ["off"], "pause": 0.25 },
+    { "id": "why",    "say": "So why does this happen?", "captions": "off", "pause": 0.2 },
+    { "id": "flip",   "say": "A mirror flips you, left to right.", "pause": 0.1 },
+    { "id": "side",   "say": "Your parting. That one freckle. All on the other side.", "pause": 0.15 },
+    { "id": "daily",  "say": "And that flipped face is the one you see every day.", "emph": ["every"], "pause": 0.15 },
+    { "id": "camera", "say": "A camera doesn't flip. It shows the face everyone else sees.", "pause": 0.2 },
+    { "id": "study",  "say": "In one 1977 study, people saw two photos of their own face. One true, one mirrored.", "pause": 0.15 },
+    { "id": "result", "say": "Most picked the mirrored one. Their close friends picked the true photo.", "emph": ["friends"], "pause": 0.25 },
+    { "id": "name",   "say": "One leading idea is the mere exposure effect.", "captions": "off", "pause": 0.15 },
+    { "id": "expo",   "say": "On average, the more you see something, the more you tend to like it.", "emph": ["like"], "pause": 0.25 },
+    { "id": "line",   "say": "The photo isn't wrong. It's the face your mirror never shows you.", "captions": "off" }
+  ]
+}
