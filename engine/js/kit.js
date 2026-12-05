@@ -200,6 +200,82 @@ export function Lobe(parent, { x = SAFE.cx, y = 700, size = 320, color = C.coral
   return s;
 }
 
+// ---------------------------------------------------------------- highlight rings
+// Expanding rings that say "look here" without covering the thing. points: [[x, y], ...] in stage px.
+// const r = rings(svgRoot, [[300, 500]]);  fx.rings(tl, r, cue('beat:word'));
+export function rings(svgRoot, points, { color = C.sun, width = 7 } = {}) {
+  return points.map(([x, y]) => { const c = svg('circle', { cx: x, cy: y, r: 20, fill: 'none', stroke: color, 'stroke-width': width, opacity: 0 }); svgRoot.appendChild(c); return c; });
+}
+fx.rings = (tl, list, at, { stagger = 0.12, r1 = 22, r2 = 74, dur = 0.55 } = {}) => {
+  list.forEach((c, i) => tl.fromTo(c, { attr: { r: r1 }, opacity: 0.95 }, { attr: { r: r2 }, opacity: 0, duration: dur, ease: 'power2.out', immediateRender: false }, at + i * stagger));
+  return tl;
+};
+
+// ---------------------------------------------------------------- panel
+// A quiet rounded container for a diagram or a "screen". Children are positioned in stage px as usual.
+export function panel(parent, { x = SAFE.cx, y = 700, w = 860, h = 620, fill = C.ink3, radius = 44 } = {}) {
+  const n = el('div', '', { width: w + 'px', height: h + 'px', background: fill, border: `4px solid ${C.line}`, borderRadius: radius + 'px' });
+  parent.appendChild(n); place(n, x, y); return n;
+}
+
+// ---------------------------------------------------------------- figure (people in experiments)
+// The only way people are drawn on this channel: a flat pawn shape, no face, no outline.
+// Use colour to tell roles apart (paper = participant, cyan = researcher, coral = "the odd one").
+export function figure(parent, { x = SAFE.cx, y = 700, size = 220, color = C.paper } = {}) {
+  const s = svg('svg', { width: size, height: size, viewBox: '0 0 100 100' }); s.style.overflow = 'visible';
+  s.appendChild(svg('ellipse', { cx: 50, cy: 99, rx: 34, ry: 4.5, fill: 'rgba(3,5,16,.45)' }));
+  s.appendChild(svg('path', { d: 'M12 98 C12 66 28 50 50 50 C72 50 88 66 88 98 Z', fill: color }));
+  s.appendChild(svg('circle', { cx: 50, cy: 27, r: 19, fill: color }));
+  parent.appendChild(s); place(s, x, y); return s;
+}
+
+// ---------------------------------------------------------------- big number
+// A number that counts up as it is spoken:  const n = bigNumber(L, { to: 66, suffix: ' days' }); n.count(tl, cue('b:66') - 0.3);
+export function bigNumber(parent, { x = SAFE.cx, y = 640, size = 260, from = 0, to = 100, decimals = 0, prefix = '', suffix = '', color = C.sun } = {}) {
+  const n = el('div', 't-display', { fontSize: size + 'px', color, whiteSpace: 'nowrap', fontVariantNumeric: 'tabular-nums' });
+  const st = { v: from }; const show = () => { n.innerHTML = `${prefix}${st.v.toFixed(decimals)}<span style="font-size:.42em;color:${C.paper}">${suffix}</span>`; };
+  show(); parent.appendChild(n); place(n, x, y);
+  n.count = (tl, at, dur = 0.8) => tl.to(st, { v: to, duration: dur, ease: 'power2.out', onUpdate: show }, at);
+  n.setValue = (v) => { st.v = v; show(); };
+  return n;
+}
+
+// ---------------------------------------------------------------- bars
+// 2–4 bar comparison. items: [{ label, value, color }]. Values are shown above the bars and count up.
+// const b = bars(L, { items: [...], unit: '%' });  b.grow(tl, cue('b:word') - 0.2);
+export function bars(parent, { x = SAFE.cx, y = 760, w = 800, h = 660, items = [], max = null, unit = '', decimals = 0 } = {}) {
+  const top = max ?? Math.max(...items.map((i) => i.value));
+  const root = el('div', '', { width: w + 'px', height: h + 'px' }); parent.appendChild(root); place(root, x, y);
+  const slot = w / items.length, bw = Math.min(190, slot * 0.62), base = h - 86;
+  root.appendChild(el('div', 'abs', { left: 0, top: base + 'px', width: w + 'px', height: '5px', background: C.line, borderRadius: '3px' }));
+  const parts = items.map((it, i) => {
+    const cx = slot * (i + 0.5), full = (base - 96) * (it.value / top);
+    const bar = el('div', 'abs', { left: cx - bw / 2 + 'px', top: base + 'px', width: bw + 'px', height: '0px', background: it.color || C.cyan, borderRadius: '18px 18px 0 0' });
+    const val = el('div', 't-display abs', { left: cx - 200 + 'px', top: base - 84 + 'px', width: '400px', textAlign: 'center', fontSize: '72px', color: C.paper, opacity: 0 }, '');
+    const lab = el('div', 't-body abs', { left: cx - slot / 2 + 'px', top: base + 20 + 'px', width: slot + 'px', textAlign: 'center', fontSize: '38px', color: C.mute, whiteSpace: 'pre-line', lineHeight: 1.1 }, it.label);
+    root.append(bar, val, lab);
+    const st = { p: 0 };
+    const draw = () => { const hh = full * st.p; bar.style.height = hh.toFixed(1) + 'px'; bar.style.top = (base - hh).toFixed(1) + 'px'; val.style.top = (base - hh - 84).toFixed(1) + 'px'; val.style.opacity = Math.min(1, st.p * 4); val.textContent = (it.value * st.p).toFixed(decimals) + unit; };
+    draw(); return { st, draw };
+  });
+  root.grow = (tl, at, { stagger = 0.25, dur = 0.7 } = {}) => { parts.forEach((p, i) => tl.to(p.st, { p: 1, duration: dur, ease: 'power3.out', onUpdate: p.draw }, at + i * stagger)); return tl; };
+  root.growOne = (tl, i, at, dur = 0.7) => tl.to(parts[i].st, { p: 1, duration: dur, ease: 'power3.out', onUpdate: parts[i].draw }, at);
+  return root;
+}
+
+// ---------------------------------------------------------------- stamp (myth-or-real verdicts)
+// stamp(L, 'MYTH', { color: C.coral });  fx.stamp(tl, node, cue('b:myth'));   Verdict words: MYTH, REAL, MIXED, OVERSTATED.
+export function stamp(parent, text, { x = SAFE.cx, y = 700, size = 150, color = C.coral, rotate = -7 } = {}) {
+  const n = el('div', 't-display', { fontSize: size + 'px', color, border: `${Math.round(size * 0.075)}px solid ${color}`, borderRadius: Math.round(size * 0.16) + 'px', padding: `${Math.round(size * 0.06)}px ${Math.round(size * 0.24)}px ${Math.round(size * 0.02)}px`, whiteSpace: 'nowrap', letterSpacing: '0.02em' }, text);
+  parent.appendChild(n); place(n, x, y, { rotation: rotate }); return n;
+}
+fx.stamp = (tl, node, at) => {
+  const r = +gsap.getProperty(node, 'rotation') || 0;
+  gsap.set(node, { autoAlpha: 0 });
+  return tl.fromTo(node, { autoAlpha: 0, scale: 2.4, rotation: r - 10 }, { autoAlpha: 1, scale: 1, rotation: r, duration: 0.2, ease: 'power4.in', immediateRender: false }, at)
+           .to(node, { scale: 1.06, duration: 0.07, ease: 'power1.out', yoyo: true, repeat: 1 }, '>');
+};
+
 // Tiny wordmark used on end frames / thumbnails (not burned into every video).
 export function wordmark(parent, { x = SAFE.cx, y = 1290, size = 40, color = C.paper } = {}) {
   const n = el('div', 't-display', { fontSize: size + 'px', color, whiteSpace: 'nowrap', letterSpacing: '0' }, `LOBE <span style="color:${C.coral}">&amp;</span> BEHOLD`);

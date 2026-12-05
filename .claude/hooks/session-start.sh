@@ -17,5 +17,5 @@ hashes=.venv/.session-start.sha256
 if ! sha256sum --check --status "$hashes" 2>/dev/null || [ ! -d node_modules/gsap ]; then
   rm -f "$hashes"
   bash tools/setup.sh
-  sha256sum .claude/hooks/session-start.sh tools/setup.sh requirements.txt package.json package-lock.json > "$hashes" || rm -f "$hashes"
+  sha256sum .claude/hooks/session-start.sh tools/setup.sh requirements.txt requirements.lock package.json package-lock.json > "$hashes" || rm -f "$hashes"
 fi

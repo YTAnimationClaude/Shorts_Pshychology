@@ -47,6 +47,12 @@ A flat coral brain-blob with two eyes and no mouth line beyond its lower fold. I
 
 Keep the overall look adult: dark palette, restrained mascot, no childish props or sounds. YouTube classes cute cartoon channels as "made for kids", which removes comments and personalised reach.
 
+## People, numbers, verdicts
+
+- People are only ever the kit's `figure()`: a flat, faceless pawn. No faces, no hands, no outlines, no photos. Tell roles apart by colour (paper = participant, cyan = researcher, coral = the odd one out) and by a small label.
+- A statistic is a `bigNumber` that counts up as it is spoken, or `bars` with 2–4 bars; never a table, never more than four values on screen.
+- A `myth-or-real` verdict is a `stamp`: coral for MYTH, mint (`#35E0A1`) for REAL, sun for MIXED or OVERSTATED.
+
 ## Motion
 
 - Enter: `fx.in` (scale 0.7→1, small overshoot, 0.38 s) or `fx.words` (word stagger 0.07–0.16 s). Exit: `fx.out` (0.22 s). Moves: `power3.inOut`, 0.55–0.65 s.

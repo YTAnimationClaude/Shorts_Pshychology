@@ -1,0 +1,12 @@
+{
+  "slug": "_kit-gallery",
+  "topic": "Not a video: a test card that shows every kit component. Render stills with ./short preview _kit-gallery",
+  "format": "why-you",
+  "title": "kit gallery",
+  "beats": [
+    { "id": "people", "say": "Three people sit in a row. One of them is not like the others.", "pause": 0.3 },
+    { "id": "chart", "say": "In the first group, 32 percent agreed. In the second group, 75 percent did.", "pause": 0.3 },
+    { "id": "number", "say": "On average it took 66 days.", "pause": 0.3 },
+    { "id": "verdict", "say": "So is it real? It is a myth.", "pause": 0.4 }
+  ]
+}

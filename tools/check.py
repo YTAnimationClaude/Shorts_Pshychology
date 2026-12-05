@@ -19,6 +19,7 @@ ABSOLUTES = [r"\beveryone\b", r"\balways\b", r"\bnever fails\b", r"\bnobody\b"]
 
 def main():
     slug = sys.argv[1]; d = ROOT / "videos" / slug
+    if slug.startswith("_"): sys.exit(f"{slug} is a test card, not a video")
     final = "--final" in sys.argv                      # stricter gate before credits are spent
     errors, warns = [], []
     E, Wn = errors.append, warns.append

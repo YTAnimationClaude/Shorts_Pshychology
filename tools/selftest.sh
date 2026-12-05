@@ -17,11 +17,13 @@ PY
 ok "sound synthesis"
 "$PY" tools/check.py motion-induced-blindness >/dev/null; ok "rules check passes on the reference video"
 node tools/render.cjs motion-induced-blindness --info >/dev/null 2>&1; ok "reference scene builds in the browser"
+node tools/render.cjs _kit-gallery --info >/dev/null 2>&1; ok "kit gallery builds (every shared component)"
 d="$(mktemp -d)"; node tools/render.cjs motion-induced-blindness --still 0,20 --still-out "$d" >/dev/null 2>&1
 [ "$(ls "$d" | wc -l)" = 2 ] && [ "$(stat -c %s "$d"/t000.00.png)" -gt 100000 ]; rm -rf "$d"; ok "frames render (1080x1920 stills)"
-"$PY" - <<'PY' 2>/dev/null
+"$PY" - <<'PY' 2>/dev/null || { echo "FAILED: Kokoro does not run (try ./short setup; see docs/PLAYBOOK.md, Environment)"; exit 1; }
 import warnings; warnings.filterwarnings("ignore")
-import json, pathlib
+import json, pathlib, spacy
+assert spacy.util.is_package("en_core_web_sm")
 from kokoro import KPipeline
 v = json.loads(pathlib.Path("channel/voice.json").read_text())["kokoro"]["voice"]
 r = next(iter(KPipeline(lang_code=v[0], repo_id="hexgrad/Kokoro-82M")("Self test.", voice=v)))

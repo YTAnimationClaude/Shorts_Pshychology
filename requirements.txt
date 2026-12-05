@@ -1,4 +1,7 @@
-# Python 3.10-3.12 (Kokoro does not install on 3.13). Installed into .venv by tools/setup.sh
+# Python 3.10-3.12 (Kokoro does not install on 3.13). Installed into .venv by tools/setup.sh.
+# requirements.lock holds the exact versions the pilot was made with; setup installs the lock first
+# and falls back to this file. After changing this file: install, run ./short selftest, then
+#   uv pip freeze --python .venv/bin/python > requirements.lock
 kokoro>=0.9.4
 soundfile
 numpy
@@ -6,3 +9,6 @@ scipy
 librosa
 faster-whisper
 pillow
+# spaCy English model used by Kokoro's text front end. Without it Kokoro tries to pip-install it at
+# first use, which fails silently in a uv-made venv (no pip) and kills the process with no traceback.
+en-core-web-sm @ https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.8.0/en_core_web_sm-3.8.0-py3-none-any.whl
