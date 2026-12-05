@@ -69,7 +69,7 @@ All synthesised in `tools/sfx.py`; nothing licensed, nothing Content ID can clai
 
 ## Thumbnail
 
-The thumbnail is the hook frame (frame 0 by default) plus one promise line and Lobe peeking in, built by `./short thumb`. Scenes set `export const thumb = { line: 'TWO LINES\nWITH *ONE* HIGHLIGHT' }`. No faces, no fake doctors, no brain-scan imagery, nothing the video does not deliver. The channel name is not on it.
+The thumbnail is the hook frame (frame 0 by default) plus one promise line and Lobe peeking in, built by `./short thumb` (`out/thumb.png`); `./short kit` converts it to the `thumbnail.jpg` the publishing hub uploads. Scenes set `export const thumb = { line: 'TWO LINES\nWITH *ONE* HIGHLIGHT' }`. No faces, no fake doctors, no brain-scan imagery, nothing the video does not deliver. The channel name is not on it.
 
 ## Never
 

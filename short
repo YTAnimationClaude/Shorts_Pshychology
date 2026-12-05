@@ -32,7 +32,8 @@ case "$cmd" in
   qa)      need_slug "${1:-}"; ready; "$PY" tools/qa.py "$@" ;;
   cost)    need_slug "${1:-}"; ready; "$PY" tools/tts.py "$1" --engine elevenlabs --dry-run ;;
   kit)     need_slug "${1:-}"; ready; "$PY" tools/kit.py "$1" ;;
-  publish) need_slug "${1:-}"; ready; "$PY" tools/kit.py "$1" >/dev/null; bash tools/publish-media.sh "$@" ;;
+  share)   need_slug "${1:-}"; ready; bash tools/share.sh "$@" ;;
+  publish) need_slug "${1:-}"; ready; bash tools/publish.sh "$@" ;;
   restore-narration) need_slug "${1:-}"; bash tools/restore-narration.sh "$@" ;;
   assets)  ready; node tools/assets.cjs ;;
   *) cat <<'H'
@@ -49,9 +50,11 @@ usage: ./short <stage> ...
   final <slug> --free-voice  same quality render with the Kokoro voice
   thumb <slug>               out/thumb.png (1080x1920)
   qa <slug> [file]           technical + transcript + loudness + frame + audio-balance QA, contact sheets
-  kit <slug>                 out/publish-kit.md: title, description, pinned comment, upload settings
-  publish <slug> [branch]    push video, thumbnail, kit and paid narration to media/<slug> (never main)
-  restore-narration <slug>   fetch paid narration saved on the media branch (final does this itself)
+  kit <slug>                 post.json + thumbnail.jpg for the publishing hub, and out/publish-kit.md
+  share <slug> [branch]      push video, thumbnail, QA sheets and paid narration to review/<slug> (never main)
+  publish <slug> --owner-approved "<quote>" --publish-at "YYYY-MM-DD HH:MM" [--dry-run]
+                             ONLY after the owner says "publish": stage media/<slug>, approve post.json, push
+  restore-narration <slug>   fetch paid narration saved on the review branch (final does this itself)
   assets                     re-render channel art into channel/
 H
   ;;

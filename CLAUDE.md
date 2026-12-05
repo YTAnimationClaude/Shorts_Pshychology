@@ -2,6 +2,8 @@
 
 YouTube Shorts channel about psychology and the brain. **Promise: every Short is an experiment you can run on your own brain, or a real experiment shown as it happened, ending on the mechanism, with the study named on screen.** Code-rendered 2D motion graphics, one mascot (Lobe), one voice. This file is the law; the `docs/` files hold the detail and `research/` holds the evidence behind each rule.
 
+**Making a video? Read `docs/PLAYBOOK.md` first**: the order of work, what "done" means at each stage, the self-review, and the mistakes already made once. The pilot, `videos/motion-induced-blindness/`, is the quality bar the owner approved (2026-12-05); match it.
+
 ## Owner's standing rules (never break these)
 
 1. **Free voice first.** Every narration is made with the local Kokoro voice (`./short draft`) until the owner gives final approval of the draft.
@@ -9,7 +11,7 @@ YouTube Shorts channel about psychology and the brain. **Promise: every Short is
 3. **Subagents run on Opus 5.5 at high effort** (`model: "opus"`, `effort: "high"`), always.
 4. **The channel name is not kept on screen during videos.** No persistent wordmark, logo bug or watermark in the frame (owner, 2026-12-03). YouTube's own watermark and channel label do that job. Lobe appearing as a character is fine.
 5. **No emojis in video titles** (owner, 2026-12-04). Every video's `post.md` also carries a pinned comment for the owner to post.
-6. **Do not launch or publish anything** unless the owner asks: no account changes, uploads, scheduled tasks or automation from a production session.
+6. **Publish only on the owner's "publish"** for that video. Until then `post.json` stays `"approved": false`. No account changes, scheduled tasks or automation from a production session, and never edit `publish/` or `.github/workflows/` (they belong to the publishing hub).
 7. Nothing from the owner's other channels applies here. Do not copy their styles, voices or rules.
 
 ## What a video is
@@ -29,7 +31,7 @@ Deep ink-navy stage (`#0A0F24`), warm off-white type (`#F4F1EA`), three accents 
 ## Voice (full spec: `docs/VOICE.md`, config: `channel/voice.json`)
 
 - **Draft:** Kokoro `af_heart`, speed 1.05 (free, local).
-- **Final:** ElevenLabs **Nichalia Schwartz – Bright and Friendly**, voice id `XfNU2rGpBa01ckF309OY`, model `eleven_v4`, stability 0.45, similarity 0.75, about 1 credit per character (~700 credits per Short). It is saved in the ElevenLabs account as "Nichalia Schwartz (Lobe & Behold)" (added with the owner's yes on 2026-12-03). Paid audio is cached per video, so re-rendering an unchanged script costs nothing.
+- **Final:** ElevenLabs **Nichalia Schwartz – Bright and Friendly**, voice id `XfNU2rGpBa01ckF309OY`, model `eleven_v4`, stability 0.45, similarity 0.75, about 1 credit per character (~700 credits per Short). It is saved in the ElevenLabs account as "Nichalia Schwartz (Lobe & Behold)" (added with the owner's yes on 2026-12-03). Paid audio is cached per video and saved on `review/<slug>` by `./short share`, so re-rendering an unchanged script costs nothing, even in a fresh container.
 - Narrator persona: a curious, quick, friendly guide. Second person, present tense, short sentences, American spelling. **Never claims to be a doctor, psychologist or any expert**, never gives advice.
 
 ## Accuracy and policy (full spec: `docs/FACTCHECK.md`)
@@ -46,29 +48,41 @@ Deep ink-navy stage (`#0A0F24`), warm off-white type (`#F4F1EA`), three accents 
 One command per stage, no manual steps:
 
 ```
-./short setup                       # once per fresh container (venv, Kokoro, npm)
+./short selftest                    # fresh container? one-minute toolchain check (setup runs by itself)
 ./short new <slug> "<topic>"        # scaffold videos/<slug>/
-#   write sources.md -> script.json -> scene.js -> post.md   (docs/SCRIPT_GUIDE.md, docs/SCENE_API.md)
+#   write sources.md -> script.json -> post.md -> scene.js   (docs/SCRIPT_GUIDE.md, docs/SCENE_API.md)
 ./short check <slug>                # rules gate
+./short sources <slug>              # list cited DOIs; verify each by web search and record it
 ./short preview <slug>              # stills contact sheet, seconds
-./short draft <slug>                # FREE voice -> out/draft.mp4 + QA  (send to the owner for approval)
+./short draft <slug>                # FREE voice -> out/draft.mp4 + QA
+./short share <slug>                # draft/final, thumbnail, QA sheets -> branch review/<slug>; send the MP4 to the owner
 ./short cost <slug>                 # ElevenLabs credit estimate, spends nothing
 ./short final <slug> --owner-approved "<the owner's yes, quoted>"   # out/final.mp4 + QA
 ./short thumb <slug>                # out/thumb.png
+./short kit <slug>                  # post.json (approved: false) + thumbnail.jpg for the hub, out/publish-kit.md
+./short publish <slug> --owner-approved "<quote>" --publish-at "YYYY-MM-DD HH:MM"   # only on the owner's "publish"
 ```
 
-After any render, look at `out/qa-*.png` (contact sheet) and read `out/qa-*.json` before showing anyone. Visuals are timed from narration cues, so swapping the voice re-times everything automatically.
+After any render, look at `out/qa-*.png` and `out/qa-*-dense.png` (contact sheets) and read `out/qa-*.json` before showing anyone; the self-review list is in `docs/PLAYBOOK.md`. Visuals are timed from narration cues, so swapping the voice re-times everything automatically.
+
+## Publishing (hub: `publish/README.md`)
+
+- Every finished video has, on `main`: `videos/<slug>/post.json` (title, description, tags, thumbnail name, `"approved": false`, plus `pinned_comment`) and `videos/<slug>/thumbnail.jpg` (under 2 MB). `./short kit <slug>` writes both from `post.md` and the final render; edit `post.md`, not `post.json`.
+- On the owner's "publish": `./short publish <slug> --owner-approved "<their words>" --publish-at "YYYY-MM-DD HH:MM"` stages the video on `media/<slug>`, sets `"approved": true` and pushes. The hub (GitHub Actions) uploads, schedules, sets the thumbnail and writes `published.json`. `publish_at` is Central European time and comes from the owner or the idea board's slot; never guess it.
+- The hub cannot pin comments: remind the owner to post and pin the text in `out/publish-kit.md`.
+- Branches: `media/<slug>` holds only `video.mp4` for the hub; `review/<slug>` holds what people and other sessions look at (video, thumbnail, QA sheets, paid narration). Neither is ever merged into `main`.
 
 ## Repository map
 
 - `engine/` render engine (HTML + GSAP, seeked frame by frame): `js/core.js` tokens and cues, `js/kit.js` components, `js/captions.js`, `css/base.css`, `fonts/`.
-- `tools/` stage scripts: `tts.py`, `render.cjs`, `mix.py` + `sfx.py`, `check.py`, `qa.py`, `preview.cjs`, `new.cjs`, `assets.cjs`, `setup.sh`.
-- `videos/<slug>/` one folder per Short: `script.json`, `scene.js`, `sources.md`, `post.md`; `build/` and `out/` are git-ignored.
-- `channel/` YouTube assets, texts, `voice.json`. `docs/` rules in detail. `research/` the four research reports.
-- Finished MP4s and thumbnails go on a **`media/<name>` branch**, never on `main` (keep each file under 95 MB).
+- `tools/` stage scripts: `tts.py`, `render.cjs`, `mix.py` + `sfx.py`, `check.py`, `sources.py`, `qa.py`, `preview.cjs`, `new.cjs`, `kit.py`, `share.sh`, `publish.sh`, `restore-narration.sh`, `assets.cjs`, `setup.sh`, `selftest.sh`.
+- `videos/<slug>/` one folder per Short: `script.json`, `scene.js`, `sources.md`, `post.md`, then `post.json` + `thumbnail.jpg` (from `./short kit`) and `published.json` (written by the hub); `build/` and `out/` are git-ignored.
+- `channel/` YouTube assets, texts, `voice.json`. `docs/` rules in detail (`PLAYBOOK.md` first). `research/` the four research reports.
+- `publish/`, `.github/workflows/`, `ideas/` the publishing hub and idea-board helpers (not edited by production sessions). `.claude/` the SessionStart hook that installs the toolchain in cloud sessions.
+- MP4s never go on `main`: `review/<slug>` for review, `media/<slug>` for the hub (keep each file under 95 MB). The pilot's first copies are on `media/pilot`.
 
 ## Working habits
 
-- Commit and push to `main` as you go; other sessions read from GitHub, not from chat.
+- Commit and push to `main` as you go; other sessions read from GitHub, not from chat. Another session may push to `main` at the same time: `git pull --rebase`, then push.
 - Change the look only by changing `engine/` tokens and `docs/STYLE.md` together, never per video.
 - If a rule here blocks a good idea, raise it with the owner; do not quietly work around it.

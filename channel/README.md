@@ -20,7 +20,7 @@ All four handles returned "not found" on youtube.com on 2026-12-03 (so they were
 | `profile-800.png` | 800 × 800 | Customisation → Branding → Picture. Shown as a circle; Lobe is centred with room to spare. |
 | `banner-2560x1440.png` | 2560 × 1440 | Customisation → Branding → Banner image. The name and tagline sit inside the 1546 × 423 centre area that phones show (`src/banner-safe-area-guide.png` shows the box). |
 | `watermark-150.png` | 150 × 150, transparent | Customisation → Branding → Video watermark. Display time: "Entire video". This is YouTube's own subscribe watermark, the only place the brand appears over a video; nothing is burned into the videos themselves. |
-| `thumbnail-template.png` | 1080 × 1920 | Example of the Shorts thumbnail template (hook frame + promise line + Lobe). Each video's own thumbnail is made by `./short thumb <slug>`. On upload, set it as the Short's thumbnail in the mobile app or pick the first frame. |
+| `thumbnail-template.png` | 1080 × 1920 | Example of the Shorts thumbnail template (hook frame + promise line + Lobe). Each video's own thumbnail is made by `./short thumb <slug>` and uploaded by the publishing hub as `thumbnail.jpg`. |
 | `channel-texts.md` | — | Customisation → Basic info (name, handle, description) and Settings → Channel → Basic info (keywords). |
 | `voice.json` | — | Not for YouTube: the narration settings the pipeline reads. |
 

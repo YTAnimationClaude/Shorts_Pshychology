@@ -46,7 +46,7 @@ Runners-up (same model and settings):
 
 **Account status:** the owner approved adding this library voice on 2026-12-03; it is saved in the ElevenLabs account as "Nichalia Schwartz (Lobe & Behold)" with the same voice id. Every final render still needs the owner's yes for its credits. If a take disappoints, audition a runner-up on the same script (about 700 credits each, each needs its own yes).
 
-**Caching:** `tools/tts.py` stores every paid response in `videos/<slug>/build/elevenlabs/`, keyed by voice, model, settings and text. Re-running `./short final` with an unchanged script reuses that audio and spends nothing; changing any spoken word in a run of beats re-generates that run.
+**Caching:** `tools/tts.py` stores every paid response in `videos/<slug>/build/elevenlabs/`, keyed by voice, model, settings and text. Re-running `./short final` with an unchanged script reuses that audio and spends nothing; changing any spoken word in a run of beats re-generates that run. `./short share` saves that cache on the branch `review/<slug>`, and `./short final` restores it in a fresh container (`./short restore-narration <slug>`), so an approved narration is paid for once.
 
 ## Delivery rules
 

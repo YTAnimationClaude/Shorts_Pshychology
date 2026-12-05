@@ -13,10 +13,13 @@ Educational psychology content, not medical advice.
 ## Hashtags
 #psychology #illusion #brain
 
+## Tags
+psychology, optical illusion, motion-induced blindness, brain, perception, visual illusion, how the brain works
+
 ## Pinned comment
 Did the dots vanish for you? One, two, or all three? (It doesn't work for everyone, and it's weaker on a small screen. Try again at arm's length, eyes locked on the white dot.)
 
 ## Notes for upload
 - Audience: not made for kids.
 - Altered/synthetic content disclosure: not required (animation with a synthetic narrator, nothing realistic).
-- Thumbnail: `out/thumb.png` (or pick the first frame in the app).
+- Thumbnail: `thumbnail.jpg` (made by `./short kit`; the hub uploads it).
