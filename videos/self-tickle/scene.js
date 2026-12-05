@@ -9,7 +9,7 @@
 //                      Prediction cancels the touch -> flat line; the touch shifts (delay) -> the feeling comes back. Chip (1998). Lobe watches.
 //  5 edit              Lobe + "YOU CAN'T TICKLE YOURSELF." / "YOUR BRAIN SEES IT COMING." (captions off).
 //  6 loop              back to frame 0.
-import { background, headline, label, kicker, chip, fx, canvas, Lobe, place, C, svg, clamp, ease, lerp } from '/engine/js/kit.js';
+import { background, headline, label, kicker, chip, fx, canvas, Lobe, figure, place, C, svg, clamp, ease, lerp } from '/engine/js/kit.js';
 
 export const tail = 0.3;
 export const thumbAt = 0;
@@ -140,6 +140,14 @@ export default function build(ctx) {
   fx.out(tl, big, tLab - 0.2); fx.out(tl, h1, tLab - 0.2); fx.out(tl, sub, tLab - 0.2); fx.out(tl, barely1, tLab - 0.2);
   ctx.sfx('whoosh', tLab - 0.2, { gain: 0.7 });
   fx.in(tl, kLab, tLab + 0.05);
+  // the scientists (cyan = researchers) until the robot arrives
+  const sci1 = figure(L, { x: 400, y: 760, size: 230, color: C.cyan });
+  const sci2 = figure(L, { x: 680, y: 760, size: 230, color: C.cyan });
+  gsap.set([sci1, sci2], { autoAlpha: 0 });
+  fx.in(tl, sci1, cue('lab:scientists') - 0.1);
+  fx.in(tl, sci2, cue('lab:London') - 0.1);
+  ctx.sfx('pop', cue('lab:scientists') - 0.1, { gain: 0.5 });
+  fx.out(tl, sci1, cue('lab:robot') - 0.3); fx.out(tl, sci2, cue('lab:robot') - 0.3);
   tl.set(lab, { opacity: 1 }, tLab - 0.2);
   gsap.set([railG, wire, box, armG], { autoAlpha: 0 });
   tl.set([railG, wire, box, armG], { autoAlpha: 0 }, tLab - 0.2);
