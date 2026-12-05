@@ -36,7 +36,7 @@ function head({ flipped = false } = {}) {
   // hair: a big sweep to the left of the parting, a small one to the right; the gap between them is the parting
   g.appendChild(svg('path', { fill: BLUE, d: 'M34 -152 C-50 -170 -138 -128 -132 -30 C-131 2 -122 34 -112 40 C-112 -20 -92 -58 -40 -76 C-8 -86 18 -90 34 -96 Z' }));
   g.appendChild(svg('path', { fill: BLUE, d: 'M54 -150 C104 -144 136 -100 130 -30 C126 -10 122 2 116 8 C112 -40 96 -78 54 -98 Z' }));
-  g.appendChild(svg('path', { d: 'M44 -158 L44 -94', stroke: C.ink3, 'stroke-width': 9, 'stroke-linecap': 'round' }));
+  g.appendChild(svg('path', { d: 'M44 -140 L44 -96', stroke: C.ink3, 'stroke-width': 7, 'stroke-linecap': 'round' }));
   const freckle = svg('circle', { cx: 58, cy: 46, r: 12, fill: C.sun });
   g.appendChild(freckle);
   const outer = svg('g', {}, [g]);
