@@ -1,0 +1,21 @@
+{
+  "slug": "anchoring-rigged-wheel",
+  "topic": "Anchoring: a rigged wheel of fortune (10 or 65) dragged people's guesses about African UN countries",
+  "format": "experiment",
+  "title": "They spun a rigged wheel before every guess",
+  "beats": [
+    { "id": "hook",   "say": "A wheel spins. It lands on 65.", "captions": "off", "pause": 0.2 },
+    { "id": "ask",    "say": "Now guess. What percent of countries in the UN are in Africa?", "captions": "off", "pause": 0.1 },
+    { "id": "think",  "hold": 1.2 },
+    { "id": "setup",  "say": "In 1974, two researchers asked people exactly this.", "pause": 0.1 },
+    { "id": "rigged", "say": "But the wheel was rigged. It only ever stopped on 10 or 65.", "emph": ["rigged"], "pause": 0.15 },
+    { "id": "knew",   "say": "They watched it spin. The number was obviously meaningless.", "pause": 0.2 },
+    { "id": "low",    "say": "The typical guess after 10? 25 percent.", "pause": 0.15 },
+    { "id": "high",   "say": "After 65? 45 percent.", "emph": ["45"], "pause": 0.3 },
+    { "id": "name",   "say": "It's called anchoring.", "emph": ["anchoring"], "pause": 0.15 },
+    { "id": "why",    "say": "One leading idea: you start from the last number in front of you. Then you adjust away from it, and stop too soon.", "emph": ["start", "soon"], "pause": 0.15 },
+    { "id": "rep",    "say": "In 2014, 36 labs ran it again. Anchoring was one of the strongest effects they tested.", "emph": ["strongest"], "pause": 0.2 },
+    { "id": "line",   "say": "A number that meant nothing moved their guesses. Maybe yours too.", "captions": "off", "pause": 0.25 },
+    { "id": "loop",   "say": "Now watch the wheel again." }
+  ]
+}
