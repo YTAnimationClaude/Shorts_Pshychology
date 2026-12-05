@@ -1,0 +1,34 @@
+# Publish kit — motion-induced-blindness
+
+Video: `out/final.mp4` (50.07 s, 1080x1920, 60.0 fps, 29.6 MB). Thumbnail: `thumbnail.jpg`.
+The publishing hub posts the video, texts and thumbnail from `post.json` once the owner says "publish".
+By hand afterwards: post the pinned comment below and pin it (YouTube Studio).
+
+## Title
+```
+Stare at the white dot. The yellow dots vanish
+```
+
+## Description
+```
+Stare at the white dot and three yellow dots disappear, even though they never leave the screen. It's called motion-induced blindness.
+
+Sources:
+Bonneh, Cooperman & Sagi (2001), Nature 411, 798–801. https://doi.org/10.1038/35081073
+New & Scholl (2008), Psychological Science 19(7), 653–659. https://doi.org/10.1111/j.1467-9280.2008.02139.x
+
+Educational psychology content, not medical advice.
+
+#psychology #illusion #brain
+```
+
+## Pinned comment (post it, then pin it)
+```
+Did the dots vanish for you? One, two, or all three? (It doesn't work for everyone, and it's weaker on a small screen. Try again at arm's length, eyes locked on the white dot.)
+```
+
+## Upload settings (already in post.json)
+- Audience: not made for kids
+- Altered content: No (animation with a synthetic narrator, nothing realistic)
+- Category: Education (27)
+- Music: add none in the app (the video has its own; a licensed track cuts the revenue share)
