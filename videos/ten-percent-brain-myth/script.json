@@ -1,0 +1,23 @@
+{
+  "slug": "ten-percent-brain-myth",
+  "topic": "The 10 percent of your brain myth: where it came from and what the evidence says",
+  "format": "myth-or-real",
+  "title": "You only use 10% of your brain. Real or myth?",
+  "beats": [
+    { "id": "hook",    "say": "You only use 10 percent of your brain.", "tts": "You only use ten percent of your brain.", "captions": "off", "pause": 0.1 },
+    { "id": "rest",    "say": "The other 90 just sits there.", "tts": "The other ninety just sits there.", "emph": ["90"], "pause": 0.25 },
+    { "id": "guess",   "say": "Real or myth?", "captions": "off" },
+    { "id": "think",   "hold": 1.0 },
+    { "id": "origin",  "say": "It likely began as a misquote. A famous psychologist wrote that we use only part of our potential.", "emph": ["misquote"], "pause": 0.1 },
+    { "id": "retold",  "say": "Retold, that became 10 percent.", "tts": "Retold, that became ten percent.", "emph": ["10"], "pause": 0.2 },
+    { "id": "verdict", "say": "It's a myth.", "captions": "off", "pause": 0.25 },
+    { "id": "scans",   "say": "Brain scans find no region that just sits idle. Over a day, every part gets its turn.", "emph": ["idle", "every"], "pause": 0.1 },
+    { "id": "damage",  "say": "And damage to almost any small area causes some kind of loss.", "emph": ["loss"], "pause": 0.2 },
+    { "id": "energy",  "say": "Your brain is about 2 percent of your body weight, but it burns about 20 percent of your energy.", "tts": "Your brain is about two percent of your body weight, but it burns about twenty percent of your energy.", "emph": ["20"], "pause": 0.1 },
+    { "id": "costly",  "say": "That's a costly organ to leave idle.", "captions": "off", "pause": 0.25 },
+    { "id": "moment",  "say": "Here's what is true: only a small fraction of your neurons are highly active at any one moment.", "emph": ["moment"], "pause": 0.1 },
+    { "id": "lazy",    "say": "That's efficient, not lazy.", "captions": "off", "pause": 0.25 },
+    { "id": "all",     "say": "You use all of your brain.", "captions": "off", "pause": 0.1 },
+    { "id": "loop",    "say": "Just not all at once.", "emph": ["once"] }
+  ]
+}
