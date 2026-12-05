@@ -1,0 +1,21 @@
+{
+  "slug": "troxler-fading",
+  "topic": "Troxler fading: soft pastel blobs around a cross fade into grey while you hold your eyes still; tiny eye jumps normally keep the world from fading",
+  "format": "try-it",
+  "title": "Stare at the cross. The colors drain away",
+  "beats": [
+    { "id": "hook",    "say": "Stare at the little cross. Don't move your eyes.", "captions": "quiet", "pause": 0.25 },
+    { "id": "promise", "say": "Keep them perfectly still, and the colors will start to drain away.", "captions": "quiet", "emph": ["drain"], "pause": 0.4 },
+    { "id": "keep",    "say": "Only the cross.", "captions": "quiet" },
+    { "id": "stare",   "hold": 5.0 },
+    { "id": "gone",    "say": "Going gray? Now blink.", "captions": "quiet", "pause": 0.7 },
+    { "id": "back",    "say": "They're back. On the screen, they never changed.", "captions": "off", "pause": 0.2 },
+    { "id": "name",    "say": "It's called Troxler fading, first described in 1804.", "emph": ["Troxler"], "pause": 0.15 },
+    { "id": "quiet",   "say": "Nerve cells in your vision go quiet when nothing changes.", "emph": ["quiet"], "pause": 0.1 },
+    { "id": "jumps",   "say": "Luckily, your eyes make tiny jumps you never feel. Each one refreshes the image.", "emph": ["jumps", "refreshes"], "pause": 0.1 },
+    { "id": "study",   "say": "In one study, those jumps slowed down just before things faded, and sped up before they came back.", "emph": ["slowed"], "pause": 0.1 },
+    { "id": "blur",    "say": "Soft, blurry edges barely change when your eyes jump, so they fade first.", "emph": ["blurry"], "pause": 0.25 },
+    { "id": "edit",    "say": "You don't see what's there. You see what changes.", "captions": "off", "pause": 0.25 },
+    { "id": "loop",    "say": "Try it again." }
+  ]
+}
