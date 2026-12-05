@@ -20,7 +20,7 @@ import { background, headline, label, kicker, chip, fx, canvas, Lobe, place, C, 
 
 export const tail = 0.3;
 export const thumbAt = 0;
-export const thumb = { line: 'WHICH ONE IS\n*DARKER*?' };
+export const thumb = { line: 'PICK ONE:\n*A* OR *B*?' };
 export const captionPos = { y: 1300, yQuiet: 1285 };
 
 // ------------------------------------------------------------ board geometry (screen px)
