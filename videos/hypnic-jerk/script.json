@@ -1,0 +1,19 @@
+{
+  "slug": "hypnic-jerk",
+  "topic": "Hypnic jerks: the sudden jolt as you fall asleep, at the handover from waking to sleep",
+  "format": "why-you",
+  "title": "Why you jerk awake as you fall asleep",
+  "beats": [
+    { "id": "hook",    "say": "You're almost asleep. Then you fall off a cliff.", "captions": "off", "emph": ["fall"], "pause": 0.15 },
+    { "id": "jolt",    "say": "Your whole body jolts, and you're wide awake.", "emph": ["jolts"], "pause": 0.3 },
+    { "id": "why",     "say": "So why does this happen?", "captions": "off", "pause": 0.2 },
+    { "id": "name",    "say": "It's called a hypnic jerk. Most people get them, at least now and then.", "emph": ["hypnic", "jerk"], "pause": 0.2 },
+    { "id": "switch",  "say": "As you drift off, your brain hands over control. The waking system powers down. The sleep system takes over.", "emph": ["waking", "sleep"], "pause": 0.1 },
+    { "id": "rough",   "say": "And the handover isn't always smooth.", "emph": ["smooth"], "pause": 0.2 },
+    { "id": "burst",   "say": "One leading idea: a stray burst of signal slips through, and your muscles twitch all at once.", "emph": ["burst", "once"], "pause": 0.2 },
+    { "id": "senses",  "say": "Often it arrives with a feeling of falling, a flash of light, or a loud snap.", "emph": ["falling", "flash", "snap"], "pause": 0.25 },
+    { "id": "normal",  "say": "It's a normal part of falling asleep.", "captions": "off", "pause": 0.15 },
+    { "id": "unknown", "say": "Why exactly it happens is still not settled.", "emph": ["not"], "pause": 0.3 },
+    { "id": "loop",    "say": "So tonight, right at the edge of sleep..." }
+  ]
+}
