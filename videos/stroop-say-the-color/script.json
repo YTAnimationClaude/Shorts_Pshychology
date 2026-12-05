@@ -1,0 +1,22 @@
+{
+  "slug": "stroop-say-the-color",
+  "topic": "The Stroop effect: name the ink color of clashing color words out loud and you slow down",
+  "format": "try-it",
+  "title": "Say the color, not the word. Out loud.",
+  "beats": [
+    { "id": "hook",   "say": "Say the color of each word out loud. Not the word.", "captions": "quiet", "pause": 0.25 },
+    { "id": "warm",   "say": "Top half first. Go.", "captions": "quiet" },
+    { "id": "go1",    "hold": 2.8 },
+    { "id": "clash",  "say": "Easy. Now the bottom half. Go.", "captions": "quiet" },
+    { "id": "go2",    "hold": 4.0 },
+    { "id": "slower", "say": "Slower? Did you stumble?", "captions": "off", "pause": 0.15 },
+    { "id": "most",   "say": "Most people do.", "captions": "off", "pause": 0.25 },
+    { "id": "name",   "say": "It's the Stroop effect, first measured in 1935.", "emph": ["Stroop"], "pause": 0.15 },
+    { "id": "result", "say": "In that study, clashing inks took about 74 percent longer to name than plain color patches.", "emph": ["longer"], "pause": 0.2 },
+    { "id": "auto",   "say": "Why? Reading is automatic for you now. You can't switch it off.", "emph": ["automatic"], "pause": 0.1 },
+    { "id": "hold",   "say": "The word arrives on its own. To name the ink, your brain has to hold it back.", "emph": ["brain"], "pause": 0.1 },
+    { "id": "cost",   "say": "And holding it back costs time.", "emph": ["time"], "pause": 0.25 },
+    { "id": "line",   "say": "You read so well, you can't stop reading.", "captions": "off", "pause": 0.25 },
+    { "id": "loop",   "say": "Think you can beat it?" }
+  ]
+}
