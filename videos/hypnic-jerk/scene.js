@@ -275,6 +275,9 @@ export default function build(ctx) {
   iSnap.appendChild(svg('path', { d: 'M' + jag.join(' L') + ' Z', fill: C.coral }));
   iSnap.appendChild(svg('path', { d: 'M-14 -40 L10 -6 L-10 2 L14 40', fill: 'none', stroke: C.ink, 'stroke-width': 10, 'stroke-linecap': 'round', 'stroke-linejoin': 'round' }));
   for (const s of [-1, 1]) for (const r of [112, 136]) iSnap.appendChild(svg('path', { d: `M${s * r * 0.78} ${-r * 0.5} Q${s * r} 0 ${s * r * 0.78} ${r * 0.5}`, fill: 'none', stroke: C.paper, 'stroke-width': 8, 'stroke-linecap': 'round', opacity: 0.55 }));
+  const slots = [230, 540, 850].map((x) => { const c = svg('circle', { cx: x, cy: ICY, r: 112, fill: 'rgba(28,37,80,.6)', stroke: C.line, 'stroke-width': 6, 'stroke-dasharray': '18 14' }); back.appendChild(c); return c; });
+  slots.forEach((c, i) => fx.in(tl, c, tS + 0.05 + i * 0.12, { y: 0, dur: 0.3 }));
+  ctx.sfx('pop', tS + 0.05, { gain: 0.5 });
   const flashRing = svg('circle', { cx: 540, cy: ICY, r: 40, fill: 'none', stroke: C.sun, 'stroke-width': 7, opacity: 0 }); over.appendChild(flashRing);
   const tF1 = cue('senses:falling') - 0.1, tF2 = cue('senses:flash') - 0.1, tF3 = cue('senses:snap') - 0.1;
   fx.in(tl, iFall, tF1); tl.fromTo(iFall, { y: ICY - 40 }, { y: ICY, duration: 0.45, ease: 'power2.in', immediateRender: false }, tF1);
@@ -291,7 +294,7 @@ export default function build(ctx) {
 
   // ---------------------------------------------------------- phase 9: normal
   const tN = cue('normal');
-  for (const n of [iFall, iFlash, iSnap]) fx.out(tl, n, tN - 0.22);
+  for (const n of [iFall, iFlash, iSnap, ...slots]) fx.out(tl, n, tN - 0.22);
   const h4 = headline(L, 'A *NORMAL* PART OF\nFALLING ASLEEP.', { y: 880, size: 100 });
   gsap.set(h4, { autoAlpha: 0 });
   fx.words(tl, h4, tN - 0.05, { stagger: 0.09 });
