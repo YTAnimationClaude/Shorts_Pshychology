@@ -1,0 +1,23 @@
+{
+  "slug": "checker-shadow",
+  "topic": "Checker shadow illusion: square A in the light and square B in the shadow are the exact same gray; the brain takes the shadow out to estimate the surface",
+  "format": "try-it",
+  "title": "Which square is darker, A or B?",
+  "beats": [
+    {"id": "hook", "say": "Look at square A. Now look at square B.", "captions": "quiet", "pause": 0.3},
+    {"id": "ask", "say": "Which one is darker?", "captions": "off", "pause": 0.2},
+    {"id": "guess", "hold": 1.3},
+    {"id": "most", "say": "For most people, it's A.", "captions": "off", "emph": ["A"], "pause": 0.3},
+    {"id": "strip", "say": "Here's a strip of A's exact gray.", "emph": ["exact"], "pause": 0.1},
+    {"id": "reach", "say": "Slide it over to B.", "pause": 0.5},
+    {"id": "alone", "say": "Now take the board away.", "pause": 0.3},
+    {"id": "same", "say": "Same gray. Pixel for pixel.", "captions": "off", "pause": 0.3},
+    {"id": "name", "say": "It's the checker shadow illusion, by vision scientist Edward Adelson.", "emph": ["shadow"], "pause": 0.15},
+    {"id": "light", "say": "Your brain isn't measuring the light that reaches your eye.", "emph": ["light"], "pause": 0.1},
+    {"id": "minus", "say": "It spots the shadow, and takes it out.", "emph": ["shadow"], "pause": 0.1},
+    {"id": "under", "say": "A gray square in shadow? It must be a light square underneath. So that's what you see.", "emph": ["light"], "pause": 0.2},
+    {"id": "paper", "say": "It's the same trick that keeps white paper looking white, in sunlight or by a lamp.", "emph": ["white"], "pause": 0.25},
+    {"id": "edit", "say": "You don't see light. You see surfaces.", "captions": "off", "pause": 0.3},
+    {"id": "loop", "say": "Look again."}
+  ]
+}
