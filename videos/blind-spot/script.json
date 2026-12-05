@@ -1,0 +1,21 @@
+{
+  "slug": "blind-spot",
+  "topic": "The blind spot: close one eye and a yellow dot on your phone vanishes; the brain fills the hole",
+  "format": "try-it",
+  "title": "Close your left eye. The dot on the right disappears",
+  "beats": [
+    { "id": "hook",    "say": "Close your left eye. Stare at the cross with your right.", "captions": "quiet", "pause": 0.25 },
+    { "id": "promise", "say": "Now slowly bring your phone closer. At one distance, the yellow dot vanishes.", "captions": "quiet", "emph": ["vanishes"], "pause": 0.3 },
+    { "id": "stare",   "hold": 3.8 },
+    { "id": "gap",     "say": "Gone? Hold it there. Now the dot is a gap in a line.", "captions": "quiet", "pause": 0.2 },
+    { "id": "broken",  "say": "Does the line look broken?", "captions": "quiet" },
+    { "id": "look",    "hold": 1.6 },
+    { "id": "whole",   "say": "For most people, it looks whole.", "captions": "off", "pause": 0.3 },
+    { "id": "name",    "say": "You just found your blind spot. Every eye has one.", "emph": ["blind"], "pause": 0.15 },
+    { "id": "where",   "say": "It's where the optic nerve leaves the eye. There are no light sensors there at all.", "emph": ["no"], "pause": 0.15 },
+    { "id": "fill",    "say": "So why no dark hole? Your brain fills it in with whatever surrounds it.", "emph": ["fills"], "pause": 0.1 },
+    { "id": "never",   "say": "Even the piece of line it never saw.", "emph": ["never"], "pause": 0.25 },
+    { "id": "edit",    "say": "Some of what you see was never there. Your brain painted it in.", "captions": "off", "pause": 0.25 },
+    { "id": "loop",    "say": "Don't believe me?" }
+  ]
+}
