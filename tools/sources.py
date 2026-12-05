@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
 """List and try to resolve every DOI a video cites.
   .venv/bin/python tools/sources.py <slug>
-Resolves through doi.org when the network allows it. When doi.org is blocked (it is, in the
-default cloud environment), the tool says so: verify each citation with a web search instead
-(PubMed or the publisher page: authors, year, journal, volume, pages, DOI) and write what you
-checked in the "Checked" column of sources.md. Never leave "from memory" in that column."""
-import json, re, sys, urllib.request
+Resolves each DOI through Crossref / doi.org (both are on the cloud environment's allowed hosts
+since 2026-12-05) and prints authors, year, title, journal, volume and pages to compare with
+sources.md. If one cannot be resolved, verify it with a web search instead (PubMed or the
+publisher page) and write what you checked in the "Checked" column. Never leave "from memory" there."""
+import json, re, sys, time, urllib.request
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -18,17 +18,26 @@ def main():
     dois = sorted({x.rstrip(".,;") for x in re.findall(rx, src)}); cited = {x.rstrip(".,;") for x in re.findall(rx, post)}
     bad = 0
     for doi in sorted(cited - set(dois)): print(f"ERROR: post.md cites {doi} but sources.md does not list it"); bad += 1
-    blocked = False
+    unresolved = 0
     for doi in dois:
-        try:
-            req = urllib.request.Request(f"https://doi.org/{doi}", headers={"Accept": "application/vnd.citationstyles.csl+json", "User-Agent": "source-check"})
-            with urllib.request.urlopen(req, timeout=20) as r: j = json.load(r)
+        j, err = None, ""
+        for attempt in range(4):                      # Crossref first, then doi.org; back off on rate limits
+            for url, hdr in ((f"https://api.crossref.org/works/{doi}", {}), (f"https://doi.org/{doi}", {"Accept": "application/vnd.citationstyles.csl+json"})):
+                try:
+                    with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "source-check", **hdr}), timeout=20) as r: j = json.load(r)
+                    j = j.get("message", j); break
+                except Exception as e:
+                    err = str(e)
+            if j or "429" not in err: break
+            time.sleep(3 * (attempt + 1))
+        if j:
             who = ", ".join(a.get("family", "") for a in j.get("author", [])[:4])
             year = (j.get("issued", {}).get("date-parts") or [[None]])[0][0]
-            print(f"OK    {doi}\n      {who} ({year}). {j.get('title')}. {j.get('container-title')} {j.get('volume')}, {j.get('page')}")
-        except Exception as e:
-            blocked = True; print(f"?     {doi}  (could not resolve here: {str(e)[:70]})")
-    if blocked: print("\ndoi.org is not reachable from this environment. Verify each '?' with a web search (PubMed / publisher page)\nand record the result in the Checked column of sources.md.")
+            first = lambda v: (v[0] if isinstance(v, list) and v else v)
+            print(f"OK    {doi}\n      {who} ({year}). {first(j.get('title'))}. {first(j.get('container-title'))} {j.get('volume')}, {j.get('page')}")
+        else:
+            unresolved += 1; print(f"?     {doi}  (could not resolve here: {err[:80]})")
+    if unresolved: print("\nVerify each '?' another way (retry later, or a web search: PubMed / publisher page) and record the\nresult in the Checked column of sources.md. doi.org and api.crossref.org must be on the environment's allowed hosts.")
     if re.search(r"not re-verified|from memory|unverified", src, re.I): print("ERROR: sources.md still marks a citation as unverified"); bad += 1
     print(json.dumps({"slug": slug, "dois": len(dois), "cited_in_post": len(cited), "errors": bad}))
     sys.exit(1 if bad else 0)

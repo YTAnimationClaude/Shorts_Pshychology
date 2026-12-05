@@ -50,4 +50,4 @@ Status is one of: robust, mixed, overstated, one-study, debated. "Checked" recor
 11. Only audio synthesised in this repo; only visuals made in this repo.
 12. Upload settings: not made for kids; AI disclosure is not required for animation with a generic synthetic voice, but tick it if anything realistic is ever synthesised.
 
-`./short check <slug>` enforces the mechanical parts (banned words, source count, disclaimer, citation chip, length).
+`./short check <slug>` enforces the mechanical parts (banned words, source count, disclaimer, citation chip, length). `./short sources <slug>` resolves every DOI so the citation details can be compared with the real record; `./short final` and `./short kit` refuse while any row is marked unverified.

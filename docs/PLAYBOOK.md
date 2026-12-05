@@ -20,7 +20,7 @@ Input: a slug and a one-line topic (from the idea board or the owner).
 
 1. `./short new <slug> "<topic>"`.
 2. **Pick the format** (`try-it`, `experiment`, `myth-or-real`, `why-you`), different from the previous upload. Look at the last folders in `videos/` to see what came before.
-3. **Sources first.** Check the finding in `research/04-policy-and-accuracy.md` (B6: shaky classics; B7: robust demos). Find the original paper and one replication, review or second study. Verify each citation with a web search (PubMed or the publisher page: authors, year, journal, volume, pages, DOI) and fill `sources.md`, one row per claim, writing what you actually checked. `./short sources <slug>` lists the DOIs; `doi.org` is blocked in the default cloud environment, so the web search is the check. A claim you cannot source does not go in the script.
+3. **Sources first.** Check the finding in `research/04-policy-and-accuracy.md` (B6: shaky classics; B7: robust demos). Find the original paper and one replication, review or second study. Verify each citation with a web search (PubMed or the publisher page: authors, year, journal, volume, pages, DOI) and fill `sources.md`, one row per claim, writing what you actually checked. `./short sources <slug>` resolves every DOI and prints the paper's real authors, year, title, journal and pages: compare them with what you wrote. Use a web search for anything it cannot resolve and to read what the study found. A claim you cannot source does not go in the script.
 4. **Script** (`script.json`, `docs/SCRIPT_GUIDE.md`): 100–135 words. Write the hook line and the last line first and make sure the last leads back into the first. Put `"captions": "quiet"` on beats where the viewer must keep their eyes on a stimulus, `"captions": "off"` where a headline shows the same words, and a `hold` beat where the viewer needs silent time.
 5. **Post texts** (`post.md`): title (no emojis, under 60 characters), description with sources and the disclaimer, hashtags, tags, pinned comment.
 6. `./short check <slug>` until there are no errors.
@@ -109,7 +109,7 @@ Environment
 - Kokoro needs spaCy's `en_core_web_sm`; it is pinned in `requirements.txt` so nothing is fetched in the middle of a render. Setup and `./short selftest` fail loudly if the voice cannot speak.
 - `requirements.lock` is the exact set of versions the pilot was made with. Setup installs it first.
 - Hugging Face downloads need `HF_HUB_DISABLE_XET=1` (set by the tools).
-- `doi.org`, Crossref, PubMed's API and most publisher sites are blocked by the environment's network list; web search works. Web search has a per-turn budget shared with subagents, so verify citations early, not last.
+- The environment's network list is short: `doi.org` and `api.crossref.org` are allowed (added 2026-12-05 for citation checks); PubMed's API and most publisher sites are not, so use web search for abstracts. Web search has a per-turn budget shared with subagents, so verify citations early, not last.
 - `www.youtube.com/@handle` is reachable and returns 404 for a free handle.
 - Do not write into another agent's scratch files: give each subagent its own directory.
 
