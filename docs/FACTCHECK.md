@@ -44,7 +44,7 @@ Status is one of: robust, mixed, overstated, one-study, debated. "Checked" recor
 5. The sample is named where it matters ("in 900 US children").
 6. Visuals do not overclaim: no glowing brain regions the study did not measure.
 7. Title and thumbnail promise only what the video delivers.
-8. No cure, treat or diagnose language; nothing discouraging care; "not medical advice" line present.
+8. No cure, treat or diagnose language; nothing discouraging care. (The description carries no "not medical advice" line since the owner's edit of 2026-12-05.)
 9. Nothing graphic; no flashing above 3 Hz.
 10. No near-duplicate of an earlier upload; the format differs from the previous video.
 11. Only audio synthesised in this repo; only visuals made in this repo.

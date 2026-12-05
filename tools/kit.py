@@ -10,7 +10,7 @@ Writes, from videos/<slug>/post.md and the final render:
   videos/<slug>/out/publish-kit.md   the same texts for a person, including the pinned comment
                                      (the hub cannot pin comments; that is done by hand in YouTube Studio)
 Refuses if the final video, the thumbnail or a clean final QA report is missing, or a citation is unverified."""
-import json, re, subprocess, sys
+import os, json, re, subprocess, sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -20,6 +20,9 @@ CONFIG = json.loads((ROOT / "publish" / "config.json").read_text()) if (ROOT / "
 def section(post, name):
     m = re.search(rf"^## {re.escape(name)}\s*\n(.*?)(?=^## |\Z)", post, re.M | re.S)
     return m.group(1).strip() if m else ""
+
+
+AUTOMATIC = os.environ.get("LB_AUTOMATIC") == "1"   # Idea Board fast flow: no source checks (owner, 2026-12-05)
 
 
 def main():
@@ -33,7 +36,7 @@ def main():
     if not qa.exists(): problems.append("out/qa-final.json missing (run ./short qa)")
     elif json.loads(qa.read_text()).get("errors"): problems.append(f"final QA has errors: {json.loads(qa.read_text())['errors']}")
     src = (d / "sources.md").read_text().lower() if (d / "sources.md").exists() else ""
-    if re.search(r"not re-verified|from memory|unverified", src): problems.append("sources.md still has unverified citations (./short sources, then record what was checked)")
+    if not AUTOMATIC and re.search(r"not re-verified|from memory|unverified", src): problems.append("sources.md still has unverified citations (./short sources, then record what was checked)")
     for name, val in (("Title", title), ("Description", desc), ("Pinned comment", pin)):
         if not val or "TODO" in val: problems.append(f"post.md: '{name}' is empty or still TODO")
     if problems:
@@ -47,8 +50,12 @@ def main():
         if thumb.stat().st_size < 1_900_000: break
     assert thumb.stat().st_size < 2_000_000, "thumbnail.jpg is over 2 MB"
 
-    tags = [t.strip() for t in re.split(r"[,\n]", tags_raw) if t.strip()] or [h.lstrip("#") for h in hashtags.split()]
-    full_desc = f"{desc}\n\n{hashtags}".strip()
+    # Owner's edit of the first video (2026-12-05): the description is the short story text and one hashtag line,
+    # nothing else (no "Sources:" block, no disclaimer line), and no tags.
+    story = re.split(r"^\s*Sources?:", desc, flags=re.M | re.I)[0]
+    story = "\n".join(l for l in story.splitlines() if "not medical advice" not in l.lower()).strip()
+    tags = []
+    full_desc = f"{story}\n\n{hashtags}".strip()
     pj = d / "post.json"
     data = json.loads(pj.read_text()) if pj.exists() else {}
     data.setdefault("approved", False)                         # only the owner's "publish" flips this (./short publish)

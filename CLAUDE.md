@@ -49,7 +49,7 @@ Deep ink-navy stage (`#0A0F24`), warm off-white type (`#F4F1EA`), three accents 
 - Before using any classic finding, check its status in `research/04-policy-and-accuracy.md` (section B6). Debunked or shaky findings may only be used as a myth-check.
 - Avoid: dark psychology and manipulation how-tos, attraction "signs", diagnosis-style lists, supplements and "brain hacks", self-harm and eating-disorder detail.
 - Flicker or rapid alternation: at most 3 flashes per second, no large red flashes.
-- Description always carries the sources with DOIs and the line "Educational psychology content, not medical advice." Audience setting: not made for kids. All music and sound effects are synthesised in this repo; never add third-party audio.
+- **Titles and descriptions follow the owner's edit of the first video** (2026-12-05, live on YouTube): the title as written ("Stare at the white dot. The yellow dots vanish"); the description is one or two sentences telling what happens, then one hashtag line ("Stare at the white dot and three yellow dots disappear, even though they never leave the screen. It's called motion-induced blindness." / "#psychology #illusion #brain"). No sources block, no disclaimer line, no tags: `./short kit` writes it that way. Audience setting: not made for kids. All music and sound effects are synthesised in this repo; never add third-party audio.
 
 ## Pipeline (full guide: `docs/PIPELINE.md`)
 

@@ -83,7 +83,7 @@ End on the payoff line. The final line or half-line should make sense when follo
 ## Titles and post texts (`post.md`)
 
 - Title under 60 characters, ideally about 40, promising only what the video shows. Patterns that work: "Why you ___", "Stare at the dot and ___ vanishes", "The ___ experiment". **No emojis in titles** (owner, 2026-12-04) and no hashtags in the title.
-- Description: one hook sentence, "Sources:" with 1–3 citations and DOIs, then "Educational psychology content, not medical advice."
+- Description (owner's edit of the first video, 2026-12-05): one or two sentences that tell what happens, then one hashtag line. No "Sources:" block, no disclaimer line, no tags. Sources stay in `sources.md` (and the `## Description` section of `post.md` may still list them: `./short kit` leaves them out of the upload).
 - 0–3 hashtags, specific ones (`#psychology #illusion`).
 - Tags (`## Tags`, comma-separated): 5–8 phrases people search for, including the effect's name. The hub sends them as YouTube tags.
 - Pinned comment (`## Pinned comment` in `post.md`): one question about what the viewer just experienced, so replies are about the experiment, plus one honest caveat or tip (for a try-it: who it may not work for and how to retry). No "subscribe", no links, no emojis needed. The video itself still carries no call to action.
