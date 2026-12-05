@@ -107,6 +107,11 @@ export default function build(ctx) {
 
   // ---------------------------------------------------------- 1 hook (frame 0)
   const h1 = headline(L, 'YOU ONLY USE *10%*\nOF YOUR BRAIN', { y: 236, size: 96 });
+  const c10 = [...S0].reduce((a, d) => [a[0] + d.x / S0.size, a[1] + d.y / S0.size], [0, 0]);
+  const hookRings = [0, 1].map(() => { const c = svg('circle', { cx: BR.x + c10[0], cy: BR.y + c10[1], r: 60, fill: 'none', stroke: C.sun, 'stroke-width': 7, opacity: 0 }); over.appendChild(c); return c; });
+  hookRings.forEach((c, i) => tl.fromTo(c, { attr: { r: 70 }, opacity: 0.95 }, { attr: { r: 170 }, opacity: 0, duration: 0.6, ease: 'power2.out', immediateRender: false }, cue('hook:percent') - 0.1 + i * 0.14));
+  ctx.sfx('pop', cue('hook:percent') - 0.1, { gain: 0.5 });
+  fx.pulse(tl, brain, cue('hook:brain') - 0.05, { scale: 1.03 });
 
   // ---------------------------------------------------------- 2 the other 90
   const idle = label(L, '90% · IDLE?', { y: 1110, size: 64, color: C.mute, cls: 't-display' });
