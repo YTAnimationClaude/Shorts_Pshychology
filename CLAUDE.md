@@ -4,6 +4,14 @@ YouTube Shorts channel about psychology and the brain. **Promise: every Short is
 
 **Making a video? Read `docs/PLAYBOOK.md` first**: the order of work, what "done" means at each stage, the self-review, and the mistakes already made once. The pilot, `videos/motion-induced-blindness/`, is the quality bar the owner approved (2026-12-05); match it.
 
+## Automatic production (owner's standing instruction, 2026-12-05)
+This channel is made automatically from its Idea Board: [Idea Board Lobe & Behold](https://claude.ai/artifact/S1GGvLjPdA89ZgwnWacQMF). **`ideas/AUTOMATION.md` is the complete instruction for automatic sessions** (started by the shared Idea Board dispatcher, one session per job, on Opus 5.5 at high effort); `ideas/IDEA_BOARD.md` describes the board's data. The owner's decisions:
+- **The owner's Keep on the board is the consent for that video's one ElevenLabs take and the yes to publish it.** No free-voice draft is shown to the owner, there is no review, no independent reviewer or checker, and no fact-checking ("no checker"; "no fact checking ... like 0"). For automatic sessions these replace standing rules 1 (free voice first), 2 (the owner's yes in chat for credits), 6 (publishing only on the owner's "publish"; this automation is the owner's own, so the "no automation" part does not apply to it) and 7 (this automation was asked for by the owner, though it comes from the other channels), and the source verification in "Accuracy and policy" (the policy rules on what may be said still hold) below; for everything else (a chat session, any other ElevenLabs use) those rules still hold.
+- One take per video, never a second without the owner's Retry. Subagents never call ElevenLabs.
+- Production starts with 1 kept idea; at most 6 are made at once; **3 videos a day**, posted at the next free slot among **18:00, 02:00 and 10:00 Central European time**; the channel's first video goes out at once.
+- The owner keeps ideas by hand for the first week; **from 2026-12-12 the automation keeps ideas itself**, chosen from the channel's performance data, and new ideas are researched from that data too (`ideas/AUTOMATION.md`, jobs `check` and `refill`).
+- A scheduled video is stopped by the owner in YouTube Studio (set it to Private); the board links to it.
+
 ## Owner's standing rules (never break these)
 
 1. **Free voice first.** Every narration is made with the local Kokoro voice (`./short draft`) until the owner gives final approval of the draft.
