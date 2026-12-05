@@ -100,15 +100,15 @@ export default function build(ctx) {
   const tLand = cue('hook:65') - 0.05;
   const tK0 = cue('knew:spin') - 0.1, tK1 = cue('knew.end') + 0.1;
   const tL0 = cue('loop') + 0.15, tL1 = END - 0.2;
-  const K_END = R10 + 720, L_END = R65 + 1440;
+  const K_END = R10 + 360, L_END = R65 + 720;       // spins start and stop at rest (no strobing)
   const spins = [[0.02, tLand], [tK0, tK1], [tL0, tL1]];
+  const sm = (a, b, t) => (1 - Math.cos(Math.PI * clamp((t - a) / (b - a)))) / 2;
   const rotAt = (t) => {
-    if (t < tLand) return R65 - 1080 + 1080 * ease.outCubic(clamp(t / tLand));
+    if (t < tLand) return R65 - 360 + 360 * sm(0, tLand, t);
     if (t < tK0) return R65;
-    if (t < tK1) return R65 + (K_END - R65) * (1 - Math.pow(1 - clamp((t - tK0) / (tK1 - tK0)), 3));
+    if (t < tK1) return R65 + (K_END - R65) * sm(tK0, tK1, t);
     if (t < tL0) return K_END;
-    if (t < tL1) return K_END + (L_END - K_END) * (1 - Math.pow(1 - clamp((t - tL0) / (tL1 - tL0)), 3));
-    return L_END;
+    return K_END + (L_END - K_END) * sm(tL0, tL1, t);
   };
   ctx.onFrame((t) => {
     W.rot.setAttribute('transform', `rotate(${rotAt(t).toFixed(2)})`);
