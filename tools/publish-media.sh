@@ -16,6 +16,10 @@ cp "$vid" "$wt/media/$slug.mp4"
 [ -f "$out/thumb.png" ] && cp "$out/thumb.png" "$wt/media/$slug-thumb.png"
 for q in "$out"/qa-final.png "$out"/qa-draft.png; do [ -f "$q" ] && { cp "$q" "$wt/media/$slug-contact-sheet.png"; break; }; done
 [ -f "videos/$slug/post.md" ] && cp "videos/$slug/post.md" "$wt/media/$slug-post.md"
+[ -f "$out/publish-kit.md" ] && cp "$out/publish-kit.md" "$wt/media/$slug-publish-kit.md"
+[ -f "$out/qa-final.json" ] && cp "$out/qa-final.json" "$wt/media/$slug-qa.json"
+# paid narration (ElevenLabs responses) is kept with the media so a later re-render never pays twice
+if ls "videos/$slug/build/elevenlabs/"*.json >/dev/null 2>&1; then mkdir -p "$wt/media/$slug-narration"; cp "videos/$slug/build/elevenlabs/"*.json "$wt/media/$slug-narration/"; fi
 printf '# Media\n\nFinished videos and thumbnails. Source and rules live on `main`.\n' > "$wt/README.md"
-(cd "$wt" && git add -A && git -c user.name="${GIT_AUTHOR_NAME:-Claude}" -c user.email="${GIT_AUTHOR_EMAIL:-noreply@anthropic.com}" commit -q -m "Add $slug video and thumbnail" && for i in 1 2 3 4; do git push -q -u origin "$branch" && break || sleep $((i * 3)); done)
+(cd "$wt" && git add -A && { git diff --cached --quiet && { echo "media branch already up to date"; exit 0; } || true; } && git -c user.name="${GIT_AUTHOR_NAME:-Claude}" -c user.email="${GIT_AUTHOR_EMAIL:-noreply@anthropic.com}" commit -q -m "Add $slug video and thumbnail" && for i in 1 2 3 4; do git push -q -u origin "$branch" && break || sleep $((i * 3)); done)
 echo "pushed $branch: media/$slug.mp4 ($((size / 1048576)) MB)"

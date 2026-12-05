@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Validate a video folder against the channel rules before any render.
-  .venv/bin/python tools/check.py <slug>      exit 1 on errors, warnings are printed
+  .venv/bin/python tools/check.py <slug> [--final]     exit 1 on errors, warnings are printed
 Rules come from CLAUDE.md / docs/SCRIPT_GUIDE.md / docs/FACTCHECK.md."""
 import json, re, sys
 from pathlib import Path
@@ -19,6 +19,7 @@ ABSOLUTES = [r"\beveryone\b", r"\balways\b", r"\bnever fails\b", r"\bnobody\b"]
 
 def main():
     slug = sys.argv[1]; d = ROOT / "videos" / slug
+    final = "--final" in sys.argv                      # stricter gate before credits are spent
     errors, warns = [], []
     E, Wn = errors.append, warns.append
     try: script = json.loads((d / "script.json").read_text())
@@ -45,6 +46,8 @@ def main():
     dois = set(re.findall(r"10\.\d{4,9}/[^\s)\]>]+", src))
     if len(dois) < 2: E(f"sources.md needs at least 2 sources with DOIs (found {len(dois)})")
     if "TODO" in src or "TODO" in post: E("TODO left in sources.md / post.md")
+    if re.search(r"not re-verified|from memory|unverified", src, re.I):
+        (E if final else Wn)("sources.md marks a citation as unverified: verify it (./short sources) before the final render")
     if post:
         m = re.search(r"^## Title\s*\n+(.+)$", post, re.M)
         title = m.group(1).strip() if m else ""

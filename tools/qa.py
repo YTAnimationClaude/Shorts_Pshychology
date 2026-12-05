@@ -2,8 +2,10 @@
 """Quality gate for a rendered Short.
   .venv/bin/python tools/qa.py <slug> [file.mp4]     (default: out/final.mp4, else out/draft.mp4)
 Checks container/codec/size, duration, loudness (EBU R128), the narration against the
-script (Whisper transcript diff = the "listen to it" check), the loop seam, and writes a
-contact sheet (out/qa-<name>.png) to look at. Exit 1 on hard failures."""
+script (Whisper transcript diff = the "listen to it" check), the loop seam, every frame
+(one-frame flashes, blank or frozen picture), the audio balance (voice vs music and effects,
+pace), and writes two contact sheets to LOOK AT: out/qa-<name>.png (15 frames) and
+out/qa-<name>-dense.png (2 frames per second). Exit 1 on hard failures."""
 import json, os, re, subprocess, sys, difflib
 from pathlib import Path
 
@@ -72,6 +74,61 @@ def main():
             if rep["loop_seam_diff"] > 4: warns.append(f"last frame differs from first (mean abs diff {rep['loop_seam_diff']}): the loop will jump")
     except Exception as e:
         warns.append(f"loop check skipped: {e}")
+    # every-frame scan: single-frame flashes, dead (frozen) stretches, blank frames
+    try:
+        import numpy as np
+        w, h = 108, 192
+        buf = subprocess.run(["ffmpeg", "-loglevel", "error", "-i", str(f), "-vf", f"scale={w}:{h},format=gray", "-f", "rawvideo", "-"], capture_output=True).stdout
+        fr = np.frombuffer(buf, np.uint8).reshape(-1, h, w).astype(np.float32)
+        d = np.abs(np.diff(fr, axis=0)).mean(axis=(1, 2))
+        # a flash = one frame that differs strongly from both neighbours while the neighbours match each other
+        flashes = [round(i / fps, 2) for i in range(1, len(fr) - 1)
+                   if np.abs(fr[i] - fr[i - 1]).mean() > 6 and np.abs(fr[i] - fr[i + 1]).mean() > 6 and np.abs(fr[i + 1] - fr[i - 1]).mean() < 2]
+        luma = fr.mean(axis=(1, 2))
+        rep["frames"] = int(len(fr)); rep["frame_flashes_at"] = flashes[:20]
+        rep["min_mean_luma"] = round(float(luma.min()), 1)
+        if flashes: errors.append(f"single-frame flashes at {flashes[:8]} s: an element pops on for one frame (check tween order / immediateRender)")
+        if luma.min() < 6: errors.append("blank (black) frame found")
+        # the background drifts and grain is added, so a truly frozen picture should never occur
+        still = d < 0.02; run_len = best = 0
+        for x in still: run_len = run_len + 1 if x else 0; best = max(best, run_len)
+        if best > fps * 0.5: warns.append(f"picture frozen for {best / fps:.1f} s")
+        # dense sheet: 2 frames per second, the frame-by-frame look
+        dense = out / f"qa-{f.stem}-dense.png"
+        cols = 16; rows = int(np.ceil(dur * 2 / cols))
+        run("ffmpeg", "-y", "-loglevel", "error", "-i", str(f), "-vf", f"fps=2,scale=180:-1,tile={cols}x{rows}:padding=3:color=white", "-frames:v", "1", "-update", "1", str(dense))
+        rep["dense_sheet"] = str(dense)
+    except Exception as e:
+        warns.append(f"frame scan skipped: {e}")
+    # audio balance from the stems the mixer left in build/ (premix = voice + music + sfx)
+    try:
+        import numpy as np, soundfile as sf
+        from scipy.signal import butter, sosfilt
+        b = d_build = ROOT / "videos" / slug / "build"
+        timing = json.loads((b / "timing.json").read_text())
+        pre, sr = sf.read(b / "premix.wav", dtype="float32"); v, _ = sf.read(b / "voice.wav", dtype="float32")
+        if abs(len(pre) / sr - dur) < 0.5:                       # stems belong to this render
+            n = len(pre); vv = np.zeros(n, np.float32); vv[: min(n, len(v))] = v[:n]
+            vv = sosfilt(butter(2, 75 / (sr / 2), "high", output="sos"), vv)
+            res = pre - np.stack([vv, vv], 1)
+            lvl = lambda x: float(20 * np.log10(np.sqrt(np.mean(np.square(x))) + 1e-9)) if len(x) else -120.0
+            act = np.abs(vv) > 10 ** (-45 / 20)
+            holds = [(x["start"], x["end"]) for x in timing["beats"] if not x["words"] and x["end"] - x["start"] > 1]
+            hold_lvl = [lvl(res[int(s0 * sr):int(e0 * sr)]) for s0, e0 in holds]
+            a = {"voice_db": round(lvl(vv[act]), 1), "music_sfx_under_voice_db": round(lvl(res[act]), 1),
+                 "music_in_holds_db": round(float(np.mean(hold_lvl)), 1) if hold_lvl else None,
+                 "sfx_peak_db": round(float(20 * np.log10(np.abs(res).max() + 1e-9)), 1)}
+            rep["audio_balance"] = a
+            gap = a["voice_db"] - a["music_sfx_under_voice_db"]
+            if gap < 12: errors.append(f"music and effects are only {gap:.0f} dB under the voice (need >= 12, target ~18-22): narration will be hard to hear")
+            if gap > 30: warns.append(f"music and effects are {gap:.0f} dB under the voice: they are close to inaudible")
+            if hold_lvl and a["voice_db"] - a["music_in_holds_db"] > 20: warns.append("music is very quiet in the silent hold: the stare will feel dead")
+            if a["sfx_peak_db"] > 20 * np.log10(np.abs(vv).max() + 1e-9) - 3: warns.append("a sound effect peaks about as loud as the voice")
+            speech_wpm = sum(len(x["words"]) for x in timing["beats"]) / max(1e-6, dur - sum(e0 - s0 for s0, e0 in holds)) * 60
+            rep["overall_wpm"] = round(speech_wpm)
+            if not 140 <= speech_wpm <= 200: warns.append(f"overall pace {speech_wpm:.0f} wpm (target about 170)")
+    except Exception as e:
+        warns.append(f"audio balance check skipped: {e}")
     rep["errors"], rep["warnings"] = errors, warns
     (out / f"qa-{f.stem}.json").write_text(json.dumps(rep, indent=1))
     for w in warns: print("warn :", w)

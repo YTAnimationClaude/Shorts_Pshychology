@@ -21,5 +21,8 @@ v = json.loads(pathlib.Path("channel/voice.json").read_text())["kokoro"]["voice"
 p = KPipeline(lang_code=v[0], repo_id="hexgrad/Kokoro-82M")
 for r in p("Setup complete.", voice=v): pass
 print("kokoro ok:", v)
+# speech-to-text model used by the QA gate (free, ~460 MB)
+from faster_whisper import WhisperModel
+WhisperModel("small.en", device="cpu", compute_type="int8"); print("whisper ok: small.en")
 PY
 echo "setup done"
