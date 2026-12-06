@@ -237,9 +237,9 @@ export default function build(ctx) {
   const b = bars(L, { y: 790, h: 700, items: [{ label: 'NO\nMONEY', value: 40, color: C.cyan }, { label: 'ABOUT\n$13', value: 51, color: C.sun }], max: 60, unit: '%' });
   gsap.set(b, { autoAlpha: 0 });
   tl.set(b, { autoAlpha: 1 }, tN - 0.05);
-  b.growOne(tl, 0, cue('none:40') - 0.3);
+  b.growOne(tl, 0, cue('none:wallets') - 0.1);
   b.growOne(tl, 1, cue('money:51') - 0.3);
-  ctx.sfx('pop', cue('none:40') - 0.3, { gain: 0.6 });
+  ctx.sfx('pop', cue('none:wallets') - 0.1, { gain: 0.6 });
   ctx.sfx('thud', cue('money:51') - 0.05, { gain: 0.8 });
   const gArr2 = arrow(over, 330, 470, 750, 640, { color: C.coral, width: 9, bend: -0.12 });
   gArr2.path.setAttribute('stroke-dasharray', '22 16');
