@@ -1,0 +1,22 @@
+{
+  "slug": "lost-wallets-money",
+  "topic": "Lost wallets: wallets with more money inside were reported to their owners more often (17,000 wallets, 40 countries)",
+  "format": "experiment",
+  "title": "They handed in 17,000 lost wallets",
+  "beats": [
+    { "id": "hook",  "say": "You find a wallet with a hundred dollars and an email inside.", "captions": "off", "pause": 0.15 },
+    { "id": "ask",   "say": "Do you write to the owner?", "captions": "off", "pause": 0.1 },
+    { "id": "think", "hold": 1.0 },
+    { "id": "setup", "say": "Researchers handed in 17,000 wallets like this, at banks, hotels and post offices in 40 countries.", "pause": 0.1 },
+    { "id": "said",  "say": "Each time: I found this. Can you take care of it?", "captions": "off", "pause": 0.15 },
+    { "id": "conds", "say": "Some held no money, some about 13 dollars.", "pause": 0.1 },
+    { "id": "guess", "say": "Most economists they asked predicted more cash, fewer emails.", "emph": ["fewer"], "pause": 0.2 },
+    { "id": "none",  "say": "Empty wallets? 40 percent got an email.", "pause": 0.1 },
+    { "id": "money", "say": "With money? 51 percent.", "emph": ["51"], "pause": 0.2 },
+    { "id": "big",   "say": "In three countries, they tried nearly 100 dollars. Even more came back.", "emph": ["more"], "pause": 0.15 },
+    { "id": "all",   "say": "Cash raised the return rate in 38 of 40 countries.", "emph": ["38"], "pause": 0.2 },
+    { "id": "why",   "say": "One leading idea: most people hate seeing themselves as a thief.", "emph": ["thief"], "pause": 0.1 },
+    { "id": "line",  "say": "And the more cash inside, the more keeping it feels like stealing.", "emph": ["stealing"], "pause": 0.25 },
+    { "id": "loop",  "say": "Now, back to you." }
+  ]
+}
