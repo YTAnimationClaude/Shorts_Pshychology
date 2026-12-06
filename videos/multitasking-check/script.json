@@ -1,0 +1,115 @@
+{
+  "slug": "multitasking-check",
+  "topic": "Is multitasking a myth? Switching between tasks costs time",
+  "format": "myth-or-real",
+  "title": "Count to ten, then say A to J. Now mix them.",
+  "beats": [
+    {
+      "id": "hook",
+      "say": "Count from one to ten out loud. Go.",
+      "captions": "off",
+      "pause": 0.05
+    },
+    {
+      "id": "count",
+      "hold": 2.3
+    },
+    {
+      "id": "letters",
+      "say": "Now A to J.",
+      "tts": "Now, A to J.",
+      "captions": "off"
+    },
+    {
+      "id": "say",
+      "hold": 2.3
+    },
+    {
+      "id": "mix",
+      "say": "Now mix them. One, A, two, B, all the way.",
+      "captions": "off"
+    },
+    {
+      "id": "mixing",
+      "hold": 3.4
+    },
+    {
+      "id": "slow",
+      "say": "Slower, right?",
+      "emph": [
+        "Slower"
+      ],
+      "pause": 0.2
+    },
+    {
+      "id": "claim",
+      "say": "People say multitasking is a myth. Your brain can't do two things at once.",
+      "captions": "off",
+      "pause": 0.1
+    },
+    {
+      "id": "guess",
+      "say": "Real or myth?",
+      "captions": "off"
+    },
+    {
+      "id": "think",
+      "hold": 1.0
+    },
+    {
+      "id": "lab",
+      "say": "In lab studies, people switch between two simple tasks.",
+      "pause": 0.05
+    },
+    {
+      "id": "cost",
+      "say": "Every switch costs a fraction of a second, and mistakes go up.",
+      "emph": [
+        "switch",
+        "mistakes"
+      ],
+      "pause": 0.05
+    },
+    {
+      "id": "harder",
+      "say": "Harder tasks, bigger cost.",
+      "captions": "off",
+      "pause": 0.2
+    },
+    {
+      "id": "verdict",
+      "say": "So, mostly real.",
+      "captions": "off",
+      "pause": 0.25
+    },
+    {
+      "id": "catch",
+      "say": "One catch: well-practiced habits, like walking while talking, can run side by side.",
+      "emph": [
+        "habits"
+      ],
+      "pause": 0.15
+    },
+    {
+      "id": "attend",
+      "say": "But for anything that needs your attention, your brain doesn't split.",
+      "emph": [
+        "attention"
+      ],
+      "pause": 0.05
+    },
+    {
+      "id": "toggle",
+      "say": "It toggles.",
+      "captions": "off",
+      "pause": 0.2
+    },
+    {
+      "id": "loop",
+      "say": "You felt every toggle when you tried to count.",
+      "emph": [
+        "toggle"
+      ]
+    }
+  ]
+}
