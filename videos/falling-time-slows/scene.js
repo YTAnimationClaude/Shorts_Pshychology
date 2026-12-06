@@ -19,7 +19,7 @@ import { background, headline, label, kicker, fx, canvas, rings, Lobe, place, fi
 
 export const tail = 0.35;
 export const thumbAt = 0;
-export const thumb = { line: 'DOES TIME\n*SLOW DOWN?*' };
+export const thumb = { line: 'DOES TIME\n*SLOW* *DOWN?*' };
 export const captionPos = { y: 1310, yQuiet: 1290 };
 
 const GRAY = '#7F8087';          // ink and paper mixed half and half: what a fast digit/negative alternation fuses into
@@ -289,9 +289,9 @@ export default function build(ctx) {
   fx.in(tl, mfLbl, tR - 0.05);
   for (const n of [arm, fist]) fx.fadeOut(tl, n, tR - 0.15, 0.25);   // leave the screen alone, room for the '='
   const X = svg('g', { stroke: C.coral, 'stroke-width': 18, 'stroke-linecap': 'round' }, [svg('line', { x1: 680, y1: 765, x2: 900, y2: 945 }), svg('line', { x1: 900, y1: 765, x2: 680, y2: 945 })]);
-  over.appendChild(X); gsap.set(X, { autoAlpha: 0, transformOrigin: '790px 855px', svgOrigin: '790 855' });
+  over.appendChild(X); gsap.set(X, { autoAlpha: 0, svgOrigin: '790 855' });
   const tNo = cue('result:no') - 0.1;
-  tl.fromTo(X, { autoAlpha: 0, scale: 1.6 }, { autoAlpha: 1, scale: 1, duration: 0.2, ease: 'power4.in', immediateRender: false }, tNo);
+  tl.fromTo(X, { autoAlpha: 0, scale: 1.6, svgOrigin: '790 855' }, { autoAlpha: 1, scale: 1, svgOrigin: '790 855', duration: 0.2, ease: 'power4.in', immediateRender: false }, tNo);
   ctx.sfx('thud', tNo + 0.1, { gain: 0.8 });
   const tGr = cue('result:ground') - 0.25;
   for (const n of [ghost, pLbl, X, pArr]) fx.out(tl, n, tGr - 0.2);
