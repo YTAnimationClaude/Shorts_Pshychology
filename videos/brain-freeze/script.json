@@ -1,0 +1,21 @@
+{
+  "slug": "brain-freeze",
+  "topic": "Brain freeze: cold on the roof of the mouth is felt in the forehead (referred pain via the trigeminal nerve)",
+  "format": "why-you",
+  "title": "Why ice cream hurts your forehead",
+  "beats": [
+    { "id": "hook",     "say": "One big bite of ice cream. Then your forehead screams.", "captions": "off", "emph": ["forehead"], "pause": 0.2 },
+    { "id": "stab",     "say": "A sharp, stabbing ache, right behind your brow.", "emph": ["stabbing"], "pause": 0.3 },
+    { "id": "why",      "say": "So why your forehead, of all places?", "captions": "off", "pause": 0.25 },
+    { "id": "name",     "say": "It's called brain freeze.", "captions": "off", "pause": 0.1 },
+    { "id": "nofore",   "say": "But the cold never touched your forehead.", "emph": ["never"], "pause": 0.1 },
+    { "id": "cold",     "say": "It hit the roof of your mouth.", "emph": ["mouth"], "pause": 0.2 },
+    { "id": "nerve",    "say": "That spot reports to your brain through one big nerve, the trigeminal.", "emph": ["trigeminal"], "pause": 0.15 },
+    { "id": "face",     "say": "That same nerve also carries feeling from your face and forehead.", "emph": ["forehead"], "pause": 0.2 },
+    { "id": "mixup",    "say": "One leading idea: both signals share a line, so your brain guesses the wrong address.", "emph": ["wrong"], "pause": 0.25 },
+    { "id": "referred", "say": "It's called referred pain.", "captions": "off", "pause": 0.1 },
+    { "id": "else",     "say": "The hurt shows up somewhere else.", "emph": ["somewhere"], "pause": 0.25 },
+    { "id": "study",    "say": "In one study of 145 students, fast eaters got brain freeze about twice as often as slow ones.", "emph": ["twice"], "pause": 0.3 },
+    { "id": "loop",     "say": "Your mouth felt the cold. Your forehead got the blame. All from just...", "emph": ["blame"] }
+  ]
+}
