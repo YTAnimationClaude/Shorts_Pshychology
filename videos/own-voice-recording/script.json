@@ -1,0 +1,18 @@
+{
+  "slug": "own-voice-recording",
+  "topic": "Why your recorded voice sounds wrong: you hear yourself partly through your skull bones, which carry low notes, while a recording catches only the air",
+  "format": "why-you",
+  "title": "Why your recorded voice sounds wrong",
+  "beats": [
+    { "id": "hook",   "say": "You play back your own voice message.", "pause": 0.15 },
+    { "id": "cringe", "say": "And you think: wait, that's not me.", "emph": ["not"], "pause": 0.25 },
+    { "id": "why",    "say": "So why does this happen?", "captions": "off", "pause": 0.2 },
+    { "id": "two",    "say": "When you talk, your voice reaches your ears two ways.", "emph": ["two"], "pause": 0.15 },
+    { "id": "air",    "say": "One path is through the air. That's the voice everyone else hears.", "emph": ["air"], "pause": 0.15 },
+    { "id": "bone",   "say": "The other path runs through your skull. Your bones carry the vibration straight to your inner ear.", "emph": ["skull"], "pause": 0.15 },
+    { "id": "bass",   "say": "And bone carries the low notes better. So in your head, you sound deeper and fuller.", "emph": ["deeper"], "pause": 0.2 },
+    { "id": "mic",    "say": "A microphone only catches the air. The bass you're used to is gone.", "emph": ["gone"], "pause": 0.2 },
+    { "id": "study",  "say": "In one study, many people didn't even recognize their own recorded voice.", "emph": ["recognize"], "pause": 0.25 },
+    { "id": "line",   "say": "The recording is how you really sound. You've just never heard it from the outside.", "captions": "off" }
+  ]
+}
