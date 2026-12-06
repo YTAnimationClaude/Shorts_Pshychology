@@ -1,0 +1,21 @@
+{
+  "slug": "count-the-bounces",
+  "topic": "Inattentional blindness: while you count the white shapes' bounces, a dark cross slides across the box unseen",
+  "format": "try-it",
+  "title": "Count how often the white shapes bounce",
+  "beats": [
+    { "id": "hook",    "say": "Count every time a white shape hits the wall.", "captions": "quiet", "pause": 0.25 },
+    { "id": "promise", "say": "Only the white ones. Ignore the black ones.", "captions": "quiet", "emph": ["white"], "pause": 0.3 },
+    { "id": "keep",    "say": "Count in your head. Go.", "captions": "quiet" },
+    { "id": "stare",   "hold": 6.2 },
+    { "id": "count",   "say": "Stop. How many did you get?", "captions": "quiet", "pause": 0.9 },
+    { "id": "reveal",  "say": "Now, did you see the black cross?", "captions": "off", "pause": 0.3 },
+    { "id": "replay",  "say": "It slid right across the middle.", "emph": ["middle"], "pause": 0.5 },
+    { "id": "name",    "say": "It's called inattentional blindness.", "emph": ["blindness"], "pause": 0.15 },
+    { "id": "study",   "say": "In one study, most people tracking white shapes missed a black cross. A white cross, most of them saw.", "emph": ["missed", "saw"], "pause": 0.15 },
+    { "id": "tuned",   "say": "Your attention was tuned to white, so it let white through and filtered out the rest.", "emph": ["tuned", "filtered"], "pause": 0.1 },
+    { "id": "filter",  "say": "The cross reached your eyes. It just never got past the filter.", "emph": ["eyes", "filter"], "pause": 0.25 },
+    { "id": "edit",    "say": "You don't see what's in front of you. You see what you're looking for.", "captions": "off", "pause": 0.25 },
+    { "id": "loop",    "say": "So count again." }
+  ]
+}
