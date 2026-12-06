@@ -1,0 +1,32 @@
+{
+ "file": "videos/blue-field-sparkles/out/final.mp4",
+ "width": 1080,
+ "height": 1920,
+ "fps": 60.0,
+ "duration": 48.13,
+ "size_mb": 15.1,
+ "vcodec": "h264",
+ "pix_fmt": "yuv420p",
+ "acodec": "aac",
+ "lufs": -13.9,
+ "true_peak_db": -1.5,
+ "transcript_match": 1.0,
+ "transcript_diffs": [],
+ "contact_sheet": "videos/blue-field-sparkles/out/qa-final.png",
+ "loop_seam_diff": 1.02,
+ "frames": 2888,
+ "frame_flashes_at": [],
+ "min_mean_luma": 26.9,
+ "dense_sheet": "videos/blue-field-sparkles/out/qa-final-dense.png",
+ "audio_balance": {
+  "voice_db": -16.5,
+  "music_sfx_under_voice_db": -35.0,
+  "music_in_holds_db": -28.0,
+  "sfx_peak_db": -12.1
+ },
+ "overall_wpm": 163,
+ "errors": [],
+ "warnings": [
+  "picture frozen for 4.8 s"
+ ]
+}
