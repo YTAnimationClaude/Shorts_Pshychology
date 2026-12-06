@@ -21,7 +21,7 @@ import { background, headline, label, kicker, fx, canvas, arrow, rings, Lobe, pl
 
 export const tail = 0.35;
 export const thumbAt = 0;
-export const thumb = { line: 'WOULD YOU\n*GIVE IT BACK?*' };
+export const thumb = { line: 'WOULD YOU\n*GIVE* *IT* *BACK?*' };
 export const captionPos = { y: 1310, yQuiet: 1290 };
 
 const WAL = '#5B4FD0', WAL2 = C.violet, WAL3 = '#3E3497';
