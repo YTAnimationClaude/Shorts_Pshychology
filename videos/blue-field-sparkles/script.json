@@ -1,0 +1,23 @@
+{
+  "slug": "blue-field-sparkles",
+  "topic": "Blue field entoptic phenomenon: tiny bright dots zip across a plain blue screen; they are white blood cells moving through the capillaries in front of your own retina",
+  "format": "try-it",
+  "title": "Stare at this blue screen. Tiny lights start zipping",
+  "beats": [
+    { "id": "hook",    "say": "Look at this blue, and let your eyes go soft.", "captions": "quiet", "pause": 0.3 },
+    { "id": "promise", "say": "In a few seconds, tiny lights may start to zip around.", "captions": "quiet", "emph": ["zip"], "pause": 0.4 },
+    { "id": "keep",    "say": "Don't chase them. Take in the whole screen.", "captions": "quiet" },
+    { "id": "stare",   "hold": 5.0 },
+    { "id": "gone",    "say": "See them? Little bright dots, racing along curvy paths?", "pause": 0.3 },
+    { "id": "never",   "say": "They're not on the screen.", "captions": "off", "pause": 0.2 },
+    { "id": "inside",  "say": "They're inside your own eye.", "captions": "off", "pause": 0.2 },
+    { "id": "name",    "say": "It's called the blue field entoptic phenomenon.", "emph": ["entoptic"], "pause": 0.15 },
+    { "id": "vessels", "say": "Tiny blood vessels sit right in front of the cells that sense light.", "emph": ["front"], "pause": 0.1 },
+    { "id": "hidden",  "say": "Your brain normally tunes them out.", "emph": ["brain"], "pause": 0.1 },
+    { "id": "red",     "say": "Red blood cells soak up blue light.", "emph": ["soak"], "pause": 0.1 },
+    { "id": "white",   "say": "White blood cells let it through. Each one is a racing spot of light.", "emph": ["through"], "pause": 0.1 },
+    { "id": "pulse",   "say": "Look closely, and they speed up with every heartbeat.", "emph": ["heartbeat"], "pause": 0.25 },
+    { "id": "edit",    "say": "You're not seeing the screen. You're watching your own blood flow.", "captions": "off", "pause": 0.25 },
+    { "id": "loop",    "say": "Look again." }
+  ]
+}
