@@ -43,7 +43,7 @@ Write `scene.js` with the kit (`docs/SCENE_API.md`). Iterate quickly without aud
 ./short preview <slug> 0,3.5,12   # stills at chosen times
 ```
 
-Look at the sheet. Check: frame 0 has the hook; nothing important outside the safe zone; a citation chip appears; the last frame matches the first.
+Look at the sheet. Check: frame 0 has the hook; nothing important outside the safe zone; no reference is on screen; the last frame matches the first.
 
 ## 4. Free-voice draft
 

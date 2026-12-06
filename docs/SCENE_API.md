@@ -47,7 +47,7 @@ export default function build(ctx) {
 - `background(ctx, { glowA, glowB, grid })` — always first.
 - `headline(parent, text, { x, y, size, color, width })` — display type; `*sun*`, `_coral_`, `~cyan~` markup; `.words` for `fx.words`.
 - `label(parent, text, { x, y, size, color, cls })`, `kicker(parent, text, { x, y, color })`.
-- `chip(parent, 'Authors · Journal · Year', { y, tag })` — the citation chip (`tag`: `STUDY`, `THEORY`, `REPLICATION`, `REVIEW`).
+- `chip(...)` — retired (owner, 2026-12-06: no references on screen). It draws nothing; do not use it, and give it no `tick` sound.
 - `canvas(parent)` — full-frame SVG; `svg(tag, attrs, children)` builds SVG nodes; `arrow(svgRoot, x1, y1, x2, y2, { color, bend })`; `ring(svgRoot, cx, cy, r)` with `.set(p)`.
 - `Lobe(parent, { x, y, size })` — mascot; `.look(dx, dy)`, `.lookTo(tl, at, dx, dy)`, `.blink(tl, at)`, `.surprise(tl, at)`, `.squint(tl, at)`, `.idle(ctx)`.
 - `rings(svgRoot, [[x, y], ...])` + `fx.rings(tl, list, at)` — expanding "look here" rings that never cover the target.
@@ -72,9 +72,9 @@ export default function build(ctx) {
 
 | Format | Typical build |
 |---|---|
-| `try-it` | a custom stimulus drawn in SVG (inside a dark aperture), `rings`, a progress arc, then `headline` + `chip` + Lobe for the mechanism |
-| `experiment` | `panel` as the "lab", `figure`s for the people, `arrow` + `label` for who is who, `bars` or `bigNumber` for the result, `chip` |
-| `myth-or-real` | the claim as a `headline`, a short `ring` countdown while the viewer guesses, `stamp` for the verdict, `bigNumber` or `bars` for what the evidence says, `chip` |
-| `why-you` | Lobe as the main actor with simple SVG props, `headline` for the question, one diagram in a `panel`, `chip` |
+| `try-it` | a custom stimulus drawn in SVG (inside a dark aperture), `rings`, a progress arc, then `headline` + Lobe for the mechanism |
+| `experiment` | `panel` as the "lab", `figure`s for the people, `arrow` + `label` for who is who, `bars` or `bigNumber` for the result |
+| `myth-or-real` | the claim as a `headline`, a short `ring` countdown while the viewer guesses, `stamp` for the verdict, `bigNumber` or `bars` for what the evidence says |
+| `why-you` | Lobe as the main actor with simple SVG props, `headline` for the question, one diagram in a `panel` |
 
 A new kind of picture (a new stimulus, a new diagram) is drawn in the video's own `scene.js` with `svg()`; anything that will be reused by other videos moves into `engine/js/kit.js`, gets a line here and a place on the gallery card.

@@ -16,14 +16,14 @@ Evidence for these rules: `research/01-viral-formats-and-algorithm.md`.
 2. The promise ("In a few seconds, the yellow dots will vanish.")
 3. The test, with a silent hold if it needs one (`{"id": "stare", "hold": 4.5}`)
 4. The reveal ("They never left the screen.") and a proof the viewer can see
-5. The name and the citation chip
+5. The name (no reference on screen)
 6. The mechanism in two or three beats, with one hedge
 7. One-line takeaway, then a loop line that leads back to the instruction
 
 **2. `experiment`** — a real study told as a scene.
 1. Open inside the scene ("A man in a lab coat tells you to press the button.")
 2. What the participants did, what the researchers expected
-3. The result, with the number and the citation chip
+3. The result, with the number
 4. What later replications found (say so when the classic story is overstated)
 5. The takeaway line that reframes the opening scene (loop)
 
@@ -31,14 +31,14 @@ Evidence for these rules: `research/01-viral-formats-and-algorithm.md`.
 1. State the claim the way people share it
 2. "Real or myth?" with a 1-second beat for the viewer to guess
 3. Where it came from
-4. What the evidence says now (citation chip)
+4. What the evidence says now
 5. The accurate version in one line (loop: "Here's another one you've heard…" is not allowed; end on the corrected fact)
 
 **4. `why-you`** — an everyday experience explained.
 1. The moment, in the viewer's own life ("You walk into a room and forget why.")
 2. "So why does this happen?"
 3. Two or three escalating beats of mechanism, each with a visual
-4. Citation chip on the key study
+4. The key study, said in words if needed (no reference on screen)
 5. Takeaway that loops to the opening moment
 
 ## Hooks

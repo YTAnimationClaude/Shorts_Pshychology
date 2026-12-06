@@ -1,6 +1,6 @@
 # Lobe & Behold — channel rules for every session
 
-YouTube Shorts channel about psychology and the brain. **Promise: every Short is an experiment you can run on your own brain, or a real experiment shown as it happened, ending on the mechanism, with the study named on screen.** Code-rendered 2D motion graphics, one mascot (Lobe), one voice. This file is the law; the `docs/` files hold the detail and `research/` holds the evidence behind each rule.
+YouTube Shorts channel about psychology and the brain. **Promise: every Short is an experiment you can run on your own brain, or a real experiment shown as it happened, ending on the mechanism.** No references on screen (owner, 2026-12-06). Code-rendered 2D motion graphics, one mascot (Lobe), one voice. This file is the law; the `docs/` files hold the detail and `research/` holds the evidence behind each rule.
 
 **Making a video? Read `docs/PLAYBOOK.md` first**: the order of work, what "done" means at each stage, the self-review, and the mistakes already made once. The pilot, `videos/motion-induced-blindness/`, is the quality bar the owner approved (2026-12-05); match it.
 
@@ -29,7 +29,7 @@ This channel is made automatically from its Idea Board: [Idea Board Lobe & Behol
 - **Frame 0 is the hook and the thumbnail:** the stimulus or scene is already on screen with a short text hook. No title card, no intro, no "hey guys".
 - **First line is a scene or a "you" moment, never the concept's name.** The name of the effect arrives after the viewer has felt it.
 - **Ends on the payoff line, then loops.** The last frame matches the first; the last spoken line leads back into the first. No outro, no "like and subscribe", no call to action.
-- **Citation chip on screen** (authors · journal · year) when the core claim is made. Hedged, quantified wording: "most people", "on average", "in one study of N", "one leading idea".
+- **No references on screen** (owner, 2026-12-06: "it has to stop showing in the video the references"): no citation chip, no authors, journal or year in the frame, and none in the narration either (the captions would show them: say "in one study", "researchers found", never "published in Nature in 2001"); `chip()` in `engine/js/kit.js` now draws nothing. Sources stay in `sources.md`. Hedged, quantified wording: "most people", "on average", "in one study of N", "one leading idea".
 - **Visual change roughly every 1–1.5 s** (except deliberate "stare" holds in try-it demos, where the narration carries the instructions and captions go quiet so the eyes stay on the stimulus).
 
 ## Style in one paragraph (full spec: `docs/STYLE.md`)

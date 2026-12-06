@@ -62,7 +62,6 @@ def main():
     scene = (d / "scene.js").read_text() if (d / "scene.js").exists() else ""
     if not scene: E("scene.js missing")
     else:
-        if "chip(" not in scene and not AUTOMATIC: E("scene.js never shows a citation chip — the core claim needs author + year on screen")
         if re.search(r"Math\.random|Date\.now|setTimeout|setInterval|requestAnimationFrame", scene): E("scene.js must be deterministic: no Math.random/Date/timers (use ctx.rng, ctx.onFrame, the timeline)")
         if re.search(r"wordmark\(", scene): E("scene.js: the channel name must not be shown in videos (owner rule)")
         if "thumbAt" not in scene: Wn("scene.js should export thumbAt (time of the thumbnail frame)")

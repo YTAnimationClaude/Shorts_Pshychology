@@ -8,7 +8,7 @@ Why this look: the niche is full of stock footage, AI image slideshows and paste
 |---|---|---|
 | Hook headline | y 200–320 | one short line, visible on frame 0 |
 | Stage | x 70–1010, y 290–1200 | the stimulus, diagrams, Lobe |
-| Citation chip | y ≈ 1170 (bottom of the stage) | authors · journal · year |
+| Citation chip | removed (owner, 2026-12-06) | no references on screen |
 | Captions | centre y ≈ 1300 | 1–3 words, generated automatically |
 | Below y 1400 | — | background only: the Shorts title, channel name and buttons cover it |
 | Right rail | x > 900 below y 960 | keep clear of anything important |
@@ -37,7 +37,7 @@ Never more than these on screen. A stimulus that needs exact colours (Stroop, af
 
 - **Bricolage Grotesque** 800, width 82–85 %, uppercase: headlines (80–125 px) and captions (92 px, ink stroke 14 px).
 - **Inter** 600: small explanatory labels (40–50 px).
-- **JetBrains Mono** 600–700: kickers (30 px, letter-spaced, cyan) and citation chips (30 px).
+- **JetBrains Mono** 600–700: kickers (30 px, letter-spaced, cyan) (citation chips are retired: no references on screen, owner 2026-12-06).
 - Highlight words inside headlines with `*sun*`, `_coral_`, `~cyan~`. At most one highlighted phrase per headline.
 - Minimum text size 30 px. Nothing important smaller than 44 px.
 
@@ -70,7 +70,7 @@ Generated from the narration timing by `engine/js/captions.js`: 1–3 words (max
 All synthesised in `tools/sfx.py`; nothing licensed, nothing Content ID can claim.
 
 - Music bed: a calm D-minor pulse at 100 bpm (pad, plucked arpeggio with dotted echo, sub, soft shaker), about 12 dB under the voice in silences and ducked a further 10 dB while it speaks (so roughly 22 dB under the narration).
-- SFX on visual beats only, 1–2 per beat at most: `pop` (element appears), `tick` (citation chip), `whoosh` / `swish` (scene change), `thud` (payoff word), `ding` (reveal), `rise` (builds into a reveal), `brake`, `drop`, `wipe`, `shimmer`.
+- SFX on visual beats only, 1–2 per beat at most: `pop` (element appears), `whoosh` / `swish` (scene change), `thud` (payoff word), `ding` (reveal), `rise` (builds into a reveal), `brake`, `drop`, `wipe`, `shimmer`.
 - Master: −14 LUFS integrated, true peak ≤ −1.5 dBTP.
 
 ## Thumbnail

@@ -74,9 +74,11 @@ export function kicker(parent, text, { x = SAFE.cx, y = 340, color = C.cyan } = 
   const n = el('div', 'kicker', { color }, text); parent.appendChild(n); place(n, x, y); return n;
 }
 
-// Citation chip: author + year (+ journal) for the core claim. Mandatory once per video.
+// Citation chip. Owner, 2026-12-06: "it has to stop showing in the video the references". The chip is never
+// shown: chip() still returns a node so older scenes run unchanged, but it is hidden for good (display:none wins
+// over every fade or pop that sets opacity or visibility). Do not call chip() in new scenes.
 export function chip(parent, text, { x = SAFE.cx, y = 1290, tag = 'STUDY' } = {}) {
-  const n = el('div', 'chip', null, `<span class="tag">${tag}</span><span>${text}</span>`);
+  const n = el('div', 'chip', { display: 'none' }, '');
   parent.appendChild(n); place(n, x, y); return n;
 }
 

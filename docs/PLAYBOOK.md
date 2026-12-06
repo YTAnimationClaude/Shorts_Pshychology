@@ -68,7 +68,7 @@ Picture
 - No arrow, label or caption covers the thing the viewer must look at. (The pilot's first arrow crossed one of the yellow dots.)
 - A headline and the captions never show the same words at once: set that beat's captions to `off`. (Happened twice in the pilot.)
 - Small elements are big enough on a phone: a stimulus shrunk below about 45 % of the frame width reads as a thumbnail.
-- The citation chip is readable and appears when the claim is spoken.
+- No references on screen: no citation chip, authors, journal or year (owner, 2026-12-06).
 - Lobe is looking at whatever the narration is about.
 - The last frame equals the first (`loop_seam_diff` under about 3).
 - `frame_flashes_at` is empty.
