@@ -209,7 +209,7 @@ export default function build(ctx) {
   // ---------------------------------------------------------- phase 6: the first night effect
   const tE = cue('effect');
   fx.out(tl, k0, tE - 0.2);
-  const h3 = headline(L, 'THE *FIRST NIGHT*\nEFFECT', { y: 420, size: 112 });
+  const h3 = headline(L, 'THE *FIRST* *NIGHT*\nEFFECT', { y: 420, size: 112 });
   gsap.set(h3, { autoAlpha: 0 });
   fx.words(tl, h3, tE - 0.05, { stagger: 0.12 });
   ctx.sfx('thud', cue('effect:effect') - 0.05, { gain: 0.7 });
