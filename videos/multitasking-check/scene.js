@@ -145,13 +145,13 @@ export default function build(ctx) {
   fx.out(tl, h1, tLetters - 0.2);
   const h2 = headline(L, 'NOW *A* *TO* *J*', { y: 236, size: 108 });
   gsap.set(h2, { autoAlpha: 0 });
-  fx.words(tl, h2, tLetters - 0.05, { stagger: 0.09 });
+  fx.words(tl, h2, tLetters + 0.04, { stagger: 0.09 });
 
   // ---------------------------------------------------------- 5 mix
   fx.out(tl, h2, tMix - 0.2);
   const h3 = headline(L, 'NOW *MIX* THEM', { y: 236, size: 108 });
   gsap.set(h3, { autoAlpha: 0 });
-  fx.words(tl, h3, tMix - 0.05, { stagger: 0.09 });
+  fx.words(tl, h3, tMix + 0.04, { stagger: 0.09 });
   ctx.sfx('whoosh', tMix - 0.1, { gain: 0.55 });
   set1.forEach((T, i) => tl.to(T.g, { autoAlpha: 0, scale: 0.8, duration: 0.2, ease: 'power2.in' }, tMix - 0.15 + i * 0.012));
   set2.forEach((T, i) => tl.fromTo(T.g, { autoAlpha: 0, scale: 0.7 }, { autoAlpha: 1, scale: 1, duration: 0.3, ease: ctx.EASE.in, immediateRender: false }, tMix + i * 0.018));
@@ -185,10 +185,10 @@ export default function build(ctx) {
   gsap.set(hc1, { autoAlpha: 0 });
   fx.words(tl, hc1, cue('claim:multitasking') - 0.1, { stagger: 0.1 });
   const tYour = cue('claim:Your') - 0.15;
-  fx.out(tl, hc1, tYour - 0.1);
+  fx.out(tl, hc1, tYour - 0.2);
   const hc2 = headline(L, "YOUR BRAIN CAN'T DO\n*TWO* *THINGS* AT ONCE", { y: 500, size: 84 });
   gsap.set(hc2, { autoAlpha: 0 });
-  fx.words(tl, hc2, tYour, { stagger: 0.06 });
+  fx.words(tl, hc2, tYour + 0.06, { stagger: 0.06 });
   // two task cards beside Lobe
   const card = (ch, col, x) => { const s = box(L, 170, 170, x, 880); s.appendChild(svg('rect', { x: -70, y: -70, width: 140, height: 140, rx: 30, fill: C.ink3, stroke: col, 'stroke-width': 6 }));
     const t = svg('text', { x: 0, y: 32, 'text-anchor': 'middle', style: `${FONT}font-size:96px;`, fill: col }); t.textContent = ch; s.appendChild(t); return s; };
