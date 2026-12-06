@@ -1,0 +1,106 @@
+{
+  "slug": "pinna-rings-rotate",
+  "topic": "Rotating rings illusion: two rings of squares seem to spin in opposite directions as you move your phone closer",
+  "format": "try-it",
+  "title": "Stare at the dot and move your phone closer",
+  "beats": [
+    {
+      "id": "hook",
+      "say": "Stare at the dot in the middle.",
+      "captions": "quiet",
+      "pause": 0.2
+    },
+    {
+      "id": "promise",
+      "say": "Keep staring, and slowly bring your phone closer. Then back.",
+      "captions": "quiet",
+      "pause": 0.2
+    },
+    {
+      "id": "stare",
+      "hold": 2.8
+    },
+    {
+      "id": "turn",
+      "say": "Do the two rings start to turn? In opposite directions?",
+      "captions": "quiet",
+      "emph": [
+        "opposite"
+      ],
+      "pause": 0.2
+    },
+    {
+      "id": "watch",
+      "say": "Or hold still and just watch it grow.",
+      "captions": "quiet"
+    },
+    {
+      "id": "grow",
+      "hold": 2.8
+    },
+    {
+      "id": "never",
+      "say": "Nothing on your screen is turning.",
+      "captions": "off",
+      "pause": 0.3
+    },
+    {
+      "id": "proof",
+      "say": "Now point every square straight out.",
+      "captions": "quiet"
+    },
+    {
+      "id": "still",
+      "hold": 2.2
+    },
+    {
+      "id": "gone",
+      "say": "The spin is gone.",
+      "captions": "off",
+      "pause": 0.3
+    },
+    {
+      "id": "name",
+      "say": "It's called the rotating rings illusion.",
+      "emph": [
+        "rings"
+      ],
+      "pause": 0.15,
+      "captions": "off"
+    },
+    {
+      "id": "why",
+      "say": "One leading idea: each motion sensor in your brain looks through a tiny window.",
+      "emph": [
+        "tiny"
+      ],
+      "pause": 0.1
+    },
+    {
+      "id": "slide",
+      "say": "Inside it, a tilted edge moving outward seems to slide sideways.",
+      "emph": [
+        "sideways"
+      ],
+      "pause": 0.15
+    },
+    {
+      "id": "sum",
+      "say": "Every square in a ring tilts the same way, so your brain adds them into one spin.",
+      "emph": [
+        "spin"
+      ],
+      "pause": 0.25
+    },
+    {
+      "id": "edit",
+      "say": "You don't see motion. You see your brain's best guess.",
+      "captions": "off",
+      "pause": 0.25
+    },
+    {
+      "id": "loop",
+      "say": "Try it again."
+    }
+  ]
+}
