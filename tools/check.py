@@ -43,6 +43,13 @@ def main():
     for label, text in (("script", said + " " + script.get("title", "")), ("post.md", post)):
         for pat in ([] if AUTOMATIC else BANNED):
             for m in re.finditer(pat, text, re.I): E(f"{label}: banned wording '{m.group(0)}' (see docs/FACTCHECK.md)")
+    # Owner, 2026-12-06: no references in the video, on screen or spoken (the captions show every spoken word).
+    # Always on, also in the automatic flow.
+    # Videos made before the rule (already on YouTube) are exempt, so the self-test can still check the pilot.
+    legacy = slug == "motion-induced-blindness" or (d / "published.json").exists()
+    REF = re.compile(r"(?i:\bet al\b|\bpublished in\b|\bjournal\b|\bdoi\b)|10\.\d{4,9}/|\b(?:Nature|Science|Psychological Science|PNAS|Lancet|Cognition|Perception)\b(?= in \d{4}|,? \d{4}| ?·)|\bin (?:the journal )?(?:Nature|Science|PNAS|Lancet)\b")
+    for b in ([] if legacy else beats):
+        for m in REF.finditer(b.get("say") or ""): E(f"script beat '{b.get('id')}': '{m.group(0)}' names a reference; say 'in one study' or 'researchers found' (owner, 2026-12-06: no references in the video)")
     for pat in ABSOLUTES:
         for m in re.finditer(pat, said, re.I): Wn(f"script: absolute '{m.group(0)}' — prefer 'most people', 'on average', 'often'")
     src = (d / "sources.md").read_text() if (d / "sources.md").exists() else ""
@@ -62,6 +69,9 @@ def main():
     scene = (d / "scene.js").read_text() if (d / "scene.js").exists() else ""
     if not scene: E("scene.js missing")
     else:
+        if not legacy and re.search(r"(?<![\w.])chip\(", scene.split("import", 1)[-1].split("\n", 1)[-1]): E("scene.js calls chip(): no references on screen (owner, 2026-12-06); remove it")
+        for m in ([] if legacy else re.finditer(r"(?:headline|label|kicker|bigNumber|stamp|el)\([^)]*?(et al|Nature ?·|Psychological Science|PNAS|Lancet|doi\b|10\.\d{4,9}/)", scene)):
+            E(f"scene.js shows a reference on screen ('{m.group(1)}'); no references in the video (owner, 2026-12-06)")
         if re.search(r"Math\.random|Date\.now|setTimeout|setInterval|requestAnimationFrame", scene): E("scene.js must be deterministic: no Math.random/Date/timers (use ctx.rng, ctx.onFrame, the timeline)")
         if re.search(r"wordmark\(", scene): E("scene.js: the channel name must not be shown in videos (owner rule)")
         if "thumbAt" not in scene: Wn("scene.js should export thumbAt (time of the thumbnail frame)")
