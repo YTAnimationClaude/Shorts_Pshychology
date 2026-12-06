@@ -1,0 +1,22 @@
+{
+  "slug": "first-night-effect",
+  "topic": "The first-night effect: on the first night in a new place, one brain hemisphere sleeps more lightly and keeps watch",
+  "format": "why-you",
+  "title": "Why you sleep badly the first night away",
+  "beats": [
+    {"id": "hook", "say": "First night in a hotel.", "captions": "off", "pause": 0.1},
+    {"id": "creak", "say": "Every creak in the hallway wakes you up.", "emph": ["creak"], "pause": 0.2},
+    {"id": "home", "say": "At home, you'd sleep right through it.", "emph": ["home"], "pause": 0.2},
+    {"id": "why", "say": "So why does this happen?", "captions": "off", "pause": 0.2},
+    {"id": "name", "say": "It's so common, sleep labs have a name for it.", "pause": 0.1},
+    {"id": "effect", "say": "The first night effect.", "captions": "off", "pause": 0.25},
+    {"id": "study", "say": "In one study, researchers watched sleeping brains on that first night.", "pause": 0.1},
+    {"id": "halves", "say": "One half of the brain slept more lightly than the other.", "emph": ["lightly"], "pause": 0.2},
+    {"id": "sounds", "say": "When odd sounds played, that half reacted more. And people woke up faster.", "emph": ["reacted", "faster"], "pause": 0.2},
+    {"id": "second", "say": "By the second night, the difference faded.", "pause": 0.25},
+    {"id": "animals", "say": "Some birds and dolphins go further. They sleep with one half of the brain at a time.", "emph": ["half"], "pause": 0.2},
+    {"id": "same", "say": "In a new place, your brain does a bit of the same.", "pause": 0.1},
+    {"id": "watch", "say": "One half stays on night watch.", "captions": "off", "pause": 0.3},
+    {"id": "loop", "say": "Especially on your..."}
+  ]
+}
