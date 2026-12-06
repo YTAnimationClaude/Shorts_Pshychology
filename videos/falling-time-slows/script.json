@@ -1,0 +1,22 @@
+{
+  "slug": "falling-time-slows",
+  "topic": "Does time slow down in a frightening fall? Volunteers free-fell 31 m backwards into a net with a fast-number screen on the wrist",
+  "format": "experiment",
+  "title": "They dropped people 15 stories to test time",
+  "beats": [
+    { "id": "hook",   "say": "You're falling backwards off a tower, 15 stories, into a net.", "captions": "off", "pause": 0.15 },
+    { "id": "ask",    "say": "Does time really slow down?", "captions": "off", "pause": 0.1 },
+    { "id": "think",  "hold": 0.8 },
+    { "id": "setup",  "say": "Researchers had volunteers do exactly this, a 31 meter free fall.", "pause": 0.05 },
+    { "id": "fall",   "say": "Just under 3 seconds.", "pause": 0.2 },
+    { "id": "after",  "say": "Afterwards, each one guessed how long their own fall took.", "pause": 0.1 },
+    { "id": "longer", "say": "On average, about a third longer than falls they watched.", "emph": ["third"], "pause": 0.2 },
+    { "id": "test",   "say": "Was time really slower up there? The test was on their wrist.", "pause": 0.1 },
+    { "id": "device", "say": "A little screen flashed numbers just too fast to read.", "pause": 0.1 },
+    { "id": "logic",  "say": "If time truly slowed, they could read them.", "pause": 0.15 },
+    { "id": "result", "say": "Mid-fall, they read them no better than on the ground.", "emph": ["no"], "pause": 0.25 },
+    { "id": "why",    "say": "One leading idea: fear makes your brain record far more detail.", "emph": ["fear"], "pause": 0.1 },
+    { "id": "line",   "say": "Time doesn't slow down. The memory is just thicker, so it feels longer.", "emph": ["longer"], "pause": 0.25 },
+    { "id": "loop",   "say": "Now, back on the tower." }
+  ]
+}
