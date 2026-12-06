@@ -1,0 +1,24 @@
+{
+  "slug": "foot-circle-draw-six",
+  "topic": "Circle your right foot clockwise, then draw a 6 with your right hand: the foot flips direction (hand-foot coupling)",
+  "format": "try-it",
+  "title": "Circle your right foot. Now draw a 6 in the air",
+  "beats": [
+    { "id": "hook",    "say": "Sit down. Lift your right foot off the floor.", "captions": "quiet", "pause": 0.2 },
+    { "id": "promise", "say": "Circle it clockwise, like this foot. Keep it going.", "captions": "quiet", "emph": ["clockwise"], "pause": 0.1 },
+    { "id": "circle",  "hold": 1.8 },
+    { "id": "draw",    "say": "Now, with your right hand, draw a 6 in the air.", "tts": "Now, with your right hand, draw a six in the air.", "captions": "quiet", "emph": ["6"] },
+    { "id": "try",     "hold": 2.8 },
+    { "id": "flip",    "say": "Did your foot just switch direction?", "captions": "quiet" },
+    { "id": "look",    "hold": 0.9 },
+    { "id": "most",    "say": "For most people, it does.", "captions": "off", "pause": 0.3 },
+    { "id": "name",    "say": "Researchers call it hand-foot coupling.", "emph": ["coupling"], "pause": 0.15 },
+    { "id": "plan",    "say": "Your hand and foot on the same side are planned together.", "emph": ["together"], "pause": 0.1 },
+    { "id": "pref",    "say": "And your brain strongly prefers they move the same way.", "emph": ["same"], "pause": 0.1 },
+    { "id": "six",     "say": "A 6 sends your hand counterclockwise.", "tts": "A six sends your hand counterclockwise.", "pause": 0.05 },
+    { "id": "drag",    "say": "So your brain pulls the foot along with it.", "emph": ["pulls"], "pause": 0.15 },
+    { "id": "fight",   "say": "Go slow, and you can fight it. Speed up, and it wins.", "pause": 0.2 },
+    { "id": "line",    "say": "You're not steering two limbs. You're steering one plan.", "captions": "off", "pause": 0.25 },
+    { "id": "loop",    "say": "Think you can beat it?" }
+  ]
+}
