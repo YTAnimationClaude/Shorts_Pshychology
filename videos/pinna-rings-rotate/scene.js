@@ -100,10 +100,10 @@ export default function build(ctx) {
   const stim = stimulus(L);
   gsap.set([stim.ctrl, stim.spin, stim.turn], { autoAlpha: 0 });
   const h1 = headline(L, 'STARE AT THE *DOT*', { y: 258, size: 96 });
-  const sub = label(L, 'then bring your phone closer', { y: 352, size: 44, color: C.mute });
+  const sub = label(L, 'then bring your phone closer', { y: 340, size: 44, color: C.mute });
 
   // progress ring around the aperture while the viewer moves the phone
-  const prog = ring(over, CX, CY, AR + 34, { color: C.paper, width: 7 });
+  const prog = ring(over, CX, CY, AR + 22, { color: C.paper, width: 7 });
   const tP0 = cue('promise:closer'), tP1 = cue('turn');
   ctx.onFrame((t) => {
     prog.set(clamp((t - tP0) / (tP1 - tP0)));
@@ -266,6 +266,6 @@ export default function build(ctx) {
   tl.set(stim, { x: CX, y: CY, scale: 0.6 }, tLoop - 0.05);
   tl.to(stim, { autoAlpha: 1, scale: 1, duration: 0.5, ease: 'power3.out' }, tLoop);
   tl.to(h1, { autoAlpha: 1, scale: 1, y: 258, duration: 0.3 }, tLoop + 0.2);
-  tl.to(sub, { autoAlpha: 1, scale: 1, y: 352, duration: 0.3 }, tLoop + 0.25);
+  tl.to(sub, { autoAlpha: 1, scale: 1, y: 340, duration: 0.3 }, tLoop + 0.25);
   ctx.sfx('whoosh', tLoop - 0.05, { gain: 0.6 });
 }
