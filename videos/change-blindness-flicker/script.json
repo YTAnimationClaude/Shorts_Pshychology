@@ -1,0 +1,21 @@
+{
+  "slug": "change-blindness-flicker",
+  "topic": "Change blindness: a street picture flickers with a gray blank between two versions; the big change is hard to find until the blank is removed",
+  "format": "try-it",
+  "title": "Something in this picture keeps changing. Find it.",
+  "beats": [
+    { "id": "hook",    "say": "Something in this picture keeps changing. Find it.", "captions": "quiet", "pause": 0.3 },
+    { "id": "promise", "say": "It's big. It's not hidden. Keep looking.", "captions": "quiet", "pause": 0.3 },
+    { "id": "stare",   "hold": 5.0 },
+    { "id": "found",   "say": "Found it? Lots of people are still looking.", "captions": "quiet", "pause": 0.3 },
+    { "id": "reveal",  "say": "Now watch it without the gray flash.", "emph": ["without"], "pause": 0.7 },
+    { "id": "there",   "say": "There. It jumps right out.", "emph": ["jumps"], "pause": 0.3 },
+    { "id": "name",    "say": "It's called change blindness.", "emph": ["blindness"], "pause": 0.15 },
+    { "id": "study",   "say": "In one study, people often needed many seconds to spot big changes like this.", "emph": ["seconds"], "pause": 0.15 },
+    { "id": "motion",  "say": "Normally, a change makes a flicker of motion, and that pulls your attention right to it.", "emph": ["motion", "attention"], "pause": 0.1 },
+    { "id": "blank",   "say": "The gray flash hides that flicker. So you search the picture spot by spot.", "emph": ["hides"], "pause": 0.1 },
+    { "id": "eyes",    "say": "Your eyes never hold the whole scene. Only the part your attention is on.", "emph": ["whole", "attention"], "pause": 0.2 },
+    { "id": "edit",    "say": "You don't keep a picture of the world. You just keep checking it.", "captions": "off", "pause": 0.25 },
+    { "id": "loop",    "say": "So look again." }
+  ]
+}
