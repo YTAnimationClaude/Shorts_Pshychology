@@ -18,7 +18,7 @@ import { background, headline, label, kicker, fx, canvas, arrow, ring, Lobe, fig
 
 export const tail = 0.35;
 export const thumbAt = 0;
-export const thumb = { line: 'CAN YOU HOLD\n*ALL SEVEN?*' };
+export const thumb = { line: 'CAN YOU HOLD\n*ALL* *SEVEN?*' };
 export const captionPos = { y: 1310, yQuiet: 1290 };
 
 const DIGITS = ['7', '2', '9', '4', '1', '8', '3'];
@@ -158,9 +158,9 @@ export default function build(ctx) {
   const tT = cue('trick');
   for (const n of [k1, fR, fP, lR, lP, arr, about, num]) fx.out(tl, n, tT - 0.22);
   ctx.sfx('whoosh', tT - 0.15, { gain: 0.55 });
-  tiles.forEach((t, i) => back(t, cue('trick:group') - 0.15 + i * 0.05));
+  tiles.forEach((t, i) => back(t, tT + 0.02 + i * 0.05));
   const k2 = kicker(L, 'YOUR SEVEN DIGITS', { y: 470 });
-  fx.in(tl, k2, cue('trick:group') - 0.1);
+  fx.in(tl, k2, tT + 0.1);
   const lobe = Lobe(L, { x: 170, y: 1060, size: 190 });
   lobe.idle(ctx, { amp: 6 });
   fx.in(tl, lobe, cue('trick:you') - 0.15);
@@ -215,7 +215,7 @@ export default function build(ctx) {
     L.appendChild(s); place(s, x, 760);
     return s;
   });
-  slots.forEach((s, i) => fx.in(tl, s, cue('blocked:researchers') - 0.1 + i * 0.05, { y: 0 }));
+  slots.forEach((s, i) => fx.in(tl, s, tBl - 0.05 + i * 0.05, { y: 0 }));
   const tHoldW = cue('blocked:hold') - 0.1;
   slots.forEach((s, i) => {
     if (i < 4) {
