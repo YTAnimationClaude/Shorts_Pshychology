@@ -2,7 +2,7 @@
 Something in this picture keeps changing. Find it.
 
 ## Description
-A street picture keeps switching between two versions with a gray flash in between, and something big changes every time. Most people search for seconds until the flash is taken away. It's called change blindness.
+A street picture keeps switching between two versions with a gray flash in between, and something big changes every time. Most people search for seconds until the flash is gone: it's called change blindness.
 
 Sources:
 Rensink, O'Regan & Clark (1997), Psychological Science 8(5), 368–373. https://doi.org/10.1111/j.1467-9280.1997.tb00427.x
