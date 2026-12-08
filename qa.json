@@ -1,0 +1,175 @@
+{
+ "transcript": {
+  "script_words": 1349,
+  "heard_words": 1334,
+  "match": 0.9743,
+  "diffs": [
+   {
+    "script": "fifteen",
+    "heard": "15",
+    "context": "going to read you"
+   },
+   {
+    "script": "thirty six",
+    "heard": "36",
+    "context": "in a classic study"
+   },
+   {
+    "script": "fifteen",
+    "heard": "15",
+    "context": "american adults were shown"
+   },
+   {
+    "script": "nineteen eighty six",
+    "heard": "1986",
+    "context": "like a sketch january"
+   },
+   {
+    "script": "ulric nicer",
+    "heard": "ulrich nyser",
+    "context": "morning a psychologist named"
+   },
+   {
+    "script": "forty four",
+    "heard": "44",
+    "context": "later he tracks down"
+   },
+   {
+    "script": "eleven",
+    "heard": "11",
+    "context": "own first answers and"
+   },
+   {
+    "script": "forty four",
+    "heard": "44",
+    "context": "and eleven of the"
+   },
+   {
+    "script": "eleventh",
+    "heard": "11th",
+    "context": "same pattern after september"
+   },
+   {
+    "script": "sixty",
+    "heard": "60",
+    "context": "first reports only about"
+   },
+   {
+    "script": "nineteen seventy four",
+    "heard": "1974",
+    "context": "psychologist elizabeth loftus in"
+   },
+   {
+    "script": "sixteen",
+    "heard": "16",
+    "context": "in the smashed group"
+   },
+   {
+    "script": "fifty",
+    "heard": "50",
+    "context": "group sixteen out of"
+   },
+   {
+    "script": "forty one",
+    "heard": "41",
+    "context": "the right picture only"
+   },
+   {
+    "script": "seventy five",
+    "heard": "75",
+    "context": "without the misleading question"
+   },
+   {
+    "script": "fifty",
+    "heard": "50",
+    "context": "has been repeated for"
+   },
+   {
+    "script": "seven",
+    "heard": "7",
+    "context": "a part in about"
+   },
+   {
+    "script": "ten",
+    "heard": "10",
+    "context": "about seven out of"
+   },
+   {
+    "script": "three hundred seventy five",
+    "heard": "375",
+    "context": "ten of the first"
+   },
+   {
+    "script": "twenty four",
+    "heard": "24",
+    "context": "loftus tried that too"
+   },
+   {
+    "script": "five",
+    "heard": "5",
+    "context": "shopping mall at age"
+   },
+   {
+    "script": "twenty four",
+    "heard": "24",
+    "context": "interviews six of the"
+   },
+   {
+    "script": "twenty",
+    "heard": "20",
+    "context": "three another team showed"
+   },
+   {
+    "script": "sixty three",
+    "heard": "63",
+    "context": "in one american survey"
+   },
+   {
+    "script": "fifteen",
+    "heard": "15",
+    "context": "easy back to the"
+   },
+   {
+    "script": "fifteen",
+    "heard": "15",
+    "context": "guess at it so"
+   }
+  ]
+ },
+ "file": {
+  "path": "/home/user/Shorts_Pshychology/longform/video/out/false-memory.mp4",
+  "size_mb": 89.1,
+  "duration": 580.966667,
+  "streams": [
+   {
+    "codec_name": "h264",
+    "width": 1920,
+    "height": 1080,
+    "pix_fmt": "yuv420p",
+    "color_range": "tv",
+    "color_space": "bt709",
+    "r_frame_rate": "60/1"
+   },
+   {
+    "codec_name": "aac",
+    "sample_rate": "48000",
+    "channels": 2,
+    "r_frame_rate": "0/0"
+   }
+  ]
+ },
+ "loudness": {
+  "lufs": -14.16,
+  "true_peak": -0.84,
+  "lra": 3.3
+ },
+ "flash": {
+  "frames": 34858,
+  "fps": 60.0,
+  "large_luminance_transitions": 0,
+  "max_opposing_changes_in_1s": 0,
+  "at": 0.0,
+  "pass": true,
+  "transition_times": []
+ }
+}
