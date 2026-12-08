@@ -28,21 +28,26 @@ export default function build(ctx) {
   const rule = keyPhrase(world, "Don't write. Just *listen.*", { x: 700, y: 660, size: 96 }); gsap.set(rule, { xPercent: 0, x: 150 });
   fx.in(tl, rule, cue('hook3:Don\'t') - 0.1);
   lobe.lookTo(tl, cue('hook3:listen'), 0, 0, 0.3);
-  fx.out(tl, n15, cue('w1') - 0.45); fx.out(tl, rule, cue('w1') - 0.4);
+  fx.out(tl, n15, cue('w1') - 0.95); fx.out(tl, rule, cue('w1') - 0.9);
 
-  // ------------------------------------------------------------ the list: one word at a time, centre stage
-  // Lobe slides to the side and closes its eyes to listen; 15 progress pips fill underneath.
-  tl.to(lobe, { x: 1610, y: 720, scale: 0.62, duration: 0.7, ease: 'power3.inOut' }, cue('w1') - 0.6);
-  tl.to(lobe.state, { lid: 0.82, duration: 0.3, onUpdate: lobe.apply }, cue('w1') - 0.2);
+  // ------------------------------------------------------------ the list: HEARD, not shown
+  // Reading the words lowers the effect (research/06: .45 read vs .82 heard), so the words are never on screen
+  // here: Lobe closes its eyes centre stage, a sound ring leaves it on every word, 15 pips fill underneath.
+  tl.to(lobe, { x: 960, y: 470, scale: 0.9, duration: 0.7, ease: 'power3.inOut' }, cue('w1') - 0.75);
+  tl.to(lobe.state, { lid: 0.82, dx: 0, dy: 0, duration: 0.3, onUpdate: lobe.apply }, cue('w1') - 0.3);
   const pips = svgLayer(world); const pipEls = [];
+  world.insertBefore(pips, lobe);
   WORDS.forEach((w, i) => {
-    const p = svg('circle', { cx: 960 - 7 * 46 + i * 46, cy: 800, r: 11, fill: 'rgba(244,241,234,.16)' }); pips.appendChild(p); pipEls.push(p);
-    const node = headline(world, w, { x: 960, y: 500, size: 250, width: 1500 });
-    const a = cue(`w${i + 1}`), b = i < 14 ? cue(`w${i + 2}`) : cue('q0') - 0.25;
-    fx.in(tl, node, a - 0.08, { dur: 0.26, from: 0.86, y: 18 }); fx.out(tl, node, b - 0.2, { dur: 0.16 });
-    tl.to(p, { attr: { fill: C.sun, r: 13 }, duration: 0.2 }, a);
-    ctx.sfx('tick', a - 0.02, { gain: 0.35, pitch: i % 2 ? -2 : 0 });
+    const p = svg('circle', { cx: 960 - 7 * 56 + i * 56, cy: 860, r: 13, fill: 'rgba(244,241,234,.16)' }); pips.appendChild(p); pipEls.push(p);
+    const a = cue(`w${i + 1}`);
+    for (let k = 0; k < 2; k++) {
+      const r = svg('circle', { cx: 960, cy: 470, r: 150, fill: 'none', stroke: C.sun, 'stroke-width': 8, opacity: 0 }); pips.appendChild(r);
+      tl.fromTo(r, { attr: { r: 170 }, opacity: 0.8 - k * 0.3 }, { attr: { r: 420 + k * 60 }, opacity: 0, duration: 1.0, ease: 'power2.out', immediateRender: false }, a + k * 0.14);
+    }
+    tl.to(p, { attr: { fill: C.sun, r: 16 }, duration: 0.2 }, a);
+    tl.to(lobe, { scale: 0.94, duration: 0.12, ease: 'power2.out', yoyo: true, repeat: 1 }, a);
   });
+  const listen = keyPhrase(world, 'Just *listen*', { x: 960, y: 960, size: 64 }); fx.in(tl, listen, cue('w1') - 0.4); fx.out(tl, listen, cue('q0') - 0.3);
   gsap.set(pips, { autoAlpha: 0 }); tl.to(pips, { autoAlpha: 1, duration: 0.3 }, cue('w1') - 0.4); tl.to(pips, { autoAlpha: 0, duration: 0.3 }, cue('q0') - 0.2);
 
   // ------------------------------------------------------------ three questions
