@@ -138,8 +138,8 @@
  },
  "file": {
   "path": "/home/user/Shorts_Pshychology/longform/video/out/false-memory.mp4",
-  "size_mb": 89.1,
-  "duration": 580.966667,
+  "size_mb": 88.4,
+  "duration": 572.266667,
   "streams": [
    {
     "codec_name": "h264",
@@ -159,12 +159,12 @@
   ]
  },
  "loudness": {
-  "lufs": -14.16,
-  "true_peak": -0.84,
-  "lra": 3.3
+  "lufs": -14.43,
+  "true_peak": -1.3,
+  "lra": 3.2
  },
  "flash": {
-  "frames": 34858,
+  "frames": 34336,
   "fps": 60.0,
   "large_luminance_transitions": 0,
   "max_opposing_changes_in_1s": 0,

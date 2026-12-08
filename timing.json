@@ -2,7 +2,7 @@
  "engine": "kokoro",
  "voice": "af_heart",
  "speed": 0.9,
- "duration": 580.963,
+ "duration": 572.263,
  "chapters": [
   {
    "id": "c1_words",
@@ -50,7 +50,7 @@
    "id": "c8_end",
    "title": "One last test",
    "start": 520.773,
-   "end": 580.963
+   "end": 572.263
   }
  ],
  "beats": [
