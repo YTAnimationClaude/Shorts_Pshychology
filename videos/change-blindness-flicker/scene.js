@@ -159,7 +159,7 @@ export default function build(ctx) {
     pic.burst.forEach((b, i) => {
       if (!st.burst) { b.setAttribute('opacity', 0); return; }
       const k = clamp((st.since - i * 0.12) / 0.5);
-      b.setAttribute('r', (40 + 150 * ease.out(k)).toFixed(1));
+      b.setAttribute('r', (40 + 150 * ease.outCubic(k)).toFixed(1));
       b.setAttribute('opacity', (k > 0 && k < 1 ? 0.95 * (1 - k) : 0).toFixed(3));
     });
     const p = clamp((t - tBar0) / (tBar1 - tBar0));
