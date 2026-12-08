@@ -14,7 +14,8 @@ async function getJSON(url) { const r = await fetch(url); if (!r.ok) throw new E
     const stage = document.getElementById('stage');
     const script = await getJSON(`${base}/script.json`);
     const timing = await getJSON(`${base}/build/timing.json`);
-    const chapter = timing.chapters.find((c) => c.id === chapterId);
+    let chapter = timing.chapters.find((c) => c.id === chapterId);
+    if (!chapter && mode === 'still' && q.get('free')) chapter = { id: chapterId, start: 0, end: 1 };   // stand-alone pages (thumbnail)
     if (!chapter) throw new Error(`unknown chapter "${chapterId}" (have: ${timing.chapters.map((c) => c.id).join(', ')})`);
     const ctx = makeContext({ stage, script, timing, chapter, mode });
     ctx.params = Object.fromEntries(q.entries());

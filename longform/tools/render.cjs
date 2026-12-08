@@ -86,7 +86,7 @@ function encodeArgs(fps, out, crf) {
   }
 
   const srv = await serve(); const port = srv.address().port;
-  const url = (id, mode = 'video') => `http://127.0.0.1:${port}/engine/player.html?chapter=${encodeURIComponent(id)}&mode=${mode}`;
+  const url = (id, mode = 'video') => `http://127.0.0.1:${port}/engine/player.html?chapter=${encodeURIComponent(id)}&mode=${mode}${o.free ? '&free=1' : ''}`;
   const browsers = [];
   const launch = async () => { const b = await chromium.launch({ args: LAUNCH_ARGS }); browsers.push(b); return b; };
   try {

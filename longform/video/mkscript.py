@@ -49,7 +49,7 @@ ch.append({"id": "c3_penny", "title": "Pick the real penny", "music": "explain",
 ]})
 ch.append({"id": "c4_challenger", "title": "The morning after Challenger", "music": "calm", "beats": [
  S("n1", "January, nineteen eighty-six. The space shuttle Challenger breaks apart on live television."),
- S("n2", "The next morning, a psychologist named Ulric Neisser hands his students a questionnaire."),
+ S("n2", "The next morning, a psychologist named Ulric Neisser hands his students a questionnaire.", tts="The next morning, a psychologist named Ulric Nicer hands his students a questionnaire."),
  S("n3", "Where were you when you heard? Who told you? What were you doing?"),
  S("n4", "A hundred and six students write it all down, less than a day after it happened.", pause=0.3),
  S("n5", "About two and a half years later, he tracks down forty-four of them, and asks the same questions.", music="explain"),
