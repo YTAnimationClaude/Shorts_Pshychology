@@ -1,0 +1,21 @@
+{
+  "slug": "memory-seven-items",
+  "topic": "The magical number seven: does your memory really hold seven things?",
+  "format": "myth-or-real",
+  "title": "Your memory holds 7 things. Real or myth?",
+  "beats": [
+    { "id": "hook",    "say": "Seven, two, nine, four, one, eight, three.", "captions": "off", "pause": 0.15 },
+    { "id": "hold",    "say": "Hold that in your head.", "captions": "off", "pause": 0.3 },
+    { "id": "claim",   "say": "You've heard your memory holds seven things, plus or minus two.", "captions": "off", "pause": 0.1 },
+    { "id": "guess",   "say": "Real or myth?", "captions": "off" },
+    { "id": "think",   "hold": 1.0 },
+    { "id": "origin",  "say": "The seven comes from a famous paper on memory. People could repeat back about seven digits.", "emph": ["digits"], "pause": 0.15 },
+    { "id": "trick",   "say": "But people group things without noticing. You probably just did it too.", "emph": ["group"], "pause": 0.1 },
+    { "id": "chunks",  "say": "Seven, two, nine. Four, one, eight, three. Two chunks, not seven things.", "emph": ["chunks"], "pause": 0.2 },
+    { "id": "verdict", "say": "So the seven is overstated.", "captions": "off", "pause": 0.25 },
+    { "id": "blocked", "say": "When researchers block grouping and silent repeating, most people hold about four.", "emph": ["four"], "pause": 0.15 },
+    { "id": "unit",    "say": "And a chunk can be one digit, or a whole word.", "emph": ["word"], "pause": 0.2 },
+    { "id": "real",    "say": "So the limit is real. It's just closer to four.", "captions": "off", "pause": 0.3 },
+    { "id": "loop",    "say": "Now, what were those seven digits?", "emph": ["seven"] }
+  ]
+}
