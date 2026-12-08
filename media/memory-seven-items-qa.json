@@ -13,7 +13,7 @@
  "transcript_match": 1.0,
  "transcript_diffs": [],
  "contact_sheet": "videos/memory-seven-items/out/qa-final.png",
- "loop_seam_diff": 1.26,
+ "loop_seam_diff": 1.25,
  "frames": 2862,
  "frame_flashes_at": [],
  "min_mean_luma": 26.2,
