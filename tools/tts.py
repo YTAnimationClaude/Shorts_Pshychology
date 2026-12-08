@@ -166,6 +166,26 @@ def split_onset(audio, c0, c1, max_len=0.12, quiet_before=0.10, loud_db=38.0):
     return None
 
 
+def sound_onset(audio, lo, c0, loud_db=38.0, pad=0.03):
+    """Start of the sound that is already playing at c0, looked for back to lo (the quiet point between beats).
+    The service's time marks can run 0.3 s late at a sentence start, so a cut 0.10 s before the mark can land
+    inside the first word and drop its first sound ("Still" heard as "-till", choice-blindness-jam, 2026-12-08).
+    Returns an earlier start (minus `pad`) or c0 unchanged when nothing is sounding there."""
+    hop = int(0.005 * SR); i0, ic = max(0, int(lo / 0.005)), int(c0 / 0.005)
+    n = len(audio) // hop
+    if ic - i0 < 2 or ic >= n: return c0
+    db = 20 * np.log10(np.sqrt((audio[: n * hop].astype(np.float64).reshape(n, hop) ** 2).mean(axis=1)) + 1e-9)
+    loud = db > max(np.percentile(db, 95) - loud_db, -70)
+    if not loud[max(i0, ic - 3):ic + 1].any(): return c0     # quiet at the cut: nothing to recover
+    i, quiet = ic, 0
+    while i > i0:
+        i -= 1
+        quiet = 0 if loud[i] else quiet + 1
+        if quiet > 3: break                                    # more than 15 ms of quiet: the sound starts after it
+    start = (i + quiet) * 0.005
+    return max(lo, min(c0, start - pad))
+
+
 def quietest(audio, lo, hi, win=0.03):
     """Time (s) of the centre of the lowest-energy `win` window between lo and hi."""
     i0, i1, w = int(lo * SR), int(hi * SR), int(win * SR)
@@ -222,6 +242,7 @@ def eleven_beats(script, cfg, approved, cache_dir):
             if spans:                                           # keep at most 0.10 s before and 0.16 s after the words
                 c0 = max(c0, spans[0][1] - 0.10); c1 = min(c1, spans[-1][2] + 0.16)
                 if k == 0: c0 = max(0.0, min(c0, spans[0][1] - 0.06))
+                c0 = sound_onset(audio, cuts[k], c0)            # never start a beat inside its first word
             bounds.append([c0, c1])
         # The service's time marks run late at sentence edges, so a beat could end with the next beat's first sound,
         # which the pause then split off: "S ... [pause] ... So" (owner, 2026-12-08: "it says the first letter of the

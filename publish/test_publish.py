@@ -322,3 +322,35 @@ class SlotTests(Base):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class ReplaceTests(Base):
+    """youtube.replaces: a new cut replaces a scheduled upload only once the old video is gone (2026-12-08)."""
+
+    def setUp(self):
+        super().setUp()
+        d = self.add_post(instagram=None, tiktok=None,
+                          youtube={"title": "The Loneliest Place", "description": "d", "replaces": "OLD1"})
+        (d / "published.json").write_text(json.dumps(
+            {"youtube": {"done": True, "id": "OLD1", "scheduled_for": "2026-11-20T18:00:00Z"}}))
+
+    def test_waits_while_the_old_video_is_on_youtube(self):
+        routes = [("GET", "videos?part=status&id=OLD1", 200, {}, {"items": [{"id": "OLD1"}]})] + YT_ROUTES
+        http, fails = self.run_at(BEFORE, routes)
+        self.assertEqual(fails, 0)
+        self.assertFalse(any("upload/youtube" in c[1] for c in http.calls), "uploaded next to the old video")
+        self.assertEqual(self.state()["youtube"]["id"], "OLD1")
+
+    def test_uploads_once_the_old_video_is_gone_and_only_once(self):
+        found_old = [("GET", "youtube/v3/playlistItems", 200, {}, {"items": [{"snippet": {
+            "title": "The Loneliest Place", "resourceId": {"videoId": "OLD1"}}}]})]
+        routes = [("GET", "videos?part=status&id=OLD1", 200, {}, {"items": []}),
+                  ("GET", "part=processingDetails", 200, {}, {"items": []})] + found_old + YT_ROUTES
+        http, fails = self.run_at(BEFORE, routes)
+        self.assertEqual(fails, 0)
+        meta = http.bodies("upload/youtube/v3/videos")[0]
+        self.assertEqual(meta["status"]["publishAt"], "2026-11-20T18:00:00Z")
+        s = self.state()["youtube"]
+        self.assertEqual((s["done"], s["id"], s["replaced"]), (True, "VID123", "OLD1"))
+        http2, _ = self.run_at(BEFORE, routes)
+        self.assertFalse(any("upload/youtube" in c[1] for c in http2.calls), "uploaded twice")

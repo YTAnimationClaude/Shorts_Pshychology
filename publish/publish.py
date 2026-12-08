@@ -179,7 +179,7 @@ class YouTube:
         me = self.check_account()
         y = post["youtube"]
         dup = self.already_posted(me, y["title"])
-        if dup:
+        if dup and dup != (y.get("replaces") or "").strip():
             print(f"  YouTube already has {y['title']!r} ({dup}); recording it, not re-uploading")
             return {"id": dup, "url": f"https://youtube.com/shorts/{dup}", "note": "found existing"}
         status = {"selfDeclaredMadeForKids": bool(y.get("made_for_kids", False)),
@@ -243,6 +243,12 @@ class YouTube:
                           json_body={"id": vid, "status": {"privacyStatus": "public",
                                      "selfDeclaredMadeForKids": bool(y.get("made_for_kids", False)),
                                      "containsSyntheticMedia": bool(y.get("synthetic_media", False))}})
+
+    def exists(self, vid):
+        """True while the video is still on YouTube (public, private or scheduled)."""
+        _, _, r = self.http.request("GET", "https://www.googleapis.com/youtube/v3/videos"
+                                    f"?part=status&id={vid}", headers=self.auth)
+        return bool(r.get("items"))
 
     def processed(self, vid):
         """True once YouTube has finished processing the upload (a thumbnail sent earlier may not be applied)."""
@@ -536,12 +542,21 @@ def validate(slug, post):
     return errs
 
 
+def replacing(post, state, platform="youtube"):
+    """youtube.replaces in post.json names a video already uploaded for this post that a new cut replaces
+    (2026-12-08, choice-blindness-jam re-cut). The hub cannot delete or hide videos (its token lacks that
+    scope): the owner deletes the old one in YouTube Studio, then the next run uploads the new cut at the
+    same publish_at. Once the new upload is recorded its id differs, so this is False again."""
+    old = ((post.get("youtube") or {}).get("replaces") or "").strip()
+    return platform == "youtube" and bool(old) and (state.get("youtube") or {}).get("id") == old
+
+
 def due(post, state, platform, now):
     """Should `platform` be attempted for this post now?"""
     if not post.get("approved") or not post.get(platform):
         return False
     s = state.get(platform, {})
-    if s.get("done"):
+    if s.get("done") and not replacing(post, state, platform):
         return False
     if platform == "youtube" and quota_limited(s.get("last_error")):
         # YouTube's daily upload cap is a wait, not a failure: try again once QUOTA_RETRY has passed,
@@ -646,6 +661,21 @@ def run(http=None, now=None, fetch=fetch_video):
             if ys.get("slot_conflict") != holder:
                 ys["slot_conflict"] = holder
                 save_state(state_file, state, slug, "youtube")
+        if "youtube" in todo and replacing(post, state):
+            old = post["youtube"]["replaces"].strip()
+            try:
+                if "youtube" not in clients:
+                    clients["youtube"] = YouTube(http)
+                still_there = clients["youtube"].exists(old)
+            except Exception as e:
+                print(f"{slug}: could not check whether {old} is still on YouTube ({e}); trying on a later run")
+                still_there = True
+            if still_there:
+                todo.remove("youtube")   # never two videos on one slot: wait for the owner to delete the old one
+                print(f"{slug}: new cut waits until {old} is deleted in YouTube Studio (the hub cannot delete it)")
+            else:
+                print(f"{slug}: {old} is gone from YouTube; uploading the new cut for {post['publish_at']}")
+                state["youtube"] = {"replaced": old, "attempts": 0}
         if not todo:
             continue
         try:
@@ -684,7 +714,8 @@ def run(http=None, now=None, fetch=fetch_video):
                 print(f"  FAILED (attempt {s['attempts']} of {MAX_ATTEMPTS}): {e}")
                 save_state(state_file, state, slug, platform)
                 continue
-            state[platform] = {"done": True, "at": iso_utc(now), **result}
+            old = state.get(platform, {}).get("replaced")
+            state[platform] = {"done": True, "at": iso_utc(now), **result, **({"replaced": old} if old else {})}
             print(f"  done: {result}")
             save_state(state_file, state, slug, platform)
     failures += youtube_followups(http, now, clients)
