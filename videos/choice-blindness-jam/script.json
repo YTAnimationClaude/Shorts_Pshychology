@@ -1,0 +1,21 @@
+{
+  "slug": "choice-blindness-jam",
+  "topic": "Choice blindness: shoppers defended a jam they had rejected after a double-lidded jar swapped it",
+  "format": "experiment",
+  "title": "Pick a jam. Then explain why you like it",
+  "beats": [
+    { "id": "hook",    "say": "You taste two jams and pick the one you like.", "emph": ["pick"], "pause": 0.15 },
+    { "id": "again",   "say": "Then you taste your pick again and say why.", "pause": 0.2 },
+    { "id": "setup",   "say": "Researchers did this at a supermarket jam stand, with 180 shoppers.", "pause": 0.15 },
+    { "id": "trick",   "say": "But each jar had a lid at both ends.", "captions": "off", "pause": 0.15 },
+    { "id": "swap",    "say": "One quick flip, and your favorite became the jam you rejected.", "emph": ["rejected"], "pause": 0.2 },
+    { "id": "pairs",   "say": "Some pairs tasted nothing alike, like cinnamon apple and bitter grapefruit.", "pause": 0.15 },
+    { "id": "result",  "say": "Still, about two thirds of the swaps went unnoticed.", "emph": ["unnoticed"], "pause": 0.2 },
+    { "id": "reasons", "say": "Shoppers happily explained why they loved a jam they had just turned down.", "emph": ["turned"], "pause": 0.15 },
+    { "id": "name",    "say": "It's called choice blindness.", "captions": "off", "pause": 0.2 },
+    { "id": "faces",   "say": "An earlier study found the same with photos of faces.", "pause": 0.2 },
+    { "id": "why",     "say": "One leading idea: your reasons often get written after the choice.", "emph": ["after"], "pause": 0.2 },
+    { "id": "line",    "say": "The choice comes first. The story comes second.", "captions": "off", "pause": 0.3 },
+    { "id": "loop",    "say": "So, which jam do you like?", "captions": "off" }
+  ]
+}
