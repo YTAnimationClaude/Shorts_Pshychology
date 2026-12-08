@@ -4,7 +4,7 @@
  "height": 1920,
  "fps": 60.0,
  "duration": 48.97,
- "size_mb": 19.7,
+ "size_mb": 19.6,
  "vcodec": "h264",
  "pix_fmt": "yuv420p",
  "acodec": "aac",
@@ -25,7 +25,7 @@
  "loop_seam_diff": 1.79,
  "frames": 2938,
  "frame_flashes_at": [],
- "min_mean_luma": 26.8,
+ "min_mean_luma": 27.1,
  "dense_sheet": "videos/choice-blindness-jam/out/qa-final-dense.png",
  "audio_balance": {
   "voice_db": -17.0,
