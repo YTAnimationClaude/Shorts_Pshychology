@@ -1,0 +1,24 @@
+{
+  "slug": "track-the-dots",
+  "topic": "Multiple object tracking: follow four moving dots, then six; attention holds only about four",
+  "format": "try-it",
+  "title": "Follow the four yellow dots. Then they turn white",
+  "beats": [
+    { "id": "hook",    "say": "Four of these dots are yellow. Lock your eyes onto them.", "captions": "quiet", "emph": ["yellow"], "pause": 0.2 },
+    { "id": "promise", "say": "They'll turn white and move. Keep tracking your four.", "captions": "quiet", "pause": 0.15 },
+    { "id": "go",      "say": "Go.", "captions": "quiet" },
+    { "id": "track",   "hold": 3.6 },
+    { "id": "stop",    "say": "Stop. Was this one of yours?", "captions": "off", "pause": 0.8 },
+    { "id": "ans",     "say": "It was. Four feels easy.", "captions": "off", "pause": 0.2 },
+    { "id": "six",     "say": "Now track six.", "captions": "off", "pause": 0.7 },
+    { "id": "go2",     "say": "Go.", "captions": "quiet" },
+    { "id": "track2",  "hold": 3.6 },
+    { "id": "stop2",   "say": "Stop. This one?", "captions": "off", "pause": 0.8 },
+    { "id": "ans2",    "say": "Nope. Six falls apart for most people.", "emph": ["apart"], "pause": 0.3 },
+    { "id": "name",    "say": "It's called multiple object tracking.", "captions": "off", "pause": 0.15 },
+    { "id": "study",   "say": "In one classic study, people tracked about four or five dots well. Beyond that, accuracy fell.", "emph": ["four", "five", "fell"], "pause": 0.15 },
+    { "id": "idea",    "say": "One idea: attention has a few pointers, and each sticks to one moving dot.", "emph": ["pointers"], "pause": 0.1 },
+    { "id": "slip",    "say": "Run out of pointers, and the rest blend into the crowd.", "emph": ["crowd"], "pause": 0.25 },
+    { "id": "line",    "say": "Your eyes see every dot. Your attention holds about four.", "captions": "off" }
+  ]
+}
