@@ -133,7 +133,9 @@ def render_layers(duration, seed=1):
             f = _hz(m + 12); d = int(SR * 1.6); tt = np.arange(d) / SR
             x = (np.sin(2 * np.pi * f * tt) + 0.4 * np.sin(2 * np.pi * 2.0 * f * tt) * np.exp(-tt * 5) + 0.15 * np.sin(2 * np.pi * 3.01 * f * tt) * np.exp(-tt * 8)) * np.exp(-tt * 3.4) * np.clip(tt * 400, 0, 1)
             i0 = int((ci * clen + b * BEAT) * SR); pan = rng.uniform(-0.5, 0.5)
-            bell[i0:i0 + d, 0] += x * (1 - pan) * 0.5; bell[i0:i0 + d, 1] += x * (1 + pan) * 0.5
+            m_ = min(d, len(bell) - i0)
+            if m_ <= 0: continue
+            bell[i0:i0 + m_, 0] += x[:m_] * (1 - pan) * 0.5; bell[i0:i0 + m_, 1] += x[:m_] * (1 + pan) * 0.5
     out["bell"] = bell * 0.11
     # tick (soft wooden clock tick on every beat: "stare" sections) --------------------
     tick = np.zeros(n + SR * 4)
