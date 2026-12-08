@@ -23,7 +23,7 @@ import { background, headline, label, kicker, fx, canvas, arrow, rings, Lobe, pl
 
 export const tail = 0.35;
 export const thumbAt = 0;
-export const thumb = { line: 'PICK ONE.\nTHEN *EXPLAIN* IT.' };
+export const thumb = { line: 'PICK ONE.\nTHEN *EXPLAIN* IT.', lobe: false };
 export const captionPos = { y: 1310, yQuiet: 1290 };
 
 const AMBER = '#E39A35', AMBER2 = '#B8701F';   // cinnamon apple
@@ -157,14 +157,14 @@ export default function build(ctx) {
   for (let i = 0; i < 8; i++) can.appendChild(svg('path', { d: `M${120 + i * 105} 690 h105 v40 a52.5 40 0 0 1 -105 0 Z`, fill: i % 2 ? C.paper : C.coral }));
   over.appendChild(can);
   gsap.set(can, { autoAlpha: 0 });
-  fx.fadeIn(tl, can, cue('setup:supermarket') - 0.1, 0.2);
+  fx.fadeIn(tl, can, tSet + 0.05, 0.2);
   const desk = el('div', '', { width: '860px', height: '170px', background: C.ink3, border: `4px solid ${C.line}`, borderRadius: '28px' });
   const res = figure(L, { x: 760, y: 900, size: 230, color: C.cyan });
   L.appendChild(desk); place(desk, 540, 1110);
   const shop = figure(L, { x: 250, y: 990, size: 260, color: C.paper });
   const sj1 = jar(L, { x: 500, y: 965, w: 100, top: AMBER });
   const sj2 = jar(L, { x: 620, y: 965, w: 100, top: PINK });
-  const tStand = cue('setup:jam') - 0.1;
+  const tStand = Math.min(cue('setup:jam') - 0.1, tSet + 0.2);
   for (const [n, d] of [[desk, 0], [res, 0.05], [sj1, 0.12], [sj2, 0.18]]) fx.in(tl, n, tStand + d);
   ctx.sfx('pop', tStand, { gain: 0.5 });
   const big = bigNumber(L, { x: 540, y: 500, size: 170, to: 180 });
@@ -292,7 +292,7 @@ export default function build(ctx) {
   ctx.sfx('whoosh', tN - 0.2, { gain: 0.5 });
   const hN = headline(L, 'CHOICE\n*BLINDNESS*', { y: 640, size: 150 });
   gsap.set(hN, { autoAlpha: 0 });
-  fx.words(tl, hN, cue('name:choice') - 0.1, { stagger: 0.18 });
+  fx.words(tl, hN, Math.min(cue('name:choice') - 0.1, tN), { stagger: 0.18 });
   ctx.sfx('ding', cue('name:blindness') - 0.05, { gain: 0.6 });
   tl.fromTo(lobe, { autoAlpha: 0, scale: 0.7, y: 1146 }, { autoAlpha: 1, scale: 1, y: 1120, duration: 0.38, ease: ctx.EASE.in, immediateRender: false }, tN);
   lobe.lookTo(tl, tN, 0, -0.9, 0.2);
@@ -336,10 +336,11 @@ export default function build(ctx) {
   const mid = svg('path', { d: `M${X1 + 190} ${BY} L${X2 - 190} ${BY} M${X2 - 210} ${BY - 22} L${X2 - 188} ${BY} L${X2 - 210} ${BY + 22}`, fill: 'none', stroke: C.paper, 'stroke-width': 9, 'stroke-linecap': 'round', 'stroke-linejoin': 'round' });
   over.appendChild(mid);
   gsap.set(mid, { autoAlpha: 0 });
-  fx.in(tl, bR, cue('why:reasons') - 0.1);
-  fx.in(tl, bC, cue('why:reasons') + 0.05);
-  fx.fadeIn(tl, mid, cue('why:reasons') + 0.1, 0.2);
-  ctx.sfx('pop', cue('why:reasons') - 0.1, { gain: 0.5 });
+  const tBx = Math.min(cue('why:reasons') - 0.1, tW + 0.1);
+  fx.in(tl, bR, tBx);
+  fx.in(tl, bC, tBx + 0.15);
+  fx.fadeIn(tl, mid, tBx + 0.2, 0.2);
+  ctx.sfx('pop', tBx, { gain: 0.5 });
   const tAf = cue('why:after') - 0.15;
   tl.to(bR, { x: X2, duration: 0.5, ease: ctx.EASE.move }, tAf);
   tl.to(bC, { x: X1, duration: 0.5, ease: ctx.EASE.move }, tAf);
