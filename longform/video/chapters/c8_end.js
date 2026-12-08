@@ -253,24 +253,6 @@ export default function build(ctx) {
   tl.to(eyeLids[1], { attr: { height: 56 }, duration: 0.12, ease: 'power2.in' }, wink).to(eyeLids[1], { attr: { height: 0 }, duration: 0.2, ease: 'power2.out' }, wink + 0.32);
   ctx.sfx('tick', wink + 0.05, { gain: 0.4, pitch: 5 });
 
-  // ------------------------------------------------------------ tail: living end frame (right two thirds left clear)
-  const tail = ctx.beat('e10').e;
-  fx.out(tl, k10, tail + 0.25);
-  tl.to(lobe, { x: 420, y: 460, scale: 1, duration: 1.1, ease: 'power3.inOut' }, tail + 0.3);
-  lobe.lookTo(tl, tail + 0.4, 0.4, 0, 0.4);
-  const wm = wordmark(ui, { x: 420, y: 760, size: 56 }); fx.fadeIn(tl, wm, tail + 1.2, 0.6);
-  // two faint dashed placeholders where the end-screen cards will sit, pulsing very slowly
-  const ph = [[1400, 385], [1400, 685]].map(([x, y]) => {
-    const n = el('div', '', { width: '660px', height: '250px', borderRadius: '30px', border: '4px dashed rgba(244,241,234,.5)' });
-    world.appendChild(n); place(n, x, y); n.style.opacity = 0; return n;
-  });
-  ctx.onFrame((t) => {
-    const a = Math.max(0, Math.min(1, (t - tail - 1.4) / 1.2));
-    ph.forEach((n, i) => { n.style.opacity = (a * (0.22 + 0.1 * Math.sin((t - tail) * 1.1 - i * 1.2))).toFixed(3); });
-  });
-  // Lobe lives: looks at the cards, back to the viewer, blinks
-  const b0 = tail + 1.5;
-  lobe.lookTo(tl, b0 + 0.6, 0.9, -0.3, 0.4); lobe.blink(tl, b0 + 2.0);
-  lobe.lookTo(tl, b0 + 3.0, 0.9, 0.5, 0.4); lobe.lookTo(tl, b0 + 4.6, 0, 0, 0.4);
-  lobe.blink(tl, b0 + 5.6); lobe.lookTo(tl, b0 + 6.8, 0.8, 0.1, 0.4); lobe.blink(tl, ctx.dur - 0.8);
+  // No end-screen tail (owner, 2026-12-08: first long-form video, nothing to suggest yet): the video ends
+  // abruptly about a second after the last line, on Lobe and the final key phrase.
 }

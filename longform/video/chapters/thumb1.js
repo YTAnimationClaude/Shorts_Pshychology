@@ -1,4 +1,4 @@
-// Thumbnail (rendered at 1920x1080, scaled to 1280x720):  node tools/render.cjs --free --still thumb:0 --out video/out
+// Thumbnail (rendered at 1920x1080, scaled to 1280x720):  node tools/render.cjs --free --still thumb1:0 --out video/out
 // Research/04: a large sun area next to a large ink area (never navy alone: it vanishes in dark mode), 3 words,
 // Lobe instead of a face, bottom-right corner clear for the duration badge. The word "sleep" never appears.
 import { W, H, C, el, svg } from '/engine/js/core.js';

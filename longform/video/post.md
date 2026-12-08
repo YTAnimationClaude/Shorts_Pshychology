@@ -20,7 +20,7 @@ I read you 15 words. A minute later, most people remember one I never said. Five
 #psychology #memory #brain
 
 ## Thumbnail
-`out/thumbnail.png` (1280 x 720), text "DID I SAY IT?".
+Four options, `out/thumbnail-1.png` to `-4.png` (1280 x 720), built by `chapters/thumb1.js` to `thumb4.js`; the owner picks one.
 
 ## Captions
 Upload `build/captions.srt` (made from the narration timings).

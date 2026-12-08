@@ -521,3 +521,4 @@ export default function build(ctx) {
   lobe.surprise(tl, cue('y11:feel'), 0.9); lobe.lookTo(tl, cue('y11:feel'), -1, -0.1);
   cam.drift(tl, cue('y9'), ctx.dur - cue('y9'), 0.025);
 }
+export { coin };

@@ -517,7 +517,7 @@
   {
    "id": "c8_end",
    "title": "One last test",
-   "tail": 10.0,
+   "tail": 1.3,
    "music": "calm",
    "beats": [
     {

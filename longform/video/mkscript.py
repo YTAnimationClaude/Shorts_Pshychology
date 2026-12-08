@@ -103,7 +103,7 @@ ch.append({"id": "c7_why", "title": "Why memory works this way", "music": "calm"
  S("v9", "A system that can take the past apart can recombine it, to rehearse a tomorrow that hasn't happened yet.", music="finale"),
  S("v10", "The price is that, sometimes, it recombines a yesterday that never happened either.", pause=0.5),
 ]})
-ch.append({"id": "c8_end", "title": "One last test", "tail": 10.0, "music": "calm", "beats": [
+ch.append({"id": "c8_end", "title": "One last test", "tail": 1.3, "music": "calm", "beats": [
  S("e1", "One last test. And now you know the trick, so this should be easy."),
  S("e2", "Back to the fifteen words. Was pillow on the list?", pause=2.2, music="silence"),
  S("e3", "No. It never was.", music="explain"),
