@@ -27,7 +27,7 @@ function makeSheet(parent, x, y, rot) {
   const qs = QUESTIONS.map((q, i) => {
     const r = rowTop(i);
     c.append(el('div', 'abs', { left: '56px', top: r + 148 + 'px', width: '568px', height: '3px', background: '#DDD7CA', borderRadius: '2px' }));
-    const n = el('div', 'abs', { left: '56px', top: r + 'px', fontFamily: 'Bricolage', fontWeight: 700, fontStretch: '78%', fontSize: '58px', lineHeight: 1, color: QINK, whiteSpace: 'nowrap', letterSpacing: '-0.01em' },
+    const n = el('div', 'abs', { left: '56px', top: r + 'px', fontFamily: 'Bricolage', fontWeight: 700, fontStretch: '78%', fontSize: '62px', lineHeight: 1, color: QINK, whiteSpace: 'nowrap', letterSpacing: '-0.01em' },
       `<span style="color:#1C9CC4">${i + 1}.</span> ${q}`);
     c.append(n); return n;
   });
@@ -65,7 +65,7 @@ export default function build(ctx) {
   tl.to(world, { opacity: 0, duration: 0.3, ease: 'none' }, ctx.dur - 0.3); tl.to(ui, { opacity: 0, duration: 0.3, ease: 'none' }, ctx.dur - 0.3);
   cam.drift(tl, 0, ctx.dur, 0.022);
 
-  const kick = tag(ui, 'A real study · 1986'); fx.fadeIn(tl, kick, 0.35, 0.5); fx.fadeOut(tl, kick, cue('n5') - 0.4, 0.4);
+  const kick = tag(ui, 'A real study · 1986'); fx.fadeIn(tl, kick, 0.35, 0.5); fx.fadeOut(tl, kick, cue('n3') - 0.4, 0.4);
 
   // ================================================================ n1: January 1986, the broadcast
   const dc = card(world, { x: 960, y: 470, w: 1100, h: 320, fill: C.ink3, rim: 'rgba(120,140,255,.35)' });
@@ -75,7 +75,7 @@ export default function build(ctx) {
   tl.fromTo(dh.words[0], { autoAlpha: 0, y: 30 }, { autoAlpha: 1, y: 0, duration: 0.35, ease: 'back.out(1.6)', immediateRender: false }, cue('n1:January') - 0.12);
   tl.fromTo(dh.words[1], { autoAlpha: 0, y: 30 }, { autoAlpha: 1, y: 0, duration: 0.35, ease: 'back.out(1.6)', immediateRender: false }, cue('n1:nineteen') - 0.12);
   ctx.sfx('pop', cue('n1:January') - 0.2, { gain: 0.35 }); ctx.sfx('tick', cue('n1:nineteen') - 0.1, { gain: 0.3 });
-  fx.out(tl, dc, cue('n1:The') - 0.35, { dur: 0.3 });
+  fx.out(tl, dc, cue('n1:The') - 0.5, { dur: 0.25 });
 
   // retro TV with depth
   const tv = el('div', '', { width: '1000px', height: '620px' }); world.appendChild(tv); place(tv, 900, 470);
@@ -103,13 +103,13 @@ export default function build(ctx) {
   const soft = [mk(TRAIL, 34, 0.18), mk(BR1, 30, 0.16), mk(BR2, 30, 0.16)], hard = [mk(TRAIL, 14, 0.9), mk(BR1, 11, 0.8), mk(BR2, 11, 0.8)];
   const shuttle = svg('g', {}, [svg('path', { d: 'M0 -36 C7 -27 9 -10 9 22 L-9 22 C-9 -10 -7 -27 0 -36 Z', fill: C.paper }), svg('path', { d: 'M-9 8 L-17 24 L-9 22 Z M9 8 L17 24 L9 22 Z', fill: '#CFC9BC' })]);
   pic.appendChild(shuttle);
-  const live = el('div', 't-mono abs', { left: '40px', top: '30px', fontSize: '48px', fontWeight: 700, color: C.paper, letterSpacing: '.12em', opacity: 0.9 }, '<span style="display:inline-block;width:22px;height:22px;border-radius:50%;background:#FF5A4E;margin-right:14px;vertical-align:4px"></span>LIVE');
+  const live = el('div', 't-mono abs', { right: '40px', left: 'auto', top: '456px', fontSize: '48px', fontWeight: 700, color: C.paper, letterSpacing: '.12em', opacity: 0.9 }, '<span style="display:inline-block;width:22px;height:22px;border-radius:50%;background:#FF5A4E;margin-right:14px;vertical-align:4px"></span>LIVE');
   scr.appendChild(live);
   const tL = cue('n1:space') - 0.1, tB = cue('n1:breaks');
   let lens = null;
   ctx.onFrame((t) => {
     if (!lens) lens = [...hard.map((p) => p.getTotalLength())];
-    const p = ease.outCubic(0) + (() => { const x = prog(t, tL, tB); return x * x * 0.55 + x * 0.45; })();
+    const x0 = prog(t, tL, tB), p = x0 * x0 * 0.55 + x0 * 0.45;
     const q = ease.outCubic(prog(t, tB, tB + 1.3));
     const set = (i, v) => { const L = lens[i]; for (const n of [soft[i], hard[i]]) { n.setAttribute('stroke-dasharray', `${L} ${L + 40}`); n.setAttribute('stroke-dashoffset', (L * (1 - v)).toFixed(2)); } };
     set(0, p); set(1, q); set(2, q);
@@ -121,7 +121,7 @@ export default function build(ctx) {
     shuttle.setAttribute('transform', `translate(${pt.x.toFixed(1)} ${(pt.y - 4).toFixed(1)}) rotate(${(p < 0.01 ? 0 : ang).toFixed(1)}) scale(1.1)`);
     shuttle.setAttribute('opacity', (1 - prog(t, tB - 0.04, tB + 0.14)).toFixed(3));
   });
-  fx.in(tl, tv, cue('n1:The') - 0.2, { from: 0.9, y: 30 }); ctx.sfx('swish', cue('n1:The') - 0.2, { gain: 0.35 });
+  fx.in(tl, tv, cue('n1:The') - 0.12, { from: 0.9, y: 30 }); ctx.sfx('swish', cue('n1:The') - 0.12, { gain: 0.35 });
   // viewers, seen from behind
   const viewers = [[560, '#CFC9BC', 220], [800, '#B9B3A6', 236], [1050, '#CFC9BC', 226], [1280, '#A9A294', 214]].map(([x, col, s], i) => {
     const f = figure(world, { x, y: 884, size: s, color: col }); fx.in(tl, f, cue('n1:Challenger') - 0.5 + i * 0.12, { from: 0.9, y: 40 }); return f;
@@ -272,13 +272,13 @@ export default function build(ctx) {
   const tZ = cue('n7') - 0.25;
   tl.to(pair, { autoAlpha: 0, scale: 0.94, y: 30, duration: 0.3, ease: 'power2.in', transformOrigin: '50% 50%' }, tZ);
   const z = svgLayer(world); const zp = [];
-  for (let i = 0; i < 44; i++) { const c = i % 11, r = Math.floor(i / 11); zp.push(pawn(z, 960 - 5 * 100 + c * 100, 360 + r * 104, 82, C.paper)); }
+  for (let i = 0; i < 44; i++) { const c = i % 11, r = Math.floor(i / 11); zp.push(pawn(z, 960 - 5 * 100 + c * 100, 340 + r * 98, 80, C.paper)); }
   const Rz = ctx.rng('zero'); const zo = [...Array(44).keys()].sort(() => Rz() - 0.5).slice(0, 11).sort((a, b) => (a % 11) - (b % 11));
   zp.forEach((g, i) => { gsap.set(g, { opacity: 0 }); tl.fromTo(g, { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.28, ease: 'back.out(2)', immediateRender: false }, tZ + 0.15 + (i % 11) * 0.02 + Math.floor(i / 11) * 0.04); });
   const g11 = headline(world, '*11* of 44', { x: 960, y: 196, size: 120, width: 900 });
   fx.in(tl, g11, cue('n7:eleven') - 0.15); ctx.sfx('pop', cue('n7:eleven') - 0.1, { gain: 0.5 });
   zo.forEach((idx, k) => tl.to(zp[idx], { attr: { fill: C.coral }, duration: 0.22 }, cue('n7:eleven') + 0.05 + k * 0.06));
-  const one4 = label(world, '1 in 4', { x: 960, y: 720, size: 58, color: C.cyan, weight: 700 });
+  const one4 = label(world, '1 in 4', { x: 960, y: 735, size: 58, color: C.cyan, weight: 700 });
   fx.in(tl, one4, cue('n7:one') - 0.12);
   const zero = stamp(world, 'Scored 0', { x: 960, y: 846, size: 104, color: C.coral, rotate: -6 });
   fx.stamp(tl, zero, cue('n7:zero') - 0.12); ctx.sfx('thud', cue('n7:zero') + 0.05, { gain: 0.55 });
@@ -292,7 +292,6 @@ export default function build(ctx) {
   const ghosts = FIRST.map((txt, i) => { const a = answer(sh2, i, txt, 'rgba(43,63,168,.28)'); gsap.set(a, { autoAlpha: 0 }); return a; });
   const zer = ZERO.map((txt, i) => { const a = answer(sh2, i, txt, C.coral); gsap.set(a, { autoAlpha: 0 }); return a; });
   tl.set(later, { autoAlpha: 0 }, tZ + 0.4); tl.set(ghosts, { autoAlpha: 1 }, tZ + 0.4);
-  LN.forEach((L, i) => tl.add(() => {}, tZ + 0.4));
   tl.set(LN.map((L) => L.ln), { attr: { stroke: 'rgba(244,241,234,.35)', 'stroke-dasharray': 'none' } }, tZ + 0.4);
   tl.set(LN.flatMap((L) => [L.d1, L.d2]), { attr: { fill: 'rgba(244,241,234,.45)' } }, tZ + 0.4);
   tl.to(pair, { autoAlpha: 1, scale: 1, y: 0, duration: 0.4, ease: 'power3.out' }, tBk);
@@ -341,7 +340,7 @@ export default function build(ctx) {
   fx.out(tl, mt, t10, { dur: 0.3 }); fx.out(tl, above, t10);
   tl.to(lobe, { x: 1748, y: 862, scale: 0.52, duration: 0.8, ease: 'power3.inOut' }, t10);
   const same = keyPhrase(world, 'Same *pattern*', { x: 900, y: 470, size: 120 });
-  fx.in(tl, same, cue('n10:same') - 0.15); fx.out(tl, same, cue('n10:September') - 0.4);
+  fx.in(tl, same, cue('n10') + 0.05); fx.out(tl, same, cue('n10:September') - 0.4);
   lobe.lookTo(tl, cue('n10:same'), -1, -0.8);
   const dc2 = card(world, { x: 900, y: 450, w: 1140, h: 250, fill: C.ink3, rim: 'rgba(120,140,255,.35)' });
   headline(dc2, 'September 11, 2001', { x: 570, y: 128, size: 116, width: 1140 });
@@ -367,7 +366,7 @@ export default function build(ctx) {
   // matches line falls as it is spoken
   gsap.set(mLine, { autoAlpha: 0 }); tl.set(mLine, { autoAlpha: 1 }, cue('n10:stories') - 0.3);
   fx.draw(tl, mLine, cue('n10:stories') - 0.3, cue('n10:sixty') - cue('n10:stories') + 0.3);
-  const mLab = label(world, 'Matches first report', { x: 1560, y: yOf(0.6), size: 48, color: C.sun, weight: 700, width: 330, align: 'left' });
+  const mLab = label(world, 'Matches first report', { x: 1615, y: yOf(0.6), size: 48, color: C.sun, weight: 700, width: 330, align: 'left' });
   fx.in(tl, mLab, cue('n10:matched') - 0.1);
   fx.in(tl, mDot, cue('n10:sixty') - 0.1, { from: 0.3, y: 0 });
   const p60 = headline(world, 'About *60%*', { x: AX1 - 160, y: yOf(0.6) + 96, size: 80, width: 520 });
@@ -375,7 +374,7 @@ export default function build(ctx) {
   // confidence stays high
   gsap.set(cLine, { autoAlpha: 0 }); tl.set(cLine, { autoAlpha: 1 }, cue('n10:Their') - 0.1);
   fx.draw(tl, cLine, cue('n10:Their') - 0.1, 1.2);
-  const cLab = label(world, 'Confidence', { x: 1560, y: yOf(0.91), size: 48, color: C.cyan, weight: 700, width: 330, align: 'left' });
+  const cLab = label(world, 'Confidence', { x: 1615, y: yOf(0.91), size: 48, color: C.cyan, weight: 700, width: 330, align: 'left' });
   fx.in(tl, cLab, cue('n10:confidence') - 0.1);
   lobe.lookTo(tl, cue('n10:stories'), -1, -0.2); lobe.lookTo(tl, cue('n10:sixty'), -0.6, -0.5); lobe.lookTo(tl, cue('n10:confidence'), -0.5, -1);
 
@@ -413,7 +412,7 @@ export default function build(ctx) {
   ctx.sfx('tick', cue('n11:sharp') - 0.1, { gain: 0.4, pitch: 5 });
   // the contents drift, slowly, the whole time
   const tD0 = cue('n11:memories'), tD1 = cue('n11:drifted') + 0.2;
-  pc.forEach(({ g, P }, i) => tl.to(g, { x: P.to[0], y: P.to[1], rotation: P.r, svgOrigin: undefined, transformOrigin: '50% 50%', duration: tD1 - tD0, ease: 'power1.inOut' }, tD0));
+  pc.forEach(({ g, P }, i) => tl.to(g, { x: P.to[0], y: P.to[1], rotation: P.r, transformOrigin: '50% 50%', duration: tD1 - tD0, ease: 'power1.inOut' }, tD0));
   pc.forEach(({ gg }, i) => tl.to(gg, { autoAlpha: 1, duration: 0.35 }, cue('n11:drifted') - 0.05 + i * 0.05));
   const sd = keyPhrase(world, 'Sharp. And *drifted.*', { x: 800, y: 858, size: 96 });
   gsap.set(sd, { autoAlpha: 1 }); gsap.set(sd.words, { autoAlpha: 0, y: 30 });

@@ -6,18 +6,19 @@ import { W, H, C, el, svg, clamp, ease, lerp } from '/engine/js/core.js';
 import { background, place, label, keyPhrase, tag, card, thinkRing, Lobe, fx, svgLayer, stamp, camera, figure, arrow, canvas2d } from '/engine/js/kit.js';
 
 // ------------------------------------------------------------------ copper + silver palettes (flat, top-left light)
-const CU = { rimL: '#F4B784', rim: '#BF6D38', rimD: '#6E3214', rec: '#7F3C1A', field: '#C06B37', relL: '#EAA46C', relD: '#6F3415', face: '#EFAE78', hair: '#C9783F', collar: '#F7C79B', coat: '#E09A62' };
-const AG = { rimL: '#F7F9FC', rim: '#B9BFCB', rimD: '#5E6573', rec: '#737B8A', field: '#B3BAC7', relL: '#E2E6EE', relD: '#5E6573', face: '#E8ECF2', hair: '#A9B0BE', collar: '#F7F9FC', coat: '#D5DAE3' };
+const CU = { rimL: '#F4B784', rim: '#BF6D38', rimD: '#6E3214', rec: '#7F3C1A', field: '#C06B37', relL: '#EAA46C', relD: '#6F3415', face: '#F2B47F', hair: '#A9562B', collar: '#FAD3AE', coat: '#D98A52', lapel: '#B5612F' };
+const AG = { rimL: '#F7F9FC', rim: '#B9BFCB', rimD: '#5E6573', rec: '#737B8A', field: '#B3BAC7', relL: '#E2E6EE', relD: '#5E6573', face: '#E8ECF2', hair: '#8E96A6', collar: '#F7F9FC', coat: '#C9CFD9', lapel: '#9AA2B0' };
 
 // Lincoln, flat silhouette bust, facing RIGHT in a 200 x 200 coin box (mirrored for left-facing coins).
-const BUST = 'M101 33 C113 30 123 35 125 43 C127 49 125 55 126 59 C128 61 130 62 129 65 L135 75 C136 77 134 79 130 79 C129 81 130 83 131 85 C131 87 129 88 130 90 C132 92 131 95 128 97 C126 101 121 103 116 103 C113 103 112 105 112 109 L114 113 C110 124 107 140 105 160 L102 200 L30 200 C34 170 46 141 63 125 C73 118 82 114 87 108 C83 103 79 95 77 85 C71 70 76 48 88 39 C92 35 96 33 101 33 Z';
-const HAIR = 'M101 33 C113 30 123 35 125 43 C119 43 112 46 108 51 C104 57 102 64 99 71 C96 80 92 90 87 100 C84 97 80 92 77 85 C71 70 76 48 88 39 C92 35 96 33 101 33 Z';
-const BEARD = 'M100 70 C101 79 104 87 110 91 C116 94 124 91 130 90 C132 92 131 95 128 97 C126 101 121 103 116 103 C110 103 103 101 97 97 C93 93 92 86 94 78 C96 74 98 71 100 70 Z';
-const COLLAR = 'M111 108 L114 113 C112 118 111 121 109 125 L99 121 C101 116 103 111 105 107 Z';
-const LAPEL = 'M108 122 C104 134 100 150 97 172 L92 172 C95 150 99 134 104 121 Z';
-const MOTTO_ARC = 'M49.1 49.1 A72 72 0 0 1 150.9 49.1';
+const BUST = 'M100 36 C112 34 122 38 125 46 C127 51 128 55 128 59 C129 61 132 62 131 65 C130 67 130 68 131 69 L139 81 C140 83 138 85 134 85 C133 87 133 89 134 91 C135 93 133 94 134 96 C135 98 135 101 134 103 C134 108 131 113 125 115 C120 117 115 116 112 117 C112 119 113 121 114 122 L116 123 L116 129 L114 129 C112 145 108 170 104 200 L34 200 C38 170 50 146 66 132 C74 126 80 121 82 115 C78 109 72 100 70 88 C67 72 72 54 82 44 C87 39 93 36 100 36 Z';
+const HAIR = 'M100 36 C112 34 122 38 125 46 C118 47 112 50 108 56 C106 62 104 68 100 74 C101 84 101 100 100 115 C90 116 87 116 85 115 C80 110 74 104 69 94 C65 88 68 82 66 76 C65 68 70 62 70 58 C71 50 76 46 82 44 C87 39 93 36 100 36 Z';
+const BEARD = 'M101 76 C102 86 106 94 114 98 C120 100 128 99 134 97 C135 100 134 103 134 103 C134 108 131 113 125 115 C120 117 115 116 112 117 C104 117 98 116 94 114 C95 104 97 88 101 76 Z';
+const COAT = 'M112 117 C112 119 113 121 114 122 L116 123 L116 129 L114 129 C112 145 108 170 104 200 L34 200 C38 170 50 146 66 132 C74 126 80 121 82 115 C90 119 102 120 112 117 Z';
+const COLLAR = 'M112 117 L116 123 L116 129 L106 129 C104 125 103 121 103 119 C106 119 109 118 112 117 Z';
+const LAPEL = 'M106 129 L114 129 C112 145 108 170 104 200 L80 200 C90 172 100 148 106 129 Z';
+const MOTTO_ARC = 'M47.7 47.7 A74 74 0 0 1 152.3 47.7';
 // slot centres (facing right): behind the back, and in front of the chest
-const SLOT = { back: { x: 46, y: 107 }, front: { x: 144, y: 137 } };
+const SLOT = { back: { x: 45, y: 124 }, front: { x: 147, y: 137 } };
 const FONT = 'font-family:Bricolage;font-weight:800;font-stretch:75%;';
 
 let UID = 0;
@@ -28,7 +29,7 @@ function coinText(str, x, y, size, len, M, extra = {}) {
 }
 // One coin face as SVG (viewBox 0 0 200 200). o: { faceRight, lib: back|front|top|none, date: back|front|none, motto, metal, bust, blank }
 function coinSVG(o = {}) {
-  const { faceRight = true, lib = 'back', date = 'front', motto = true, M = CU, bust = true, blank = false, libSize = 21, libLen = 58 } = o;
+  const { faceRight = true, lib = 'back', date = 'front', motto = true, M = CU, bust = true, blank = false, libSize = 20.5, libLen = 55 } = o;
   const id = 'pn' + (++UID);
   const s = svg('svg', { viewBox: '0 0 200 200', width: '100%', height: '100%' });
   Object.assign(s.style, { position: 'absolute', left: 0, top: 0, overflow: 'visible' });
@@ -53,17 +54,20 @@ function coinSVG(o = {}) {
     if (bust) {
       const flip = faceRight ? '' : 'translate(200 0) scale(-1 1)';
       const b = svg('g', { transform: flip }, [
-        svg('path', { d: BUST, fill: M.relD, transform: 'translate(1.8 1.8)' }),
+        svg('path', { d: BUST, fill: M.relD, transform: 'translate(2 2)' }),
+        svg('path', { d: BUST, fill: M.rimL, transform: 'translate(-1.2 -1.2)' }),
         svg('path', { d: BUST, fill: M.face }),
+        svg('path', { d: COAT, fill: M.coat }),
         svg('path', { d: HAIR, fill: M.hair }),
         svg('path', { d: BEARD, fill: M.hair }),
-        svg('path', { d: LAPEL, fill: M.hair }),
+        svg('ellipse', { cx: 94.5, cy: 87, rx: 4, ry: 7.4, fill: M.face, transform: 'rotate(8 94.5 87)' }),
+        svg('path', { d: LAPEL, fill: M.lapel }),
         svg('path', { d: COLLAR, fill: M.collar }),
       ]);
       detail.appendChild(b); parts.bust = b;
     }
     if (motto) {
-      const mk = (fill, dx) => { const t = svg('text', { 'font-size': 13, fill, style: FONT + 'letter-spacing:0.5px', transform: `translate(${dx} ${dx})` }); const tp = svg('textPath', { href: `#${id}m`, startOffset: '50%', 'text-anchor': 'middle', textLength: 104, lengthAdjust: 'spacingAndGlyphs' }); tp.textContent = 'IN GOD WE TRUST'; t.appendChild(tp); return t; };
+      const mk = (fill, dx) => { const t = svg('text', { 'font-size': 13, fill, style: FONT + 'letter-spacing:0.5px', transform: `translate(${dx} ${dx})` }); const tp = svg('textPath', { href: `#${id}m`, startOffset: '50%', 'text-anchor': 'middle', textLength: 106, lengthAdjust: 'spacingAndGlyphs' }); tp.textContent = 'IN GOD WE TRUST'; t.appendChild(tp); return t; };
       parts.motto = svg('g', {}, [mk(M.relD, 1.1), mk(M.relL, 0)]); detail.appendChild(parts.motto);
     }
     const pos = (slot) => { if (slot === 'top') return { x: 100, y: 30 }; const p = SLOT[slot]; return faceRight ? { ...p } : { x: 200 - p.x, y: p.y }; };
@@ -93,11 +97,12 @@ function backSVG(M = CU) {
   const p = coinSVG({ blank: true, M });
   const id = p.id;
   const shield = 'M64 56 H136 V110 C136 136 120 152 100 162 C80 152 64 136 64 110 Z';
+  p.svg.querySelector('defs').appendChild(svg('clipPath', { id: id + 's' }, [svg('path', { d: shield })]));
   const g = svg('g', { 'clip-path': `url(#${id}f)` }, [
     svg('path', { d: shield, fill: M.relD, transform: 'translate(1.8 1.8)' }),
     svg('path', { d: shield, fill: M.face }),
-    svg('path', { d: 'M64 56 H136 V78 H64 Z', fill: M.hair }),
-    ...[0, 1, 2, 3, 4, 5].map((i) => svg('rect', { x: 72 + i * 11, y: 82, width: 5, height: 70, fill: M.hair })),
+    svg('g', { 'clip-path': `url(#${id}s)` }, [svg('path', { d: 'M60 52 H140 V78 H60 Z', fill: M.hair }),
+      ...[0, 1, 2, 3, 4, 5].map((i) => svg('rect', { x: 72 + i * 11, y: 82, width: 5, height: 90, fill: M.hair }))]),
     svg('path', { d: 'M46 98 C70 92 130 92 154 98 L150 116 C128 110 72 110 50 116 Z', fill: M.relD, transform: 'translate(1.5 1.5)' }),
     svg('path', { d: 'M46 98 C70 92 130 92 154 98 L150 116 C128 110 72 110 50 116 Z', fill: M.collar }),
   ]);
@@ -217,9 +222,9 @@ export default function build(ctx) {
   // ------------------------------------------------------------ y3: which way? where is LIBERTY?
   const arrows = svgLayer(world);
   const chev = (x, dir) => {
-    const g = svg('g', { transform: `translate(${x} 880)` }, [svg('path', { d: `M${-dir * 18} -34 L${dir * 22} 0 L${-dir * 18} 34`, fill: 'none', stroke: C.sun, 'stroke-width': 14, 'stroke-linecap': 'round', 'stroke-linejoin': 'round' }),
+    const g = svg('g', {}, [svg('path', { d: `M${-dir * 18} -34 L${dir * 22} 0 L${-dir * 18} 34`, fill: 'none', stroke: C.sun, 'stroke-width': 14, 'stroke-linecap': 'round', 'stroke-linejoin': 'round' }),
       svg('path', { d: `M${-dir * 58} -34 L${-dir * 18} 0 L${-dir * 58} 34`, fill: 'none', stroke: C.sun, 'stroke-width': 14, 'stroke-linecap': 'round', 'stroke-linejoin': 'round', opacity: 0.45 })]);
-    arrows.appendChild(g); return g;
+    arrows.appendChild(svg('g', { transform: `translate(${x} 880)` }, [g])); return g;
   };
   const way = keyPhrase(world, 'Which *way?*', { x: 960, y: 880, size: 88 });
   const cl = chev(640, -1), cr = chev(1280, 1);
@@ -228,7 +233,6 @@ export default function build(ctx) {
   tl.fromTo(cl, { x: 0 }, { x: -28, duration: 0.22, yoyo: true, repeat: 1, ease: 'power2.out', immediateRender: false }, cue('y3:face') - 0.05);
   tl.fromTo(cr, { x: 0 }, { x: 28, duration: 0.22, yoyo: true, repeat: 1, ease: 'power2.out', immediateRender: false }, cue('y3:face') + 0.4);
   tl.fromTo(cl, { x: 0 }, { x: -28, duration: 0.22, yoyo: true, repeat: 1, ease: 'power2.out', immediateRender: false }, cue('y3:face') + 0.85);
-  gsap.set([cl, cr], { svgOrigin: '0 0' });
   fx.out(tl, way, wayOut);
   ctx.sfx('tick', cue('y3:face') - 0.05, { gain: 0.4, pan: -0.4 }); ctx.sfx('tick', cue('y3:face') + 0.4, { gain: 0.4, pan: 0.4 });
   lobe.lookTo(tl, cue('y3:face') - 0.05, -0.9, -0.3, 0.15); lobe.lookTo(tl, cue('y3:face') + 0.4, 0.3, -0.5, 0.15);
@@ -260,7 +264,7 @@ export default function build(ctx) {
 
   // ------------------------------------------------------------ y5: it's C
   const atC = cue('y5:C') - 0.08;
-  const real = stamp(coins[2], 'Real', { x: CS * 0.84, y: CS * 0.1, size: 70, color: C.mint, rotate: -10 });
+  const real = stamp(coins[2], 'Real', { x: CS * 1.0, y: -CS * 0.05, size: 64, color: C.mint, rotate: -10 });
   fx.stamp(tl, real, atC + 0.1); ctx.sfx('thud', atC + 0.26, { gain: 0.55 }); ctx.sfx('ding', atC + 0.3, { gain: 0.45 });
   tl.to(coins[2].lift, { y: -36, duration: 0.35, ease: 'back.out(2)' }, atC);
   tl.to(coins[2].sh, { scale: 0.82, opacity: 0.6, duration: 0.35 }, atC);
@@ -280,9 +284,9 @@ export default function build(ctx) {
   fx.draw(tl, faceArrow.path, cue('y5:right') - 0.25, 0.35); fx.draw(tl, faceArrow.head, cue('y5:right') + 0.05, 0.15);
   const fr = label(world, 'Faces right', { x: 1580, y: 250, size: 56, color: C.cyan }); fx.in(tl, fr, cue('y5:right') - 0.1);
   const libX = cx0 + SLOT.back.x * k, libY = cy0 + (SLOT.back.y - 8) * k;
-  const libArrow = arrow(anno, 420, 700, libX - 70, libY + 30, { color: C.sun, width: 10, bend: -0.25 });
+  const libArrow = arrow(anno, 430, 610, libX - 70, libY + 30, { color: C.sun, width: 10, bend: -0.25 });
   fx.draw(tl, libArrow.path, cue('y5:behind') - 0.25, 0.35); fx.draw(tl, libArrow.head, cue('y5:behind') + 0.05, 0.15);
-  const lb = label(world, 'Liberty\nbehind his back', { x: 380, y: 790, size: 54, color: C.cyan, width: 480 }); fx.in(tl, lb, cue('y5:behind') - 0.15);
+  const lb = label(world, 'Liberty\nbehind his back', { x: 400, y: 700, size: 54, color: C.cyan, width: 480 }); fx.in(tl, lb, cue('y5:behind') - 0.15);
   tl.to(coins[2].parts.libHi, { opacity: 0.72, duration: 0.2 }, cue('y5:liberty') - 0.08); tl.to(coins[2].parts.libText, { attr: { fill: C.sun }, duration: 0.2 }, cue('y5:liberty') - 0.08);
   ctx.sfx('pop', cue('y5:right') - 0.05, { gain: 0.45, pitch: 3 }); ctx.sfx('pop', cue('y5:behind') - 0.05, { gain: 0.45, pitch: 5 });
   lobe.lookTo(tl, cue('y5:right'), 0.2, -0.9); lobe.lookTo(tl, cue('y5:liberty'), -0.9, -0.4);
@@ -292,14 +296,14 @@ export default function build(ctx) {
   tl.to(coins[2], { scale: 0.4, autoAlpha: 0, duration: 0.35, ease: 'power2.in' }, y6 - 0.15);
   [fr, lb].forEach((n) => fx.out(tl, n, y6 - 0.2)); tl.to(anno, { autoAlpha: 0, duration: 0.2 }, y6 - 0.2);
   tl.to(lobe, { x: 960, y: 470, scale: 1, duration: 0.7, ease: 'power3.inOut' }, y6 - 0.1);
-  lobe.lookTo(tl, y6 + 0.3, 0, 0.2); tl.to(lobe.state, { lid: 0.35, duration: 0.25, onUpdate: lobe.apply }, cue('y6:majority') - 0.1).to(lobe.state, { lid: 0, duration: 0.2, onUpdate: lobe.apply }, cue('y6:In') - 0.3);
+  lobe.lookTo(tl, y6 + 0.3, 0, 0.2); tl.to(lobe.state, { lid: 0.35, duration: 0.25, onUpdate: lobe.apply }, cue('y6:majority') - 0.1).to(lobe.state, { lid: 0, duration: 0.2, onUpdate: lobe.apply }, cue('y6:In#2') - 0.3);
   const maj = keyPhrase(world, "You're in the *majority*", { x: 960, y: 820, size: 88 });
-  fx.in(tl, maj, cue('y6:majority') - 0.2); fx.out(tl, maj, cue('y6:In') - 0.2);
+  fx.in(tl, maj, cue('y6:majority') - 0.2); fx.out(tl, maj, cue('y6:In#2') - 0.2);
   // crowd peeks in behind Lobe on "majority"
   const crowd = el('div', 'layer'); world.insertBefore(crowd, lobe);
   const crowdFigs = [];
   for (let i = 0; i < 10; i++) { const side = i < 5 ? -1 : 1, j = i % 5; const f = figure(crowd, { x: 960 + side * (300 + j * 120), y: 520 + (j % 2) * 40, size: 130 - j * 6, color: j % 2 ? C.paper : '#CFC9BC' }); crowdFigs.push(f); gsap.set(f, { autoAlpha: 0 }); fx.in(tl, f, cue('y6:majority') - 0.1 + j * 0.05, { dur: 0.3 }); }
-  tl.to(crowd, { autoAlpha: 0, duration: 0.25 }, cue('y6:In') - 0.2);
+  tl.to(crowd, { autoAlpha: 0, duration: 0.25 }, cue('y6:In#2') - 0.2);
   // study card
   const studyAt = cue('y6:classic') - 0.3;
   tl.to(lobe, { x: 1735, y: 860, scale: 0.5, duration: 0.6, ease: 'power3.inOut' }, studyAt - 0.3);
@@ -397,7 +401,7 @@ export default function build(ctx) {
     if (t < S0 || t > S1 + 0.2) return;
     for (const f of flights) {
       const p = (t - f.t0) / FL; if (p < 0 || p > 1) continue;
-      const e = ease.inOut(p);
+      const e = 0.55 * p + 0.45 * ease.inOut(p);
       const x = lerp(540, 1210, e), y = 450 + f.dy * Math.sin(e * Math.PI) * 0.6 - f.arc * Math.sin(e * Math.PI) + (f.land ? 0 : 0);
       let a = clamp(p * 6) * (f.land ? 1 : 1 - clamp((p - 0.72) / 0.22)); const sc = f.land ? 1 : 1 - 0.5 * clamp((p - 0.7) / 0.3);
       sg.save(); sg.globalAlpha = a; sg.translate(x, y); sg.rotate(Math.sin(f.rot + t * 3) * 0.4); sg.scale(sc, sc); sg.drawImage(spr, -36, -36); sg.restore();
@@ -420,8 +424,8 @@ export default function build(ctx) {
   // the sketch: flat disc + wobbly pencil outline, on top of the coin in the same box
   const R4 = ctx.rng('sketch');
   const sk = svg('svg', { viewBox: '0 0 200 200', width: '100%', height: '100%' }); Object.assign(sk.style, { position: 'absolute', left: 0, top: 0, overflow: 'visible' });
-  const skDisc = svg('circle', { cx: 100, cy: 100, r: 90, fill: '#C9773F' });
-  const skShade = svg('path', { d: 'M160 40 A90 90 0 0 1 40 160 A100 100 0 0 0 160 40 Z', fill: '#A85A2E', opacity: 0.55 });
+  const skDisc = svg('circle', { cx: 100, cy: 100, r: 85, fill: '#C9773F' });
+  const skShade = svg('path', { d: 'M160 40 A85 85 0 0 1 40 160 A95 95 0 0 0 160 40 Z', fill: '#A85A2E', opacity: 0.55 });
   const skLine = svg('path', { d: wobbleCircle(R4, 1), fill: 'none', stroke: C.paper, 'stroke-width': 3.2, 'stroke-linecap': 'round', 'stroke-linejoin': 'round' });
   const skFace = svg('path', { d: 'M92 58 C104 50 120 54 122 66 C124 72 130 76 126 80 C124 84 126 90 122 94 C118 104 104 106 96 98 C86 90 82 72 92 58 Z', fill: 'none', stroke: C.paper, 'stroke-width': 3.4, 'stroke-linecap': 'round', 'stroke-linejoin': 'round' });
   const skNeck = svg('path', { d: 'M98 100 C98 112 94 122 84 130 M118 100 C116 112 118 122 128 130', fill: 'none', stroke: C.paper, 'stroke-width': 3.4, 'stroke-linecap': 'round' });
@@ -436,8 +440,8 @@ export default function build(ctx) {
   // three labels on the words
   const LX = 1280; const lines = svgLayer(world);
   const mkLab = (text, y, at) => {
-    const n = label(world, text, { x: LX, y, size: 60, color: C.cyan, cls: 't-display' }); fx.in(tl, n, at);
-    const ln = svg('line', { x1: KX + 230, y1: y, x2: LX - 150, y2: y, stroke: C.cyan, 'stroke-width': 5, 'stroke-linecap': 'round', 'stroke-dasharray': '2 14', opacity: 0.8 });
+    const n = label(world, text, { x: LX, y, size: 64, color: C.cyan, cls: 't-display' }); gsap.set(n, { xPercent: 0, x: LX - 140 }); fx.in(tl, n, at);
+    const ln = svg('line', { x1: KX + 200, y1: y, x2: LX - 170, y2: y, stroke: C.cyan, 'stroke-width': 5, 'stroke-linecap': 'round', 'stroke-dasharray': '2 14', opacity: 0.8 });
     lines.appendChild(ln); gsap.set(ln, { autoAlpha: 0 }); tl.to(ln, { autoAlpha: 1, duration: 0.2 }, at); ctx.sfx('pop', at, { gain: 0.4, pitch: y / 100 });
     return [n, ln];
   };
@@ -455,7 +459,7 @@ export default function build(ctx) {
   const dime = el('div', '', { width: '386px', height: '386px' }); world.appendChild(dime); place(dime, 1250, KY + 17);
   const dSh = el('div', 'abs', { left: '46px', top: '348px', width: '294px', height: '66px', borderRadius: '50%', background: 'radial-gradient(closest-side, rgba(2,4,14,.62), rgba(2,4,14,.25) 60%, rgba(2,4,14,0))' });
   const dSvg = svg('svg', { viewBox: '0 0 200 200', width: '100%', height: '100%' }); Object.assign(dSvg.style, { position: 'absolute', left: 0, top: 0, overflow: 'visible' });
-  dSvg.append(svg('circle', { cx: 100, cy: 100, r: 90, fill: '#BCC3CF' }), svg('path', { d: 'M160 40 A90 90 0 0 1 40 160 A100 100 0 0 0 160 40 Z', fill: '#8E96A6', opacity: 0.6 }),
+  dSvg.append(svg('circle', { cx: 100, cy: 100, r: 85, fill: '#BCC3CF' }), svg('path', { d: 'M160 40 A85 85 0 0 1 40 160 A95 95 0 0 0 160 40 Z', fill: '#8E96A6', opacity: 0.6 }),
     svg('path', { d: wobbleCircle(R4, 2), fill: 'none', stroke: C.paper, 'stroke-width': 3.2, 'stroke-linecap': 'round' }));
   dime.append(dSh, dSvg); gsap.set(dime, { autoAlpha: 0 }); fx.in(tl, dime, dimeAt + 0.1, { dur: 0.45 });
   ctx.sfx('pop', dimeAt + 0.15, { gain: 0.45, pitch: 6 });
@@ -474,12 +478,12 @@ export default function build(ctx) {
   const gTxt = (str, x, y, size, len) => { const t = svg('text', { x, y, 'text-anchor': 'middle', 'font-size': size, textLength: len, lengthAdjust: 'spacingAndGlyphs', fill: C.paper, style: FONT }); t.textContent = str; return t; };
   const gs = [
     ghost(() => svg('g', {}, [svg('path', { d: BUST, fill: 'none', stroke: C.paper, 'stroke-width': 2.4, 'stroke-dasharray': '5 5' })])),
-    ghost(() => { const g = svg('g'); const d = svg('defs', {}, [svg('path', { id: 'ghostArc', d: MOTTO_ARC })]); const t = svg('text', { 'font-size': 13, fill: C.paper, style: FONT }); const tp = svg('textPath', { href: '#ghostArc', startOffset: '50%', 'text-anchor': 'middle', textLength: 104, lengthAdjust: 'spacingAndGlyphs' }); tp.textContent = 'IN GOD WE TRUST'; t.appendChild(tp); g.append(d, t); return g; }),
-    ghost(() => gTxt('LIBERTY', SLOT.back.x, SLOT.back.y, 21, 58)),
+    ghost(() => { const g = svg('g'); const d = svg('defs', {}, [svg('path', { id: 'ghostArc', d: MOTTO_ARC })]); const t = svg('text', { 'font-size': 13, fill: C.paper, style: FONT }); const tp = svg('textPath', { href: '#ghostArc', startOffset: '50%', 'text-anchor': 'middle', textLength: 106, lengthAdjust: 'spacingAndGlyphs' }); tp.textContent = 'IN GOD WE TRUST'; t.appendChild(tp); g.append(d, t); return g; }),
+    ghost(() => gTxt('LIBERTY', SLOT.back.x, SLOT.back.y, 20.5, 55)),
     ghost(() => gTxt('2019', SLOT.front.x, SLOT.front.y, 19, 40)),
   ];
   const gIn = y10 + 0.15, gFall = cue('y10:never') - 0.05;
-  gs.forEach((s, i) => { tl.fromTo(s, { autoAlpha: 0, y: SY }, { autoAlpha: 0.6, y: SY - 30, duration: 0.35, ease: 'power2.out', immediateRender: false }, gIn + i * 0.06); });
+  gs.forEach((s, i) => { tl.fromTo(s, { autoAlpha: 0, y: SY }, { autoAlpha: 0.85, y: SY - 80 - i * 12, duration: 0.4, ease: 'power2.out', immediateRender: false }, gIn + i * 0.06); });
   const fallDx = [-60, 40, -120, 110], fallRot = [-14, 10, -22, 18];
   gs.forEach((s, i) => { tl.to(s, { y: SY + 420, x: SX + fallDx[i], rotation: fallRot[i], autoAlpha: 0, duration: 1.2, ease: 'power2.in' }, gFall + i * 0.12); });
   ctx.sfx('drop', gFall + 0.2, { gain: 0.4 });
@@ -507,7 +511,7 @@ export default function build(ctx) {
   gsap.set(brackets, { autoAlpha: 0, scale: 1.15, transformOrigin: `${SX}px ${SY}px` }); tl.to(brackets, { autoAlpha: 1, scale: 1, duration: 0.35, ease: 'back.out(2)' }, feelAt + 0.15);
   tl.to(glow, { autoAlpha: 1, scale: 1, duration: 0.6, ease: 'power2.out' }, feelAt + 0.1);
   // shimmer sweep across the sketch (clipped to the disc)
-  const sweepClip = el('div', 'abs', { left: '0', top: '0', width: PS + 'px', height: PS + 'px', borderRadius: '50%', overflow: 'hidden' });
+  const sweepClip = el('div', 'abs', { left: PS * 0.08 + 'px', top: PS * 0.08 + 'px', width: PS * 0.84 + 'px', height: PS * 0.84 + 'px', borderRadius: '50%', overflow: 'hidden' });
   const sweep = el('div', 'abs', { left: '-200px', top: '-100px', width: '120px', height: '700px', background: 'linear-gradient(90deg, rgba(255,255,255,0), rgba(255,255,255,.55), rgba(255,255,255,0))' });
   sweepClip.appendChild(sweep); kept.lift.appendChild(sweepClip); gsap.set(sweep, { rotation: 20, x: -40 });
   tl.fromTo(sweep, { x: -40 }, { x: 640, duration: 0.8, ease: 'power2.inOut', immediateRender: false }, feelAt + 0.35);

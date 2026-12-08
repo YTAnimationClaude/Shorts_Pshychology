@@ -26,10 +26,10 @@ const SIGN = { x: 596, top: 494, side: 100, base: 626 };
 const IMPACT_X = RED_X - CAR.W / 2; // blue front meets red's left side
 
 const P = {
-  ground: '#1B3350', grass: '#1F3B57', grassStripe: 'rgba(255,255,255,.025)', walk: '#33407A', curb: '#3F4D8C',
-  road: '#161C3D', roadEdge: '#0F1430', mark: 'rgba(244,241,234,.34)', zebra: 'rgba(244,241,234,.40)',
-  tree: '#2A6560', treeDark: '#1F4D4C', treeLite: '#3D857B', trunk: '#4B3F45',
-  wall: '#3A4679', wallDark: '#2D3768', roof: '#4C5893', roofLite: '#5C69A6', win: 'rgba(160,170,214,.55)', door: '#252E5C',
+  ground: '#22416A', grass: '#27496E', grassStripe: 'rgba(255,255,255,.03)', walk: '#3E4D8C', curb: '#4D5DA3',
+  road: '#1B2249', roadEdge: '#131838', mark: 'rgba(244,241,234,.38)', zebra: 'rgba(244,241,234,.46)',
+  tree: '#2F7A70', treeDark: '#235C57', treeLite: '#47A092', trunk: '#544650',
+  wall: '#45528C', wallDark: '#36427A', roof: '#5866A6', roofLite: '#6A79BA', win: 'rgba(190,198,236,.6)', door: '#2B3468',
 };
 export const CAR_PAL = {
   blue: { body: '#34BDE8', side: '#1A7EA4', lite: '#A3EFFF', roof: '#86E2FA', glass: '#12234D', head: '#FFF6DA', tail: '#A8302A' },
@@ -198,7 +198,6 @@ function drawFront(g) {
   bench(g, 960, 568);
   tree(g, 1120, 690, 48);
   house(g, 1220, 600, 230, 120, 62);
-  lamp(g, 870, 528);
   // screen vignette
   const v = g.createRadialGradient(w / 2, h * 0.45, h * 0.35, w / 2, h * 0.5, w * 0.62);
   v.addColorStop(0, 'rgba(6,9,28,0)'); v.addColorStop(1, 'rgba(6,9,28,.42)');
