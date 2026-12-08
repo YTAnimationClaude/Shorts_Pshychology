@@ -53,6 +53,20 @@ def main():
         got = norm(" ".join(s.text for s in segs))
         sm = difflib.SequenceMatcher(None, want, got, autojunk=False)
         diffs = [(" ".join(want[i1:i2]) or "-", " ".join(got[j1:j2]) or "-") for tag, i1, i2, j1, j2 in sm.get_opcodes() if tag != "equal"]
+        # Whisper writes spoken amounts as digits ("a dollar ten" -> "$1.10" -> "1 10"). A difference whose heard side
+        # is only digits and whose script side is only number words is the same speech: count it as a match.
+        numw = set("a an and zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen "
+                   "seventeen eighteen nineteen twenty thirty forty fifty sixty seventy eighty ninety hundred thousand million "
+                   "dollar dollars cent cents percent point half".split())
+        fixed = []
+        for tag, i1, i2, j1, j2 in sm.get_opcodes():
+            w, g = want[i1:i2], got[j1:j2]
+            same = tag == "replace" and all(x.isdigit() for x in g) and all(x in numw for x in w)
+            fixed += w if same else g
+        if fixed != got:
+            n_num = sum(1 for d in diffs if d[1].replace(" ", "").isdigit() and all(x in numw for x in d[0].split()))
+            sm = difflib.SequenceMatcher(None, want, fixed, autojunk=False)
+            warns.append(f"{n_num} difference(s) are only numbers written as digits by Whisper; counted as matches")
         rep["transcript_match"] = round(sm.ratio(), 3); rep["transcript_diffs"] = diffs
         if sm.ratio() < 0.9: errors.append(f"narration differs from the script (match {sm.ratio():.2f}): {diffs[:6]}")
         elif diffs: warns.append(f"check pronunciation of: {diffs[:8]} (script -> heard)")
