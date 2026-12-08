@@ -1,8 +1,8 @@
 {
  "slug": "false-memory",
  "voice": {
-  "speed": 1.0,
-  "gap": 0.24
+  "speed": 0.9,
+  "gap": 0.34
  },
  "chapters": [
   {
@@ -24,98 +24,98 @@
     {
      "id": "hook3",
      "say": "I'm going to read you fifteen words. Don't write them down. Just listen.",
-     "pause": 0.5,
+     "pause": 0.6,
      "music": "stare"
     },
     {
      "id": "w1",
      "say": "Bed.",
-     "pause": 0.42,
-     "speed": 0.92
+     "pause": 0.8,
+     "speed": 0.86
     },
     {
      "id": "w2",
      "say": "Rest.",
-     "pause": 0.42,
-     "speed": 0.92
+     "pause": 0.8,
+     "speed": 0.86
     },
     {
      "id": "w3",
      "say": "Awake.",
-     "pause": 0.42,
-     "speed": 0.92
+     "pause": 0.8,
+     "speed": 0.86
     },
     {
      "id": "w4",
      "say": "Tired.",
-     "pause": 0.42,
-     "speed": 0.92
+     "pause": 0.8,
+     "speed": 0.86
     },
     {
      "id": "w5",
      "say": "Dream.",
-     "pause": 0.42,
-     "speed": 0.92
+     "pause": 0.8,
+     "speed": 0.86
     },
     {
      "id": "w6",
      "say": "Wake.",
-     "pause": 0.42,
-     "speed": 0.92
+     "pause": 0.8,
+     "speed": 0.86
     },
     {
      "id": "w7",
      "say": "Snooze.",
-     "pause": 0.42,
-     "speed": 0.92
+     "pause": 0.8,
+     "speed": 0.86
     },
     {
      "id": "w8",
      "say": "Blanket.",
-     "pause": 0.42,
-     "speed": 0.92
+     "pause": 0.8,
+     "speed": 0.86
     },
     {
      "id": "w9",
      "say": "Doze.",
-     "pause": 0.42,
-     "speed": 0.92
+     "pause": 0.8,
+     "speed": 0.86
     },
     {
      "id": "w10",
      "say": "Slumber.",
-     "pause": 0.42,
-     "speed": 0.92
+     "pause": 0.8,
+     "speed": 0.86
     },
     {
      "id": "w11",
      "say": "Snore.",
-     "pause": 0.42,
-     "speed": 0.92
+     "pause": 0.8,
+     "speed": 0.86
     },
     {
      "id": "w12",
      "say": "Nap.",
-     "pause": 0.42,
-     "speed": 0.92
+     "pause": 0.8,
+     "speed": 0.86
     },
     {
      "id": "w13",
      "say": "Peace.",
-     "pause": 0.42,
-     "speed": 0.92
+     "pause": 0.8,
+     "speed": 0.86
     },
     {
      "id": "w14",
      "say": "Yawn.",
-     "pause": 0.42,
-     "speed": 0.92
+     "pause": 0.8,
+     "speed": 0.86
     },
     {
      "id": "w15",
      "say": "Drowsy.",
-     "pause": 0.42,
-     "speed": 0.92
+     "pause": 0.8,
+     "speed": 0.86
     },
     {
      "id": "q0",
@@ -126,7 +126,7 @@
     {
      "id": "q1",
      "say": "Was the word blanket on that list?",
-     "pause": 1.3
+     "pause": 1.5
     },
     {
      "id": "a1",
@@ -136,7 +136,7 @@
     {
      "id": "q2",
      "say": "Was the word table on the list?",
-     "pause": 1.2
+     "pause": 1.4
     },
     {
      "id": "a2",
@@ -146,26 +146,26 @@
     {
      "id": "q3",
      "say": "Was the word sleep on the list?",
-     "pause": 2.0,
+     "pause": 2.2,
      "music": "silence"
     },
     {
      "id": "r1",
-     "say": "If you said yes, you're in good company. In the classic version of this experiment, most people do.",
+     "say": "If you said yes, you're in good company. In lab studies with this exact list, most people do.",
      "music": "explain"
     },
     {
      "id": "r2",
-     "say": "Many even say they can remember hearing it."
+     "say": "And many say they can actually remember hearing it."
     },
     {
      "id": "r3",
      "say": "But I never said sleep.",
-     "pause": 0.35
+     "pause": 0.4
     },
     {
      "id": "r4",
-     "say": "Here's the list again. Bed, rest, dream, snooze. Every word points at sleep. It just isn't there."
+     "say": "Here's the list. Bed, rest, dream, snooze. Every word points at sleep. It just isn't there."
     },
     {
      "id": "r5",
@@ -183,7 +183,7 @@
     {
      "id": "p3",
      "say": "One of them has already started.",
-     "pause": 0.2
+     "pause": 0.25
     },
     {
      "id": "p4",
@@ -199,6 +199,11 @@
     {
      "id": "s1",
      "say": "Experiment two. Watch this short scene carefully. I'll ask you about it later.",
+     "pause": 0.2
+    },
+    {
+     "id": "s1b",
+     "say": "You don't need to memorize anything. Just watch.",
      "pause": 0.3,
      "music": "silence"
     },
@@ -238,7 +243,7 @@
     },
     {
      "id": "ythink",
-     "hold": 4.0
+     "hold": 4.5
     },
     {
      "id": "y5",
@@ -247,7 +252,7 @@
     },
     {
      "id": "y6",
-     "say": "If you missed it, you're normal. In a classic study, American adults were shown fifteen drawings of a penny. Only one was correct."
+     "say": "If you missed it, you're in the majority. In a classic study, thirty-six American adults were shown fifteen drawings of a penny. Only one was correct."
     },
     {
      "id": "y7",
@@ -255,7 +260,7 @@
     },
     {
      "id": "y8",
-     "say": "You'd think seeing something ten thousand times would save it. But seeing isn't saving."
+     "say": "You'd think seeing something thousands of times would save it. But seeing isn't saving."
     },
     {
      "id": "y9",
@@ -263,7 +268,7 @@
     },
     {
      "id": "y10",
-     "say": "The rest was never stored. So your memory starts out as a sketch."
+     "say": "The rest was never stored. So a memory starts out as a sketch."
     },
     {
      "id": "y11",
@@ -278,8 +283,7 @@
    "beats": [
     {
      "id": "n1",
-     "say": "January, nineteen eighty six. The space shuttle Challenger breaks apart on live television.",
-     "tts": "January, nineteen eighty-six. The space shuttle Challenger breaks apart on live television."
+     "say": "January, nineteen eighty-six. The space shuttle Challenger breaks apart on live television."
     },
     {
      "id": "n2",
@@ -291,21 +295,21 @@
     },
     {
      "id": "n4",
-     "say": "They write it all down, less than a day after it happened.",
+     "say": "A hundred and six students write it all down, less than a day after it happened.",
      "pause": 0.3
     },
     {
      "id": "n5",
-     "say": "Two and a half years later, he tracks down the same students, and asks the same questions.",
+     "say": "About two and a half years later, he tracks down forty-four of them, and asks the same questions.",
      "music": "explain"
     },
     {
      "id": "n6",
-     "say": "On average, their new answers matched fewer than half of the old ones."
+     "say": "On average, their new stories scored under three out of seven against their own first answers."
     },
     {
      "id": "n7",
-     "say": "And about one in four got everything wrong. A different place. Different people. A different story."
+     "say": "And eleven of the forty-four, one in four, scored zero. A different place. Different people. A different story."
     },
     {
      "id": "n8",
@@ -314,24 +318,20 @@
     },
     {
      "id": "n9",
-     "say": "Most rated their confidence near the top of the scale."
+     "say": "Their average confidence was above four out of five."
     },
     {
      "id": "n10",
-     "say": "One student looked at her own original answers and said: that's my handwriting, but that's not what happened.",
-     "pause": 0.4
-    },
-    {
-     "id": "n11",
-     "say": "Researchers saw the same pattern after September eleventh. Over the years, the details drifted. The confidence didn't.",
+     "say": "Researchers saw the same pattern after September eleventh. Within a year, people's stories matched their first reports only about sixty percent of the time. Their confidence stayed high.",
+     "pause": 0.3,
      "music": "explain"
     },
     {
-     "id": "n12",
-     "say": "So a memory can feel sharp and still be wrong."
+     "id": "n11",
+     "say": "That doesn't mean those memories are fiction. It means a memory can feel sharp, and still have drifted."
     },
     {
-     "id": "n13",
+     "id": "n12",
      "say": "Which brings us back to that scene. The blue car, the stop sign, the crash."
     }
    ]
@@ -348,17 +348,17 @@
     {
      "id": "k2",
      "say": "One. About how fast was the blue car going when it smashed into the red car? Say a number.",
-     "pause": 2.0
+     "pause": 2.2
     },
     {
      "id": "k3",
      "say": "Two. Did you see any broken glass? Yes or no.",
-     "pause": 1.6
+     "pause": 1.8
     },
     {
      "id": "k4",
      "say": "Three. What kind of sign was on that corner?",
-     "pause": 1.8,
+     "pause": 2.0,
      "music": "silence"
     },
     {
@@ -372,16 +372,16 @@
     },
     {
      "id": "k6",
-     "say": "There was no broken glass. And that sign was a yield sign. I called it a stop sign, once, a few seconds ago.",
+     "say": "There was no broken glass. And that sign was a yield sign. I called it a stop sign, once, a minute ago.",
      "music": "explain"
     },
     {
      "id": "k7",
-     "say": "If you caught all of that, nice work. Plenty of people don't."
+     "say": "If you caught all of that, nice work. Not everyone does."
     },
     {
      "id": "k8",
-     "say": "These tricks come from the psychologist Elizabeth Loftus. In the seventies, she showed people films of car crashes, then asked how fast the cars were going when they hit each other."
+     "say": "These tricks come from the psychologist Elizabeth Loftus. In nineteen seventy-four, she showed people films of car crashes, then asked how fast the cars were going when they hit each other."
     },
     {
      "id": "k9",
@@ -389,24 +389,28 @@
     },
     {
      "id": "k10",
-     "say": "Same film. The smashed group guessed about seven miles an hour faster."
+     "say": "Same films. The smashed group guessed about seven miles an hour faster."
     },
     {
      "id": "k11",
-     "say": "A week later, she asked if they'd seen broken glass. There wasn't any. But the smashed group was about twice as likely to say yes."
+     "say": "A week later, she asked if they'd seen broken glass. There wasn't any. But in the smashed group, sixteen out of fifty said yes. In the hit group, seven."
     },
     {
      "id": "k12",
-     "say": "And the sign? In her version, more than half of the people who heard the wrong sign later picked the wrong sign."
+     "say": "And the sign? In a later study, people who were asked about the wrong sign picked the right picture only forty-one percent of the time. Without the misleading question, seventy-five."
     },
     {
      "id": "k13",
-     "say": "Notice what happened there. The memory didn't fade. It got edited. After the fact. By a question.",
-     "pause": 0.3
+     "say": "Not every one of these results holds up perfectly. A recent, much larger study didn't find that speed gap. But the core finding has been repeated for fifty years. What you hear after an event can blend into your memory of it."
     },
     {
      "id": "k14",
-     "say": "And that matters outside of a video. In the United States, mistaken eyewitnesses played a part in most of the convictions later overturned by DNA evidence.",
+     "say": "The memory doesn't just fade. It gets edited. After the fact. By a question.",
+     "pause": 0.3
+    },
+    {
+     "id": "k15",
+     "say": "And that matters outside of a video. In the United States, mistaken eyewitness identifications played a part in about seven out of ten of the first three hundred seventy-five convictions overturned by DNA evidence.",
      "music": "calm"
     }
    ]
@@ -422,17 +426,15 @@
     },
     {
      "id": "m2",
-     "say": "Loftus tried that too. Twenty four volunteers each got a booklet with four stories from their own childhood, supplied by a relative.",
-     "tts": "Loftus tried that too. Twenty-four volunteers each got a booklet with four stories from their own childhood, supplied by a relative."
+     "say": "Loftus tried that too. Twenty-four volunteers each got a booklet with four stories from their own childhood, supplied by a relative."
     },
     {
      "id": "m3",
-     "say": "Three were true. One was invented. The time you got lost in a shopping mall at age five, cried, and were rescued by an elderly stranger."
+     "say": "Three were true. One was invented. The time you got lost in a shopping mall at age five, cried, and were helped by an elderly stranger."
     },
     {
      "id": "m4",
-     "say": "Asked to recall each event in detail, six of the twenty four came to remember the mall. Some added details nobody had given them.",
-     "tts": "Asked to recall each event in detail, six of the twenty-four came to remember the mall. Some added details nobody had given them."
+     "say": "After two interviews, six of the twenty-four said they remembered the mall. Some added details nobody had given them."
     },
     {
      "id": "m5",
@@ -440,15 +442,24 @@
     },
     {
      "id": "m6",
-     "say": "Another team showed people a doctored photo of themselves as a kid, riding in a hot air balloon."
+     "say": "Another team showed twenty people a doctored photo of themselves as a kid, riding in a hot air balloon."
     },
     {
      "id": "m7",
-     "say": "After three interviews, half of them remembered the ride."
+     "say": "After three interviews, ten of them remembered at least part of the ride."
     },
     {
      "id": "m8",
      "say": "Not everyone. And not instantly. But a whole event can be built from a suggestion, a little imagination, and time."
+    },
+    {
+     "id": "m9",
+     "say": "So a memory can start as a sketch, drift for years, get edited by a single word, and even be built from scratch.",
+     "pause": 0.2
+    },
+    {
+     "id": "m10",
+     "say": "At this point, you might be wondering what you can trust at all."
     }
    ]
   },
@@ -463,78 +474,98 @@
     },
     {
      "id": "v2",
-     "say": "Your brain doesn't store an experience like a video file. It keeps pieces. A place. A face. A feeling. The gist.",
-     "music": "explain"
+     "say": "In one American survey, sixty-three percent of people agreed that memory works like a video camera."
     },
     {
      "id": "v3",
-     "say": "When you remember, it rebuilds the scene from those pieces, and fills the gaps with its best guess."
+     "say": "But your brain doesn't keep a recording. It keeps pieces. A place. A face. A feeling. The gist.",
+     "music": "explain"
     },
     {
      "id": "v4",
-     "say": "That's where sleep came from. Every word pointed at it, so your brain guessed it was there."
+     "say": "When you remember, it rebuilds the scene from those pieces, and fills the gaps with its best guess."
     },
     {
      "id": "v5",
-     "say": "But why build memory like that? One leading idea is that memory isn't really for the past."
+     "say": "That's where sleep came from. Every word pointed at it, so the idea lit up in your head. Later, your brain couldn't tell: did I hear that, or did I think it?"
     },
     {
      "id": "v6",
-     "say": "When people imagine their future, brain scans show much of the same network at work as when they remember."
+     "say": "But why build memory like that? One leading idea is that memory isn't really for the past."
     },
     {
      "id": "v7",
-     "say": "And in one small study, patients who had lost their memories to brain damage also struggled to imagine new scenes."
+     "say": "When people imagine their future, brain scans show much of the same network at work as when they remember."
     },
     {
      "id": "v8",
+     "say": "And in one small study, most of the patients who had lost their memories to brain damage also struggled to imagine new scenes."
+    },
+    {
+     "id": "v9",
      "say": "A system that can take the past apart can recombine it, to rehearse a tomorrow that hasn't happened yet.",
      "music": "finale"
     },
     {
-     "id": "v9",
+     "id": "v10",
      "say": "The price is that, sometimes, it recombines a yesterday that never happened either.",
-     "pause": 0.4
+     "pause": 0.5
     }
    ]
   },
   {
    "id": "c8_end",
-   "title": "The experiment that never stopped",
-   "tail": 9.0,
+   "title": "One last test",
+   "tail": 10.0,
    "music": "calm",
    "beats": [
     {
      "id": "e1",
-     "say": "Which brings me to the experiment that started when this video did."
+     "say": "One last test. And now you know the trick, so this should be easy."
     },
     {
      "id": "e2",
-     "say": "The whole time, this background has been slowly changing color.",
-     "pause": 0.3
+     "say": "Back to the fifteen words. Was pillow on the list?",
+     "pause": 2.2,
+     "music": "silence"
     },
     {
      "id": "e3",
-     "say": "This is where we started. And this is now.",
-     "pause": 0.5,
+     "say": "No. It never was.",
      "music": "explain"
     },
     {
      "id": "e4",
-     "say": "If you missed it, that's typical. In experiments, slow changes slip right past most people."
+     "say": "If you said yes anyway, that's normal. In one study, even people who were warned about this trick in advance still fell for it about half the time."
     },
     {
      "id": "e5",
-     "say": "You can't compare now with then, because then was never saved. Only your best guess at it."
+     "say": "Which brings me to the experiment that started when this video did.",
+     "music": "calm"
     },
     {
      "id": "e6",
-     "say": "So. Fifteen words. No sleep.",
-     "pause": 0.2,
-     "music": "finale"
+     "say": "The whole time, this background has been slowly changing color.",
+     "pause": 0.3
     },
     {
      "id": "e7",
+     "say": "This is where we started. And this is now.",
+     "pause": 0.6,
+     "music": "explain"
+    },
+    {
+     "id": "e8",
+     "say": "Slow changes like that are easy to miss, because you can't compare now with then. Then was never saved. Only your best guess at it."
+    },
+    {
+     "id": "e9",
+     "say": "So. Fifteen words. No sleep. No pillow.",
+     "pause": 0.25,
+     "music": "finale"
+    },
+    {
+     "id": "e10",
      "say": "And you'll remember this video. Well. Your version of it."
     }
    ]
