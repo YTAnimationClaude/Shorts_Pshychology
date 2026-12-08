@@ -41,6 +41,7 @@ Deep ink-navy stage (`#0A0F24`), warm off-white type (`#F4F1EA`), three accents 
 
 - **Draft:** Kokoro `af_heart`, speed 1.05 (free, local).
 - **Final:** ElevenLabs **Nichalia Schwartz – Bright and Friendly**, voice id `XfNU2rGpBa01ckF309OY`, model `eleven_v4`, stability 0.45, similarity 0.75, about 1 credit per character (~700 credits per Short). It is saved in the ElevenLabs account as "Nichalia Schwartz (Lobe & Behold)" (added with the owner's yes on 2026-12-03). Paid audio is cached per video and saved on `review/<slug>` by `./short share`, so re-rendering an unchanged script costs nothing, even in a fresh container.
+- **No stutter when a new sentence starts (owner, 2026-12-08: "when the voice starts a new phrase, it says the first letter of the new word, like a stutter"; found on Glass Gearbox, Map Says So and here on `choice-blindness-jam`):** no short piece of a word may be left alone before a pause. The service's time marks run late at sentence edges, so `tools/tts.py` moves a sound split off by a cut back to the start of the next beat (`split_onset`), then checks the whole narration with `tools/stray_check.py` and stops if one is left. Fix the cut and re-run (cached, free); never a new take.
 - Narrator persona: a curious, quick, friendly guide. Second person, present tense, short sentences, American spelling. **Never claims to be a doctor, psychologist or any expert**, never gives advice.
 
 ## Accuracy and policy (full spec: `docs/FACTCHECK.md`)

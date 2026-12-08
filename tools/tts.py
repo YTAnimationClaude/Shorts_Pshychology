@@ -146,6 +146,26 @@ def align_segment(seg, chars, starts, ends):
     return out
 
 
+def split_onset(audio, c0, c1, max_len=0.12, quiet_before=0.10, loud_db=38.0):
+    """Start time of a short sound alone at the end of audio[c0:c1] (at most `max_len`, after at least
+    `quiet_before` of quiet, and still sounding at c1): the next beat's first sound, cut off by a late time
+    mark. None if there is none."""
+    hop = int(0.005 * SR); n = len(audio) // hop
+    if n < 10 or c1 - c0 < 0.3: return None
+    db = 20 * np.log10(np.sqrt((audio[: n * hop].astype(np.float64).reshape(n, hop) ** 2).mean(axis=1)) + 1e-9)
+    loud = db > np.percentile(db, 95) - loud_db
+    i0, i1 = int(c0 / 0.005), min(n, int(c1 / 0.005))
+    idx = np.where(loud[i0:i1])[0] + i0
+    if len(idx) < 2: return None
+    gaps = np.where(np.diff(idx) > 3)[0]                   # dips of up to 15 ms belong to the same sound
+    if not len(gaps): return None
+    start = idx[gaps[-1] + 1]
+    touches_cut = i1 - (idx[-1] + 1) <= 3                    # the sound runs on into the cut: a word split by it
+    if touches_cut and (idx[-1] + 1 - start) * 0.005 <= max_len and (start - idx[gaps[-1]] - 1) * 0.005 >= quiet_before:
+        return start * 0.005
+    return None
+
+
 def quietest(audio, lo, hi, win=0.03):
     """Time (s) of the centre of the lowest-energy `win` window between lo and hi."""
     i0, i1, w = int(lo * SR), int(hi * SR), int(win * SR)
@@ -196,11 +216,23 @@ def eleven_beats(script, cfg, approved, cache_dir):
             lo, hi = (sp_a[-1][2] if sp_a else cuts[-1]), (sp_b[0][1] if sp_b else len(audio) / SR)
             cuts.append(quietest(audio, lo, max(lo, hi)))
         cuts.append(len(audio) / SR)
+        bounds = []
         for k, (b, spans, _, _) in enumerate(parts):
             c0, c1 = cuts[k], cuts[k + 1]
             if spans:                                           # keep at most 0.10 s before and 0.16 s after the words
                 c0 = max(c0, spans[0][1] - 0.10); c1 = min(c1, spans[-1][2] + 0.16)
                 if k == 0: c0 = max(0.0, min(c0, spans[0][1] - 0.06))
+            bounds.append([c0, c1])
+        # The service's time marks run late at sentence edges, so a beat could end with the next beat's first sound,
+        # which the pause then split off: "S ... [pause] ... So" (owner, 2026-12-08: "it says the first letter of the
+        # new word, like a stutter"; choice-blindness-jam). Such a sound goes back to the start of the next beat.
+        for k in range(len(bounds) - 1):
+            frag = split_onset(audio, bounds[k][0], bounds[k][1])
+            if frag is not None and parts[k + 1][1]:
+                print(f"  moved a {bounds[k][1] - frag:.2f}s sound from the end of '{parts[k][0]['id']}' to the start of '{parts[k + 1][0]['id']}'", file=sys.stderr)
+                bounds[k][1] = frag - 0.01; bounds[k + 1][0] = min(bounds[k + 1][0], frag - 0.02)
+        for k, (b, spans, _, _) in enumerate(parts):
+            c0, c1 = bounds[k]
             a = audio[int(c0 * SR):int(c1 * SR)].copy()
             spans = [(t, s - c0, e - c0) for t, s, e in spans]
             n = min(720, len(a) // 2); fade = np.linspace(0, 1, n, dtype=np.float32); a[:n] *= fade; a[-n:] *= fade[::-1]
@@ -262,6 +294,14 @@ def main():
     (build / "timing.json").write_text(json.dumps(timing, indent=1))
     n = sum(len(b["words"]) for b in timing["beats"]); speech = sum(b["end"] - b["start"] for b in timing["beats"] if b["words"])
     print(json.dumps({"voice": label, "duration": timing["duration"], "words": n, "wpm_in_speech": round(n / speech * 60) if speech else 0}))
+    # Stutter check (owner, 2026-12-08: "it says the first letter of the new word, like a stutter"): no short piece of a
+    # word may be left alone before a pause. Fix the cut and re-run (the take is cached in build/elevenlabs/, free); never a new take.
+    sys.path.insert(0, str(ROOT / "tools")); from stray_check import strays
+    found = strays(audio, SR)
+    for x in found:
+        print(f"STUTTER at {x['at']:.2f}s: a {x['length'] * 1000:.0f} ms sound alone before a {x['pause_after']:.2f}s pause, speech again at {x['next_speech']:.2f}s", file=sys.stderr)
+    if found and os.environ.get("STUTTER_OK") != "1":
+        sys.exit(f"STOP: the narration stutters ({len(found)} place(s)): fix the cut so no word is split by a pause, then re-run (cached, free); never a new take")
 
 
 if __name__ == "__main__":
