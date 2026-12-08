@@ -3,29 +3,60 @@
 import { W, H, C, EASE, SAFE, el, svg, rng, clamp, ease, lerp } from './core.js';
 
 // ---------------------------------------------------------------- background
-// Deep ink stage with depth: radial gradient, two slow colour glows, drifting dot grid, vignette.
+// Deep ink stage with depth: radial key light, two slow colour glows, drifting dot grid, dust motes, vignette.
 // Driven by GLOBAL time (ctx.T0 + t) so it is continuous across chapter cuts.
+// THE SLOW CHANGE (the video's last experiment): the whole stage drifts from ink navy (hue 229) to deep plum
+// (hue 318) between the first second and the start of the last chapter. stageHue(ctx, tGlobal) is the single
+// source of truth; the finale shows hue(0) next to hue(now).
 // Film grain is added at encode time, never in CSS (it would make every frame incompressible).
-export function background(ctx, { glowA = C.violet, glowB = C.cyan, grid = true, dim = 0 } = {}) {
+export const HUE0 = 229, HUE1 = 318;
+export function stageProgress(ctx, tg) {
+  const last = ctx.timing.chapters[ctx.timing.chapters.length - 1];
+  return clamp((tg - 1) / (last.start - 1));
+}
+export function stageColors(p) {
+  const h = lerp(HUE0, HUE1, p);
+  const c = (s, l) => `hsl(${h.toFixed(1)} ${s}% ${l}%)`;
+  return { h, ink0: c(58, 5.5), ink: c(56, 9), ink2: c(51, 15), ink3: c(48, 21.5), line: c(43, 29), glowA: `hsl(${(h + 22).toFixed(1)} 100% 74%)`, glowB: `hsl(${(h - 38).toFixed(1)} 100% 62%)` };
+}
+export function background(ctx, { grid = true, dim = 0, motes = true, fixed = null } = {}) {
   const L = ctx.layer('bg', 0);
-  L.style.background = `radial-gradient(1500px 1000px at 50% 42%, ${C.ink3} 0%, ${C.ink2} 40%, ${C.ink} 80%)`;
-  const glow = (c, d, o) => el('div', 'abs', { width: d + 'px', height: d + 'px', opacity: o, background: `radial-gradient(closest-side, ${c} 0%, ${c}99 22%, ${c}33 55%, ${c}00 100%)` });
-  const g1 = glow(glowA, 1500, 0.17), g2 = glow(glowB, 1300, 0.11);
-  L.append(g1, g2);
+  const base = el('div', 'layer'), g1 = el('div', 'abs', { width: '1500px', height: '1500px', opacity: 0.17 }), g2 = el('div', 'abs', { width: '1300px', height: '1300px', opacity: 0.11 });
+  L.append(base, g1, g2);
   let dots = null;
-  if (grid) {
-    dots = el('div', 'abs', { width: W + 160 + 'px', height: H + 160 + 'px', left: '-80px', top: '-80px', opacity: 0.42,
-      backgroundImage: `radial-gradient(${C.line} 2.2px, transparent 2.6px)`, backgroundSize: '60px 60px' });
-    L.append(dots);
+  if (grid) { dots = el('div', 'abs', { width: W + 160 + 'px', height: H + 160 + 'px', left: '-80px', top: '-80px', opacity: 0.42, backgroundSize: '60px 60px' }); L.append(dots); }
+  // dust motes: slow soft dots on two depths
+  let mg = null; const R = rng(11); const M = [];
+  if (motes) {
+    const cv = document.createElement('canvas'); cv.width = W; cv.height = H; cv.className = 'abs'; L.appendChild(cv); mg = cv.getContext('2d');
+    for (let i = 0; i < 46; i++) M.push({ x: R() * W, y: R() * H, r: 2 + R() * 5, d: 0.3 + R() * 0.9, a: 0.05 + R() * 0.11, ph: R() * 6.28 });
   }
-  const vig = el('div', 'layer', { background: 'radial-gradient(95% 95% at 50% 46%, transparent 52%, rgba(3,5,16,.74) 100%)' });
+  const vig = el('div', 'layer');
   const shade = el('div', 'layer', { background: '#05081A', opacity: dim });
   L.append(vig, shade);
+  let lastKey = '';
+  const glowBg = (c) => `radial-gradient(closest-side, ${c} 0%, color-mix(in srgb, ${c} 60%, transparent) 22%, color-mix(in srgb, ${c} 20%, transparent) 55%, transparent 100%)`;
   ctx.onFrame((tl) => {
     const t = tl + ctx.T0;
+    const p = fixed != null ? fixed : stageProgress(ctx, t);
+    const key = p.toFixed(4);
+    if (key !== lastKey) {
+      lastKey = key; const c = stageColors(p);
+      base.style.background = `radial-gradient(1500px 1000px at 50% 42%, ${c.ink3} 0%, ${c.ink2} 40%, ${c.ink} 80%)`;
+      g1.style.background = glowBg(c.glowA); g2.style.background = glowBg(c.glowB);
+      if (dots) dots.style.backgroundImage = `radial-gradient(${c.line} 2.2px, transparent 2.6px)`;
+      vig.style.background = `radial-gradient(95% 95% at 50% 46%, transparent 52%, color-mix(in srgb, ${c.ink0} 78%, transparent) 100%)`;
+    }
     g1.style.transform = `translate(${(-420 + 150 * Math.sin(t * 0.11)).toFixed(1)}px, ${(-520 + 90 * Math.cos(t * 0.09)).toFixed(1)}px)`;
     g2.style.transform = `translate(${(1010 + 140 * Math.cos(t * 0.1)).toFixed(1)}px, ${(260 + 110 * Math.sin(t * 0.13)).toFixed(1)}px)`;
     if (dots) dots.style.transform = `translate(${((t * 7) % 60).toFixed(2)}px, ${((t * 4.5) % 60).toFixed(2)}px)`;
+    if (mg) {
+      mg.clearRect(0, 0, W, H);
+      for (const m of M) {
+        const x = (m.x + t * 9 * m.d + 30 * Math.sin(t * 0.2 + m.ph)) % (W + 40) - 20, y = ((m.y - t * 5 * m.d) % (H + 40) + H + 40) % (H + 40) - 20;
+        mg.fillStyle = `rgba(244,241,234,${m.a})`; mg.beginPath(); mg.arc(x, y, m.r * m.d, 0, 6.2832); mg.fill();
+      }
+    }
   });
   return { layer: L, g1, g2, dots, shade, vig };
 }
@@ -271,6 +302,55 @@ export function canvas2d(parent, { w = W, h = H, x = 0, y = 0 } = {}) {
   const cv = document.createElement('canvas'); cv.width = w; cv.height = h; cv.className = 'abs';
   cv.style.left = x + 'px'; cv.style.top = y + 'px'; parent.appendChild(cv);
   return { cv, g: cv.getContext('2d') };
+}
+
+// ---------------------------------------------------------------- long-form additions
+// Key phrase: the long-form "caption" (1–4 words, Shorts caption look: ink stroke, one sun word with *stars*).
+export function keyPhrase(parent, text, { x = SAFE.cx, y = 900, size = 88, color = C.paper } = {}) {
+  const html = text.split(/\s+/).map((tok) => { const m = /^([*_~])(.+?)\1([.,!?…]*)$/.exec(tok); const c = m ? (m[1] === '*' ? C.sun : m[1] === '_' ? C.coral : C.cyan) : null; return `<span class="word" style="display:inline-block;margin:0 .12em;${c ? 'color:' + c : ''}">${(m ? m[2] + m[3] : tok).replace(/&/g, '&amp;').replace(/</g, '&lt;')}</span>`; }).join('');
+  const n = el('div', 't-display', { fontSize: size + 'px', color, whiteSpace: 'nowrap', WebkitTextStroke: `${Math.round(size * 0.13)}px #070B1C`, paintOrder: 'stroke fill', textShadow: '0 6px 0 rgba(4,7,20,.55)' }, html);
+  parent.appendChild(n); place(n, x, y); n.words = [...n.querySelectorAll('.word')]; return n;
+}
+
+// Top-left tag that stays for a whole experiment: "EXPERIMENT 2 / 5" + optional title.
+export function tag(parent, text, { x = 96, y = 78, color = C.cyan } = {}) {
+  const n = el('div', 't-mono abs', { left: x + 'px', top: y + 'px', fontSize: '34px', fontWeight: 700, letterSpacing: '.18em', color, whiteSpace: 'nowrap', textTransform: 'uppercase' }, text);
+  parent.appendChild(n); return n;
+}
+
+// Card with depth (soft drop shadow, top-left rim light). Children are positioned inside it in card px.
+export function card(parent, { x = SAFE.cx, y = 540, w = 900, h = 520, fill = '#F4F1EA', radius = 36, rim = 'rgba(255,255,255,.55)', shadow = true, rotate = 0 } = {}) {
+  const n = el('div', '', { width: w + 'px', height: h + 'px', background: fill, borderRadius: radius + 'px',
+    boxShadow: (shadow ? '0 34px 60px rgba(2,4,14,.5), 0 6px 0 rgba(2,4,14,.35), ' : '') + `inset 3px 3px 0 ${rim}` });
+  parent.appendChild(n); place(n, x, y, { rotation: rotate }); return n;
+}
+
+// "Think" timer: a depleting ring with an optional label inside; drive with set(p) or run(tl, at, dur).
+export function thinkRing(parent, { x = SAFE.cx, y = 540, r = 54, color = C.sun, width = 12 } = {}) {
+  const s = svg('svg', { width: r * 2 + width * 2, height: r * 2 + width * 2, viewBox: `${-r - width} ${-r - width} ${r * 2 + width * 2} ${r * 2 + width * 2}` });
+  const circ = 2 * Math.PI * r;
+  s.appendChild(svg('circle', { r, fill: 'none', stroke: 'rgba(244,241,234,.16)', 'stroke-width': width }));
+  const fg = svg('circle', { r, fill: 'none', stroke: color, 'stroke-width': width, 'stroke-linecap': 'round', 'stroke-dasharray': circ, 'stroke-dashoffset': 0, transform: 'rotate(-90)' });
+  s.appendChild(fg); parent.appendChild(s); place(s, x, y);
+  const st = { p: 0 };
+  s.set = (p) => fg.setAttribute('stroke-dashoffset', (-circ * clamp(p)).toFixed(2));
+  s.run = (tl, at, dur) => { tl.set(st, { p: 0, onComplete: () => s.set(0) }, at); return tl.to(st, { p: 1, duration: dur, ease: 'none', onUpdate: () => s.set(st.p) }, at); };
+  return s;
+}
+
+// Virtual camera over one layer: cam.to(tl, at, { x, y, scale }, dur). (x, y) is the stage point brought to the centre.
+export function camera(layer) {
+  layer.style.transformOrigin = '0 0';
+  const st = { x: W / 2, y: H / 2, scale: 1 };
+  const apply = () => { layer.style.transform = `translate(${(W / 2 - st.x * st.scale).toFixed(2)}px, ${(H / 2 - st.y * st.scale).toFixed(2)}px) scale(${st.scale.toFixed(5)})`; };
+  apply();
+  return { st, apply, to: (tl, at, v, dur = 1.2, e = 'expo.inOut') => tl.to(st, { ...v, duration: dur, ease: e, onUpdate: apply }, at),
+    drift: (tl, at, dur, by = 0.035) => tl.to(st, { scale: st.scale * (1 + by), duration: dur, ease: 'none', onUpdate: apply }, at) };
+}
+
+// Fade a whole chapter in from / out to the stage (the "chapter cut": 0.3 s each side, the background never cuts).
+export function chapterFade(ctx, layers, { inDur = 0.35, outDur = 0.3 } = {}) {
+  for (const l of layers) { gsap.set(l, { opacity: 0 }); ctx.tl.to(l, { opacity: 1, duration: inDur, ease: 'none' }, 0); ctx.tl.to(l, { opacity: 0, duration: outDur, ease: 'none' }, ctx.dur - outDur); }
 }
 
 export { W, H, C, EASE, SAFE, el, svg, clamp, ease, lerp, rng };
