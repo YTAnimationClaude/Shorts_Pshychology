@@ -1,0 +1,21 @@
+{
+  "slug": "bat-and-ball",
+  "topic": "The bat-and-ball puzzle: the fast answer (10 cents) feels right and most people never check it",
+  "format": "try-it",
+  "title": "A bat and a ball cost $1.10. Answer fast",
+  "beats": [
+    { "id": "hook",  "say": "A bat and a ball cost a dollar ten.", "captions": "quiet", "pause": 0.2 },
+    { "id": "more",  "say": "The bat costs a dollar more than the ball.", "captions": "quiet", "emph": ["more"], "pause": 0.2 },
+    { "id": "ask",   "say": "How much is the ball? Three seconds.", "captions": "quiet" },
+    { "id": "count", "hold": 3.0 },
+    { "id": "heard", "say": "Ten cents, right? Most people say that.", "captions": "off", "pause": 0.2 },
+    { "id": "check", "say": "Check it. If the ball is ten cents, the bat is a dollar ten.", "pause": 0.1 },
+    { "id": "total", "say": "Together, a dollar twenty. Too much.", "emph": ["much"], "pause": 0.3 },
+    { "id": "real",  "say": "The ball is five cents. The bat, a dollar five.", "emph": ["five"], "pause": 0.2 },
+    { "id": "study", "say": "In one study, about half of students at top universities got it wrong.", "emph": ["half"], "pause": 0.15 },
+    { "id": "fast",  "say": "Your brain hands you a fast answer first, and it feels right.", "emph": ["fast", "right"], "pause": 0.1 },
+    { "id": "skip",  "say": "One leading idea: checking takes effort, so when an answer feels this sure, most people skip it.", "emph": ["effort"], "pause": 0.25 },
+    { "id": "line",  "say": "The answer that feels right is the one you never check.", "captions": "off", "pause": 0.25 },
+    { "id": "loop",  "say": "Like this one." }
+  ]
+}
