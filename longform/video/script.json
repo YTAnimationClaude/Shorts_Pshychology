@@ -1,0 +1,6 @@
+{ "slug": "test", "voice": {"speed": 1.0, "gap": 0.22},
+  "chapters": [ { "id": "test", "title": "Test", "beats": [
+    {"id": "t1", "say": "Stare at the white dot in the middle of your screen, and whatever you do, don't look away."},
+    {"id": "t2", "say": "You don't see the world. You see your brain's best guess about it.", "pause": 0.4},
+    {"id": "h1", "hold": 3},
+    {"id": "t3", "say": "Okay. Keep those words in your head: bed, rest, awake, tired, dream."} ] } ] }

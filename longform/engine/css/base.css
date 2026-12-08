@@ -1,0 +1,22 @@
+/* Lobe & Behold long-form (16:9) — base stage styles. Tokens live in engine/js/core.js. */
+@font-face { font-family: "Bricolage"; src: url("../fonts/BricolageGrotesque.ttf") format("truetype"); font-weight: 200 800; font-stretch: 75% 100%; font-display: block; }
+@font-face { font-family: "InterV"; src: url("../fonts/Inter.ttf") format("truetype"); font-weight: 100 900; font-display: block; }
+@font-face { font-family: "JBMono"; src: url("../fonts/JetBrainsMono.ttf") format("truetype"); font-weight: 100 800; font-display: block; }
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { width: 1920px; height: 1080px; overflow: hidden; background: #0A0F24; }
+body { -webkit-font-smoothing: antialiased; text-rendering: geometricPrecision; }
+#stage { position: relative; width: 1920px; height: 1080px; overflow: hidden; background: #0A0F24; color: #F4F1EA; font-family: "Bricolage", "InterV", sans-serif; }
+.layer { position: absolute; inset: 0; pointer-events: none; }
+.abs { position: absolute; left: 0; top: 0; will-change: transform, opacity; }
+canvas.abs { display: block; }
+
+.t-display { font-family: "Bricolage"; font-weight: 800; font-stretch: 85%; letter-spacing: -0.02em; line-height: 0.98; font-variation-settings: "opsz" 96; text-transform: uppercase; }
+.t-body    { font-family: "InterV"; font-weight: 600; letter-spacing: -0.01em; line-height: 1.22; }
+.t-mono    { font-family: "JBMono"; font-weight: 600; letter-spacing: 0.02em; }
+.kicker { font-family: "JBMono"; font-weight: 700; font-size: 30px; letter-spacing: .22em; text-transform: uppercase; color: #3DDCFF; white-space: nowrap; }
+.headline { white-space: pre-line; text-align: center; color: #F4F1EA; }
+.headline .hl { color: #FFD23F; }
+.headline .hc { color: #FF5A4E; }
+.headline .hy { color: #3DDCFF; }
+.headline .word { display: inline-block; }
