@@ -88,14 +88,45 @@ def srt_time(t):
     ms = int(round(t * 1000)); return f"{ms // 3600000:02d}:{ms // 60000 % 60:02d}:{ms // 1000 % 60:02d},{ms % 1000:03d}"
 
 
+def eleven_all(script, approved, dry):
+    """PAID voice (ElevenLabs, channel/voice.json). Only ever run on the owner's explicit yes in chat for this take.
+    Uses the Shorts tool's request, cache and cutting code (imported, not changed). One request per group of
+    consecutive spoken beats inside a chapter (at most ~900 characters), every response cached in build/elevenlabs/.
+    -> {beat id: (audio, spans)}, set of beat ids that start a new request."""
+    import importlib.util
+    spec = importlib.util.spec_from_file_location("shorts_tts", ROOT.parent / "tools" / "tts.py"); st = importlib.util.module_from_spec(spec); spec.loader.exec_module(st)
+    flat, heads, n = [], set(), 0
+    for c in script["chapters"]:
+        size = 0; flat.append({"id": f"_split{n}", "hold": 0}); n += 1; new = True
+        for b in c["beats"]:
+            if not b.get("say"): flat.append({"id": f"_split{n}", "hold": 0}); n += 1; size = 0; new = True; continue
+            L = len(b.get("tts", b["say"]))
+            if size and size + L > 900: flat.append({"id": f"_split{n}", "hold": 0}); n += 1; size = 0; new = True
+            if new: heads.add(b["id"]); new = False
+            flat.append({k: b[k] for k in ("id", "say", "tts") if k in b}); size += L + 1
+    fake = {"beats": flat}
+    chars = sum(len(st.eleven_text(sg)) for sg in st.eleven_segments(fake) if sg[0].get("say")); el = st.CFG["elevenlabs"]
+    print(f"ElevenLabs: {el['voice_name']} ({el['model_id']}): {chars} characters ~ {int(chars * el.get('credits_per_char', 1))} credits, {len(heads)} requests")
+    if dry: sys.exit(0)
+    if not approved.strip(): sys.exit("REFUSED: the paid voice needs the owner's yes in chat; pass --owner-approved \"<their words>\"")
+    res = st.eleven_beats(fake, st.CFG, approved, VID / "build" / "elevenlabs")
+    (VID / "build" / "elevenlabs_approval.txt").write_text(approved + "\n")
+    return {r["id"]: (r["audio"], r["spans"]) for r in res if not r.get("hold")}, heads, el["voice_name"]
+
+
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument("--speed", type=float); ap.add_argument("--voice", default="af_heart")
+    ap.add_argument("--engine", default="kokoro", choices=["kokoro", "elevenlabs"]); ap.add_argument("--dry-run", action="store_true"); ap.add_argument("--owner-approved", default="")
     a = ap.parse_args()
     script = json.loads((VID / "script.json").read_text())
     vcfg = script.get("voice", {}); speed = a.speed or vcfg.get("speed", 1.0); gap = vcfg.get("gap", 0.22)
     build = VID / "build"; cache = build / "tts-cache"; cache.mkdir(parents=True, exist_ok=True)
     ids = [b["id"] for c in script["chapters"] for b in c["beats"]]
     dup = {i for i in ids if ids.count(i) > 1}; assert not dup, f"beat ids must be unique: {dup}"
+    paid = None
+    if a.engine == "elevenlabs":
+        paid, heads, a.voice = eleven_all(script, a.owner_approved, a.dry_run)
+        gap = vcfg.get("gap_paid", 0.10)                 # pauses inside a request are the voice's own; this is added on top
     parts, beats, chapters, t = [], [], [], 0.0
     def silence(d):
         nonlocal t
@@ -105,7 +136,10 @@ def main():
         for i, b in enumerate(c["beats"]):
             if not b.get("say"):
                 h = float(b.get("hold", 0)); beats.append({"id": b["id"], "chapter": c["id"], "start": round(t, 3), "end": round(t + h, 3), "words": []}); silence(h); continue
-            audio, spans = cached(b.get("tts", b["say"]).strip(), a.voice, float(b.get("speed", speed)), cache)
+            if paid is not None:
+                audio, spans = paid[b["id"]]
+                if b["id"] in heads and i > 0: silence(vcfg.get("gap", 0.3) - gap)       # between requests: a full sentence gap
+            else: audio, spans = cached(b.get("tts", b["say"]).strip(), a.voice, float(b.get("speed", speed)), cache)
             words = split_words(b["say"]); dur = len(audio) / SR
             if not spread(words, [(x, t + s, t + e) for x, s, e in spans], t, t + dur):
                 print(f"  note: '{b['id']}': {len(spans)} spoken tokens vs {len(words)} caption words -> proportional timing", file=sys.stderr)
@@ -116,7 +150,7 @@ def main():
         chapters.append({"id": c["id"], "title": c.get("title", ""), "start": round(c0, 3), "end": round(t, 3)})
     audio = np.concatenate(parts); audio = audio / (np.abs(audio).max() or 1.0) * 0.89
     sf.write(build / "voice.wav", audio, SR, subtype="PCM_16")
-    timing = {"engine": "kokoro", "voice": a.voice, "speed": speed, "duration": round(t, 3), "chapters": chapters, "beats": beats}
+    timing = {"engine": a.engine, "voice": a.voice, "speed": speed, "duration": round(t, 3), "chapters": chapters, "beats": beats}
     (build / "timing.json").write_text(json.dumps(timing, indent=1))
     # captions file for YouTube (not burned in): one cue per beat, long beats split at commas
     cues = []
