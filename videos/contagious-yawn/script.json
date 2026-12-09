@@ -1,0 +1,99 @@
+{
+  "slug": "contagious-yawn",
+  "topic": "Contagious yawning: watching, hearing or even reading about a yawn makes many people yawn (Provine 1986); why it spreads is still debated and the empathy link is mixed (Massen & Gallup 2017)",
+  "format": "experiment",
+  "title": "Try not to yawn while watching this",
+  "beats": [
+    {
+      "id": "hook",
+      "say": "Watch Lobe. Whatever happens, don't yawn.",
+      "captions": "off",
+      "pause": 0.15
+    },
+    {
+      "id": "yawn",
+      "hold": 2.2
+    },
+    {
+      "id": "jaw",
+      "say": "Feel that tug in your jaw?",
+      "pause": 0.3
+    },
+    {
+      "id": "lab",
+      "say": "In one study, people watched a video of a man yawning, again and again.",
+      "emph": [
+        "yawning"
+      ],
+      "pause": 0.15
+    },
+    {
+      "id": "smile",
+      "say": "Others watched him smile.",
+      "emph": [
+        "smile"
+      ],
+      "pause": 0.2
+    },
+    {
+      "id": "half",
+      "say": "In the yawn group, more than half yawned within five minutes.",
+      "emph": [
+        "half"
+      ],
+      "pause": 0.15
+    },
+    {
+      "id": "fifth",
+      "say": "With smiles, about one in five.",
+      "pause": 0.3
+    },
+    {
+      "id": "read",
+      "say": "You don't even need to see it. Reading about yawning can set people off.",
+      "emph": [
+        "Reading"
+      ],
+      "pause": 0.15
+    },
+    {
+      "id": "now",
+      "say": "Like right now.",
+      "pause": 0.3
+    },
+    {
+      "id": "name",
+      "say": "It's called contagious yawning.",
+      "captions": "off",
+      "pause": 0.2
+    },
+    {
+      "id": "why",
+      "say": "Why it spreads is still debated.",
+      "pause": 0.1
+    },
+    {
+      "id": "empathy",
+      "say": "The popular story is empathy. The evidence for that is mixed.",
+      "emph": [
+        "mixed"
+      ],
+      "pause": 0.2
+    },
+    {
+      "id": "clear",
+      "say": "What's clear: yawns spread through faces, sounds, even words.",
+      "pause": 0.25
+    },
+    {
+      "id": "edit",
+      "say": "You don't decide to catch it. Your brain does.",
+      "captions": "off",
+      "pause": 0.25
+    },
+    {
+      "id": "loop",
+      "say": "So watch again."
+    }
+  ]
+}
