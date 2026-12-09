@@ -86,7 +86,7 @@ export default function build(ctx) {
   const stim = stimulus(L);
   const h1 = headline(L, 'COUNT THE *BLACK* *DOTS*', { y: 250, size: 92 });
   const sub = label(L, 'you have 5 seconds', { y: 338, size: 42, color: C.mute });
-  const tC0 = cue('hook:seconds.end') + 0.1, tC1 = tC0 + 5;
+  const tC1 = cue('ask') - 0.1, tC0 = tC1 - 5;
   const BX0 = CX - AW / 2 + 40, BX1 = CX + AW / 2 - 40, BY = CY + AH / 2 + 34;
   const track = svg('line', { x1: BX0, y1: BY, x2: BX1, y2: BY, stroke: 'rgba(244,241,234,.14)', 'stroke-width': 8, 'stroke-linecap': 'round', opacity: 0 });
   const bar = svg('line', { x1: BX0, y1: BY, x2: BX1, y2: BY, stroke: C.sun, 'stroke-width': 8, 'stroke-linecap': 'round', opacity: 0 });
