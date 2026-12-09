@@ -1,0 +1,109 @@
+{
+  "slug": "floating-finger-sausage",
+  "topic": "Touch your fingertips and look past them: a floating finger appears (double images from binocular disparity, fused by the brain)",
+  "format": "try-it",
+  "title": "Touch your fingertips and look past them",
+  "beats": [
+    {
+      "id": "hook",
+      "say": "Hold your index fingers tip to tip, in front of your eyes.",
+      "captions": "quiet",
+      "pause": 0.2
+    },
+    {
+      "id": "look",
+      "say": "Now look past them, at the yellow dot.",
+      "captions": "quiet",
+      "emph": [
+        "past"
+      ]
+    },
+    {
+      "id": "stare",
+      "hold": 2.0
+    },
+    {
+      "id": "see",
+      "say": "See it? A little floating finger, with two tips.",
+      "captions": "quiet",
+      "pause": 0.1
+    },
+    {
+      "id": "pull",
+      "say": "Pull them apart a bit. It hangs in the air.",
+      "captions": "quiet"
+    },
+    {
+      "id": "hang",
+      "hold": 0.8
+    },
+    {
+      "id": "wink",
+      "say": "Now close one eye. It's gone.",
+      "captions": "quiet",
+      "pause": 0.3
+    },
+    {
+      "id": "real",
+      "say": "There is no extra finger.",
+      "captions": "off",
+      "pause": 0.2
+    },
+    {
+      "id": "name",
+      "say": "People call it the floating finger illusion.",
+      "emph": [
+        "floating",
+        "finger"
+      ],
+      "pause": 0.15
+    },
+    {
+      "id": "aim",
+      "say": "Your eyes aim past your fingers, at the dot.",
+      "emph": [
+        "past"
+      ],
+      "pause": 0.1
+    },
+    {
+      "id": "spot",
+      "say": "So each eye sees your fingertips in a different spot.",
+      "emph": [
+        "different"
+      ],
+      "pause": 0.1
+    },
+    {
+      "id": "stack",
+      "say": "Your brain lays those two pictures on top of each other.",
+      "emph": [
+        "top"
+      ],
+      "pause": 0.1
+    },
+    {
+      "id": "join",
+      "say": "Where they overlap, the fingertips join into one extra piece.",
+      "emph": [
+        "extra"
+      ],
+      "pause": 0.15
+    },
+    {
+      "id": "one",
+      "say": "One eye means one picture, so nothing overlaps.",
+      "pause": 0.2
+    },
+    {
+      "id": "line",
+      "say": "Two eyes, two pictures. Your brain shows you one.",
+      "captions": "off",
+      "pause": 0.25
+    },
+    {
+      "id": "loop",
+      "say": "Want to see it again?"
+    }
+  ]
+}
