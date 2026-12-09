@@ -1,0 +1,17 @@
+# Sources — the broken escalator phenomenon (why a stopped escalator makes you lurch)
+
+Format: why-you. Status of the effect: the "broken escalator" aftereffect is a laboratory-replicated locomotor aftereffect (Reynolds & Bronstein 2003, 2004; reviewed by Bronstein, Bunday & Reynolds 2009). The mechanism (a learned, predictive motor program that runs despite explicit knowledge that the platform is still) is the authors' interpretation and is said as "one leading idea". "Thousands of times" is an everyday estimate of an adult's escalator use, not a study figure. Strictly descriptive: no advice.
+
+| Claim (as worded in the script) | Source | DOI | Status | Checked |
+|---|---|---|---|---|
+| "The escalator is broken. You can see it isn't moving. You step on anyway. And your body still lurches forward." (the common experience of an odd, clumsy stumble when stepping onto a stationary escalator) | Reynolds, R. F., & Bronstein, A. M. (2003). The broken escalator phenomenon: Aftereffect of walking onto a moving platform. *Experimental Brain Research*, 151(3), 301–308. | 10.1007/s00221-003-1444-2 | robust (common experience, named by the authors) | Written from the channel's research notes (automatic flow, no web verification). |
+| "Your brain has ridden escalators thousands of times. So it learned a move: speed up, lean forward, brace for the pull." (stepping onto a moving surface needs a learned anticipatory adjustment: faster approach and forward trunk lean) | Reynolds & Bronstein (2003), as above; Bronstein, A. M., Bunday, K. L., & Reynolds, R. (2009). What the "broken escalator" phenomenon teaches us about balance. *Annals of the New York Academy of Sciences*, 1164, 82–88. | 10.1111/j.1749-6632.2009.03870.x | supported | as above |
+| "And it fires that move the moment you see those stairs." (the adaptation is context-specific: it is triggered by the sight of the moving-platform or escalator context) | Reynolds, R. F., & Bronstein, A. M. (2004). The moving platform aftereffect: Limited generalization of a locomotor adaptation. *Journal of Neurophysiology*, 91(1), 92–100.; Bronstein et al. (2009), as above. | 10.1152/jn.00495.2003 | supported | as above |
+| "In one lab study, volunteers walked onto a moving platform, again and again. Then the researchers switched it off and told them so. They knew it wouldn't move. They still walked on faster, and swayed forward." (after repeated trials onto a moving sled, participants warned that it was now stationary still approached faster and showed a forward trunk overshoot on the first trials) | Reynolds & Bronstein (2003), as above. | 10.1007/s00221-003-1444-2 | one study, replicated in the same lab (2004) | as above |
+| "Researchers call it the broken escalator phenomenon." | Reynolds & Bronstein (2003), as above. | 10.1007/s00221-003-1444-2 | name of the effect | as above |
+| "One leading idea: your brain launches the move it predicted before it checks what's really there. And knowing doesn't switch it off." (the aftereffect is attributed to a predictive, feed-forward motor program that is not cancelled by declarative knowledge) | Bronstein et al. (2009), as above; Reynolds & Bronstein (2003), as above. | 10.1111/j.1749-6632.2009.03870.x | interpretation, hedged | as above |
+
+Notes
+
+- The effect fades after a few trials in the lab; the script does not claim it lasts.
+- People are the kit's faceless figures; the escalator and platform were drawn for this video. No references on screen.

@@ -1,0 +1,20 @@
+{
+  "slug": "broken-escalator",
+  "topic": "The broken escalator phenomenon: you step onto a stopped escalator and still lurch, because the brain launches the learned move before it checks what is really there",
+  "format": "why-you",
+  "title": "Why a stopped escalator makes you stumble",
+  "beats": [
+    { "id": "hook",    "say": "The escalator is broken. You can see it isn't moving. You step on anyway.", "captions": "off", "emph": ["broken"], "pause": 0.15 },
+    { "id": "lurch",   "say": "And your body still lurches forward.", "emph": ["lurches"], "pause": 0.3 },
+    { "id": "why",     "say": "So why does this happen?", "captions": "off", "pause": 0.2 },
+    { "id": "habit",   "say": "Your brain has ridden escalators thousands of times.", "emph": ["thousands"], "pause": 0.1 },
+    { "id": "learned", "say": "So it learned a move: speed up, lean forward, brace for the pull.", "emph": ["move"], "pause": 0.15 },
+    { "id": "launch",  "say": "And it fires that move the moment you see those stairs.", "emph": ["fires"], "pause": 0.25 },
+    { "id": "lab",     "say": "In one lab study, volunteers walked onto a moving platform, again and again.", "emph": ["moving"], "pause": 0.15 },
+    { "id": "off",     "say": "Then the researchers switched it off and told them so.", "emph": ["off"], "pause": 0.2 },
+    { "id": "still",   "say": "They knew it wouldn't move. They still walked on faster, and swayed forward.", "emph": ["still"], "pause": 0.25 },
+    { "id": "name",    "say": "Researchers call it the broken escalator phenomenon.", "captions": "off", "pause": 0.2 },
+    { "id": "idea",    "say": "One leading idea: your brain launches the move it predicted before it checks what's really there.", "emph": ["predicted", "checks"], "pause": 0.25 },
+    { "id": "loop",    "say": "And knowing doesn't switch it off. Not even when...", "emph": ["knowing"] }
+  ]
+}
