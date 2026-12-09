@@ -4,7 +4,7 @@
  "height": 1920,
  "fps": 60.0,
  "duration": 45.68,
- "size_mb": 15.8,
+ "size_mb": 16.0,
  "vcodec": "h264",
  "pix_fmt": "yuv420p",
  "acodec": "aac",
