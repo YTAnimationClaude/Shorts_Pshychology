@@ -1,0 +1,37 @@
+{
+ "file": "videos/music-chills/out/final.mp4",
+ "width": 1080,
+ "height": 1920,
+ "fps": 60.0,
+ "duration": 46.43,
+ "size_mb": 19.3,
+ "vcodec": "h264",
+ "pix_fmt": "yuv420p",
+ "acodec": "aac",
+ "lufs": -14.0,
+ "true_peak_db": -1.4,
+ "transcript_match": 0.992,
+ "transcript_diffs": [
+  [
+   "arms",
+   "arm"
+  ]
+ ],
+ "contact_sheet": "videos/music-chills/out/qa-final.png",
+ "loop_seam_diff": 1.24,
+ "frames": 2786,
+ "frame_flashes_at": [],
+ "min_mean_luma": 26.6,
+ "dense_sheet": "videos/music-chills/out/qa-final-dense.png",
+ "audio_balance": {
+  "voice_db": -16.9,
+  "music_sfx_under_voice_db": -36.2,
+  "music_in_holds_db": null,
+  "sfx_peak_db": -13.7
+ },
+ "overall_wpm": 155,
+ "errors": [],
+ "warnings": [
+  "check pronunciation of: [('arms', 'arm')] (script -> heard)"
+ ]
+}
