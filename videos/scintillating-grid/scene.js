@@ -19,7 +19,7 @@ import { background, headline, label, kicker, fx, canvas, Lobe, place, C, svg, c
 
 export const tail = 0.3;
 export const thumbAt = 0;
-export const thumb = { line: 'HOW MANY\n*BLACK DOTS?*' };
+export const thumb = { line: 'HOW MANY\n*BLACK* *DOTS?*' };
 export const captionPos = { y: 1310, yQuiet: 1295 };
 
 const CX = 540, CY = 790;               // grid aperture centre
