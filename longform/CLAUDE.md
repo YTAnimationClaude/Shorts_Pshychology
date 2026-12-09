@@ -5,7 +5,7 @@ Long-form videos (about 10 minutes, 16:9, 1080p) for the same YouTube channel as
 ## Limits (owner, 2026-12-08)
 
 1. **Never touch** `main`, the Shorts pipeline (`short`, `tools/`, `engine/`, `videos/`), `publish/`, `.github/`, `ideas/` or the idea board. Copy from them into `longform/` if useful.
-2. **Voice: the free local voice only** (Kokoro `af_heart`). No ElevenLabs or other paid voice without the owner's explicit yes in chat. Subagents never call a paid voice.
+2. **Voice: the free local voice** (Kokoro `af_heart`) unless the owner says yes in chat to a paid take. The owner said yes to one ElevenLabs take for the first video (2026-12-09, Nichalia Schwartz, about 7,440 credits); it is cached in `video/build/elevenlabs/` (committed), so `tools/tts.py --engine elevenlabs` re-cuts and re-times it for free as long as the script text is unchanged. Changing narration text costs credits: never without a new yes. Subagents never call a paid voice.
 3. **No paid AI image or video service** without a key from the owner.
 4. **Nothing is published or scheduled**, no accounts are changed.
 5. **No YouTube downloads**, no other creators' footage or scripts.

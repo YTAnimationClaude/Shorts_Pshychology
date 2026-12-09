@@ -14,6 +14,14 @@ Alternates for a title test (thumbnail fixed):
 I read you 15 words. A minute later, most people remember one I never said. Five memory experiments you can run on yourself, the real studies behind them, and why your brain is built this way.
 
 CHAPTERS
+0:00 Listen to fifteen words
+1:42 Watch this scene
+2:03 Pick the real penny
+3:09 The morning after Challenger
+4:24 Three questions about the scene
+6:28 Lost in the mall
+7:41 Why memory works this way
+8:55 One last test
 
 #psychology #memory #brain
 
@@ -21,7 +29,7 @@ CHAPTERS
 false memory, memory test, psychology, brain, memory experiment, how memory works, Elizabeth Loftus, misinformation effect, flashbulb memory, lost in the mall, brain test, psychology experiment, memory illusion, Lobe and Behold
 
 ## Pinned comment
-Be honest: did you say yes to the word at 0:55? And did you catch the sign?
+Be honest: did you say yes to the word at 0:59? And did you catch the sign?
 
 ## Upload settings
 - Audience: not made for kids. Category: Education. Language: English (United States).
