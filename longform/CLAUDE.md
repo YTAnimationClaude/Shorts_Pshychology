@@ -7,7 +7,7 @@ Long-form videos (about 10 minutes, 16:9, 1080p) for the same YouTube channel as
 1. **Never touch** `main`, the Shorts pipeline (`short`, `tools/`, `engine/`, `videos/`), `publish/`, `.github/`, `ideas/` or the idea board. Copy from them into `longform/` if useful.
 2. **Voice: the free local voice** (Kokoro `af_heart`) unless the owner says yes in chat to a paid take. The owner said yes to one ElevenLabs take for the first video (2026-12-09, Nichalia Schwartz, about 7,440 credits); it is cached in `video/build/elevenlabs/` (committed), so `tools/tts.py --engine elevenlabs` re-cuts and re-times it for free as long as the script text is unchanged. Changing narration text costs credits: never without a new yes. Subagents never call a paid voice.
 3. **No paid AI image or video service** without a key from the owner.
-4. **Nothing is published or scheduled**, no accounts are changed.
+4. **Nothing is published or scheduled** without the owner's yes in chat for that video; no accounts are changed. The first video was posted and this folder merged to `main` on the owner's "post it and merge to main" (2026-12-09): through the Shorts publishing hub, with `videos/false-memory/post.json` (YouTube only) and the file on `media/false-memory`. The hub itself (`publish/`, `.github/`) is still never edited.
 5. **No YouTube downloads**, no other creators' footage or scripts.
 6. **Policy:** explain how the mind works; never diagnose, treat or advise; nothing that could harm viewers; no flashes above 3 per second; hedged, quantified wording ("in one study of 24", "about a third").
 7. **Subagents run on Opus 5.5 at high effort.**
