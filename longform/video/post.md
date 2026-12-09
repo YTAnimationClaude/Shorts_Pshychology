@@ -1,34 +1,38 @@
-# Post kit (nothing is published by this session)
+# Post kit: first long-form video (nothing is published by a production session)
 
-## Title (A/B set, title-only test)
-1. This Video Will Plant a False Memory in Your Brain
-2. You'll Probably Remember a Word I Never Said
-3. I Can Change Your Memory of the Last 10 Minutes
+## Title
+**This Video Will Plant a False Memory in Your Brain** (50 characters)
+
+Alternates for a title test (thumbnail fixed):
+- You'll Probably Remember a Word I Never Said
+- I Can Change Your Memory of the Last 10 Minutes
+
+## Thumbnail
+`thumbnail.png` on branch `longform-media/your-brain-is-guessing` (owner's pick, 2026-12-09: the balloon photo, "YOU REMEMBER THIS." / "NEVER HAPPENED"; source `video/chapters/thumb3.js`). The other three options stay there as `thumbnail-1/2/4.png`.
 
 ## Description
 I read you 15 words. A minute later, most people remember one I never said. Five memory experiments you can run on yourself, the real studies behind them, and why your brain is built this way.
 
-0:00 Listen to fifteen words
-1:41 Watch this scene
-2:02 Pick the real penny
-3:02 The morning after Challenger
-4:15 Three questions about the scene
-6:16 Lost in the mall
-7:28 Why memory works this way
-8:40 One last test
+CHAPTERS
 
 #psychology #memory #brain
 
-## Thumbnail
-Four options, `out/thumbnail-1.png` to `-4.png` (1280 x 720), built by `chapters/thumb1.js` to `thumb4.js`; the owner picks one.
+## Tags
+false memory, memory test, psychology, brain, memory experiment, how memory works, Elizabeth Loftus, misinformation effect, flashbulb memory, lost in the mall, brain test, psychology experiment, memory illusion, Lobe and Behold
 
-## Captions
-Upload `build/captions.srt` (made from the narration timings).
+## Pinned comment
+Be honest: did you say yes to the word at 0:55? And did you catch the sign?
 
-## Notes for the owner
-- The word "sleep" must not appear in the title, thumbnail, description or chapter names: it would spoil the first test.
-- Audience: not made for kids. All music and sound effects are synthesised in this repository.
-- Voice is the free local voice (Kokoro af_heart). A paid take would need the owner's yes.
+## Upload settings
+- Audience: not made for kids. Category: Education. Language: English (United States).
+- Captions: upload `captions.srt` (English), made from the narration timings.
+- Altered content: answer "No" (animation and a narrator's voice are not realistic altered content under YouTube's disclosure rule).
+- End screen: none (first long-form video). Cards: none.
+- After upload: set this video as the "Related video" on the Shorts about memory, so Shorts viewers can find it.
+
+## Rules for this video's text
+- The word "sleep" must not appear in the title, thumbnail, description, tags, chapters or pinned comment: it would spoil the first test. The same goes for "yield" and "pillow".
+- Every claim in the title and thumbnail happens in the video.
 
 ## Where the files are
-Finished video, thumbnail, voice track and captions: branch `longform-media/your-brain-is-guessing`. Everything is rebuilt from this branch with the commands in `longform/CLAUDE.md` (the 60 fps master, about 150 MB, is not stored; the stored MP4 is a two-pass 1080p60 encode under 95 MB).
+Finished video, thumbnail, voice track and captions: branch `longform-media/your-brain-is-guessing`. Everything is rebuilt from `longform/your-brain-is-guessing` with the commands in `longform/CLAUDE.md` (the 60 fps master, about 150 MB, is not stored; the stored MP4 is a two-pass 1080p60 encode under 95 MB).
