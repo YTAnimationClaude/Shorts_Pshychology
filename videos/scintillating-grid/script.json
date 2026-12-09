@@ -1,0 +1,21 @@
+{
+  "slug": "scintillating-grid",
+  "topic": "Scintillating grid: white dots at the crossings of a grey grid flash dark wherever you are not looking",
+  "format": "try-it",
+  "title": "Count the black dots in this grid",
+  "beats": [
+    { "id": "hook",   "say": "Count the black dots. You have five seconds.", "captions": "quiet", "pause": 0.2 },
+    { "id": "count",  "hold": 3.6 },
+    { "id": "ask",    "say": "How many? Ten? Thirty? They keep jumping around.", "emph": ["jumping"], "pause": 0.2 },
+    { "id": "reveal", "say": "There are zero black dots.", "captions": "off", "pause": 0.15 },
+    { "id": "proof",  "say": "Zoom in. Every single one is white.", "emph": ["white"], "pause": 0.1 },
+    { "id": "look",   "say": "Look straight at one, and it stays white. The dark ones only show up where you're not looking.", "emph": ["not"], "pause": 0.2 },
+    { "id": "name",   "say": "It's called the scintillating grid.", "emph": ["scintillating"], "pause": 0.15 },
+    { "id": "edge",   "say": "One leading idea: the edges of your vision see in big, blurry patches.", "emph": ["big"], "pause": 0.1 },
+    { "id": "blend",  "say": "Around each white dot, that patch is mostly black, so the dot comes out dark.", "emph": ["dark"], "pause": 0.1 },
+    { "id": "center", "say": "The center of your vision uses tiny patches, so it sees the dot as it is.", "emph": ["tiny"], "pause": 0.1 },
+    { "id": "debate", "say": "That's the textbook story. Researchers still argue over the details.", "pause": 0.25 },
+    { "id": "line",   "say": "Your sharp vision is tiny. The rest is your brain's best guess.", "captions": "off", "pause": 0.25 },
+    { "id": "loop",   "say": "Now count again." }
+  ]
+}
