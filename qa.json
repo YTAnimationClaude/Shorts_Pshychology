@@ -1,8 +1,8 @@
 {
  "transcript": {
   "script_words": 1349,
-  "heard_words": 1334,
-  "match": 0.9743,
+  "heard_words": 1330,
+  "match": 0.9705,
   "diffs": [
    {
     "script": "fifteen",
@@ -25,9 +25,14 @@
     "context": "like a sketch january"
    },
    {
-    "script": "ulric nicer",
-    "heard": "ulrich nyser",
+    "script": "ulric",
+    "heard": "ulrich",
     "context": "morning a psychologist named"
+   },
+   {
+    "script": "a hundred and six",
+    "heard": "106",
+    "context": "what were you doing"
    },
    {
     "script": "forty four",
@@ -40,9 +45,19 @@
     "context": "own first answers and"
    },
    {
-    "script": "forty four",
-    "heard": "44",
+    "script": "forty four one",
+    "heard": "44 1",
     "context": "and eleven of the"
+   },
+   {
+    "script": "four",
+    "heard": "4",
+    "context": "forty four one in"
+   },
+   {
+    "script": "zero",
+    "heard": "0",
+    "context": "one in four scored"
    },
    {
     "script": "eleventh",
@@ -50,7 +65,17 @@
     "context": "same pattern after september"
    },
    {
-    "script": "sixty",
+    "script": "people's",
+    "heard": "people",
+    "context": "eleventh within a year"
+   },
+   {
+    "script": "matched",
+    "heard": "match",
+    "context": "a year people's stories"
+   },
+   {
+    "script": "sixty percent",
     "heard": "60",
     "context": "first reports only about"
    },
@@ -85,16 +110,6 @@
     "context": "has been repeated for"
    },
    {
-    "script": "seven",
-    "heard": "7",
-    "context": "a part in about"
-   },
-   {
-    "script": "ten",
-    "heard": "10",
-    "context": "about seven out of"
-   },
-   {
     "script": "three hundred seventy five",
     "heard": "375",
     "context": "ten of the first"
@@ -105,11 +120,6 @@
     "context": "loftus tried that too"
    },
    {
-    "script": "five",
-    "heard": "5",
-    "context": "shopping mall at age"
-   },
-   {
     "script": "twenty four",
     "heard": "24",
     "context": "interviews six of the"
@@ -118,6 +128,11 @@
     "script": "twenty",
     "heard": "20",
     "context": "three another team showed"
+   },
+   {
+    "script": "ten",
+    "heard": "10",
+    "context": "balloon after three interviews"
    },
    {
     "script": "sixty three",
@@ -138,8 +153,8 @@
  },
  "file": {
   "path": "/home/user/Shorts_Pshychology/longform/video/out/false-memory.mp4",
-  "size_mb": 88.4,
-  "duration": 572.266667,
+  "size_mb": 89.5,
+  "duration": 588.566667,
   "streams": [
    {
     "codec_name": "h264",
@@ -159,12 +174,12 @@
   ]
  },
  "loudness": {
-  "lufs": -14.43,
-  "true_peak": -1.3,
-  "lra": 3.2
+  "lufs": -14.31,
+  "true_peak": -1.08,
+  "lra": 4.9
  },
  "flash": {
-  "frames": 34336,
+  "frames": 35314,
   "fps": 60.0,
   "large_luminance_transitions": 0,
   "max_opposing_changes_in_1s": 0,
