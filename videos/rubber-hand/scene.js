@@ -307,8 +307,8 @@ export default function build(ctx) {
   gsap.set(hL1, { autoAlpha: 0 });
   fx.words(tl, hL1, tLn - 0.05, { stagger: 0.08 });
   const tAg = cue('line:agree') - 0.1;
-  tl.to(bS, { x: 400, duration: 0.4, ease: ctx.EASE.move }, tAg);
-  tl.to(bF, { x: 680, duration: 0.4, ease: ctx.EASE.move }, tAg);
+  tl.to(bS, { x: 310, duration: 0.4, ease: ctx.EASE.move }, tAg);
+  tl.to(bF, { x: 770, duration: 0.4, ease: ctx.EASE.move }, tAg);
   for (const n of [aS, aF]) fx.fadeOut(tl, n, tAg, 0.15);
   ctx.sfx('thud', tAg + 0.05, { gain: 0.6 });
   lobe.lookTo(tl, tAg, 0, 0.6, 0.2);
