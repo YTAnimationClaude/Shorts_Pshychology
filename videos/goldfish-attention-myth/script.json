@@ -1,0 +1,21 @@
+{
+  "slug": "goldfish-attention-myth",
+  "topic": "The goldfish attention span myth: the 8-second statistic with no study behind it",
+  "format": "myth-or-real",
+  "title": "Your attention span is shorter than a goldfish's?",
+  "beats": [
+    { "id": "hook",    "say": "Your attention span is shorter than a goldfish's.", "captions": "off", "pause": 0.1 },
+    { "id": "rest",    "say": "Eight seconds for you. Nine for the fish.", "emph": ["Eight", "Nine"], "pause": 0.25 },
+    { "id": "guess",   "say": "Real or myth?", "captions": "off" },
+    { "id": "think",   "hold": 1.0 },
+    { "id": "origin",  "say": "It spread from a tech company's marketing report.", "emph": ["marketing"], "pause": 0.1 },
+    { "id": "trace",   "say": "That report took it from a statistics website, which names no study.", "emph": ["website", "no"], "pause": 0.2 },
+    { "id": "verdict", "say": "It's a myth.", "captions": "off", "pause": 0.25 },
+    { "id": "nospan",  "say": "There's no single attention span to measure. How long you can focus depends on the task.", "emph": ["single", "task"], "pause": 0.1 },
+    { "id": "task",    "say": "A dull list loses you fast. A good story holds you much longer.", "emph": ["fast", "longer"], "pause": 0.25 },
+    { "id": "fish",    "say": "And goldfish? In lab studies, they learn to press a lever for food,", "emph": ["lever"], "pause": 0.05 },
+    { "id": "hour",    "say": "even at one set hour of the day,", "emph": ["hour"], "pause": 0.05 },
+    { "id": "months",  "say": "and remember it for months.", "emph": ["months"], "pause": 0.3 },
+    { "id": "loop",    "say": "Nobody timed you. Nobody timed the fish. And still, you've heard it:", "emph": ["Nobody"] }
+  ]
+}
