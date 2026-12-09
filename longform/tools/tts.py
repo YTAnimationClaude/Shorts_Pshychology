@@ -109,9 +109,115 @@ def eleven_all(script, approved, dry):
     print(f"ElevenLabs: {el['voice_name']} ({el['model_id']}): {chars} characters ~ {int(chars * el.get('credits_per_char', 1))} credits, {len(heads)} requests")
     if dry: sys.exit(0)
     if not approved.strip(): sys.exit("REFUSED: the paid voice needs the owner's yes in chat; pass --owner-approved \"<their words>\"")
-    res = st.eleven_beats(fake, st.CFG, approved, VID / "build" / "elevenlabs")
+    st.eleven_beats(fake, st.CFG, approved, VID / "build" / "elevenlabs")      # pays only for requests not in the cache
     (VID / "build" / "elevenlabs_approval.txt").write_text(approved + "\n")
-    return {r["id"]: (r["audio"], r["spans"]) for r in res if not r.get("hold")}, heads, el["voice_name"]
+    return cut_paid(st, fake, VID / "build" / "elevenlabs"), heads, el["voice_name"]
+
+
+_wm = None
+def _whisper():
+    global _wm
+    if _wm is None:
+        from faster_whisper import WhisperModel
+        _wm = WhisperModel("small.en", device="cpu", compute_type="int8")
+    return _wm
+
+
+def cut_paid(st, fake, cache_dir):
+    """Cut each cached request into beats ONLY in the middle of real silences (never at the service's time marks,
+    which run late at sentence edges and split words: 4 stutters in the word list with the Shorts cutter).
+    Pieces keep the voice's own pauses, so joining them with no added silence reproduces the take exactly.
+    Word-list beats (ids w1..wN) are cut at the longest silences of their stretch, whatever the marks say."""
+    import base64, hashlib, subprocess, tempfile
+    el = st.CFG["elevenlabs"]; out = {}
+    for seg in st.eleven_segments(fake):
+        if not seg[0].get("say"): continue
+        body = {"text": st.eleven_text(seg), "model_id": el["model_id"], "voice_settings": el["voice_settings"]}
+        if el.get("seed") is not None: body["seed"] = el["seed"]
+        key = hashlib.sha256(json.dumps([el["voice_id"], body], sort_keys=True).encode()).hexdigest()[:16]
+        resp = json.loads((cache_dir / f"{key}.json").read_text()); al = resp.get("alignment") or resp["normalized_alignment"]
+        with tempfile.TemporaryDirectory() as td:
+            (Path(td) / "a.mp3").write_bytes(base64.b64decode(resp["audio_base64"]))
+            subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", f"{td}/a.mp3", "-ac", "1", "-ar", str(SR), f"{td}/a.wav"], check=True)
+            audio, _ = sf.read(f"{td}/a.wav", dtype="float32")
+        # Word times: the service's marks are up to 0.5 s late around pauses ("Yes. [pause] It was."), so the words are
+        # timed by local speech recognition on the request's audio instead (cached next to the response).
+        wj = cache_dir / f"{key}.words.json"
+        if wj.exists(): heard = json.loads(wj.read_text())
+        else:
+            from scipy.signal import resample_poly
+            heard = [(re.sub(r"[^a-z0-9']", "", w.word.lower()), float(w.start), float(w.end)) for sg in _whisper().transcribe(resample_poly(audio, 1, 3).astype(np.float32), beam_size=5, word_timestamps=True)[0] for w in sg.words]
+            heard = [h for h in heard if h[0]]; wj.write_text(json.dumps(heard))
+        want = [(re.sub(r"[^a-z0-9']", "", w["w"].lower()), bi) for bi, b in enumerate(seg) for w in split_words(b.get("tts", b["say"]))]
+        import difflib
+        tm = [None] * len(want)
+        for tag, i1, i2, j1, j2 in difflib.SequenceMatcher(None, [w for w, _ in want], [h[0] for h in heard], autojunk=False).get_opcodes():
+            if tag == "equal":
+                for q in range(i2 - i1): tm[i1 + q] = (heard[j1 + q][1], heard[j1 + q][2])
+            elif i2 > i1 and j2 > j1:                      # replaced words ("fifteen" heard as "15"): share the heard span
+                a0, a1 = heard[j1][1], heard[j2 - 1][2]
+                for q in range(i2 - i1): tm[i1 + q] = (a0 + (a1 - a0) * q / (i2 - i1), a0 + (a1 - a0) * (q + 1) / (i2 - i1))
+        known = [i for i, x in enumerate(tm) if x]
+        for i in range(len(tm)):                           # anything still unknown sits between its neighbours
+            if tm[i] is None:
+                pv = max((k for k in known if k < i), default=None); nx = min((k for k in known if k > i), default=None)
+                a0 = tm[pv][1] if pv is not None else 0.0; a1 = tm[nx][0] if nx is not None else len(audio) / SR
+                tm[i] = (a0, max(a0 + 0.02, min(a1, a0 + 0.4)))
+        parts = []
+        for bi, b in enumerate(seg):
+            idx = [i for i, (_, x) in enumerate(want) if x == bi]
+            parts.append((b, [(want[i][0], tm[i][0], tm[i][1]) for i in idx]))
+        hop = int(SR * 0.005); n = len(audio) // hop
+        db = 20 * np.log10(np.sqrt((audio[: n * hop].astype(np.float64).reshape(n, hop) ** 2).mean(axis=1)) + 1e-9)
+        quiet = db < max(np.percentile(db, 95) - 38, -62)
+        runs = []; i = 0                                   # silent runs (start, end) in seconds, at least 60 ms
+        while i < n:
+            if quiet[i]:
+                j = i
+                while j < n and quiet[j]: j += 1
+                if (j - i) * 0.005 >= 0.06: runs.append((i * 0.005, j * 0.005))
+                i = j
+            else: i += 1
+        snd = np.where(~quiet)[0]; t_first, t_last = snd[0] * 0.005, (snd[-1] + 1) * 0.005
+        def best_run(lo, hi):
+            c = [r for r in runs if r[1] > lo and r[0] < hi]
+            return max(c, key=lambda r: min(r[1], hi) - max(r[0], lo)) if c else None
+        ids = [b["id"] for b, _ in parts]; cuts = [None] * (len(parts) + 1)
+        cuts[0] = max(0.0, t_first - 0.05); cuts[-1] = min(len(audio) / SR, t_last + 0.10)
+        isw = [bool(re.fullmatch(r"w\d+", x)) for x in ids]
+        for k in range(1, len(parts)):
+            if isw[k - 1] and isw[k]: continue             # inside the word list: handled below
+            sa, sb = parts[k - 1][1], parts[k][1]
+            lo = (sa[-1][2] if sa else cuts[0]) - 0.12; hi = (sb[0][1] if sb else cuts[-1]) + 0.12
+            r = best_run(lo, hi)
+            cuts[k] = (r[0] + r[1]) / 2 if r else None
+        k = 0
+        while k < len(parts):                              # word list: the longest silences between its two outer cuts
+            if not isw[k]: k += 1; continue
+            m = k
+            while m < len(parts) and isw[m]: m += 1
+            lo, hi = cuts[k] if cuts[k] is not None else cuts[0], cuts[m] if cuts[m] is not None else cuts[-1]
+            inner = sorted(sorted([r for r in runs if r[0] > lo + 0.05 and r[1] < hi - 0.05], key=lambda r: r[0] - r[1])[: m - k - 1])
+            if len(inner) != m - k - 1: sys.exit(f"word list: found {len(inner)} silences for {m - k} words")
+            for q, r in enumerate(inner): cuts[k + 1 + q] = (r[0] + r[1]) / 2
+            k = m
+        # a boundary with no silence is not cut: the two beats stay glued (marked by cut None -> merged below)
+        k = 0
+        while k < len(parts):
+            m = k + 1
+            while cuts[m] is None: m += 1
+            c0, c1 = cuts[k], cuts[m]
+            piece = audio[int(c0 * SR):int(c1 * SR)].copy(); f = min(240, len(piece) // 2); fade = np.linspace(0, 1, f, dtype=np.float32); piece[:f] *= fade; piece[-f:] *= fade[::-1]
+            isl = np.where(~quiet[int(c0 / 0.005):int(c1 / 0.005)])[0]
+            for q in range(k, m):
+                b, spans = parts[q][0], parts[q][1]
+                if isw[q] and len(isl): spans = [(spans[0][0] if spans else b["say"], c0 + isl[0] * 0.005, c0 + (isl[-1] + 1) * 0.005)]
+                sp = [(t, min(max(s - c0, 0.0), c1 - c0), min(max(e - c0, 0.02), c1 - c0)) for t, s, e in spans]
+                # glued beats: the first carries the audio, the others carry none and share its clock
+                out[b["id"]] = (piece if q == k else np.zeros(0, np.float32), sp, 0.0 if q == k else -(c1 - c0), q != k or m - k > 1)
+            if m - k > 1: print(f"  no silence between {[ids[q] for q in range(k, m)]}: kept as one piece", file=sys.stderr)
+            k = m
+    return out
 
 
 def main():
@@ -126,7 +232,7 @@ def main():
     paid = None
     if a.engine == "elevenlabs":
         paid, heads, a.voice = eleven_all(script, a.owner_approved, a.dry_run)
-        gap = vcfg.get("gap_paid", 0.10)                 # pauses inside a request are the voice's own; this is added on top
+        gap = 0.0                                        # pauses inside a request are the voice's own; only script pauses are added
     parts, beats, chapters, t = [], [], [], 0.0
     def silence(d):
         nonlocal t
@@ -137,15 +243,19 @@ def main():
             if not b.get("say"):
                 h = float(b.get("hold", 0)); beats.append({"id": b["id"], "chapter": c["id"], "start": round(t, 3), "end": round(t + h, 3), "words": []}); silence(h); continue
             if paid is not None:
-                audio, spans = paid[b["id"]]
-                if b["id"] in heads and i > 0: silence(vcfg.get("gap", 0.3) - gap)       # between requests: a full sentence gap
+                audio, spans, shift, glued = paid[b["id"]]
+                if b["id"] in heads and i > 0: silence(vcfg.get("gap", 0.3))             # between requests: a full sentence gap
+                if shift: t += shift                                                      # glued to the previous beat: same clock
             else: audio, spans = cached(b.get("tts", b["say"]).strip(), a.voice, float(b.get("speed", speed)), cache)
             words = split_words(b["say"]); dur = len(audio) / SR
             if not spread(words, [(x, t + s, t + e) for x, s, e in spans], t, t + dur):
                 print(f"  note: '{b['id']}': {len(spans)} spoken tokens vs {len(words)} caption words -> proportional timing", file=sys.stderr)
             beats.append({"id": b["id"], "chapter": c["id"], "start": words[0]["s"], "end": words[-1]["e"], "words": words})
             parts.append(audio); t += dur
-            silence(float(b.get("pause", 0)) + (gap if i + 1 < len(c["beats"]) else 0))
+            if paid is not None and shift: t += -shift - dur
+            pz = float(b.get("pause", 0))
+            if paid is not None: pz = pz if pz >= 0.5 else 0.0           # the voice makes its own short pauses
+            silence(pz + (gap if i + 1 < len(c["beats"]) else 0))
         silence(float(c.get("tail", 0.6)))
         chapters.append({"id": c["id"], "title": c.get("title", ""), "start": round(c0, 3), "end": round(t, 3)})
     audio = np.concatenate(parts); audio = audio / (np.abs(audio).max() or 1.0) * 0.89
