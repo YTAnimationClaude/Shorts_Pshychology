@@ -128,6 +128,12 @@ export default function build(ctx) {
     saus.setAttribute('opacity', (half > 4 ? clamp((half - 4) / 40) * (1 - one) : 0).toFixed(3));
   });
 
+  // hook beat: point at the fingertips, then at the eyes' distance
+  const tipRings = [0, 1].map(() => { const c = svg('circle', { cx: 540, cy: FY, r: 20, fill: 'none', stroke: C.sun, 'stroke-width': 7, opacity: 0 }); over.appendChild(c); return c; });
+  fx.rings(tl, tipRings, cue('hook:tip') - 0.05, { r1: 60, r2: 170 });
+  ctx.sfx('pop', cue('hook:tip') - 0.05, { gain: 0.4 });
+  fx.pulse(tl, sub, cue('hook:eyes') - 0.1, { scale: 1.1 });
+
   // ---------------------------------------------------------- phase 2: look past them
   fx.out(tl, h1, tLook); fx.out(tl, sub, tLook);
   const h2 = headline(L, 'FOCUS *FAR*', { y: 262, size: 104 });
