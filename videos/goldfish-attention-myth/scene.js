@@ -146,7 +146,7 @@ export default function build(ctx) {
   [[-205, 40], [-160, 70], [-115, 25]].forEach(([x, hh]) => rep.appendChild(svg('rect', { x, y: 80 - hh * 1.4, width: 30, height: hh * 1.4, rx: 6, fill: C.cyan })));
   const repT = label(L, 'REPORT', { x: 540, y: 457, size: 28, color: C.paper, cls: 't-mono' });
   const repN = label(L, '8 SEC', { x: 620, y: 560, size: 104, color: C.coral, cls: 't-display' });
-  const tRep = cue('origin:marketing') - 0.15;
+  const tRep = cue('origin:tech') - 0.1;
   fx.in(tl, rep, tRep); fx.in(tl, repT, tRep + 0.05); fx.in(tl, repN, tRep + 0.12);
   ctx.sfx('pop', tRep, { gain: 0.6 });
 
@@ -289,7 +289,7 @@ export default function build(ctx) {
   tl.to(bowl, { x: BW.x, y: BW.y, scale: 1, duration: 0.45, ease: 'power3.inOut' }, tL - 0.2);
   tl.set(lever, { autoAlpha: 0 }, tL - 0.2);
   ctx.sfx('swish', tL - 0.2, { gain: 0.5 });
-  const tYou = cue('loop:you') - 0.25;
+  const tYou = cue('loop') - 0.1;
   tl.fromTo(sw, { autoAlpha: 0, x: SW.x, y: SW.y, scale: 0.7 }, { autoAlpha: 1, x: SW.x, y: SW.y, scale: 1, duration: 0.38, ease: ctx.EASE.in, immediateRender: false }, tYou);
   ctx.sfx('pop', tYou, { gain: 0.5 });
   const q1 = label(L, '?', { x: SW.x, y: SW.y + 6, size: 200, color: C.coral, cls: 't-display' });
