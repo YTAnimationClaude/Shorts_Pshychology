@@ -1,5 +1,6 @@
 {
-  "approved": false,
+  "approved": true,
+  "publish_at": "2026-12-15 18:00",
   "youtube": {
     "title": "Count the black dots in this grid",
     "description": "Try to count the black dots in this grid and they keep popping up wherever you are not looking, yet every dot on the screen is white. It's called the scintillating grid.\n\n#psychology #illusion #brain",
