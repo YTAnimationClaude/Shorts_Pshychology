@@ -1,0 +1,102 @@
+{
+  "slug": "drm-false-memory",
+  "topic": "Read a list of sleep-related words; most people later remember 'sleep', which was never shown (DRM false memory)",
+  "format": "try-it",
+  "title": "Read these words once. Then I'll test you.",
+  "beats": [
+    {
+      "id": "hook",
+      "say": "Read these words. Remember as many as you can.",
+      "captions": "quiet",
+      "pause": 0.2
+    },
+    {
+      "id": "list",
+      "hold": 7.2
+    },
+    {
+      "id": "test",
+      "say": "Quick test. Which of these were on the list?",
+      "captions": "off"
+    },
+    {
+      "id": "think",
+      "hold": 1.3
+    },
+    {
+      "id": "reveal",
+      "say": "Nap was there. Door wasn't. And sleep?",
+      "emph": [
+        "sleep"
+      ],
+      "pause": 0.2
+    },
+    {
+      "id": "never",
+      "say": "Sleep was never shown.",
+      "captions": "off",
+      "pause": 0.25
+    },
+    {
+      "id": "sure",
+      "say": "If you said yes, you're not alone.",
+      "pause": 0.1
+    },
+    {
+      "id": "study",
+      "say": "In one study, most people said yes to the missing word, almost as often as to real ones.",
+      "emph": [
+        "missing"
+      ],
+      "pause": 0.2
+    },
+    {
+      "id": "name",
+      "say": "A false memory, made in seconds.",
+      "captions": "off",
+      "pause": 0.2
+    },
+    {
+      "id": "why",
+      "say": "Every word you read points to sleep.",
+      "emph": [
+        "sleep"
+      ],
+      "pause": 0.1
+    },
+    {
+      "id": "gist",
+      "say": "One leading idea: your brain stores the gist, not each word.",
+      "emph": [
+        "gist"
+      ],
+      "pause": 0.1
+    },
+    {
+      "id": "lit",
+      "say": "Each word nudged sleep, so it feels familiar.",
+      "emph": [
+        "familiar"
+      ],
+      "pause": 0.1
+    },
+    {
+      "id": "tag",
+      "say": "And familiar gets mistaken for seen.",
+      "emph": [
+        "seen"
+      ],
+      "pause": 0.25
+    },
+    {
+      "id": "line",
+      "say": "Your memory kept the meaning, then filled in the word.",
+      "captions": "off",
+      "pause": 0.25
+    },
+    {
+      "id": "loop",
+      "say": "Still sure you saw it?"
+    }
+  ]
+}
