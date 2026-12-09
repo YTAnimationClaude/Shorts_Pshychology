@@ -1,0 +1,22 @@
+{
+  "slug": "afterimage-outline",
+  "topic": "Afterimage filling-in: stare at a two-colored star, then a black outline on gray fills with ghost color, and the outline decides which color",
+  "format": "try-it",
+  "title": "Stare at the dot. This black outline turns color",
+  "beats": [
+    { "id": "hook",    "say": "Stare at the white dot for eight seconds.", "captions": "quiet", "pause": 0.25 },
+    { "id": "promise", "say": "Don't move your eyes. When the colors disappear, keep staring.", "captions": "quiet", "emph": ["keep"], "pause": 0.3 },
+    { "id": "stare",   "hold": 3.6 },
+    { "id": "see",     "say": "There. Do you see color inside the lines?", "captions": "quiet", "pause": 0.5 },
+    { "id": "none",    "say": "The screen is only gray, with thin black lines.", "captions": "off", "pause": 0.2 },
+    { "id": "again",   "say": "Once more. Eyes on the dot. This time, watch the other lines.", "captions": "quiet", "pause": 0.2 },
+    { "id": "stare2",  "hold": 2.8 },
+    { "id": "now",     "say": "Now. A different color?", "captions": "quiet", "pause": 0.6 },
+    { "id": "name",    "say": "It's called a color afterimage.", "captions": "off", "pause": 0.1 },
+    { "id": "tired",   "say": "Color cells that stared at orange get tired. On gray, their opposite, blue, takes over for a moment.", "emph": ["tired", "blue"], "pause": 0.1 },
+    { "id": "spread",  "say": "That ghost color is faint and blurry. Your brain spreads it until it hits an edge.", "emph": ["edge"], "pause": 0.1 },
+    { "id": "study",   "say": "In one study, the same ghost changed color depending only on which lines were drawn.", "emph": ["lines"], "pause": 0.25 },
+    { "id": "edit",    "say": "Your eyes make the color. Your brain decides where it goes.", "captions": "off", "pause": 0.25 },
+    { "id": "loop",    "say": "Try it again." }
+  ]
+}
