@@ -1,0 +1,30 @@
+{
+ "file": "videos/goldfish-attention-myth/out/final.mp4",
+ "width": 1080,
+ "height": 1920,
+ "fps": 60.0,
+ "duration": 41.5,
+ "size_mb": 17.3,
+ "vcodec": "h264",
+ "pix_fmt": "yuv420p",
+ "acodec": "aac",
+ "lufs": -14.0,
+ "true_peak_db": -1.4,
+ "transcript_match": 1.0,
+ "transcript_diffs": [],
+ "contact_sheet": "videos/goldfish-attention-myth/out/qa-final.png",
+ "loop_seam_diff": 0.99,
+ "frames": 2490,
+ "frame_flashes_at": [],
+ "min_mean_luma": 27.4,
+ "dense_sheet": "videos/goldfish-attention-myth/out/qa-final-dense.png",
+ "audio_balance": {
+  "voice_db": -16.6,
+  "music_sfx_under_voice_db": -34.7,
+  "music_in_holds_db": null,
+  "sfx_peak_db": -11.7
+ },
+ "overall_wpm": 158,
+ "errors": [],
+ "warnings": []
+}
