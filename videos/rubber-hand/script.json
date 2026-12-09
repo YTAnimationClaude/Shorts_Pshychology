@@ -1,0 +1,20 @@
+{
+  "slug": "rubber-hand",
+  "topic": "The rubber hand illusion: synchronous brushing makes people feel a rubber hand as their own",
+  "format": "experiment",
+  "title": "They hid his real hand behind a screen",
+  "beats": [
+    { "id": "hook",   "say": "Your real hand is hidden behind a screen.", "captions": "off", "pause": 0.15 },
+    { "id": "rubber", "say": "In front of you, there's a rubber one.", "emph": ["rubber"], "pause": 0.2 },
+    { "id": "brush",  "say": "A researcher strokes both hands with brushes, at the exact same time.", "emph": ["same"], "pause": 0.15 },
+    { "id": "see",    "say": "You feel your hand, but you only see the fake one.", "pause": 0.2 },
+    { "id": "result", "say": "Within minutes, most people feel the brush on the rubber hand.", "emph": ["rubber"], "pause": 0.2 },
+    { "id": "point",  "say": "Asked to point at their real hand, they point toward the rubber one.", "emph": ["toward"], "pause": 0.2 },
+    { "id": "threat", "say": "In a later study, when the fake finger got bent back, their skin started to sweat.", "emph": ["sweat"], "pause": 0.2 },
+    { "id": "sync",   "say": "Stroke out of sync, and the feeling mostly fades.", "emph": ["fades"], "pause": 0.2 },
+    { "id": "name",   "say": "It's called the rubber hand illusion.", "captions": "off", "pause": 0.2 },
+    { "id": "why",    "say": "One leading idea: your brain decides what's your body by matching what you see with what you feel.", "emph": ["matching"], "pause": 0.2 },
+    { "id": "line",   "say": "Sight and touch agree, so the hand becomes yours.", "captions": "off", "pause": 0.3 },
+    { "id": "loop",   "say": "So, which hand is yours?", "captions": "off" }
+  ]
+}
