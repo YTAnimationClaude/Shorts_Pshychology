@@ -1,0 +1,21 @@
+{
+  "slug": "music-chills",
+  "topic": "Music chills: dopamine is released in the run-up to the peak of a favourite song and again at the peak",
+  "format": "why-you",
+  "title": "Why a song can give you goosebumps",
+  "beats": [
+    { "id": "hook",    "say": "The song builds. The hair on your arms stands up.", "captions": "off", "emph": ["stands"], "pause": 0.2 },
+    { "id": "shiver",  "say": "A shiver runs down your back.", "emph": ["shiver"], "pause": 0.3 },
+    { "id": "why",     "say": "So why can a sound give you goosebumps?", "captions": "off", "pause": 0.25 },
+    { "id": "scan",    "say": "In one study, people brought the songs that give them chills into a brain scanner.", "emph": ["chills"], "pause": 0.15 },
+    { "id": "dope",    "say": "Researchers tracked dopamine, a chemical tied to reward.", "emph": ["dopamine"], "pause": 0.15 },
+    { "id": "twice",   "say": "It was released twice.", "captions": "off", "pause": 0.25 },
+    { "id": "first",   "say": "First, in the seconds before the big moment, while your brain sees it coming.", "emph": ["before"], "pause": 0.15 },
+    { "id": "second",  "say": "Then again at the peak, when it finally lands.", "emph": ["peak"], "pause": 0.25 },
+    { "id": "same",    "say": "It's the same reward system that lights up for food.", "emph": ["food"], "pause": 0.2 },
+    { "id": "idea",    "say": "One leading idea: your brain keeps predicting what comes next.", "emph": ["predicting"], "pause": 0.15 },
+    { "id": "pay",     "say": "When the prediction comes true, it pays itself.", "emph": ["pays"], "pause": 0.2 },
+    { "id": "chill",   "say": "The chill is that payment, rippling out to your skin.", "emph": ["payment"], "pause": 0.25 },
+    { "id": "loop",    "say": "Your brain saw it coming. And every time...", "emph": ["coming"] }
+  ]
+}
