@@ -88,6 +88,7 @@ After any render, look at `out/qa-*.png` and `out/qa-*-dense.png` (contact sheet
 - `tools/` stage scripts: `tts.py`, `render.cjs`, `mix.py` + `sfx.py`, `check.py`, `sources.py`, `qa.py`, `preview.cjs`, `new.cjs`, `kit.py`, `share.sh`, `publish.sh`, `restore-narration.sh`, `assets.cjs`, `setup.sh`, `selftest.sh`.
 - `videos/<slug>/` one folder per Short: `script.json`, `scene.js`, `sources.md`, `post.md`, then `post.json` + `thumbnail.jpg` (from `./short kit`) and `published.json` (written by the hub); `build/` and `out/` are git-ignored.
 - `channel/` YouTube assets, texts, `voice.json`. `docs/` rules in detail (`PLAYBOOK.md` first). `research/` the four research reports.
+- `longform/` long-form videos (16:9, about 10 minutes) with their own rules in `longform/CLAUDE.md` and their own engine and tools; nothing in it is used by the Shorts pipeline. `videos/false-memory/` holds only the post kit of the first one for the hub.
 - `publish/`, `.github/workflows/`, `ideas/` the publishing hub and idea-board helpers (not edited by production sessions). `.claude/` the SessionStart hook that installs the toolchain in cloud sessions.
 - MP4s never go on `main`: `review/<slug>` for review, `media/<slug>` for the hub (keep each file under 95 MB). The pilot's first copies are on `media/pilot`.
 
