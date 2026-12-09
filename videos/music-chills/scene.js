@@ -26,7 +26,7 @@ import { background, headline, label, kicker, fx, canvas, arrow, Lobe, figure, p
 
 export const tail = 0.35;
 export const thumbAt = 0;
-export const thumb = { line: 'WHY A SONG GIVES YOU\n*GOOSEBUMPS*' };
+export const thumb = { line: 'WHY SONGS GIVE\nYOU *GOOSEBUMPS*' };
 export const captionPos = { y: 1310, yQuiet: 1290 };
 
 const ARM = '#3E4B8C', ARM_LITE = '#4C5AA6', HAIR = '#C9CDE6', BUMP = '#6573C2';
