@@ -19,7 +19,7 @@ import { background, headline, label, kicker, fx, canvas, ring, rings, stamp, Lo
 
 export const tail = 0.35;
 export const thumbAt = 0;
-export const thumb = { line: "I'LL TEST YOU\nIN *10 SECONDS*" };
+export const thumb = { line: "I'LL TEST YOU\nIN *10* *SECONDS*" };
 export const captionPos = { y: 1300, yQuiet: 1285 };
 
 const WORDS = ['BED', 'REST', 'AWAKE', 'TIRED', 'DREAM', 'SNOOZE', 'BLANKET', 'DOZE', 'SLUMBER', 'SNORE', 'NAP', 'YAWN'];
