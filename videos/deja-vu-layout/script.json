@@ -1,0 +1,19 @@
+{
+  "slug": "deja-vu-layout",
+  "topic": "Deja vu: a new place that copies the layout of one you forgot feels familiar, and the missing memory is the feeling",
+  "format": "why-you",
+  "title": "Why a new place feels like you've been there",
+  "beats": [
+    { "id": "hook",   "say": "You walk into a café you've never seen before.", "captions": "off", "pause": 0.15 },
+    { "id": "felt",   "say": "But you know this place. It's déjà vu.", "captions": "off", "emph": ["know"], "pause": 0.3 },
+    { "id": "why",    "say": "So why does this happen?", "captions": "off", "pause": 0.2 },
+    { "id": "lab",    "say": "In one study, people toured rooms in virtual reality, one after another.", "emph": ["virtual"], "pause": 0.15 },
+    { "id": "later",  "say": "Later, they walked into brand-new rooms.", "emph": ["brand-new"], "pause": 0.15 },
+    { "id": "copy",   "say": "Some secretly copied the layout of a room they'd seen. Same shapes, same spots, different things.", "emph": ["layout"], "pause": 0.2 },
+    { "id": "result", "say": "Those rooms gave people more déjà vu.", "emph": ["more"], "pause": 0.15 },
+    { "id": "forgot", "say": "Most of all when they couldn't recall the old room.", "emph": ["couldn't"], "pause": 0.25 },
+    { "id": "idea",   "say": "One leading idea: your brain spots the match, but can't find the memory it came from.", "emph": ["match", "memory"], "pause": 0.25 },
+    { "id": "gap",    "say": "So you get the feeling of knowing, with nothing behind it.", "emph": ["nothing"], "pause": 0.2 },
+    { "id": "loop",   "say": "Which is exactly what happens when..." }
+  ]
+}
