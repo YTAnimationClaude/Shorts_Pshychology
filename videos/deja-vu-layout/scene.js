@@ -248,7 +248,7 @@ export default function build(ctx) {
   const cardX = [210, 540, 870], cardY = 900;
   const seen = seenRooms.map(([k, l], i) => room(L, k, l, { x: cardX[i], y: cardY, s: S }));
   const seenTags = cardX.map((x, i) => label(T2, 'ROOM ' + (i + 1), { x, y: cardY + 125, size: 40, color: C.cyan, cls: 't-display' }));
-  const tTour = [cue('lab:toured') - 0.1, cue('lab:rooms') - 0.05, cue('lab:one') - 0.1];
+  const tTour = [cue('lab:toured') - 0.1, cue('lab:rooms') - 0.05, cue('lab:one#2') - 0.1];
   seen.forEach((c, i) => {
     gsap.set([c, seenTags[i]], { autoAlpha: 0 });
     fx.in(tl, c, tTour[i]); fx.in(tl, seenTags[i], tTour[i] + 0.05);
@@ -390,7 +390,7 @@ export default function build(ctx) {
   ctx.sfx('whoosh', tIdea - 0.2, { gain: 0.5 });
   const k3 = kicker(T2, 'ONE LEADING IDEA', { y: 340 });
   gsap.set(k3, { autoAlpha: 0 });
-  fx.in(tl, k3, cue('idea:leading') - 0.15);
+  fx.in(tl, k3, tIdea - 0.1);
   const S3 = 0.42, MX1 = 270, MX2 = 810, MY = 960;
   const mCard = room(L, CAFE, L1, { x: MX1, y: MY, s: S3, outline: C.sun });
   const mEmpty = emptyCard(L, { x: MX2, y: MY, w: RW * S3, h: RH * S3 });
