@@ -1,11 +1,13 @@
 // Chapter 4 (Color 3 / 6): no red pixels, then the dress.
 // A small scene (Lobe sitting on a table with a white mug, a lemon, a plant and a blue book) is drawn in TRUE colours
-// on a canvas, then filtered into a blue-green cast: out.R = 0.62 R - 25, out.G = 0.72 G + 72, out.B = 0.705 B + 77
-// (tuned from the brief's recipe so Lobe's coral lands on a near-neutral gray, R just below G, which reads as red
-// against the cyan "whites"; the brief's 0.35 R left Lobe teal-gray and it read as gray). Light falls off away from a
-// lamp above Lobe (applied in true colours before the cast), which helps the cast read as light, not paint.
-// Every pixel of the filtered scene has R below G (checked at build time and on rendered stills), so the
-// picture holds no red-dominant pixel, yet Lobe reads as reddish next to the cyan-looking "white" things.
+// on a full-frame canvas, then given a strong blue-green cast with a per-object recipe: Lobe's body (folds, highlight
+// and shading included, eyes excluded) becomes an EXACT neutral gray (R = G = B, from its true luma), everything else
+// goes through a multiplicative cyan filter (castR/G/B below) so whites come out clearly cyan. A neutral gray inside a
+// strong cyan cast is what reads as reddish (Kitaoka's gray strawberries), and it only works when the cast covers the
+// whole field: during l1-l2 the scene fills the frame, no navy, no card edge. Light falls off away from a lamp above
+// Lobe (applied in true colours before the cast), which helps the cast read as light, not paint.
+// Every pixel of the filtered scene has R <= G (checked at build time and on rendered stills), so the picture holds
+// no red-dominant pixel.
 // l3 picks Lobe's body pixel and shows it alone; l5 object x light = eye, then eye - light = object; l6 the white shirt
 // under a yellow lamp and in blue shade, then the scene minus its cast; l7-l9 the dress (our own drawing, never the
 // photo), the survey as pawns, the two assumed lights; l10 the bridge.
@@ -14,11 +16,14 @@ import { background, keyPhrase, tag, Lobe, fx, svgLayer, label, arrow, place, fi
 import { mkCanvas, picker, rgbStr } from './lib/c3c4.js';
 
 const TAU = Math.PI * 2;
-const DW = 1200, DH = 680, K = 1.35;       // scene drawn in a 1200 x 680 box, scaled by K
-const SW = Math.round(DW * K), SH = Math.round(DH * K);   // scene size (stage px, shown 1:1 at rest)
-const SX = 960, SY = 535;                  // scene centre on the stage at rest
+const DW = 1200, DH = 680, K = 1.6;        // scene drawn in a 1200 x 680 box, scaled by K (bottom 8 px cropped)
+const SW = 1920, SH = 1080;                // the scene canvas IS the frame at rest
+const SX = 960, SY = 540, OY = -30;       // OY: the drawing is lifted 30 px so the key phrases clear Lobe
 const COOL = '#E4F1F1';                    // cool white for text / picker during l1-l4 (no red-dominant pixel anywhere)
-export const filt = (r, g, b) => [Math.max(0, Math.round(0.62 * r - 25)), Math.min(255, Math.round(0.72 * g + 72)), Math.min(255, Math.round(0.705 * b + 77))];
+export const CAST = { m: [0.08, 0.72, 0.78], c: [0, 55, 62] };   // blue-green cast for everything but Lobe's body: out = m * in + c
+const ch = (v, k) => clamp(Math.round(CAST.m[k] * v + CAST.c[k]), 0, 255);
+export const filt = (r, g, b) => [ch(r, 0), ch(g, 1), ch(b, 2)];
+export const lobeGray = (r, g, b) => clamp(Math.round(1.0 * (0.2126 * r + 0.7152 * g + 0.0722 * b) + 12), 0, 255);
 
 // ---------------------------------------------------------------- drawing (true colours)
 const LOBE_BODY = 'M100 14 C132 6 166 22 176 52 C196 66 198 104 180 124 C178 152 152 172 124 166 C112 180 84 182 72 168 C44 172 20 152 22 124 C2 106 4 66 26 52 C34 22 68 6 100 14 Z';
@@ -42,9 +47,13 @@ export function drawLobe(g, x, y, s, { dx = 0, dy = 0.1, shade = false } = {}) {
   g.restore();
 }
 const LX = 430, LY = 250, LS = 1.7;        // Lobe in the scene
-function drawScene(g) {
-  g.save(); g.scale(K, K); drawScene0(g); g.restore();
-  // light falling off away from the lamp (true colours, before the cast): it makes the cast read as light
+function drawScene(g, withLobe = true) {
+  g.save(); g.translate(0, OY); g.scale(K, K); drawScene0(g, withLobe); g.restore(); light(g);
+}
+// Lobe alone on a transparent layer, same place and light as in the scene
+function drawLobeLayer(g) { g.save(); g.translate(0, OY); g.scale(K, K); drawLobe(g, LX, LY, LS, { shade: true }); g.restore(); light(g); }
+// light falling off away from the lamp (true colours, before the cast): it makes the cast read as light
+function light(g) {
   const d = g.getImageData(0, 0, SW, SH), lx = 600 * K, ly = 60 * K, s2 = 2 * Math.pow(560 * K, 2);
   for (let y = 0; y < SH; y++) for (let x = 0; x < SW; x++) {
     const I = 0.7 + 0.3 * Math.exp(-((x - lx) ** 2 + (y - ly) ** 2) / s2), o = (y * SW + x) * 4;
@@ -52,13 +61,13 @@ function drawScene(g) {
   }
   g.putImageData(d, 0, 0);
 }
-function drawScene0(g) {
+function drawScene0(g, withLobe) {
   const SW = DW, SH = DH;
   g.fillStyle = '#E2D9C8'; g.fillRect(0, 0, SW, SH);
   g.fillStyle = '#EAE3D5'; g.beginPath(); g.roundRect(700, -40, 560, 380, 50); g.fill();          // window light
   g.fillStyle = '#B9824F'; g.fillRect(0, 470, SW, 130);
   g.fillStyle = '#CC9662'; g.fillRect(0, 470, SW, 10);
-  g.fillStyle = '#8A5A30'; g.fillRect(0, 600, SW, 80);
+  g.fillStyle = '#8A5A30'; g.fillRect(0, 600, SW, 120);
   // contact shadows
   const sh = 'rgba(70,40,15,.35)';
   ell(g, 182, 556, 88, 13, 0, sh); ell(g, 362, 566, 84, 11, 0, sh); ell(g, 600, 566, 150, 18, 0, sh); ell(g, 912, 568, 72, 12, 0, sh); ell(g, 1074, 574, 62, 9, 0, sh);
@@ -74,7 +83,7 @@ function drawScene0(g) {
   g.fillStyle = '#2C54A6'; g.beginPath(); g.roundRect(280, 556, 168, 12, 5); g.fill();
   g.fillStyle = '#2C54A6'; g.fillRect(280, 520, 14, 48);
   // Lobe
-  drawLobe(g, LX, LY, LS, { shade: true });
+  if (withLobe) drawLobe(g, LX, LY, LS, { shade: true });
   // the hanging lamp above Lobe (a white shade: under the cast it glows blue-green)
   g.fillStyle = '#7A6A58'; g.fillRect(597, 0, 6, 52);
   g.fillStyle = '#F4F1EA'; g.beginPath(); g.moveTo(548, 104); g.lineTo(652, 104); g.lineTo(626, 50); g.lineTo(574, 50); g.closePath(); g.fill();
@@ -90,17 +99,30 @@ function drawScene0(g) {
   ell(g, 1074, 548, 58, 34, -0.1, '#D9A514'); ell(g, 1068, 543, 54, 30, -0.1, '#FFD23F'); ell(g, 1124, 541, 10, 7, -0.1, '#E6B52A'); ell(g, 1050, 532, 16, 7, -0.4, '#FFE38A');
 }
 
-function filtered(srcCanvas) {
-  const w = srcCanvas.width, h = srcCanvas.height, out = mkCanvas(w, h);
-  const d = srcCanvas.getContext('2d').getImageData(0, 0, w, h);
+// The cast. bg: the scene without Lobe (opaque), goes through filt(). lobe: Lobe alone (transparent around it); its
+// coral pixels (body, folds, highlight, shading: R - G large) become the exact neutral gray lobeGray(), its eye pixels
+// (paper, ink: R - G small) go through filt() like everything else, with a steep blend between the two. The Lobe layer
+// is then laid over the cast background with its own alpha. Every result has R <= G (gray: R = G), and so does any
+// blend of such pixels; the build stops if one does not.
+function castScene(bgCanvas, lobeCanvas) {
+  const w = bgCanvas.width, h = bgCanvas.height, out = mkCanvas(w, h);
+  const d = bgCanvas.getContext('2d').getImageData(0, 0, w, h), L = lobeCanvas.getContext('2d').getImageData(0, 0, w, h).data;
   let worst = -999;
   for (let i = 0; i < d.data.length; i += 4) {
-    const [r, g, b] = filt(d.data[i], d.data[i + 1], d.data[i + 2]);
+    let [r, g, b] = filt(d.data[i], d.data[i + 1], d.data[i + 2]);
+    const a = L[i + 3] / 255;
+    if (a > 0) {
+      const r0 = L[i], g0 = L[i + 1], b0 = L[i + 2];
+      const wv = clamp((r0 - g0 - 10) / 60), v = lobeGray(r0, g0, b0), f = filt(r0, g0, b0);
+      const lr = v * wv + f[0] * (1 - wv), lg = v * wv + f[1] * (1 - wv), lb = v * wv + f[2] * (1 - wv);
+      r = lr * a + r * (1 - a); g = lg * a + g * (1 - a); b = lb * a + b * (1 - a);
+      r = Math.round(r); g = Math.round(g); b = Math.round(b); if (r > g) r = g;   // guard against a rounding tie only
+    }
     d.data[i] = r; d.data[i + 1] = g; d.data[i + 2] = b;
-    worst = Math.max(worst, r - g);   // R < G everywhere: holds for any blend of these pixels too
+    worst = Math.max(worst, r - g);
   }
-  if (worst >= 0) throw new Error('c4: filtered scene has a pixel with R >= G: ' + worst);
-  out.g.putImageData(d, 0, 0); out.cv.worst = worst; return out.cv;
+  if (worst > 0) throw new Error('c4: cast scene has a pixel with R > G: ' + worst);
+  out.g.putImageData(d, 0, 0); return out.cv;
 }
 
 // ---------------------------------------------------------------- props (SVG)
@@ -130,39 +152,40 @@ export default function build(ctx) {
   background(ctx, { fixed: 0 });
   const world = ctx.layer('world', 10), lobeL = ctx.layer('lobe', 15), ui = ctx.layer('ui', 20);
   for (const l of [world, lobeL, ui]) tl.to(l, { opacity: 0, duration: 0.3, ease: 'none' }, ctx.dur - 0.3);
-  const t3 = tag(ui, 'Color 3 / 6'); fx.fadeIn(tl, t3, cue('l3') + 0.3, 0.4);   // the big scene covers its corner until l3 fx.fadeOut(tl, t3, cue('l7') - 0.3, 0.3);
+  const t3 = tag(ui, 'Color 3 / 6'); fx.fadeIn(tl, t3, cue('l3') + 0.4, 0.4); fx.fadeOut(tl, t3, cue('l7') - 0.3, 0.3);   // no UI over the full-frame scene
 
   // ------------------------------------------------------------ the scene: true -> filtered
   const tru = mkCanvas(SW, SH);
   drawScene(tru.g);          // fully opaque: the frame's CSS radius rounds the corners
-  const fil = filtered(tru.cv);
+  const bgc = mkCanvas(SW, SH); drawScene(bgc.g, false);
+  const lob = mkCanvas(SW, SH); drawLobeLayer(lob.g);
+  const fil = castScene(bgc.cv, lob.cv);
   const frame = (cv, w, h) => {
     const f = el('div', '', { width: w + 'px', height: h + 'px', borderRadius: '28px', overflow: 'hidden', boxShadow: '0 34px 60px rgba(2,4,14,.5), 0 6px 0 rgba(2,4,14,.35)' });
     Object.assign(cv.style, { position: 'absolute', left: '0px', top: '0px', width: w + 'px', height: h + 'px' }); f.appendChild(cv); return f;
   };
-  const scene = frame(fil, SW, SH); world.appendChild(scene); place(scene, SX, SY);
-  fx.in(tl, scene, 0.25, { dur: 0.45, from: 0.85 }); ctx.sfx('swish', 0.25, { gain: 0.4 });
+  const scene = frame(fil, SW, SH); world.appendChild(scene); place(scene, SX, SY); scene.style.borderRadius = '0px';
+  fx.fadeIn(tl, scene, 0.05, 0.6); ctx.sfx('swish', 0.1, { gain: 0.35 });      // full frame: fade, never a sudden cut
 
   // l1: what colour am I?
-  const what = keyPhrase(ui, 'What color am ~I?~', { x: 960, y: 910, size: 88, color: COOL });
-  fx.in(tl, what, cue('l1:What') - 0.15);
-  const think = thinkRing(ui, { x: 1480, y: 910, r: 36, width: 10, color: C.cyan }); gsap.set(think, { autoAlpha: 0 });
-  const thA = cue('l1.end') + 0.1, thB = cue('l2') - 0.1;
-  tl.to(think, { autoAlpha: 1, duration: 0.15 }, thA - 0.15); think.run(tl, thA, thB - thA); tl.to(think, { autoAlpha: 0, duration: 0.15 }, thB);
-  fx.out(tl, what, cue('l2') - 0.15);
-  // l2: red, probably
-  const red = keyPhrase(ui, '~Red,~ probably', { x: 960, y: 910, size: 88, color: COOL });
-  fx.in(tl, red, cue('l2:Red') - 0.12); fx.out(tl, red, cue('l2:My') - 0.12);
-  const coral = keyPhrase(ui, 'Warm ~coral~ red', { x: 960, y: 910, size: 88, color: COOL });
-  fx.in(tl, coral, cue('l2:warm') - 0.15); fx.out(tl, coral, cue('l3') - 0.2);
+  const KY = 915, KS = 72;                 // l1-l4: small key phrases near the bottom, cool white + cyan only
+  const what = keyPhrase(ui, 'What color am ~I?~', { x: 960, y: KY, size: KS, color: COOL });
+  fx.in(tl, what, cue('l1:What') - 0.15); fx.out(tl, what, cue('l2') - 0.45);
+  // l2: reddish, probably
+  const red = keyPhrase(ui, 'Not quite ~gray?~', { x: 960, y: KY, size: KS, color: COOL });
+  fx.in(tl, red, cue('l2:Not') - 0.12); fx.out(tl, red, cue('l2:little') - 0.15);
+  const warm = keyPhrase(ui, 'A little ~warm~', { x: 960, y: KY, size: KS, color: COOL });
+  fx.in(tl, warm, cue('l2:little') - 0.1); fx.out(tl, warm, cue('l2:Maybe') - 0.15);
+  const coral = keyPhrase(ui, 'Maybe a little ~pink~', { x: 960, y: KY, size: KS, color: COOL });
+  fx.in(tl, coral, cue('l2:Maybe') - 0.1); fx.out(tl, coral, cue('l3') - 0.2);
 
   // ------------------------------------------------------------ l3: pick Lobe's body, alone on the stage
-  const shrinkAt = cue('l3') - 0.25, SC = 0.47, SX2 = 560, SY2 = 450;
-  tl.to(scene, { x: SX2, y: SY2, scale: SC, duration: 0.7, ease: 'power3.inOut' }, shrinkAt);
+  const shrinkAt = cue('l3') - 0.25, SC = 0.4, SX2 = 560, SY2 = 450;
+  tl.to(scene, { x: SX2, y: SY2, scale: SC, borderRadius: '64px', duration: 0.7, ease: 'power3.inOut' }, shrinkAt);
   const at = (px, py) => [SX2 + (px - SW / 2) * SC, SY2 + (py - SH / 2) * SC];
   const fpix = fil.getContext('2d').getImageData(0, 0, SW, SH).data;
   const P = (x, y, d = fpix) => { const j = (Math.round(y) * SW + Math.round(x)) * 4; return [d[j], d[j + 1], d[j + 2]]; };
-  const lobePt = [(LX + 100 * LS) * K, (LY + 137 * LS) * K];   // between the eyes and the smile: plain body
+  const lobePt = [(LX + 100 * LS) * K, (LY + 137 * LS) * K + OY];   // between the eyes and the smile: plain body
   const lobeRGB = P(...lobePt);
   const big = el('div', '', { width: '300px', height: '300px', borderRadius: '36px', background: rgbStr(lobeRGB), boxShadow: '0 30px 54px rgba(2,4,14,.5)' });
   ui.appendChild(big); place(big, 1420, 360);
@@ -179,24 +202,26 @@ export default function build(ctx) {
   tl.fromTo(pRing, { attr: { r: 60 }, opacity: 0 }, { attr: { r: 17 }, opacity: 1, duration: 0.3, ease: 'power3.out', immediateRender: false }, pkAt);
   fx.draw(tl, pLine, pkAt + 0.15, 0.3);
   fx.in(tl, big, pkAt + 0.3); fx.in(tl, bigTxt, pkAt + 0.4); ctx.sfx('tick', pkAt + 0.3, { gain: 0.5 });
-  const none = keyPhrase(ui, 'Not one ~red~ pixel', { x: 960, y: 910, size: 88, color: COOL });
-  fx.in(tl, none, cue('l3:red') - 0.15); fx.out(tl, none, cue('l3:Every') - 0.1);
+  const none = keyPhrase(ui, 'No ~red~ or ~pink~ pixels', { x: 960, y: KY, size: KS, color: COOL });
+  fx.in(tl, none, cue('l3:red') - 0.15); fx.out(tl, none, cue('l3:My') - 0.1);
+  const plain = keyPhrase(ui, 'My body: plain ~gray~', { x: 960, y: KY, size: KS, color: COOL });
+  fx.in(tl, plain, cue('l3:My') - 0.05); fx.out(tl, plain, cue('l3:Everything') - 0.1);
   // more samples: the white mug, the lemon, the plant, the book, the wall
-  const samples = [[880, 500], [1074, 548], [182, 300], [360, 527], [300, 120]].map(([x, y]) => [x * K, y * K]);
+  const samples = [[880, 500], [1074, 548], [182, 300], [360, 527], [300, 120]].map(([x, y]) => [x * K, y * K + OY]);
   const chipX = (i) => 1420 + (i - 2) * 112;
   const chips = samples.map(([x, y], i) => {
     const c = el('div', '', { width: '92px', height: '92px', borderRadius: '18px', background: rgbStr(P(x, y)), boxShadow: '0 14px 26px rgba(2,4,14,.5)' });
-    ui.appendChild(c); place(c, chipX(i), 760); fx.in(tl, c, cue('l3:color') - 0.1 + i * 0.12, { dur: 0.3 }); ctx.sfx('tick', cue('l3:color') + i * 0.12, { gain: 0.3, pitch: i }); return c;
+    ui.appendChild(c); place(c, chipX(i), 760); fx.in(tl, c, cue('l3:Everything') - 0.1 + i * 0.12, { dur: 0.3 }); ctx.sfx('tick', cue('l3:Everything') + i * 0.12, { gain: 0.3, pitch: i }); return c;
   });
   const chipRings = rings(pkS, samples.map(([x, y]) => at(x, y)), { color: COOL, width: 6 });
-  chipRings.forEach((r, i) => fx.rings(tl, [r], cue('l3:color') - 0.1 + i * 0.12, { r1: 10, r2: 40, dur: 0.5 }));
-  const shade = keyPhrase(ui, 'Gray or ~blue-green~', { x: 960, y: 910, size: 88, color: COOL });
-  fx.in(tl, shade, cue('l3:gray') - 0.15); fx.out(tl, shade, cue('l4') - 0.15);
+  chipRings.forEach((r, i) => fx.rings(tl, [r], cue('l3:Everything') - 0.1 + i * 0.12, { r1: 10, r2: 40, dur: 0.5 }));
+  const shade = keyPhrase(ui, 'The rest: ~blue-green~', { x: 960, y: KY, size: KS, color: COOL });
+  fx.in(tl, shade, cue('l3:else') - 0.15); fx.out(tl, shade, cue('l4') - 0.15);
 
   // ------------------------------------------------------------ l4: your brain put it there
-  const notOn = keyPhrase(ui, 'Not on the ~screen~', { x: 960, y: 910, size: 88, color: COOL });
+  const notOn = keyPhrase(ui, 'Not on the ~screen~', { x: 960, y: KY, size: KS, color: COOL });
   fx.in(tl, notOn, cue('l4:isn\'t') - 0.15); fx.out(tl, notOn, cue('l4:Your') - 0.12);
-  const put = keyPhrase(ui, 'Your ~brain~ put it there', { x: 960, y: 910, size: 88, color: COOL });
+  const put = keyPhrase(ui, 'Your ~brain~ put it there', { x: 960, y: KY, size: KS, color: COOL });
   fx.in(tl, put, cue('l4:Your') - 0.05);
   fx.pulse(tl, scene, cue('l4:brain'), { scale: SC * 1.04 });
   const l4Out = cue('l5') - 0.25;
@@ -206,8 +231,10 @@ export default function build(ctx) {
   // ------------------------------------------------------------ l5: object x light = eye; eye - light = object
   const icon = (filter) => {
     const k = 0.95, w = Math.round(200 * k + 20), h = Math.round(224 * k + 20);
-    const c = mkCanvas(w, h); c.g.fillStyle = C.ink3; c.g.fillRect(0, 0, w, h); drawLobe(c.g, 10, 10, k, { dx: 0, dy: 0.1 });
-    return filter ? filtered(c.cv) : c.cv;
+    const c = mkCanvas(w, h); c.g.fillStyle = C.ink3; c.g.fillRect(0, 0, w, h);
+    const l = mkCanvas(w, h); drawLobe(l.g, 10, 10, k, { dx: 0, dy: 0.1 });
+    if (!filter) { c.g.drawImage(l.cv, 0, 0); return c.cv; }
+    return castScene(c.cv, l.cv);
   };
   const DY = 420, xs = [470, 960, 1450];
   const holder = (cv) => { const d = el('div', '', { width: cv.width + 'px', height: cv.height + 'px', borderRadius: '32px', overflow: 'hidden', boxShadow: '0 24px 44px rgba(2,4,14,.5)' }); Object.assign(cv.style, { position: 'absolute', left: '0px', top: '0px' }); d.appendChild(cv); world.appendChild(d); return d; };
@@ -281,7 +308,7 @@ export default function build(ctx) {
   for (const n of [pL, pR, lYL, lBS]) fx.out(tl, n, p6Out);
   const fil2 = mkCanvas(SW, SH); fil2.g.drawImage(fil, 0, 0);
   const tru2 = mkCanvas(SW, SH); tru2.g.drawImage(tru.cv, 0, 0);
-  const S6 = 0.43;
+  const S6 = 0.36;
   const sA = frame(fil2.cv, SW, SH); world.appendChild(sA); place(sA, 520, 420, { scale: S6 });
   const sB = frame(tru2.cv, SW, SH); world.appendChild(sB); place(sB, 1400, 420, { scale: S6 });
   const ar6S = svgLayer(world); const ar6 = arrow(ar6S, 880, 420, 1040, 420, { color: C.sun, width: 10, bend: 0 }); gsap.set(ar6S, { autoAlpha: 0 });
@@ -293,14 +320,14 @@ export default function build(ctx) {
   const rm = cue('l6:removes') - 0.15;
   tl.set(ar6S, { autoAlpha: 1 }, rm); fx.draw(tl, ar6.path, rm, 0.35); fx.draw(tl, ar6.head, rm + 0.3, 0.15); fx.in(tl, castL, rm + 0.1);
   fx.in(tl, sB, rm + 0.45); fx.in(tl, lSee, rm + 0.55); ctx.sfx('whoosh', rm, { gain: 0.4 });
-  const left = keyPhrase(world, "What's left looks _red_", { x: 960, y: 880, size: 88 });
+  const left = keyPhrase(world, "What's left looks _warm_", { x: 960, y: 880, size: 88 });
   fx.in(tl, left, cue('l6:what\'s') - 0.12);
   const l6Out = cue('l7') - 0.25;
   for (const n of [sA, sB, ar6S, castL, lSee, left]) fx.out(tl, n, l6Out);
 
   // ------------------------------------------------------------ l7: you never notice... until the dress
   const lobe = Lobe(lobeL, { x: 960, y: 450, size: 320 }); lobe.idle(ctx); lobe.look(0, 0);
-  fx.in(tl, lobe, cue('l7') - 0.1, { dur: 0.45 });
+  fx.in(tl, lobe, cue('l7') + 0.1, { dur: 0.45 });
   const notice = keyPhrase(world, 'You never *notice*', { x: 960, y: 820, size: 92 });
   fx.in(tl, notice, cue('l7:never') - 0.15); fx.out(tl, notice, cue('l7:Until') - 0.12);
   const diff = keyPhrase(world, 'Brains guess *differently*', { x: 960, y: 820, size: 92 });

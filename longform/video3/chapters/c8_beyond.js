@@ -200,7 +200,7 @@ export default function build(ctx) {
   ctx.sfx('swish', cue('e1:six') - 0.2, { gain: 0.35 });
   const six = keyPhrase(world, '*6* colors', { x: 960, y: 800, size: 96 });
   fx.in(tl, six, cue('e1:six') - 0.1); fx.out(tl, six, cue('e1:painted') - 0.35);
-  const NAMED = ['e1:painted', 'e1:Lines', 'e1:red', 'e1:line', 'e1:green', 'e1:color'];
+  const NAMED = ['e1:painted', 'e1:Lines', 'e1:gray', 'e1:line', 'e1:green', 'e1:color'];
   NAMED.forEach((c, i) => {
     const at = cue(c) - 0.15;
     tl.to(tiles[i], { autoAlpha: 1, scale: 1.06, duration: 0.3, ease: 'back.out(2)' }, at);

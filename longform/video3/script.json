@@ -192,16 +192,16 @@
     },
     {
      "id": "l2",
-     "say": "Reddish, probably. Something like my usual coral."
+     "say": "Not quite gray, is it? A little warm. Maybe even a little pink."
     },
     {
      "id": "l3",
-     "say": "There isn't a single red pixel in this picture. Every color here is gray, or a shade of blue-green.",
+     "say": "There isn't a single red or pink pixel in this picture. My body is plain gray. Everything else is a shade of blue-green.",
      "pause": 0.6
     },
     {
      "id": "l4",
-     "say": "The red isn't on the screen. Your brain put it there.",
+     "say": "That warmth isn't on the screen. Your brain put it there.",
      "pause": 0.4
     },
     {
@@ -210,7 +210,7 @@
     },
     {
      "id": "l6",
-     "say": "That's why a white shirt looks white under a yellow lamp, and in the blue shade of a tree. Here, your brain sees a blue-green cast over everything, removes it, and what's left looks red.",
+     "say": "That's why a white shirt looks white under a yellow lamp, and in the blue shade of a tree. Here, your brain sees a blue-green cast over everything, removes it, and what's left looks warm.",
      "pause": 0.3
     },
     {
@@ -462,7 +462,7 @@
     },
     {
      "id": "e1",
-     "say": "That's six colors that weren't on your screen. A painted sky. Lines that colored a bowl of fruit. A red that was never red. A line through a hole. A green dot that didn't exist. And a color that glowed brighter than itself.",
+     "say": "That's six colors that weren't on your screen. A painted sky. Lines that colored a bowl of fruit. A gray that looked warm. A line through a hole. A green dot that didn't exist. And a color that glowed brighter than itself.",
      "music": "calm"
     },
     {
