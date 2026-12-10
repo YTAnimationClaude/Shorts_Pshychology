@@ -1,0 +1,190 @@
+{
+ "transcript": {
+  "script_words": 1606,
+  "heard_words": 1577,
+  "match": 0.9651,
+  "diffs": [
+   {
+    "script": "fourteen percent",
+    "heard": "14",
+    "context": "hearts came second at"
+   },
+   {
+    "script": "fifty two",
+    "heard": "52",
+    "context": "four cards out of"
+   },
+   {
+    "script": "eighteen hundred",
+    "heard": "1 800",
+    "context": "in studies of about"
+   },
+   {
+    "script": "twenty eight percent",
+    "heard": "28",
+    "context": "about eighteen hundred people"
+   },
+   {
+    "script": "researchers'",
+    "heard": "researcher's",
+    "context": "chance would give the"
+   },
+   {
+    "script": "twenty",
+    "heard": "20",
+    "context": "a real coin flipped"
+   },
+   {
+    "script": "twenty",
+    "heard": "20",
+    "context": "all the time in"
+   },
+   {
+    "script": "a hundred and eighteen",
+    "heard": "118",
+    "context": "he did this with"
+   },
+   {
+    "script": "ninety eight percent",
+    "heard": "98",
+    "context": "hundred and eighteen people"
+   },
+   {
+    "script": "ninety one percent",
+    "heard": "91",
+    "context": "card and of those"
+   },
+   {
+    "script": "a dollar ten",
+    "heard": "1 10",
+    "context": "and a ball cost"
+   },
+   {
+    "script": "a dollar",
+    "heard": "1",
+    "context": "total the bat costs"
+   },
+   {
+    "script": "ten cents",
+    "heard": "0 10",
+    "context": "if the ball were"
+   },
+   {
+    "script": "a dollar ten",
+    "heard": "1 10",
+    "context": "the bat would be"
+   },
+   {
+    "script": "a dollar twenty",
+    "heard": "1 20",
+    "context": "ten and together that's"
+   },
+   {
+    "script": "five cents",
+    "heard": "0 05",
+    "context": "twenty the ball costs"
+   },
+   {
+    "script": "a dollar and five",
+    "heard": "1 05",
+    "context": "cents the bat costs"
+   },
+   {
+    "script": "a dollar ten",
+    "heard": "1 10",
+    "context": "dollar and five together"
+   },
+   {
+    "script": "fifty nine",
+    "heard": "59",
+    "context": "has been tested in"
+   },
+   {
+    "script": "seventy thousand",
+    "heard": "70 000",
+    "context": "studies on more than"
+   },
+   {
+    "script": "a dollar ten a dollar",
+    "heard": "1 10 1",
+    "context": "for an easier one"
+   },
+   {
+    "script": "nineteen forties",
+    "heard": "1940s",
+    "context": "word in the late"
+   },
+   {
+    "script": "forer",
+    "heard": "forrer",
+    "context": "a psychologist named bertram"
+   },
+   {
+    "script": "thirty nine",
+    "heard": "39",
+    "context": "named bertram forer gave"
+   },
+   {
+    "script": "four point three",
+    "heard": "4 3",
+    "context": "average answer was about"
+   },
+   {
+    "script": "two thousand five",
+    "heard": "2005",
+    "context": "is yours right in"
+   },
+   {
+    "script": "a hundred and twenty",
+    "heard": "120",
+    "context": "researchers in sweden showed"
+   },
+   {
+    "script": "researcher",
+    "heard": "researchers",
+    "context": "after each choice the"
+   },
+   {
+    "script": "sleight",
+    "heard": "light",
+    "context": "turns with a magician's"
+   }
+  ]
+ },
+ "file": {
+  "path": "/home/user/shorts_pshychology/longform/video2/out/read-your-mind.mp4",
+  "size_mb": 216.7,
+  "duration": 635.283333,
+  "streams": [
+   {
+    "codec_name": "h264",
+    "width": 1920,
+    "height": 1080,
+    "pix_fmt": "yuv420p",
+    "color_range": "tv",
+    "color_space": "bt709",
+    "r_frame_rate": "60/1"
+   },
+   {
+    "codec_name": "aac",
+    "sample_rate": "48000",
+    "channels": 2,
+    "r_frame_rate": "0/0"
+   }
+  ]
+ },
+ "loudness": {
+  "lufs": -14.05,
+  "true_peak": -0.63,
+  "lra": 3.9
+ },
+ "flash": {
+  "frames": 38117,
+  "fps": 60.0,
+  "large_luminance_transitions": 0,
+  "max_opposing_changes_in_1s": 0,
+  "at": 0.0,
+  "pass": true,
+  "transition_times": []
+ }
+}
