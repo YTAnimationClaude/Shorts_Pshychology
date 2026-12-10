@@ -1,0 +1,720 @@
+1
+00:00:00,350 --> 00:00:03,780
+In the next ten minutes, you're going to see colors that are not on
+
+2
+00:00:03,800 --> 00:00:04,550
+your screen.
+
+3
+00:00:04,740 --> 00:00:09,430
+No filters. No camera tricks. Your own brain is going to make them.
+
+4
+00:00:09,700 --> 00:00:13,770
+And at the very end, you'll see one color glow brighter than itself.
+
+5
+00:00:14,360 --> 00:00:18,430
+Let's start. Look at the little white dot in the middle of this picture.
+
+6
+00:00:18,660 --> 00:00:19,570
+Only the dot.
+
+7
+00:00:19,860 --> 00:00:23,520
+The colors are strange. Ignore them. Keep your eyes on the dot,
+
+8
+00:00:23,540 --> 00:00:24,830
+and hold still.
+
+9
+00:00:32,775 --> 00:00:35,005
+Don't look around. Just the dot.
+
+10
+00:00:42,385 --> 00:00:44,455
+Almost there. Keep still.
+
+11
+00:00:47,980 --> 00:00:50,070
+Now. Keep looking at the dot.
+
+12
+00:00:53,140 --> 00:00:57,370
+A blue sky. A yellow sun. Green hills.
+
+13
+00:00:59,400 --> 00:01:01,030
+Now look anywhere you like.
+
+14
+00:01:02,420 --> 00:01:05,710
+That picture was gray. Every single pixel.
+
+15
+00:01:06,140 --> 00:01:08,210
+Here it is, next to the real colors.
+
+16
+00:01:08,600 --> 00:01:10,990
+If you saw color in it, you're not alone.
+
+17
+00:01:11,300 --> 00:01:14,580
+Many people see it for a few seconds. If you didn't,
+
+18
+00:01:14,600 --> 00:01:18,710
+your eyes probably moved. It only works if you stay on the dot.
+
+19
+00:01:19,000 --> 00:01:20,960
+That's the first color that wasn't there.
+
+20
+00:01:20,980 --> 00:01:25,120
+Five more are coming, and each one shows a little more of how your
+
+21
+00:01:25,140 --> 00:01:26,350
+brain makes color.
+
+22
+00:01:27,470 --> 00:01:29,780
+So where did those colors come from?
+
+23
+00:01:30,130 --> 00:01:33,980
+At the back of your eye are millions of light sensors called cones.
+
+24
+00:01:34,370 --> 00:01:38,060
+There are three kinds. One responds most to reddish light,
+
+25
+00:01:38,150 --> 00:01:40,300
+one to greenish, one to bluish.
+
+26
+00:01:40,670 --> 00:01:44,340
+Every color you see is your brain comparing those three signals.
+
+27
+00:01:44,790 --> 00:01:47,780
+While you stared, the sky in that picture was orange.
+
+28
+00:01:48,190 --> 00:01:51,330
+The cones that respond most to orange light got hit by it,
+
+29
+00:01:51,350 --> 00:01:56,140
+over and over, in the same spot. So they turned their sensitivity down.
+
+30
+00:01:56,340 --> 00:01:59,970
+When the gray picture arrived, those spots reported a little less
+
+31
+00:01:59,990 --> 00:02:04,000
+orange than they should have. And gray, with some orange taken out,
+
+32
+00:02:04,050 --> 00:02:04,780
+looks blue.
+
+33
+00:02:05,310 --> 00:02:09,920
+But here's the stranger part. An afterimage is faint and blurry.
+
+34
+00:02:10,150 --> 00:02:13,430
+Yet you probably saw a clean sky, with sharp edges,
+
+35
+00:02:13,450 --> 00:02:14,920
+right down to the hills.
+
+36
+00:02:15,375 --> 00:02:19,205
+In one study, people stared at the same colored pattern twice.
+
+37
+00:02:19,695 --> 00:02:22,825
+Then different outlines were drawn on a gray screen.
+
+38
+00:02:23,275 --> 00:02:26,805
+The color they saw changed, depending only on the lines.
+
+39
+00:02:27,355 --> 00:02:31,055
+Your brain takes that faint tint and spreads it until it hits an
+
+40
+00:02:31,075 --> 00:02:34,785
+edge. It colors in the shapes it thinks are objects.
+
+41
+00:02:35,275 --> 00:02:38,815
+So what if we skip the staring, and just give your brain a little
+
+42
+00:02:38,835 --> 00:02:40,465
+color, and the edges?
+
+43
+00:02:41,725 --> 00:02:44,735
+Here's a black-and-white picture. A bowl of fruit,
+
+44
+00:02:44,885 --> 00:02:47,835
+a cup, a little plant. All gray.
+
+45
+00:02:48,365 --> 00:02:51,695
+Now I'll lay a few thin lines of color across it.
+
+46
+00:02:53,245 --> 00:02:56,145
+From where you're sitting, it probably looks like a color picture
+
+47
+00:02:56,165 --> 00:03:00,335
+now. Red apples. An orange. A green plant.
+
+48
+00:03:01,385 --> 00:03:06,085
+Let's zoom in. Look between the lines. Every one of those spaces is
+
+49
+00:03:06,105 --> 00:03:09,655
+still gray. The color is only in the lines.
+
+50
+00:03:10,045 --> 00:03:12,655
+Take the lines away, and it's black and white again.
+
+51
+00:03:12,905 --> 00:03:15,645
+Your eyes see brightness in fine detail,
+
+52
+00:03:15,665 --> 00:03:18,795
+but color only in broad, blurry strokes.
+
+53
+00:03:19,305 --> 00:03:22,025
+So a few lines of color, spread out by your brain,
+
+54
+00:03:22,045 --> 00:03:24,455
+are enough to paint a whole shape.
+
+55
+00:03:24,885 --> 00:03:28,705
+Engineers have known this for decades. Almost every video you watch
+
+56
+00:03:28,725 --> 00:03:32,985
+online, including this one, stores color at a quarter of the detail
+
+57
+00:03:33,005 --> 00:03:36,415
+of brightness. You've never noticed. That's the point.
+
+58
+00:03:37,025 --> 00:03:40,415
+So far, your brain has added color. Next,
+
+59
+00:03:40,465 --> 00:03:43,015
+it's going to put a color somewhere it isn't.
+
+60
+00:03:43,990 --> 00:03:47,415
+Here's me, under a strange blue-green light.
+
+61
+00:03:47,825 --> 00:03:48,955
+What color am I?
+
+62
+00:03:50,585 --> 00:03:55,135
+Not quite gray, is it? A little warm. Maybe even a little pink.
+
+63
+00:03:55,605 --> 00:03:58,995
+There isn't a single red or pink pixel in this picture.
+
+64
+00:03:59,325 --> 00:04:03,775
+My body is plain gray. Everything else is a shade of blue-green.
+
+65
+00:04:04,865 --> 00:04:08,575
+That warmth isn't on the screen. Your brain put it there.
+
+66
+00:04:08,925 --> 00:04:11,835
+The light that reaches your eye mixes two things:
+
+67
+00:04:11,965 --> 00:04:15,305
+the color of an object, and the color of the light falling on it.
+
+68
+00:04:15,325 --> 00:04:17,815
+Your brain can't measure them separately.
+
+69
+00:04:17,905 --> 00:04:20,755
+So it estimates the light, and takes it away.
+
+70
+00:04:21,205 --> 00:04:24,145
+That's why a white shirt looks white under a yellow lamp,
+
+71
+00:04:24,165 --> 00:04:28,625
+and in the blue shade of a tree. Here, your brain sees a blue-green
+
+72
+00:04:28,645 --> 00:04:32,795
+cast over everything, removes it, and what's left looks warm.
+
+73
+00:04:33,125 --> 00:04:36,155
+Usually this works so well you never notice.
+
+74
+00:04:36,605 --> 00:04:40,155
+Until brains guess differently. In two thousand fifteen,
+
+75
+00:04:40,545 --> 00:04:43,475
+a photo of a striped dress split the internet.
+
+76
+00:04:43,905 --> 00:04:47,775
+Some people saw blue and black. Others saw white and gold.
+
+77
+00:04:48,165 --> 00:04:50,835
+In one survey of about fourteen hundred people,
+
+78
+00:04:50,965 --> 00:04:55,375
+most saw it blue and black, and about three in ten saw white and gold.
+
+79
+00:04:55,765 --> 00:04:57,815
+Same pixels, different colors.
+
+80
+00:04:58,345 --> 00:05:02,095
+One leading idea is that it depends on the light each brain assumed.
+
+81
+00:05:02,365 --> 00:05:05,585
+Assume the dress is in bluish shade, take the blue away,
+
+82
+00:05:05,605 --> 00:05:08,485
+and it looks white and gold. Assume warm light,
+
+83
+00:05:08,505 --> 00:05:10,135
+and it looks blue and black.
+
+84
+00:05:10,525 --> 00:05:14,145
+Your brain doesn't show you the light. It shows you its best guess
+
+85
+00:05:14,165 --> 00:05:18,075
+about the world. And sometimes that guess covers a gap.
+
+86
+00:05:18,505 --> 00:05:18,895
+Literally.
+
+87
+00:05:20,225 --> 00:05:22,300
+There's a hole in your vision right now,
+
+88
+00:05:22,350 --> 00:05:24,970
+in each eye. You've had it your whole life,
+
+89
+00:05:24,990 --> 00:05:26,680
+and you've never seen it.
+
+90
+00:05:26,910 --> 00:05:29,560
+It's where the nerve leaves your eye for the brain.
+
+91
+00:05:29,790 --> 00:05:31,940
+There are no light sensors there at all.
+
+92
+00:05:32,330 --> 00:05:36,710
+Let's find yours. Close your left eye. With your right eye,
+
+93
+00:05:36,730 --> 00:05:38,800
+look only at the cross on the left.
+
+94
+00:05:39,970 --> 00:05:43,330
+Keep looking at the cross, and slowly move your head closer to the
+
+95
+00:05:43,350 --> 00:05:48,320
+screen, or farther away. On a TV, walk slowly toward it.
+
+96
+00:05:50,680 --> 00:05:53,080
+At some distance, I disappear.
+
+97
+00:05:56,190 --> 00:05:59,500
+And notice what's there instead. Not a black hole.
+
+98
+00:05:59,610 --> 00:06:01,020
+Just more background.
+
+99
+00:06:03,050 --> 00:06:05,760
+Now let's put a line through me. Same thing.
+
+100
+00:06:05,950 --> 00:06:07,680
+Find the spot where I vanish.
+
+101
+00:06:11,490 --> 00:06:13,960
+For many people, the line looks unbroken.
+
+102
+00:06:14,210 --> 00:06:16,600
+It runs straight through the place where I was,
+
+103
+00:06:16,630 --> 00:06:19,280
+even though there's no line there for your eye to see.
+
+104
+00:06:20,150 --> 00:06:24,670
+A French scientist, Edme Mariotte, found this blind spot in the sixteen
+
+105
+00:06:24,690 --> 00:06:28,360
+sixties. People had lived with it forever without noticing.
+
+106
+00:06:28,735 --> 00:06:33,785
+Why no hole? Your other eye covers it. But even with one eye closed,
+
+107
+00:06:33,875 --> 00:06:36,385
+your brain fills the gap with a best guess.
+
+108
+00:06:36,775 --> 00:06:39,725
+More of the same color. Lines that keep going.
+
+109
+00:06:39,995 --> 00:06:43,235
+So your brain fills in what's missing. Next,
+
+110
+00:06:43,255 --> 00:06:45,655
+it's going to remove a color that's really there,
+
+111
+00:06:45,675 --> 00:06:47,905
+and replace it with one that isn't.
+
+112
+00:06:48,895 --> 00:06:52,795
+Twelve soft pink dots in a circle. One at a time,
+
+113
+00:06:52,815 --> 00:06:56,145
+a dot goes missing, and the gap runs around the circle.
+
+114
+00:06:56,615 --> 00:07:00,045
+Look only at the cross in the middle. Don't follow the gap.
+
+115
+00:07:00,235 --> 00:07:01,205
+Just the cross.
+
+116
+00:07:07,670 --> 00:07:09,960
+What color is the dot that's running around?
+
+117
+00:07:14,370 --> 00:07:16,860
+Keep your eyes on the cross, and watch the pink.
+
+118
+00:07:24,855 --> 00:07:28,425
+For many people, a green dot races around the circle.
+
+119
+00:07:28,635 --> 00:07:31,615
+And the pink dots fade, until there's just green,
+
+120
+00:07:31,635 --> 00:07:33,205
+spinning on gray.
+
+121
+00:07:35,715 --> 00:07:39,225
+There is no green on the screen. Not one pixel.
+
+122
+00:07:40,135 --> 00:07:43,325
+Each pink dot leaves a faint afterimage when it goes.
+
+123
+00:07:43,735 --> 00:07:48,765
+Pink taken away from gray looks green. One green ghost after another,
+
+124
+00:07:48,875 --> 00:07:52,085
+and your brain stitches them into a single moving dot.
+
+125
+00:07:52,335 --> 00:07:55,465
+And the pink fades because nothing about it changes.
+
+126
+00:07:55,815 --> 00:08:00,555
+Your visual system responds to change. Show it the same soft blur
+
+127
+00:08:00,575 --> 00:08:03,545
+in the same place, and it stops reporting it.
+
+128
+00:08:03,735 --> 00:08:07,862
+A Swiss doctor, Ignaz Troxler, described this fading in eighteen oh
+
+129
+00:08:07,882 --> 00:08:12,365
+four. You rarely notice it, because your eyes are never truly still.
+
+130
+00:08:12,715 --> 00:08:16,565
+Even when you stare, they make tiny jumps that refresh the picture.
+
+131
+00:08:16,855 --> 00:08:20,835
+That's five colors that weren't there. The next one has only been
+
+132
+00:08:20,855 --> 00:08:23,245
+seen by a few people, in a lab.
+
+133
+00:08:24,325 --> 00:08:27,635
+Remember the three kinds of cones? Here's the catch.
+
+134
+00:08:28,165 --> 00:08:31,765
+The reddish and greenish ones respond to such similar light that
+
+135
+00:08:31,785 --> 00:08:34,675
+nothing in nature reaches the greenish ones alone.
+
+136
+00:08:35,185 --> 00:08:37,525
+So there's a signal your brain could receive,
+
+137
+00:08:37,545 --> 00:08:41,395
+that ordinary light never sends: greenish cones,
+
+138
+00:08:41,625 --> 00:08:42,715
+firing alone.
+
+139
+00:08:43,485 --> 00:08:46,665
+In twenty twenty-five, a team at the University of California,
+
+140
+00:08:46,685 --> 00:08:48,355
+Berkeley, sent it anyway.
+
+141
+00:08:48,725 --> 00:08:52,605
+First they mapped the cones in a small patch of each volunteer's
+
+142
+00:08:52,625 --> 00:08:55,995
+eye, one by one, to know which cone was which kind.
+
+143
+00:08:56,445 --> 00:08:59,615
+Then, tracking every tiny movement of the eye,
+
+144
+00:08:59,765 --> 00:09:03,215
+they aimed a laser at just the greenish cones in that patch.
+
+145
+00:09:03,745 --> 00:09:08,145
+Five people looked into the device. They reported a color unlike any
+
+146
+00:09:08,165 --> 00:09:11,315
+they had seen. The team named it olo.
+
+147
+00:09:11,645 --> 00:09:15,285
+They described it as a blue-green of unprecedented saturation.
+
+148
+00:09:15,305 --> 00:09:18,915
+When they tried to match olo with ordinary light,
+
+149
+00:09:19,085 --> 00:09:22,195
+the only way was to wash it out, by adding white.
+
+150
+00:09:22,575 --> 00:09:27,640
+I can't show you olo. No screen can. Every pixel on your screen is
+
+151
+00:09:27,660 --> 00:09:30,390
+ordinary red, green and blue light.
+
+152
+00:09:30,540 --> 00:09:34,020
+But your brain has its own way of shifting the balance between your
+
+153
+00:09:34,040 --> 00:09:38,590
+cones. And it can make one ordinary color look like more than it is.
+
+154
+00:09:39,700 --> 00:09:43,670
+Last one. Look at the dot in the middle of this red circle.
+
+155
+00:09:44,000 --> 00:09:46,990
+Only the dot. Hold still for twenty seconds.
+
+156
+00:09:55,060 --> 00:09:57,030
+Keep going. Just the dot.
+
+157
+00:10:05,380 --> 00:10:07,490
+Get ready. Don't move your eyes.
+
+158
+00:10:08,500 --> 00:10:09,050
+Now.
+
+159
+00:10:12,740 --> 00:10:16,700
+Look where the red circle was. The circle and the background are now
+
+160
+00:10:16,720 --> 00:10:20,110
+exactly the same blue-green. The same pixels.
+
+161
+00:10:21,620 --> 00:10:25,260
+But for many people, the circle glows. A deeper,
+
+162
+00:10:25,280 --> 00:10:28,650
+more vivid blue-green than the very same color around it.
+
+163
+00:10:29,380 --> 00:10:32,650
+The stare turned down your reddish cones in that spot.
+
+164
+00:10:32,760 --> 00:10:36,700
+So for a few seconds, the same light looks more blue-green there than
+
+165
+00:10:36,720 --> 00:10:41,190
+anywhere else. It's nothing like olo. But it's the same lesson.
+
+166
+00:10:41,520 --> 00:10:44,890
+Change the balance between your cones, and you change the color.
+
+167
+00:10:45,180 --> 00:10:47,890
+That's six colors that weren't on your screen.
+
+168
+00:10:48,120 --> 00:10:51,630
+A painted sky. Lines that colored a bowl of fruit.
+
+169
+00:10:51,840 --> 00:10:55,230
+A gray that looked warm. A line through a hole.
+
+170
+00:10:55,480 --> 00:10:59,500
+A green dot that didn't exist. And a color that glowed brighter than
+
+171
+00:10:59,520 --> 00:11:00,170
+itself.
+
+172
+00:11:00,600 --> 00:11:04,170
+Here's what they share. Color isn't out there in the world.
+
+173
+00:11:04,560 --> 00:11:07,250
+Light has wavelengths. It doesn't have colors.
+
+174
+00:11:07,755 --> 00:11:11,245
+Color is what your brain makes when it compares three signals,
+
+175
+00:11:11,355 --> 00:11:13,705
+adjusts for the light it thinks is there,
+
+176
+00:11:13,815 --> 00:11:15,705
+and fills in what it can't see.
+
+177
+00:11:16,155 --> 00:11:19,615
+Most of the time, the guess is so good, it feels like looking through
+
+178
+00:11:19,635 --> 00:11:20,345
+a window.
+
+179
+00:11:20,855 --> 00:11:24,045
+Every color you've ever seen was made right there.
+
+180
+00:11:24,235 --> 00:11:25,205
+Behind your eyes.
+
