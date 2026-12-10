@@ -55,7 +55,7 @@ ch.append({"id": "c3_lines", "title": "A few lines of color", "music": "explain"
 # ---------------------------------------------------------------- 4. no red pixels: color constancy, and the dress
 ch.append({"id": "c4_light", "title": "No red here", "music": "explain", "beats": [
  S("l1", "Here's me, under a strange blue-green light. What color am I?", pause=1.4),
- S("l2", "Red, probably. My usual warm coral red."),
+ S("l2", "Reddish, probably. Something like my usual coral."),
  S("l3", "There isn't a single red pixel in this picture. Every color here is gray, or a shade of blue-green.", pause=0.6),
  S("l4", "The red isn't on the screen. Your brain put it there.", pause=0.4),
  S("l5", "The light that reaches your eye mixes two things: the color of an object, and the color of the light falling on it. Your brain can't measure them separately. So it estimates the light, and takes it away."),
