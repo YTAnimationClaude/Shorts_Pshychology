@@ -2,6 +2,22 @@
 
 Long-form videos (about 10 minutes, 16:9, 1080p) for the same YouTube channel as the Shorts. Everything for them lives in `longform/` on a `longform/<slug>` branch. The root `CLAUDE.md` describes the Shorts; its format rules do not apply here, but its policy rules do. The first video is `video/`: **"This Video Will Plant a False Memory in Your Brain"**.
 
+## Videos so far (each in its own folder; run every tool with `LF_VIDEO=<folder>`)
+
+| Folder | Title | Topic used | Published |
+|---|---|---|---|
+| `video/` | This Video Will Plant a False Memory in Your Brain | DRM list, misinformation, Challenger, lost in the mall | 2026-12-09 |
+| `video2/` | This Video Will Read Your Mind | card/digit/coin predictions, card forcing, bat-and-ball, Moses illusion, Barnum, choice blindness | 2026-12-10 |
+| `video3/` | This Video Will Make You See Colors That Aren't There | afterimage on a gray picture, color-line grid, color constancy (gray Lobe in a cyan cast), the dress, blind spot, lilac chaser and Troxler, the 2025 "olo" study, a red-circle stare | 2026-12-11 (YouTube `OZPLQjUT7Yc`) |
+
+Never reuse these topics. Research for the next one: `research/07` and `research/11` (landscape), `08`, `09`, `12` (science checks of unused topics), `13` (color claims). Video 3's chapter brief (`video3/BRIEF.md`) is a good model for briefing chapter-writing subagents (exact stimulus specs, pixel-exact claims checked on rendered stills).
+
+Lessons from video 3:
+- Check every "you will see X" against a full-size still before the paid take. The flat-vector version of Kitaoka's no-red-pixels picture did not read as red (Lobe looked gray); the narration was changed to what viewers actually see ("a little warm, maybe pink"). Narration changes are free until the paid take, so lock the script only after the chapters are reviewed.
+- Do not claim an afterimage is "more vivid than any screen can show" (no experiment supports it; `research/13` lists what must not be said).
+- The 60 fps master of an 11-minute video is about 165 MB: two-pass encode it (`-b:v 900k`, AAC 128k, same `-g` in both passes) to about 89 MB for `media/<slug>` and `longform-media/<slug>`.
+- The engine's stage hue drift (`background(ctx)`) was video 1's final test; video 3 used `background(ctx, { fixed: 0 })` because color was the subject.
+
 ## Limits (owner, 2026-12-08)
 
 1. **Never touch** `main`, the Shorts pipeline (`short`, `tools/`, `engine/`, `videos/`), `publish/`, `.github/`, `ideas/` or the idea board. Copy from them into `longform/` if useful.
