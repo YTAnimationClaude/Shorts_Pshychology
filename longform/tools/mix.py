@@ -7,7 +7,7 @@ Music moods come from script.json: a chapter's "music" sets the mood at its star
 that beat. Ducking is driven by the script timings (not by the signal): the bed sits `--music-db` under the voice
 while a line is spoken and rises by 8 dB in gaps longer than 0.6 s (holds, think time).
 """
-import argparse, json, re, subprocess, sys
+import argparse, json, os, re, subprocess, sys
 from pathlib import Path
 import numpy as np, soundfile as sf
 from scipy.signal import butter, sosfilt
@@ -17,7 +17,7 @@ sys.path.insert(0, str(HERE))
 from sfx import render_sfx
 from music import render_score, SR
 
-VID = HERE.parent / "video"
+VID = HERE.parent / os.environ.get("LF_VIDEO", "video")
 B = VID / "build"
 TARGET_I, TARGET_TP = -14.0, -1.5
 def db(x): return 10 ** (x / 20)
