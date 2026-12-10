@@ -23,7 +23,7 @@ import { background, headline, label, kicker, fx, canvas, Lobe, figure, arrow, r
 
 export const tail = 0.35;
 export const thumbAt = 0;
-export const thumb = { line: "YOU'VE NEVER BEEN HERE.\nSO WHY DO YOU *KNOW* IT?" };
+export const thumb = { line: 'BUT YOU *KNOW*\nTHIS PLACE' };
 export const captionPos = { y: 1300, yQuiet: 1285 };
 
 const RW = 860, RH = 600, FLOOR = 540;           // a room, in its own units
