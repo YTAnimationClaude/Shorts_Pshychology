@@ -53,7 +53,7 @@ ch.append({"id": "c3_lines", "title": "A few lines of color", "music": "explain"
 ]})
 
 # ---------------------------------------------------------------- 4. no red pixels: color constancy, and the dress
-ch.append({"id": "c4_light", "title": "No red here", "music": "explain", "beats": [
+ch.append({"id": "c4_light", "title": "A gray that looks warm", "music": "explain", "beats": [
  S("l1", "Here's me, under a strange blue-green light. What color am I?", pause=1.4),
  S("l2", "Not quite gray, is it? A little warm. Maybe even a little pink."),
  S("l3", "There isn't a single red or pink pixel in this picture. My body is plain gray. Everything else is a shade of blue-green.", pause=0.6),
@@ -112,7 +112,7 @@ ch.append({"id": "c7_olo", "title": "A color no one had seen", "music": "calm", 
 ]})
 
 # ---------------------------------------------------------------- 8. the color beyond the screen + ending
-ch.append({"id": "c8_beyond", "title": "More vivid than your screen", "tail": 1.3, "music": "stare", "beats": [
+ch.append({"id": "c8_beyond", "title": "Brighter than itself", "tail": 1.3, "music": "stare", "beats": [
  S("x1", "Last one. Look at the dot in the middle of this red circle. Only the dot. Hold still for twenty seconds.", pause=0.6),
  H("adapt1", 7.0),
  S("x2", "Keep going. Just the dot.", pause=0.3),

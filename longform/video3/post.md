@@ -9,15 +9,22 @@ Alternates for a title test (thumbnail fixed):
 
 ## Thumbnail
 Three options in `video3/out/` (sources `video3/chapters/thumb1.js`–`thumb3.js`), copied to branch `longform-media/see-colors`:
-1. **"THIS IS GRAY"** (recommended): Lobe in the blue-green cast that reads as coral.
-2. "STARE AT THE DOT": the strange-colored landscape with its dot.
-3. "THERE'S NO GREEN": the pink ring on gray with the green dot people report.
+1. **"THERE'S NO GREEN"** (recommended, used): the pink ring on gray with the green dot people report (`thumb3`).
+2. "STARE AT THE DOT": the strange-colored landscape with its dot (`thumb2`).
+3. "THIS IS GRAY": Lobe in the blue-green cast (`thumb1`).
 
 ## Description
-Six colors that are not on your screen, made by your own brain: a gray picture that turns blue and green, a few lines that color a whole bowl of fruit, a red with no red pixels, a hole in your vision, a green dot that doesn't exist, and one color that glows brighter than itself. Plus the 2025 experiment where five people saw a color they had never seen.
+Six colors that are not on your screen, made by your own brain: a gray picture that turns blue and green, a few lines that color a whole bowl of fruit, a gray that looks warm, a hole in your vision, a green dot that doesn't exist, and one color that glows brighter than itself. Plus the 2025 experiment where five people saw a color they had never seen.
 
 CHAPTERS
-{{CHAPTERS}}
+0:00 A gray picture
+1:26 Where the colors came from
+2:41 A few lines of color
+3:43 A gray that looks warm
+5:19 The hole in your vision
+6:48 The green dot
+8:23 A color no one had seen
+9:39 Brighter than itself
 
 #psychology #illusion #brain
 
