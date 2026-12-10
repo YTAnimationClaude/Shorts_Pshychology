@@ -11,13 +11,13 @@ script.json: { slug, voice: {speed, gap}, chapters: [{ id, title, lead, tail, be
   pause extra silence after the beat (s); hold = a silent beat of that many seconds (no say)
 timing.json: { duration, chapters: [{id, title, start, end}], beats: [{ id, chapter, start, end, words: [{w, s, e, p}] }] }
 """
-import argparse, hashlib, json, re, sys
+import argparse, hashlib, json, os, re, sys
 from pathlib import Path
 import numpy as np, soundfile as sf
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
-VID = ROOT / "video"
+VID = ROOT / os.environ.get("LF_VIDEO", "video")
 SR = 48000
 PUNCT = ".,!?;:…—"
 
@@ -178,7 +178,15 @@ def cut_paid(st, fake, cache_dir):
                 if (j - i) * 0.005 >= 0.06: runs.append((i * 0.005, j * 0.005))
                 i = j
             else: i += 1
-        snd = np.where(~quiet)[0]; t_first, t_last = snd[0] * 0.005, (snd[-1] + 1) * 0.005
+        snd = np.where(~quiet)[0]
+        last_word = max((h[2] for h in heard), default=0.0)
+        while len(snd) > 1:                                # a click alone after the last word (< 40 ms, > 0.2 s after it ends) is not speech
+            br = np.where(np.diff(snd) > 1)[0]
+            if not len(br): break
+            tail = snd[br[-1] + 1:]
+            if len(tail) * 0.005 < 0.04 and tail[0] * 0.005 > last_word + 0.2: snd = snd[:br[-1] + 1]; quiet[tail] = True
+            else: break
+        t_first, t_last = snd[0] * 0.005, (snd[-1] + 1) * 0.005
         def best_run(lo, hi):
             c = [r for r in runs if r[1] > lo and r[0] < hi]
             return max(c, key=lambda r: min(r[1], hi) - max(r[0], lo)) if c else None

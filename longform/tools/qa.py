@@ -9,11 +9,11 @@
 3. Loudness (integrated LUFS, true peak) of the final file; video stream facts; file size.
 4. Frames sheet (one frame every 10 s) and YouTube chapters from timing.json.
 """
-import argparse, difflib, json, re, subprocess, sys
+import argparse, difflib, json, os, re, subprocess, sys
 from pathlib import Path
 import numpy as np
 
-VID = Path(__file__).resolve().parent.parent / "video"
+VID = Path(__file__).resolve().parent.parent / os.environ.get("LF_VIDEO", "video")
 B, OUT = VID / "build", VID / "out"
 norm = lambda s: re.sub(r"[^a-z0-9' ]", " ", s.lower().replace("-", " ")).split()
 

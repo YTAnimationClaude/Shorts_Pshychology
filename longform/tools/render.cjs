@@ -15,7 +15,8 @@ const { spawn, spawnSync } = require('child_process');
 const { chromium } = require('playwright');
 
 const ROOT = path.resolve(__dirname, '..');
-const VID = path.join(ROOT, 'video');
+const VDIR = process.env.LF_VIDEO || 'video';
+const VID = path.join(ROOT, VDIR);
 const BUILD = path.join(VID, 'build');
 const GSAP = path.resolve(ROOT, '..', 'node_modules', 'gsap', 'dist', 'gsap.min.js');
 const MIME = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.json': 'application/json', '.ttf': 'font/ttf', '.png': 'image/png', '.jpg': 'image/jpeg', '.svg': 'image/svg+xml' };
@@ -86,7 +87,7 @@ function encodeArgs(fps, out, crf) {
   }
 
   const srv = await serve(); const port = srv.address().port;
-  const url = (id, mode = 'video') => `http://127.0.0.1:${port}/engine/player.html?chapter=${encodeURIComponent(id)}&mode=${mode}${o.free ? '&free=1' : ''}`;
+  const url = (id, mode = 'video') => `http://127.0.0.1:${port}/engine/player.html?chapter=${encodeURIComponent(id)}&mode=${mode}&base=/${VDIR}${o.free ? '&free=1' : ''}`;
   const browsers = [];
   const launch = async () => { const b = await chromium.launch({ args: LAUNCH_ARGS }); browsers.push(b); return b; };
   try {

@@ -8,10 +8,10 @@ every beat the last word must end before the beat boundary (the midpoint of the 
 timing.json would not do: we use the inserted pauses) and the next beat's first word must start after it.
 Reports beats whose last word is heard after, or whose first word is heard before, the silence the script put there.
 """
-import difflib, json, re, sys
+import difflib, json, os, re, sys
 from pathlib import Path
 import numpy as np, soundfile as sf
-VID = Path(__file__).resolve().parent.parent / "video"; B = VID / "build"
+VID = Path(__file__).resolve().parent.parent / os.environ.get("LF_VIDEO", "video"); B = VID / "build"
 norm = lambda s: re.sub(r"[^a-z0-9']", "", s.lower())
 
 def main():

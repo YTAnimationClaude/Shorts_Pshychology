@@ -1,0 +1,540 @@
+{
+ "slug": "read-your-mind",
+ "voice": {
+  "speed": 0.9,
+  "gap": 0.34
+ },
+ "chapters": [
+  {
+   "id": "c1_card",
+   "title": "Think of a card",
+   "lead": 0.35,
+   "music": "intro",
+   "beats": [
+    {
+     "id": "h1",
+     "say": "In the next ten minutes, I'm going to read your mind. Seven times."
+    },
+    {
+     "id": "h2",
+     "say": "And the last one is already written down. It's in this envelope.",
+     "pause": 0.2
+    },
+    {
+     "id": "h3",
+     "say": "It stays sealed until the very end."
+    },
+    {
+     "id": "h4",
+     "say": "Keep score. Every time I get you, count one.",
+     "pause": 0.4
+    },
+    {
+     "id": "k1",
+     "say": "Let's start. Think of a playing card. Any card in the whole deck.",
+     "music": "stare"
+    },
+    {
+     "id": "k2",
+     "say": "Don't just take the first one. Pick the card you really want. See it clearly.",
+     "pause": 2.0
+    },
+    {
+     "id": "k3",
+     "say": "Got it? Hold it there.",
+     "pause": 1.0,
+     "music": "silence"
+    },
+    {
+     "id": "k4",
+     "say": "Was it the ace of spades?",
+     "pause": 1.4
+    },
+    {
+     "id": "k5",
+     "say": "If it was, count one. You're in a big club.",
+     "music": "explain"
+    },
+    {
+     "id": "k6",
+     "say": "In one study, over a thousand students were asked to name a card. A quarter of them said the ace of spades."
+    },
+    {
+     "id": "k7",
+     "say": "The queen of hearts came second, at fourteen percent."
+    },
+    {
+     "id": "k8",
+     "say": "And more than half of everyone named one of just four cards. Out of fifty-two."
+    },
+    {
+     "id": "k9",
+     "say": "The researchers found these few cards are the easiest ones to bring to mind. And whatever comes to mind first feels like your own idea."
+    },
+    {
+     "id": "k10",
+     "say": "If I missed you, you're in the majority. But notice how it felt. You chose freely. You could have picked any card.",
+     "music": "calm"
+    },
+    {
+     "id": "k11",
+     "say": "Your choices feel free. They're also predictable. Both are true. This video lives in the gap between them."
+    }
+   ]
+  },
+  {
+   "id": "c2_number",
+   "title": "Pick a digit",
+   "music": "explain",
+   "beats": [
+    {
+     "id": "n1",
+     "say": "Read number two. Think of a single digit, zero to nine. Quick.",
+     "pause": 1.3,
+     "music": "silence"
+    },
+    {
+     "id": "n2",
+     "say": "Is it seven?",
+     "pause": 0.9
+    },
+    {
+     "id": "n3",
+     "say": "In studies of about eighteen hundred people, twenty-eight percent said seven. Nearly three times what pure chance would give.",
+     "music": "explain"
+    },
+    {
+     "id": "n4",
+     "say": "The researchers' explanation is the interesting part. Seven feels the most random."
+    },
+    {
+     "id": "n5",
+     "say": "It isn't at either end. It isn't in the middle. It isn't even. So when you reach for something random, you reach for seven."
+    },
+    {
+     "id": "n6",
+     "say": "Which makes it the least random answer there is."
+    },
+    {
+     "id": "n7",
+     "say": "If you know this one, it didn't get you. That's fine. Being random is about to get a lot harder."
+    }
+   ]
+  },
+  {
+   "id": "c3_coin",
+   "title": "Be a coin",
+   "music": "explain",
+   "beats": [
+    {
+     "id": "c1",
+     "say": "Read number three. You're a coin now."
+    },
+    {
+     "id": "c2",
+     "say": "Twenty boxes will light up, one at a time. For each one, say heads or tails out loud. As random as you can.",
+     "pause": 0.3
+    },
+    {
+     "id": "c3",
+     "say": "Ready? Go.",
+     "pause": 0.2,
+     "music": "stare"
+    },
+    {
+     "id": "flips",
+     "hold": 13.6
+    },
+    {
+     "id": "c4",
+     "say": "Done. Now think back. What was your longest streak? The most heads in a row, or the most tails.",
+     "pause": 1.6,
+     "music": "calm"
+    },
+    {
+     "id": "c5",
+     "say": "My guess is three or fewer. You never let it run to four.",
+     "pause": 0.6
+    },
+    {
+     "id": "c6",
+     "say": "Here's a real coin, flipped twenty times.",
+     "music": "explain"
+    },
+    {
+     "id": "c7",
+     "say": "Five tails in a row. Real coins do that all the time. In twenty flips, a streak of four or more turns up about three times out of four."
+    },
+    {
+     "id": "c8",
+     "say": "But when people try to be random, they avoid streaks. Streaks look like a pattern. So they switch sides too often."
+    },
+    {
+     "id": "c9",
+     "say": "In studies going back decades, the sequences people judge most random switch sides about two times in three. A real coin switches half the time."
+    },
+    {
+     "id": "c10",
+     "say": "Your brain is a pattern detector. It's built to notice streaks, because in the real world, a streak usually means something."
+    },
+    {
+     "id": "c11",
+     "say": "So it has a picture of what random should look like. Mixed. Even. Fair."
+    },
+    {
+     "id": "c12",
+     "say": "And that picture is just another pattern. Patterns can be predicted.",
+     "pause": 0.3
+    },
+    {
+     "id": "c13",
+     "say": "That's three reads. Check your score.",
+     "pause": 0.4
+    }
+   ]
+  },
+  {
+   "id": "c4_force",
+   "title": "The card he wanted",
+   "music": "calm",
+   "beats": [
+    {
+     "id": "f1",
+     "say": "So far, I've only been betting on what's most likely. Magicians go one step further. They decide what you'll pick before you pick it."
+    },
+    {
+     "id": "f2",
+     "say": "A psychologist and magician named Jay Olson took a deck of cards out to streets and college campuses."
+    },
+    {
+     "id": "f3",
+     "say": "He flipped through the deck in about half a second, and asked people to choose any card they saw.",
+     "music": "tension"
+    },
+    {
+     "id": "f4",
+     "say": "But one card was shown just a little longer than the rest."
+    },
+    {
+     "id": "f5",
+     "say": "He did this with a hundred and eighteen people. Ninety-eight percent chose that card."
+    },
+    {
+     "id": "f6",
+     "say": "And of those, ninety-one percent said the choice was completely free.",
+     "pause": 0.3,
+     "music": "calm"
+    },
+    {
+     "id": "f7",
+     "say": "Their eyes caught one card a fraction of a second longer. That's all. Then their sense of choosing showed up, and took the credit."
+    },
+    {
+     "id": "f8",
+     "say": "Remember that. Because the next two reads aren't about cards. They're about thinking. And they work on almost everyone."
+    }
+   ]
+  },
+  {
+   "id": "c5_fast",
+   "title": "Answer fast",
+   "music": "tension",
+   "beats": [
+    {
+     "id": "b1",
+     "say": "Read number four. Answer as fast as you can. Out loud."
+    },
+    {
+     "id": "b2",
+     "say": "A bat and a ball cost a dollar ten in total. The bat costs a dollar more than the ball. How much does the ball cost?",
+     "pause": 2.0,
+     "music": "silence"
+    },
+    {
+     "id": "b3",
+     "say": "I know the first number that popped into your head. Ten cents.",
+     "pause": 0.6
+    },
+    {
+     "id": "b4",
+     "say": "Even if you didn't say it, it showed up. That's the read.",
+     "music": "explain"
+    },
+    {
+     "id": "b5",
+     "say": "But it's wrong. If the ball were ten cents, the bat would be a dollar ten, and together that's a dollar twenty."
+    },
+    {
+     "id": "b6",
+     "say": "The ball costs five cents. The bat costs a dollar and five. Together, a dollar ten."
+    },
+    {
+     "id": "b7",
+     "say": "This puzzle has been tested in fifty-nine studies, on more than seventy thousand people. Ten cents kept showing up. And warnings to slow down often didn't stop it.",
+     "pause": 0.3
+    },
+    {
+     "id": "m1",
+     "say": "Read number five. Same rules. Fast.",
+     "music": "tension"
+    },
+    {
+     "id": "m2",
+     "say": "How many animals of each kind did Moses take on the ark?",
+     "pause": 1.8,
+     "music": "silence"
+    },
+    {
+     "id": "m3",
+     "say": "Two? It wasn't Moses who built the ark. It was Noah.",
+     "pause": 0.4,
+     "music": "explain"
+    },
+    {
+     "id": "m4",
+     "say": "In studies of this trick, people answered about half of questions like this without noticing the wrong name. Even people who knew it was Noah."
+    },
+    {
+     "id": "m5",
+     "say": "Your brain doesn't check every word. It checks whether the question roughly fits, then grabs the closest answer."
+    },
+    {
+     "id": "m6",
+     "say": "Moses fits well enough. The Bible, a flood, a man with a beard. Swap in a name that doesn't fit, and the trick stops working."
+    },
+    {
+     "id": "m7",
+     "say": "One leading idea is that the bat and ball fool you the same way. Your brain quietly swaps the hard question for an easier one. A dollar ten. A dollar more. Ten cents. Done."
+    },
+    {
+     "id": "m8",
+     "say": "And the fast answer doesn't arrive as a guess. It arrives feeling right. That feeling is what I'm reading.",
+     "pause": 0.3
+    }
+   ]
+  },
+  {
+   "id": "c6_reading",
+   "title": "A reading, just for you",
+   "music": "calm",
+   "beats": [
+    {
+     "id": "r1",
+     "say": "Read number six is personal. I've been watching how you answer. So let me tell you about yourself.",
+     "pause": 0.4,
+     "music": "stare"
+    },
+    {
+     "id": "r2",
+     "say": "You can be outgoing and friendly, but sometimes you'd rather be alone.",
+     "pause": 0.5
+    },
+    {
+     "id": "r3",
+     "say": "You have a lot of ability that you haven't used yet.",
+     "pause": 0.5
+    },
+    {
+     "id": "r4",
+     "say": "You can be hard on yourself. Sometimes harder than you need to be.",
+     "pause": 0.5
+    },
+    {
+     "id": "r5",
+     "say": "You like some change and variety, and you get restless when things feel too fixed.",
+     "pause": 0.5
+    },
+    {
+     "id": "r6",
+     "say": "And you're proud of thinking for yourself. You don't just take other people's word for things.",
+     "pause": 0.6
+    },
+    {
+     "id": "r7",
+     "say": "On a scale of zero to five, how well does that describe you?",
+     "pause": 2.0,
+     "music": "silence"
+    },
+    {
+     "id": "r8",
+     "say": "Here's the thing. Everyone watching this video got exactly the same reading. Word for word.",
+     "pause": 0.4,
+     "music": "explain"
+    },
+    {
+     "id": "r9",
+     "say": "In the late nineteen forties, a psychologist named Bertram Forer gave thirty-nine students a personality test. A week later, each of them got a personal profile."
+    },
+    {
+     "id": "r10",
+     "say": "Every student got the same text. He'd put it together from a book of horoscopes."
+    },
+    {
+     "id": "r11",
+     "say": "When he asked how well it fit, from zero to five, the average answer was about four point three."
+    },
+    {
+     "id": "r12",
+     "say": "The statements are vague, and mostly kind. Your brain does the rest. It searches your own life for moments that fit, finds them, and the sentence starts to feel written for you."
+    },
+    {
+     "id": "r13",
+     "say": "So I didn't read your mind there. You did. I just handed it something to fill in.",
+     "pause": 0.3,
+     "music": "calm"
+    }
+   ]
+  },
+  {
+   "id": "c7_swap",
+   "title": "The face you didn't pick",
+   "music": "calm",
+   "beats": [
+    {
+     "id": "s1",
+     "say": "But surely you know why you choose what you choose. That part, at least, is yours. Right?"
+    },
+    {
+     "id": "s2",
+     "say": "In two thousand five, researchers in Sweden showed a hundred and twenty people pairs of photos of faces, and asked which face was more attractive."
+    },
+    {
+     "id": "s3",
+     "say": "After each choice, the researcher slid the chosen photo across the table and asked: why did you pick this one?"
+    },
+    {
+     "id": "s4",
+     "say": "But on some turns, with a magician's sleight of hand, they handed over the other photo. The face the person had just turned down.",
+     "music": "tension"
+    },
+    {
+     "id": "s5",
+     "say": "Most of the time, nobody noticed. Roughly three swaps out of four went straight through."
+    },
+    {
+     "id": "s6",
+     "say": "And people explained their choice anyway. One man said he liked her earrings. The woman he had actually picked wasn't wearing any.",
+     "pause": 0.4,
+     "music": "calm"
+    },
+    {
+     "id": "s7",
+     "say": "The same team set up a jam-tasting stand in a supermarket. Taste two jams, pick your favorite, then taste it again and say why you like it.",
+     "music": "explain"
+    },
+    {
+     "id": "s8",
+     "say": "But the jars had a lid at both ends, and the second taste came from the jam they had turned down."
+    },
+    {
+     "id": "s9",
+     "say": "Even for flavors as different as cinnamon apple and bitter grapefruit, no more than half of the swaps were caught."
+    },
+    {
+     "id": "s10",
+     "say": "The reasons you give aren't always a record of how you chose. Sometimes they're a story your brain writes afterward, to explain whatever ended up in your hand."
+    },
+    {
+     "id": "s11",
+     "say": "And that story feels exactly the same as the truth.",
+     "pause": 0.4
+    },
+    {
+     "id": "s12",
+     "say": "Which brings us to the envelope.",
+     "pause": 0.3
+    }
+   ]
+  },
+  {
+   "id": "c8_vanish",
+   "title": "The envelope",
+   "tail": 1.3,
+   "music": "stare",
+   "beats": [
+    {
+     "id": "v1",
+     "say": "Last read. Here are six cards."
+    },
+    {
+     "id": "v2",
+     "say": "Pick one. Don't say it. Just look at it, and keep looking.",
+     "pause": 0.3,
+     "music": "silence"
+    },
+    {
+     "id": "stare",
+     "hold": 4.5
+    },
+    {
+     "id": "v3",
+     "say": "Now say your card in your head. Three times.",
+     "pause": 2.0
+    },
+    {
+     "id": "v4",
+     "say": "I'm going to take your card away.",
+     "pause": 0.6
+    },
+    {
+     "id": "v5",
+     "say": "Here are the cards that are left.",
+     "pause": 1.6
+    },
+    {
+     "id": "v6",
+     "say": "Your card is gone.",
+     "pause": 0.8
+    },
+    {
+     "id": "v7",
+     "say": "Now open the envelope.",
+     "pause": 0.6,
+     "music": "finale"
+    },
+    {
+     "id": "v8",
+     "say": "Your card is gone. Count one.",
+     "pause": 0.6
+    },
+    {
+     "id": "v9",
+     "say": "But look again. I didn't take your card. I took all of them. Not one of these five was in the first row.",
+     "music": "explain"
+    },
+    {
+     "id": "v10",
+     "say": "You were watching your card so closely that the others were barely stored. A blur of kings and queens. When the row came back, your brain checked one thing. Is my card there? It wasn't."
+    },
+    {
+     "id": "v11",
+     "say": "It works outside a video too. In one study, a stranger asking for directions was swapped for a different person in the middle of the conversation. Only seven of fifteen people noticed."
+    },
+    {
+     "id": "e1",
+     "say": "So. What's your score?",
+     "pause": 0.6,
+     "music": "calm"
+    },
+    {
+     "id": "e2",
+     "say": "Here's the honest answer. I can't read minds. I don't know a thing about you."
+    },
+    {
+     "id": "e3",
+     "say": "I didn't need to. Your mind reaches for the easiest card, and the number that feels random. It grabs the answer that feels right. It fills a vague reading with your own life. And it explains choices it never made."
+    },
+    {
+     "id": "e4",
+     "say": "And from the inside, every one of those felt like you, choosing freely.",
+     "pause": 0.4,
+     "music": "finale"
+    },
+    {
+     "id": "e5",
+     "say": "That's what makes your mind so easy to read."
+    }
+   ]
+  }
+ ]
+}
