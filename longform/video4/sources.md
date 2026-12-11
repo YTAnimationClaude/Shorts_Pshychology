@@ -1,0 +1,34 @@
+# Sources: "You're Seeing the Past Right Now. I Can Prove It"
+
+Every factual line of the narration (beat ids from `video4/mkscript.py`) and the source behind it. Background checks: `research/12-science-video3.md` package P, `research/05-experiments-and-sources.md` §9; claims re-checked on 2026-12-11 (Crossref for every DOI; abstracts or search extracts as marked). V = DOI checked on Crossref and the claim seen in the abstract; S = DOI checked, detail from abstract extracts or several matching secondary sources (full text not read); D = our own stimulus, checked on the rendered frames; C = our own arithmetic.
+
+| Beat | Claim in the narration | Source | Status |
+|---|---|---|---|
+| h1–h2, n2–n4 | What we see is built with a delay; the brain compensates by predicting and by reconstructing ("never sees the world live") | Hogendoorn 2022, *Trends in Cognitive Sciences* 26(2), 128–141, doi:10.1016/j.tics.2021.11.003; Nijhawan 2008, *Behavioral and Brain Sciences* 31(2), 179–198, doi:10.1017/S0140525X08003804 | V |
+| k1–k4 | A flash aligned with a moving dot is seen behind it (flash-lag); most people see it | Nijhawan 1994, *Nature* 370, 256–257, doi:10.1038/370256b0; Hubbard 2014, *Psychological Bulletin* 140(1), 308–338, doi:10.1037/a0032899; Eagleman & Sejnowski 2000 (below) | V |
+| k5 | "Lined up perfectly, in every frame" | Our stimulus: in each of the 2 frames of a flash the cyan dot is drawn at the yellow dot's angle in that frame | D |
+| k7 | Following the dot with the eyes weakens it | research/12 P1 (failure modes); Hubbard 2014 | S |
+| d1–d2 | Signals pass through stages, each taking time; it takes the brain a split second, on the order of a tenth of a second, to build what we see | Nijhawan 2008; Hogendoorn 2022; Thorpe et al. 1996 (below) | S |
+| d3 | One study: photos flashed for 20 ms, animal or not; brain signals diverged about 150 ms after the image | Thorpe, Fize & Marlot 1996, *Nature* 381, 520–522, doi:10.1038/381520a0 | V (150 ms), S (20 ms) |
+| d4 | A ball at 100 mph covers about 15 feet in a tenth of a second | 100 mph = 44.7 m/s = 146.7 ft/s; × 0.1 s = 14.7 ft | C |
+| d5 | One idea: the brain extrapolates moving objects forward; the flash is not extrapolated | Nijhawan 1994; Nijhawan 2008 | V |
+| d6–d7 | What is seen at the flash depends on events in the ~80 ms after it, including a reversal of the motion at the flash ("postdiction") | Eagleman & Sejnowski 2000, *Science* 287(5460), 2036–2038, doi:10.1126/science.287.5460.2036 | V |
+| d8 | Still debated; possibly both | Hubbard 2014 (review of competing accounts); Hogendoorn 2022 | V |
+| p1–p4 | Two dots of different colors flashed in turn at two places are seen by many as one dot moving and changing color midway (color phi) | Kolers & von Grünau 1976, *Vision Research* 16(4), 329–335, doi:10.1016/0042-6989(76)90192-9; Shimojo 2014, *Frontiers in Psychology* 5, 196, doi:10.3389/fpsyg.2014.00196 | S |
+| p5 | Nothing was shown in the middle: 150 ms yellow, 50 ms blank, 150 ms blue | Our stimulus | D |
+| p6–p7 | The change mid-way can only be filled in after the second dot (postdiction) | Shimojo 2014; Kolers & von Grünau 1976 | S |
+| p8 | Taps at the wrist then near the elbow are felt as hops up the arm, at places never touched (cutaneous rabbit) | Geldard & Sherrick 1972, *Science* 178(4057), 178–179, doi:10.1126/science.178.4057.178 | V |
+| p9 | One flash with two beeps is often seen as two flashes | Shams, Kamitani & Shimojo 2000, *Nature* 408, 788, doi:10.1038/35048669 | S |
+| j1 | About three eye jumps (saccades) a second; most last a few hundredths of a second | Wolf & Lappe 2021, *Cognitive Neurodynamics* 15, 547–568, doi:10.1007/s11571-020-09661-y; Rayner 1998, *Psychological Bulletin* 124(3), 372–422, doi:10.1037/0033-2909.124.3.372 | S |
+| j2–j5 | The smear during a saccade is not seen (saccadic suppression); views are stitched | Campbell & Wurtz 1978, *Vision Research* 18(10), 1297–1303, doi:10.1016/0042-6989(78)90219-5; Burr, Morrone & Ross 1994, *Nature* 371, 511–513, doi:10.1038/371511a0; Idrees et al. 2020, *Nature Communications* 11, 1977, doi:10.1038/s41467-020-15890-w | V |
+| j6–j10 | Stopped-clock illusion: in one study of 30 people, the first digit after a saccade seemed as long as 1-s digits when on for about 0.8–0.9 s (880 / 811 ms); the percept is extended backwards to cover the saccade | Yarrow, Haggard, Heal, Brown & Rothwell 2001, *Nature* 414, 302–305, doi:10.1038/35104551 (author version read in full for research/05) | V |
+| j8 | Hard to catch on a screen | research/05 §9 (screen saccades are small; effect scales with saccade size) | S |
+| j11–j12 | In a mirror you don't see your own eyes move; on a phone's front camera you often can, because the image arrives late | Dodge 1900, *Psychological Review* 7(5), 454–465, doi:10.1037/h0067215; Mathôt et al. 2015, *PeerJ* 3, e1150, doi:10.7717/peerj.1150; Michael Bach's "Saccadic Suppression" demonstration page | S |
+| l1 | Libet-style clock: one lap every 2.56 s | Libet et al. 1983 as described in Ivanof et al. 2022, *Scientific Reports* 12, 20044, doi:10.1038/s41598-022-23513-1 | S |
+| l5–l6 | Early 1980s, Benjamin Libet: watch a clock dot, move when you like, report the dot's position at the first urge; EEG; urge about 200 ms before the movement, readiness potential about 550 ms before | Libet, Gleason, Wright & Pearl 1983, *Brain* 106(3), 623–642, doi:10.1093/brain/106.3.623 | S |
+| l7 | Later, brain scans were said to predict a left/right choice seconds in advance | Soon, Brass, Heinze & Haynes 2008, *Nature Neuroscience* 11(5), 543–545, doi:10.1038/nn.2112 | V |
+| l8 | Other labs found the build-up again | Haggard & Eimer 1999, *Experimental Brain Research* 126, 128–133, doi:10.1007/s002210050722; Dominik et al. 2018, *Consciousness and Cognition* 65, 1–26, doi:10.1016/j.concog.2018.07.004 | S |
+| l9 | Prediction accuracy about 60% where chance is 50% | Soon et al. 2008; Lages & Jaworska 2012, *Frontiers in Psychology* 3, 56, doi:10.3389/fpsyg.2012.00056 | S |
+| l10 | 2012: the build-up may come from spontaneous background fluctuations crossing a threshold; time-locked averaging makes them look like a ramp | Schurger, Sitt & Dehaene 2012, *PNAS* 109(42), E2904–E2913, doi:10.1073/pnas.1210467109; Schurger et al. 2021, *Trends in Cognitive Sciences* 25(7), 558–570, doi:10.1016/j.tics.2021.04.001 | V |
+| l11 | One study: deliberate choices ($1,000 donations to non-profits) — the readiness potential was "strikingly absent" | Maoz, Yaffe, Koch & Mudrik 2019, *eLife* 8, e39787, doi:10.7554/eLife.39787 | V |
+| l12–l13 | The reported time of the urge (W) is itself a reconstructed judgment; the experiment cannot settle free will | Dominik, Mele, Schurger & Maoz 2024, *Neuroscience & Biobehavioral Reviews* 157, 105503, doi:10.1016/j.neubiorev.2023.105503; Dominik et al. 2018 | S |

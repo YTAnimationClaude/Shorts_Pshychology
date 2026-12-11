@@ -1,0 +1,632 @@
+1
+00:00:00,380 --> 00:00:03,755
+Everything you're looking at right now has already happened.
+
+2
+00:00:03,935 --> 00:00:08,465
+Only a fraction of a second ago. But your brain hides that from you.
+
+3
+00:00:08,485 --> 00:00:11,453
+And in the next ten minutes, I'm going to catch it in the act,
+
+4
+00:00:11,473 --> 00:00:13,810
+four times, on your own eyes.
+
+5
+00:00:14,190 --> 00:00:18,890
+At the end, you'll even try to catch the exact moment you decide something.
+
+6
+00:00:19,493 --> 00:00:21,835
+First one. Look at the cross in the middle.
+
+7
+00:00:21,855 --> 00:00:23,293
+Only the cross.
+
+8
+00:00:23,473 --> 00:00:26,653
+A yellow dot is circling it. Every so often,
+
+9
+00:00:26,673 --> 00:00:29,273
+a blue dot will flash right next to it.
+
+10
+00:00:34,853 --> 00:00:38,233
+Keep your eyes on the cross. When the blue dot flashes,
+
+11
+00:00:38,253 --> 00:00:41,478
+is it right beside the yellow one? Or behind it?
+
+12
+00:00:48,272 --> 00:00:50,827
+Most people see the flash a little behind.
+
+13
+00:00:50,847 --> 00:00:54,622
+Trailing, as if the yellow dot had already moved on.
+
+14
+00:00:55,202 --> 00:00:59,420
+Here's one of those flashes, frozen. They were lined up perfectly.
+
+15
+00:00:59,440 --> 00:01:02,252
+In every frame, every single time.
+
+16
+00:01:03,075 --> 00:01:06,842
+Same place, same moment. But your brain put the moving dot ahead of
+
+17
+00:01:06,862 --> 00:01:08,000
+the flash.
+
+18
+00:01:08,180 --> 00:01:11,047
+If you saw them lined up, you may have followed the dot with your
+
+19
+00:01:11,067 --> 00:01:14,110
+eyes. It works best with your eyes still,
+
+20
+00:01:14,130 --> 00:01:15,355
+on the cross.
+
+21
+00:01:15,548 --> 00:01:18,798
+So what's going on? Why would your brain move a dot?
+
+22
+00:01:20,058 --> 00:01:23,775
+Light hits the back of your eye, and your eye turns it into electrical
+
+23
+00:01:23,795 --> 00:01:24,883
+signals.
+
+24
+00:01:25,069 --> 00:01:27,261
+Those signals travel through your brain,
+
+25
+00:01:27,281 --> 00:01:30,724
+step by step, and every step takes time.
+
+26
+00:01:30,744 --> 00:01:33,674
+All together, it takes your brain a split second,
+
+27
+00:01:33,694 --> 00:01:37,144
+on the order of a tenth of a second, to build what you see.
+
+28
+00:01:37,324 --> 00:01:41,991
+In one study, people saw photos flashed for just twenty milliseconds.
+
+29
+00:01:42,011 --> 00:01:45,816
+Was there an animal in it? Their brain signals started to tell the
+
+30
+00:01:45,836 --> 00:01:49,429
+two apart about a hundred and fifty milliseconds after the photo
+
+31
+00:01:49,449 --> 00:01:53,074
+appeared. Fast. But not instant.
+
+32
+00:01:53,554 --> 00:01:56,159
+A tenth of a second sounds like nothing.
+
+33
+00:01:56,179 --> 00:02:00,159
+But moving things keep moving while your brain catches up.
+
+34
+00:02:00,179 --> 00:02:04,734
+A tennis ball served at a hundred miles an hour travels about fifteen
+
+35
+00:02:04,754 --> 00:02:06,929
+feet in a tenth of a second.
+
+36
+00:02:07,143 --> 00:02:10,074
+So one idea is that your brain predicts.
+
+37
+00:02:10,094 --> 00:02:14,398
+It pushes moving things forward, to where they probably are by now.
+
+38
+00:02:14,418 --> 00:02:18,023
+A flash comes out of nowhere, so there's nothing to push.
+
+39
+00:02:18,043 --> 00:02:19,844
+It gets left behind.
+
+40
+00:02:20,024 --> 00:02:23,104
+But there's a second idea, and it's stranger.
+
+41
+00:02:23,124 --> 00:02:27,216
+In one study, the moving dot sometimes changed direction right at
+
+42
+00:02:27,236 --> 00:02:31,441
+the flash. And what people saw at the flash depended on what the dot
+
+43
+00:02:31,461 --> 00:02:35,324
+did afterwards, in the next eighty milliseconds or so.
+
+44
+00:02:35,804 --> 00:02:39,334
+As if your brain waits a moment, collects what happens next,
+
+45
+00:02:39,354 --> 00:02:44,254
+and only then decides what you saw. Researchers call that postdiction.
+
+46
+00:02:44,434 --> 00:02:47,488
+Which idea is right? Scientists still argue,
+
+47
+00:02:47,508 --> 00:02:50,238
+and it may be some of both. But the waiting part,
+
+48
+00:02:50,258 --> 00:02:52,258
+you can catch on your own eyes.
+
+49
+00:02:53,198 --> 00:02:57,216
+Two dots. A yellow one on the left, a blue one on the right.
+
+50
+00:02:57,236 --> 00:03:00,698
+They'll flash one after the other, with nothing in between.
+
+51
+00:03:00,878 --> 00:03:04,553
+Look at the cross between them, and watch the space in the middle.
+
+52
+00:03:12,133 --> 00:03:15,958
+Did you see one dot jump across? Where did it change color?
+
+53
+00:03:22,238 --> 00:03:25,968
+For many people, it's a single dot that slides across,
+
+54
+00:03:25,988 --> 00:03:29,063
+and switches from yellow to blue somewhere in the middle.
+
+55
+00:03:29,543 --> 00:03:32,636
+But nothing was ever in the middle. Here's every frame.
+
+56
+00:03:32,656 --> 00:03:36,493
+A yellow dot. A blank. A blue dot. That's all.
+
+57
+00:03:36,693 --> 00:03:40,835
+Now think about the order. To show you the color changing halfway,
+
+58
+00:03:40,855 --> 00:03:44,223
+your brain had to know that the second dot was blue.
+
+59
+00:03:44,243 --> 00:03:47,218
+And it couldn't know that until the blue dot appeared.
+
+60
+00:03:47,413 --> 00:03:50,143
+So the motion in the middle, and the change of color,
+
+61
+00:03:50,163 --> 00:03:53,530
+were written afterwards, and slipped into your past,
+
+62
+00:03:53,550 --> 00:03:55,488
+as if you'd seen them on the way.
+
+63
+00:03:55,968 --> 00:03:59,410
+Your skin does it too. In a classic experiment,
+
+64
+00:03:59,430 --> 00:04:02,198
+quick taps at the wrist, then near the elbow,
+
+65
+00:04:02,218 --> 00:04:06,543
+were felt as taps hopping up the arm, in places nothing had touched.
+
+66
+00:04:06,723 --> 00:04:09,915
+And sound can do it to your eyes. In one study,
+
+67
+00:04:09,935 --> 00:04:14,448
+a single flash with two quick beeps was often seen as two flashes.
+
+68
+00:04:14,628 --> 00:04:18,158
+Your brain doesn't report each moment as it arrives.
+
+69
+00:04:18,178 --> 00:04:21,833
+It waits a fraction of a second, and what comes next can change what
+
+70
+00:04:21,853 --> 00:04:26,753
+you saw. And several times a second, it hides something much bigger.
+
+71
+00:04:27,693 --> 00:04:30,385
+Your eyes don't glide across this screen.
+
+72
+00:04:30,405 --> 00:04:34,760
+They jump. About three times a second, and most jumps are over in a
+
+73
+00:04:34,780 --> 00:04:36,643
+few hundredths of a second.
+
+74
+00:04:36,832 --> 00:04:40,362
+During a jump, the picture on the back of your eye smears across.
+
+75
+00:04:40,382 --> 00:04:43,282
+You never see that smear. Let's check.
+
+76
+00:04:43,762 --> 00:04:46,255
+Look at the star on the left. Now the right one.
+
+77
+00:04:46,275 --> 00:04:48,337
+Left. Right. Left.
+
+78
+00:04:49,317 --> 00:04:51,847
+Did the screen ever blur, or sweep past?
+
+79
+00:04:51,867 --> 00:04:55,667
+For almost everyone, no. One clean view, then the next.
+
+80
+00:04:55,847 --> 00:04:59,352
+Your brain drops the blur, and stitches the views together.
+
+81
+00:04:59,372 --> 00:05:03,077
+But that leaves a gap, a stretch of time with nothing in it.
+
+82
+00:05:03,097 --> 00:05:04,597
+So what goes there?
+
+83
+00:05:05,077 --> 00:05:08,632
+Try this. Look at the star on the left. On the right,
+
+84
+00:05:08,652 --> 00:05:11,820
+a clock is counting seconds. When I say now,
+
+85
+00:05:11,840 --> 00:05:15,095
+jump your eyes straight to the clock, and notice how long the first
+
+86
+00:05:15,115 --> 00:05:16,827
+number seems to last.
+
+87
+00:05:17,652 --> 00:05:18,552
+Now.
+
+88
+00:05:22,732 --> 00:05:25,675
+For some people, that first second seems to hang,
+
+89
+00:05:25,695 --> 00:05:29,462
+a little longer than the rest. It's hard to catch on a screen,
+
+90
+00:05:29,482 --> 00:05:31,282
+so don't worry if you didn't.
+
+91
+00:05:31,462 --> 00:05:35,955
+In one study of thirty people, the first digit after an eye jump felt
+
+92
+00:05:35,975 --> 00:05:39,992
+as long as a full second, when it had been on screen for only about
+
+93
+00:05:40,012 --> 00:05:42,562
+eight or nine tenths of a second.
+
+94
+00:05:42,742 --> 00:05:45,747
+Your brain takes what you saw when your eyes landed,
+
+95
+00:05:45,767 --> 00:05:48,772
+and stretches it back in time to cover the jump.
+
+96
+00:05:48,792 --> 00:05:51,617
+It edits your past, so there's no gap.
+
+97
+00:05:52,097 --> 00:05:55,215
+Here's one to try after the video. In a mirror,
+
+98
+00:05:55,235 --> 00:05:58,552
+look at your left eye, then your right. You'll never see your eyes
+
+99
+00:05:58,572 --> 00:05:59,497
+move.
+
+100
+00:05:59,694 --> 00:06:02,837
+Now do the same with your phone's selfie camera.
+
+101
+00:06:02,857 --> 00:06:07,324
+On many phones, you can see them move. Your phone shows the picture
+
+102
+00:06:07,344 --> 00:06:11,574
+a moment late, so the movement reaches you after your eyes have landed,
+
+103
+00:06:11,594 --> 00:06:14,169
+when your brain is no longer hiding it.
+
+104
+00:06:14,664 --> 00:06:17,669
+So your brain predicts, it waits, and it edits.
+
+105
+00:06:17,689 --> 00:06:21,894
+Which raises a stranger question. If what you see runs a little late,
+
+106
+00:06:21,914 --> 00:06:23,689
+what about what you decide?
+
+107
+00:06:24,629 --> 00:06:27,672
+Here's a clock with a single dot going around.
+
+108
+00:06:27,692 --> 00:06:30,229
+One lap every two and a half seconds.
+
+109
+00:06:30,413 --> 00:06:33,055
+Watch the dot. Whenever you feel like it,
+
+110
+00:06:33,075 --> 00:06:36,018
+tap your finger on the table. Don't plan it.
+
+111
+00:06:36,038 --> 00:06:39,788
+And notice where the dot was the moment you first felt the urge.
+
+112
+00:06:49,384 --> 00:06:51,159
+Got it? Where was the dot?
+
+113
+00:06:52,739 --> 00:06:57,057
+Was that easy? Most people find it surprisingly hard to pin down.
+
+114
+00:06:57,077 --> 00:06:58,464
+Hold on to that.
+
+115
+00:06:58,644 --> 00:07:02,974
+In the early nineteen eighties, a scientist named Benjamin Libet ran
+
+116
+00:07:02,994 --> 00:07:06,674
+this experiment. People watched a dot like this one,
+
+117
+00:07:06,694 --> 00:07:10,324
+moved their hand whenever they wanted, and reported where the dot
+
+118
+00:07:10,344 --> 00:07:13,687
+was when they first felt the urge. Meanwhile,
+
+119
+00:07:13,707 --> 00:07:17,369
+electrodes on the scalp recorded their brain activity.
+
+120
+00:07:17,549 --> 00:07:21,479
+On average, people felt the urge about a fifth of a second before
+
+121
+00:07:21,499 --> 00:07:26,717
+they moved. But a slow build-up of brain activity had started earlier.
+
+122
+00:07:26,737 --> 00:07:29,274
+About half a second before the movement.
+
+123
+00:07:29,754 --> 00:07:32,784
+Brain first, feeling second. For decades,
+
+124
+00:07:32,804 --> 00:07:36,704
+that was told as: your brain decides before you do.
+
+125
+00:07:36,729 --> 00:07:40,972
+Later, brain scans were said to predict a left or right button choice
+
+126
+00:07:40,992 --> 00:07:42,729
+seconds in advance.
+
+127
+00:07:42,931 --> 00:07:47,861
+Myth or real? The timing is real. Other labs found the build-up again.
+
+128
+00:07:47,881 --> 00:07:50,206
+But what it means is another story.
+
+129
+00:07:50,694 --> 00:07:54,624
+First, those brain scans guessed the button right only about six times
+
+130
+00:07:54,644 --> 00:07:57,744
+out of ten. A coin flip gets five.
+
+131
+00:07:57,956 --> 00:08:02,136
+Second, in two thousand twelve, a team proposed that the build-up can
+
+132
+00:08:02,156 --> 00:08:06,586
+come from random background activity, drifting up and down.
+
+133
+00:08:06,606 --> 00:08:09,823
+When it happens to cross a threshold, you move.
+
+134
+00:08:09,843 --> 00:08:12,248
+Line up many of those moments at the movement,
+
+135
+00:08:12,268 --> 00:08:15,581
+average them, and the noise looks like a ramp.
+
+136
+00:08:15,761 --> 00:08:19,266
+Third, in one study, people made choices that mattered:
+
+137
+00:08:19,286 --> 00:08:23,853
+real donations of a thousand dollars, to one charity or another.
+
+138
+00:08:23,873 --> 00:08:27,711
+For those choices, the build-up was strikingly absent.
+
+139
+00:08:27,891 --> 00:08:31,358
+And remember how hard it was to say where the dot was?
+
+140
+00:08:31,378 --> 00:08:34,308
+That whole result rests on that report.
+
+141
+00:08:34,328 --> 00:08:38,146
+Your sense of when you decided is itself something your brain puts
+
+142
+00:08:38,166 --> 00:08:39,166
+together.
+
+143
+00:08:39,673 --> 00:08:42,390
+So, did your brain decide before you did?
+
+144
+00:08:42,410 --> 00:08:46,503
+That experiment can't tell us. What it does show is that your feeling
+
+145
+00:08:46,523 --> 00:08:49,348
+of now is assembled, after the fact.
+
+146
+00:08:50,326 --> 00:08:54,144
+Four experiments. A flash that looked left behind.
+
+147
+00:08:54,164 --> 00:08:58,506
+A color change that came too early. A second that stretched to cover
+
+148
+00:08:58,526 --> 00:09:02,126
+a jump. And a moment of decision you couldn't pin down.
+
+149
+00:09:02,306 --> 00:09:06,011
+Here's what they share. Your brain never sees the world live.
+
+150
+00:09:06,031 --> 00:09:09,481
+Its signals arrive late, and not all at the same time.
+
+151
+00:09:09,987 --> 00:09:13,442
+So it predicts where things are going. It waits to see what happens
+
+152
+00:09:13,462 --> 00:09:17,662
+next. And it edits the story, so everything lines up.
+
+153
+00:09:17,842 --> 00:09:21,634
+What you call now is your brain's best guess about a moment that
+
+154
+00:09:21,654 --> 00:09:23,242
+has already passed.
+
+155
+00:09:23,822 --> 00:09:27,727
+It's so good at hiding the seams that it feels like no time passes
+
+156
+00:09:27,747 --> 00:09:28,697
+at all.
+
+157
+00:09:28,877 --> 00:09:32,282
+Look at the yellow dot one more time. Wherever you see it,
+
+158
+00:09:32,302 --> 00:09:34,002
+it's already moved on.
+
