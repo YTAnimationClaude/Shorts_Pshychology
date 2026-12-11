@@ -9,6 +9,7 @@ Long-form videos (about 10 minutes, 16:9, 1080p) for the same YouTube channel as
 | `video/` | This Video Will Plant a False Memory in Your Brain | DRM list, misinformation, Challenger, lost in the mall | 2026-12-09 |
 | `video2/` | This Video Will Read Your Mind | card/digit/coin predictions, card forcing, bat-and-ball, Moses illusion, Barnum, choice blindness | 2026-12-10 |
 | `video3/` | This Video Will Make You See Colors That Aren't There | afterimage on a gray picture, color-line grid, color constancy (gray Lobe in a cyan cast), the dress, blind spot, lilac chaser and Troxler, the 2025 "olo" study, a red-circle stare | 2026-12-11 (YouTube `OZPLQjUT7Yc`) |
+| `video4/` | You're Seeing the Past Right Now. I Can Prove It | flash-lag, prediction vs postdiction (Eagleman 80 ms), color phi, cutaneous rabbit, sound-induced flash (described only), saccadic suppression, stopped clock, mirror vs selfie camera, Libet clock as a myth-check (Soon, Schurger, Maoz) | 2026-12-11 19:00 CET |
 
 Never reuse these topics. Research for the next one: `research/07` and `research/11` (landscape), `08`, `09`, `12` (science checks of unused topics), `13` (color claims). Video 3's chapter brief (`video3/BRIEF.md`) is a good model for briefing chapter-writing subagents (exact stimulus specs, pixel-exact claims checked on rendered stills).
 
@@ -16,6 +17,10 @@ Lessons from video 3:
 - Check every "you will see X" against a full-size still before the paid take. The flat-vector version of Kitaoka's no-red-pixels picture did not read as red (Lobe looked gray); the narration was changed to what viewers actually see ("a little warm, maybe pink"). Narration changes are free until the paid take, so lock the script only after the chapters are reviewed.
 - Do not claim an afterimage is "more vivid than any screen can show" (no experiment supports it; `research/13` lists what must not be said).
 - The 60 fps master of an 11-minute video is about 165 MB: two-pass encode it (`-b:v 900k`, AAC 128k, same `-g` in both passes) to about 89 MB for `media/<slug>` and `longform-media/<slug>`.
+Lessons from video 4:
+- Order that worked (about 2.5 hours, script to hub): script + sources and one number-checking subagent in parallel; Kokoro; three chapter writers (two chapters each) from a `BRIEF.md`; review every contact sheet; only then the one paid take (the paid call is refused before the chapters are reviewed); render at about 11 fps; mix; qa; two-pass encode.
+- Time-critical stimuli (2-frame flashes, 150 ms dots) are written in whole 60 fps frames from cues and checked on the ENCODED file (decode with ffmpeg, count the colored pixels per frame), both the segment and the ~900 kbit/s upload copy.
+- `stray_check` can flag the released final "t" of a word inside one continuous line (no cut there); check the envelope before treating it as a stutter.
 - The engine's stage hue drift (`background(ctx)`) was video 1's final test; video 3 used `background(ctx, { fixed: 0 })` because color was the subject.
 
 ## Limits (owner, 2026-12-08)
