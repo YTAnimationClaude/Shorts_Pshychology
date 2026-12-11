@@ -1,0 +1,125 @@
+{
+ "transcript": {
+  "script_words": 1502,
+  "heard_words": 1491,
+  "match": 0.9843,
+  "diffs": [
+   {
+    "script": "ten",
+    "heard": "10",
+    "context": "and in the next"
+   },
+   {
+    "script": "twenty",
+    "heard": "20",
+    "context": "photos flashed for just"
+   },
+   {
+    "script": "a hundred and fifty",
+    "heard": "150",
+    "context": "the two apart about"
+   },
+   {
+    "script": "a hundred",
+    "heard": "100",
+    "context": "tennis ball served at"
+   },
+   {
+    "script": "fifteen",
+    "heard": "15",
+    "context": "an hour travels about"
+   },
+   {
+    "script": "eighty",
+    "heard": "80",
+    "context": "afterwards in the next"
+   },
+   {
+    "script": "postdiction",
+    "heard": "post diction",
+    "context": "saw researchers call that"
+   },
+   {
+    "script": "thirty",
+    "heard": "30",
+    "context": "in one study of"
+   },
+   {
+    "script": "nineteen eighties",
+    "heard": "1980s",
+    "context": "that in the early"
+   },
+   {
+    "script": "libbet",
+    "heard": "libet",
+    "context": "a scientist named benjamin"
+   },
+   {
+    "script": "build up",
+    "heard": "buildup",
+    "context": "moved but a slow"
+   },
+   {
+    "script": "build up",
+    "heard": "buildup",
+    "context": "other labs found the"
+   },
+   {
+    "script": "two thousand twelve",
+    "heard": "2012",
+    "context": "gets five second in"
+   },
+   {
+    "script": "build up",
+    "heard": "buildup",
+    "context": "team proposed that the"
+   },
+   {
+    "script": "a thousand dollars",
+    "heard": "1 000",
+    "context": "mattered real donations of"
+   },
+   {
+    "script": "build up",
+    "heard": "buildup",
+    "context": "for those choices the"
+   }
+  ]
+ },
+ "file": {
+  "path": "/home/user/shorts_pshychology/longform/video4/out/see-the-past.mp4",
+  "size_mb": 147.4,
+  "duration": 579.35,
+  "streams": [
+   {
+    "codec_name": "h264",
+    "width": 1920,
+    "height": 1080,
+    "pix_fmt": "yuv420p",
+    "color_range": "tv",
+    "color_space": "bt709",
+    "r_frame_rate": "60/1"
+   },
+   {
+    "codec_name": "aac",
+    "sample_rate": "48000",
+    "channels": 2,
+    "r_frame_rate": "0/0"
+   }
+  ]
+ },
+ "loudness": {
+  "lufs": -14.05,
+  "true_peak": -0.93,
+  "lra": 4.2
+ },
+ "flash": {
+  "frames": 34761,
+  "fps": 60.0,
+  "large_luminance_transitions": 0,
+  "max_opposing_changes_in_1s": 0,
+  "at": 0.0,
+  "pass": true,
+  "transition_times": []
+ }
+}
