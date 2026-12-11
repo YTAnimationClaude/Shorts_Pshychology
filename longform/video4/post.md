@@ -8,13 +8,21 @@ Alternates for a title test (thumbnail fixed):
 - Your Brain Shows You the Past. Watch It Happen
 
 ## Thumbnail
-CHOSEN_THUMB
+Three options in `video4/out/` (sources `video4/chapters/thumb1.js`–`thumb3.js`), copied to branch `longform-media/see-the-past`:
+1. **"THIS ALREADY HAPPENED"** (used): Lobe, wide-eyed, beside a clock dial with a moving dot (`thumb2`). Adds to the title instead of repeating it.
+2. "YOU'RE SEEING THE PAST": the flash-lag ring with the blue flash drawn behind the yellow dot (`thumb1`).
+3. "THEY'RE LINED UP": the ring with both dots on one dashed line (`thumb3`).
 
 ## Description
 Everything you see already happened, a fraction of a second ago. Four experiments you run on your own eyes catch your brain predicting, waiting and editing: a flash that gets left behind, a color change that comes too early, a second that stretches to cover an eye jump, and the famous clock experiment that was said to show your brain deciding before you do.
 
 CHAPTERS
-CHAPTER_LIST
+0:00 A flash left behind
+1:20 Why your brain runs late
+2:52 A color change that came too early
+4:28 The moments you never see
+6:29 Did your brain decide first?
+8:52 Your now is a guess
 
 #psychology #illusion #brain
 
