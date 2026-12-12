@@ -110,6 +110,15 @@ export default function build(ctx) {
     dotG.setAttribute('transform', `translate(${DOT[0]} ${DOT[1]}) scale(${dotScale.s.toFixed(3)})`);
   });
 
+  // hook: the eyes blink, then a ring singles out one of them
+  ctx.onFrame((t) => {
+    const b = cue('hook:trusts');
+    if (t >= b && t < b + 0.2) { const p = 1 - Math.abs((t - b) / 0.1 - 1); eyeL.shut(p); eyeR.shut(p); }
+  });
+  fx.rings(tl, ringsAt(540 + 125, EYES_Y, 2), cue('hook:one') - 0.05, { r1: 80, r2: 160 });
+  ctx.sfx('pop', cue('hook:one') - 0.05, { gain: 0.4 });
+  fx.pulse(tl, lR, cue('hook:other') - 0.1, { scale: 1.4 });
+
   // ---------------------------------------------------------- phase 2: setup
   fx.out(tl, h1, tSetup - 0.15);
   const h2 = headline(L, 'PROP IT UP.\n*STEP* *BACK.*', { y: 365, size: 92 });
@@ -213,7 +222,7 @@ export default function build(ctx) {
   ctx.sfx('swish', tMost - 0.2, { gain: 0.5 });
   const h7 = headline(L, '*2* IN *3*', { y: 470, size: 200 });
   gsap.set(h7, { autoAlpha: 0 });
-  fx.words(tl, h7, cue('most:two') - 0.1, { stagger: 0.1 });
+  fx.words(tl, h7, tMost - 0.05, { stagger: 0.1 });
   const trio = stageSvg(L);
   const trioEyes = [];
   [[290, 'R', true], [540, 'R', true], [790, 'L', false]].forEach(([x, , on], i) => {
@@ -228,7 +237,7 @@ export default function build(ctx) {
   const tL3 = label(L, 'L', { x: 790, y: 950, size: 52, color: C.mute, cls: 't-display' });
   const rd = label(L, 'RIGHT EYE BOSS', { x: 540, y: 1080, size: 56, color: C.cyan, cls: 't-display' });
   gsap.set(trioEyes, { autoAlpha: 0 });
-  trioEyes.forEach((g, i) => tl.to(g, { autoAlpha: 1, duration: 0.2 }, cue('most:two') + 0.12 * i));
+  trioEyes.forEach((g, i) => tl.to(g, { autoAlpha: 1, duration: 0.2 }, tMost + 0.1 + 0.12 * i));
   fx.in(tl, tL1, cue('most:three') - 0.1); fx.in(tl, tL2, cue('most:three') + 0.02); fx.in(tl, tL3, cue('most:three') + 0.14);
   ctx.sfx('pop', cue('most:two'), { gain: 0.5 });
   fx.in(tl, rd, cue('most:people') - 0.05);
