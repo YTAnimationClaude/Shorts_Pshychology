@@ -1,0 +1,22 @@
+{
+  "slug": "liking-gap",
+  "topic": "The liking gap: after a conversation, people underestimate how much their partner liked them",
+  "format": "why-you",
+  "title": "Your brain misreads how your chats went",
+  "beats": [
+    { "id": "hook",   "say": "After most chats, your brain misjudges the other person.", "captions": "off", "emph": ["misjudges"], "pause": 0.25 },
+    { "id": "walk",   "say": "You walk away replaying every awkward pause.", "emph": ["awkward"], "pause": 0.15 },
+    { "id": "sure",   "say": "And you're sure they found you boring.", "emph": ["boring"], "pause": 0.25 },
+    { "id": "why",    "say": "So why does this happen?", "captions": "off", "pause": 0.2 },
+    { "id": "study",  "say": "In one study, strangers chatted for 5 minutes.", "emph": ["5"], "pause": 0.1 },
+    { "id": "rate",   "say": "Then each rated how much they liked their partner.", "emph": ["liked"], "pause": 0.1 },
+    { "id": "guess",  "say": "And guessed how much their partner liked them.", "emph": ["guessed"], "pause": 0.2 },
+    { "id": "result", "say": "Most people guessed too low.", "emph": ["low"], "pause": 0.15 },
+    { "id": "gap",    "say": "Their partners actually liked them more than they thought.", "emph": ["more"], "pause": 0.2 },
+    { "id": "rooms",  "say": "With new college roommates, that gap lasted for months.", "emph": ["months"], "pause": 0.25 },
+    { "id": "idea",   "say": "One leading idea: you grade the chat with your inner critic.", "emph": ["critic"], "pause": 0.1 },
+    { "id": "notice", "say": "Every stumble, every silence you noticed.", "emph": ["stumble", "silence"], "pause": 0.15 },
+    { "id": "saw",    "say": "Meanwhile, they mostly saw someone they enjoyed talking to.", "emph": ["enjoyed"], "pause": 0.25 },
+    { "id": "line",   "say": "They liked you more than you think.", "captions": "off", "pause": 0.3 }
+  ]
+}
