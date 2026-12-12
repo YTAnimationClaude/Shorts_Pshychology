@@ -1,0 +1,23 @@
+{
+  "slug": "smile-feel-happier",
+  "topic": "Does putting on a smile make you happier? The pen-in-the-teeth study failed to replicate; posed smiles gave a small real lift across 19 countries",
+  "format": "myth-or-real",
+  "title": "Smile, and you'll feel happier?",
+  "beats": [
+    { "id": "hook",     "say": "Hold a pen between your teeth.", "captions": "off", "pause": 0.1 },
+    { "id": "feel",     "say": "Feel that? Your face is smiling.", "emph": ["smiling"], "pause": 0.2 },
+    { "id": "claim",    "say": "The story goes that a smile, even a forced one, makes you happier.", "emph": ["forced", "happier"], "pause": 0.2 },
+    { "id": "guess",    "say": "Real or myth?", "captions": "off" },
+    { "id": "think",    "hold": 1.0 },
+    { "id": "origin",   "say": "In one famous study, people held a pen just like that,", "emph": ["pen"], "pause": 0.05 },
+    { "id": "cartoons", "say": "and found cartoons funnier than people holding it in their lips.", "emph": ["funnier", "lips"], "pause": 0.25 },
+    { "id": "redo",     "say": "Years later, 17 labs ran it again with almost 2,000 people.", "emph": ["17"], "pause": 0.15 },
+    { "id": "gone",     "say": "The effect was gone.", "captions": "off", "pause": 0.35 },
+    { "id": "twist",    "say": "But then, one study across 19 countries tested nearly 3,900 people.", "emph": ["19"], "pause": 0.15 },
+    { "id": "ways",     "say": "Some copied smiling faces. Others pulled their mouth corners up.", "emph": ["copied", "up"], "pause": 0.15 },
+    { "id": "result",   "say": "Those posed smiles gave a small, real lift in happiness.", "emph": ["small", "real"], "pause": 0.2 },
+    { "id": "pen",      "say": "The pen trick? It still did little.", "emph": ["little"], "pause": 0.2 },
+    { "id": "verdict",  "say": "So, real. Just small.", "captions": "off", "pause": 0.3 },
+    { "id": "loop",     "say": "Your face can nudge your mood a little. Just not with a pen.", "emph": ["nudge", "pen"] }
+  ]
+}
