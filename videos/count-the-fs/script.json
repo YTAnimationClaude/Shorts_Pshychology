@@ -1,0 +1,21 @@
+{
+  "slug": "count-the-fs",
+  "topic": "The missing-letter effect: count the Fs in a sentence and most people miss the ones in 'of'",
+  "format": "try-it",
+  "title": "Your brain hides letters you're looking at",
+  "beats": [
+    { "id": "hook",  "say": "Your brain will probably hide a few F's from you.", "tts": "Your brain will probably hide a few effs from you.", "captions": "off", "pause": 0.25 },
+    { "id": "count", "say": "Count every F in this sentence. Seven seconds. Go.", "tts": "Count every eff in this sentence. Seven seconds. Go.", "captions": "quiet" },
+    { "id": "stare", "hold": 7.0 },
+    { "id": "ask",   "say": "How many? Three? Four?", "captions": "off", "pause": 0.2 },
+    { "id": "six",   "say": "There are six.", "captions": "off", "pause": 0.3 },
+    { "id": "easy",  "say": "Finished, files, scientific. Those three are easy.", "emph": ["easy"], "pause": 0.15 },
+    { "id": "of",    "say": "The other three hide in the word 'of'. Most people skip all three.", "emph": ["of", "skip"], "pause": 0.25 },
+    { "id": "name",  "say": "It's called the missing letter effect.", "captions": "off", "pause": 0.2 },
+    { "id": "eyes",  "say": "When you read, your eyes don't stop on every word.", "emph": ["eyes"], "pause": 0.1 },
+    { "id": "unit",  "say": "Short, common words like 'of' get grabbed as one shape, not as letters.", "emph": ["shape"], "pause": 0.15 },
+    { "id": "frame", "say": "One leading idea: they're the sentence's scaffolding, so your brain rushes past them to the meaning.", "emph": ["brain", "meaning"], "pause": 0.25 },
+    { "id": "line",  "say": "Your brain reads the meaning, not the letters.", "captions": "off", "pause": 0.3 },
+    { "id": "loop",  "say": "Think you can find them all now?" }
+  ]
+}
