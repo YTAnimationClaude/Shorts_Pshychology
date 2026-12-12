@@ -26,7 +26,7 @@ import { background, headline, label, kicker, fx, canvas, Lobe, place, rings, fi
 
 export const tail = 0.35;
 export const thumbAt = 0;
-export const thumb = { line: 'YOUR BRAIN HAS\nITS OWN *ALARM*' };
+export const thumb = { line: 'WHY YOU WAKE\nAT *5:58*' };
 export const captionPos = { y: 1310, yQuiet: 1290 };
 
 const BLUE = '#5468FF', NAVY = '#3A4680';
