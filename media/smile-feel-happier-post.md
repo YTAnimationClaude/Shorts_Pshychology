@@ -11,7 +11,7 @@ A famous study said a pen held in your teeth makes cartoons funnier, because it 
 facial feedback, smile and feel happier, pen in mouth study, does smiling make you happier, psychology myths, replication crisis, many smiles
 
 ## Pinned comment
-Did you try the pen? Most people feel the smile in their cheeks, but not much else. (The fair part: in the big 19-country study, the lift from a posed smile was small on average, and it showed up in what people reported, so it varies a lot from person to person.)
+Did you try the pen? Most people feel the smile in their cheeks, but not much else. (The fair part: in the big 19-country study, the lift from a posed smile was small on average, measured by how happy people said they felt.)
 
 ## Notes for upload
 - Audience: not made for kids.
