@@ -1,0 +1,21 @@
+{
+  "slug": "think-alone-shock",
+  "topic": "Just think: in one study, people left alone with their thoughts for 15 minutes chose to give themselves a mild electric shock (Wilson et al. 2014); across 11 countries most people prefer doing to just thinking (Buttrick et al. 2019)",
+  "format": "experiment",
+  "title": "Your brain may pick a shock over thinking",
+  "beats": [
+    { "id": "hook", "say": "Your brain may pick an electric shock over 15 quiet minutes.", "captions": "off", "pause": 0.25 },
+    { "id": "room", "say": "In one study, people sat alone in a bare room.", "pause": 0.15 },
+    { "id": "rules", "say": "No phone, no book, just their own thoughts.", "emph": ["thoughts"], "pause": 0.2 },
+    { "id": "button", "say": "And a button that gave a mild electric shock.", "emph": ["shock"], "pause": 0.15 },
+    { "id": "felt", "say": "They had felt it first, and said they'd pay to avoid it.", "emph": ["pay"], "pause": 0.2 },
+    { "id": "start", "say": "Then the clock started.", "pause": 0.5 },
+    { "id": "men", "say": "12 of the 18 men pressed it.", "emph": ["pressed"], "pause": 0.15 },
+    { "id": "women", "say": "6 of the 24 women did too.", "pause": 0.2 },
+    { "id": "max", "say": "One man pressed it 190 times.", "emph": ["190"], "pause": 0.3 },
+    { "id": "why", "say": "One leading idea: steering your thoughts with nothing to do is hard work.", "emph": ["hard"], "pause": 0.2 },
+    { "id": "later", "say": "Later studies, in 11 countries, found most people prefer doing to just thinking.", "emph": ["doing"], "pause": 0.25 },
+    { "id": "line", "say": "Being alone with your thoughts is harder than it sounds.", "captions": "off", "pause": 0.3 },
+    { "id": "loop", "say": "So, would you press it?", "captions": "off" }
+  ]
+}
