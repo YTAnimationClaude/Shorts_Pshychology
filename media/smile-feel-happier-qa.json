@@ -1,0 +1,37 @@
+{
+ "file": "videos/smile-feel-happier/out/draft.mp4",
+ "width": 1080,
+ "height": 1920,
+ "fps": 30.0,
+ "duration": 46.7,
+ "size_mb": 20.0,
+ "vcodec": "h264",
+ "pix_fmt": "yuv420p",
+ "acodec": "aac",
+ "lufs": -14.1,
+ "true_peak_db": -1.4,
+ "transcript_match": 0.992,
+ "transcript_diffs": [
+  [
+   "myth",
+   "miss"
+  ]
+ ],
+ "contact_sheet": "videos/smile-feel-happier/out/qa-draft.png",
+ "loop_seam_diff": 1.24,
+ "frames": 1401,
+ "frame_flashes_at": [],
+ "min_mean_luma": 26.2,
+ "dense_sheet": "videos/smile-feel-happier/out/qa-draft-dense.png",
+ "audio_balance": {
+  "voice_db": -20.5,
+  "music_sfx_under_voice_db": -38.8,
+  "music_in_holds_db": null,
+  "sfx_peak_db": -15.3
+ },
+ "overall_wpm": 154,
+ "errors": [],
+ "warnings": [
+  "check pronunciation of: [('myth', 'miss')] (script -> heard)"
+ ]
+}
