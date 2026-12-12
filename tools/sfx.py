@@ -2,7 +2,7 @@
 is nothing to license and nothing for Content ID to claim.
 
 SFX names usable from scene.js via ctx.sfx(name, at, {gain, pan, pitch}):
-  pop  tick  whoosh  swish  rise  thud  brake  ding  drop  wipe  shimmer
+  pop  tick  whoosh  swish  rise  thud  brake  ding  drop  wipe  shimmer  crunch
 `pitch` is in semitones. All functions return stereo float32 arrays at 48 kHz.
 """
 import numpy as np
@@ -86,11 +86,23 @@ def shimmer(pitch=0, rng=None):
         f = 1800 * 2 ** (pitch / 12) * 2 ** (rng.uniform(0, 1.6)); x += np.sin(2 * np.pi * f * t + rng.uniform(0, 6.28)) * np.exp(-t * rng.uniform(3, 7)) * np.clip((t - i * 0.05) * 60, 0, 1)
     return x * 0.09 * _env(len(t), 0.01, 0.2)
 
+def crunch(pitch=0, rng=None):
+    """a bite into something crisp: a cluster of tiny cracks over a short noisy body.
+    pitch >= 0 keeps (and with more pitch, brightens) the crackly highs; pitch < 0 muffles it."""
+    d = 0.34; n = int(SR * d); x = np.zeros(n)
+    for tt in np.sort(rng.uniform(0, 0.2, 26)) * rng.uniform(0.9, 1.1):
+        i = int(tt * SR); L = int(SR * rng.uniform(0.003, 0.011)); L = min(L, n - i)
+        x[i:i + L] += rng.standard_normal(L) * np.exp(-np.arange(L) / SR * rng.uniform(300, 800)) * rng.uniform(0.25, 1.0)
+    t = _t(d); x += rng.standard_normal(n) * np.exp(-t * 16) * 0.18
+    if pitch >= 0: x = _hp(x, 600) + (0.5 + 0.08 * pitch) * _hp(x, 3500 * 2 ** (pitch / 24))
+    else: x = _lp(x, 2200 * 2 ** (pitch / 12))
+    return x * _env(n, 0.001, 0.06)
 
-SFX = dict(pop=pop, tick=tick, whoosh=whoosh, swish=swish, rise=rise, thud=thud, brake=brake, ding=ding, drop=drop, wipe=wipe, shimmer=shimmer)
+
+SFX = dict(pop=pop, tick=tick, whoosh=whoosh, swish=swish, rise=rise, thud=thud, brake=brake, ding=ding, drop=drop, wipe=wipe, shimmer=shimmer, crunch=crunch)
 # Peak level (dBFS) each effect is normalised to before the SFX bus gain: broadband noise
 # sounds much louder than a tone at the same peak, so sweeps sit lower.
-LEVEL = dict(pop=-7, tick=-9, whoosh=-13, swish=-15, rise=-15, thud=-5, brake=-11, ding=-9, drop=-9, wipe=-13, shimmer=-13)
+LEVEL = dict(pop=-7, tick=-9, whoosh=-13, swish=-15, rise=-15, thud=-5, brake=-11, ding=-9, drop=-9, wipe=-13, shimmer=-13, crunch=-8)
 
 
 def render_sfx(events, duration, seed=1):

@@ -1,0 +1,25 @@
+{
+  "slug": "sonic-chips",
+  "topic": "Sonic chips: a louder, brighter crunch played back through headphones makes the same potato chips taste crisper and fresher",
+  "format": "experiment",
+  "title": "Your brain can make the same chip taste fresher",
+  "beats": [
+    { "id": "hook",   "say": "Your brain can make the same chip taste fresher.", "captions": "off", "pause": 0.25 },
+    { "id": "lab",    "say": "In one study, 20 volunteers bit into potato chips in a sound booth.", "pause": 0.1 },
+    { "id": "same",   "say": "Every chip was identical.", "emph": ["identical"], "pause": 0.15 },
+    { "id": "mic",    "say": "Each crunch went into a microphone,", "pause": 0.05 },
+    { "id": "phones", "say": "and came straight back through their headphones.", "pause": 0.2 },
+    { "id": "twist",  "say": "But the researchers secretly played with that sound.", "emph": ["secretly"], "pause": 0.15 },
+    { "id": "loud",   "say": "Sometimes louder.", "pause": 0.1 },
+    { "id": "crack",  "say": "Sometimes with the high, crackly part turned up.", "emph": ["crackly"], "pause": 0.1 },
+    { "id": "muff",   "say": "Sometimes muffled.", "pause": 0.2 },
+    { "id": "rate",   "say": "After each bite: how crisp, how fresh?", "pause": 0.2 },
+    { "id": "result", "say": "With the louder, brighter crunch, the same chips felt crisper and fresher.", "emph": ["crisper", "fresher"], "pause": 0.15 },
+    { "id": "num",    "say": "On average, about 15 percent crisper.", "emph": ["15"], "pause": 0.15 },
+    { "id": "dull",   "say": "Muffled, they seemed softer, even a little stale.", "emph": ["stale"], "pause": 0.25 },
+    { "id": "why",    "say": "One leading idea: your brain doesn't judge crunch with your mouth alone.", "emph": ["alone"], "pause": 0.1 },
+    { "id": "mech",   "say": "It blends touch, taste and sound into one verdict.", "emph": ["sound"], "pause": 0.25 },
+    { "id": "line",   "say": "Part of every crunch you taste, you actually hear.", "captions": "off", "emph": ["hear"], "pause": 0.3 },
+    { "id": "loop",   "say": "Turn up the crunch, and" }
+  ]
+}

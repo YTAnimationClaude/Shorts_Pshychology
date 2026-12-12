@@ -70,7 +70,7 @@ Generated from the narration timing by `engine/js/captions.js`: 1–3 words (max
 All synthesised in `tools/sfx.py`; nothing licensed, nothing Content ID can claim.
 
 - Music bed: a calm D-minor pulse at 100 bpm (pad, plucked arpeggio with dotted echo, sub, soft shaker), about 12 dB under the voice in silences and ducked a further 10 dB while it speaks (so roughly 22 dB under the narration).
-- SFX on visual beats only, 1–2 per beat at most: `pop` (element appears), `whoosh` / `swish` (scene change), `thud` (payoff word), `ding` (reveal), `rise` (builds into a reveal), `brake`, `drop`, `wipe`, `shimmer`.
+- SFX on visual beats only, 1–2 per beat at most: `pop` (element appears), `whoosh` / `swish` (scene change), `thud` (payoff word), `ding` (reveal), `rise` (builds into a reveal), `brake`, `drop`, `wipe`, `shimmer`, `crunch` (a bite into something crisp; `pitch` below 0 muffles it, above 0 brightens it).
 - Master: −14 LUFS integrated, true peak ≤ −1.5 dBTP.
 
 ## Thumbnail
