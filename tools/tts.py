@@ -166,6 +166,24 @@ def split_onset(audio, c0, c1, max_len=0.12, quiet_before=0.10, loud_db=38.0):
     return None
 
 
+def release_tail(audio, c0, c1, max_len=0.03, quiet_before=0.08, loud_db=38.0):
+    """Start of the quiet before a tiny last sound in audio[c0:c1] (at most `max_len`, after at least `quiet_before`
+    of quiet): a final stop's release burst that would sit alone before an inserted pause. None if there is none."""
+    hop = int(0.005 * SR); n = len(audio) // hop
+    if n < 10 or c1 - c0 < 0.3: return None
+    db = 20 * np.log10(np.sqrt((audio[: n * hop].astype(np.float64).reshape(n, hop) ** 2).mean(axis=1)) + 1e-9)
+    loud = db > max(np.percentile(db, 95) - loud_db, -70)
+    i0, i1 = int(c0 / 0.005), min(n, int(c1 / 0.005))
+    idx = np.where(loud[i0:i1])[0] + i0
+    if len(idx) < 2: return None
+    gaps = np.where(np.diff(idx) > 3)[0]
+    if not len(gaps): return None
+    start, prev_end = idx[gaps[-1] + 1], idx[gaps[-1]] + 1
+    if (idx[-1] + 1 - start) * 0.005 <= max_len and (start - prev_end) * 0.005 >= quiet_before:
+        return (prev_end + (start - prev_end) // 2) * 0.005
+    return None
+
+
 def sound_onset(audio, lo, c0, loud_db=38.0, pad=0.03):
     """Start of the sound that is already playing at c0, looked for back to lo (the quiet point between beats).
     The service's time marks can run 0.3 s late at a sentence start, so a cut 0.10 s before the mark can land
@@ -252,6 +270,14 @@ def eleven_beats(script, cfg, approved, cache_dir):
             if frag is not None and parts[k + 1][1]:
                 print(f"  moved a {bounds[k][1] - frag:.2f}s sound from the end of '{parts[k][0]['id']}' to the start of '{parts[k + 1][0]['id']}'", file=sys.stderr)
                 bounds[k][1] = frag - 0.01; bounds[k + 1][0] = min(bounds[k + 1][0], frag - 0.02)
+        # A final stop's release ("up" -> a 10 ms "p" burst after its closure) can sit alone at a beat's end, and the
+        # pause inserted after it then reads as a stutter (wake-before-alarm, 2026-12-12). Such a tiny burst is cut
+        # off at the beat's end: the word stays whole to the ear (an unreleased final stop), and nothing is left alone.
+        for k in range(len(bounds)):
+            rel = release_tail(audio, bounds[k][0], bounds[k][1])
+            if rel is not None:
+                print(f"  trimmed a {bounds[k][1] - rel:.2f}s release burst from the end of '{parts[k][0]['id']}'", file=sys.stderr)
+                bounds[k][1] = rel
         for k, (b, spans, _, _) in enumerate(parts):
             c0, c1 = bounds[k]
             a = audio[int(c0 * SR):int(c1 * SR)].copy()
