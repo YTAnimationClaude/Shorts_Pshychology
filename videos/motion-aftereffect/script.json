@@ -1,0 +1,23 @@
+{
+  "slug": "motion-aftereffect",
+  "topic": "Motion aftereffect: stare at the center of an expanding spiral, then it stops and the still spiral seems to shrink",
+  "format": "try-it",
+  "title": "Your eyes will see a still picture move",
+  "beats": [
+    { "id": "hook",    "say": "Your eyes are about to see a still picture move.", "captions": "off", "pause": 0.3 },
+    { "id": "stare",   "say": "Stare at the yellow dot in the middle. Don't look away.", "captions": "quiet", "pause": 0.3 },
+    { "id": "flow",    "say": "Let the spiral pour out toward you.", "captions": "quiet", "pause": 0.2 },
+    { "id": "hold1",   "hold": 3.8 },
+    { "id": "almost",  "say": "Keep staring. Almost there.", "captions": "quiet", "pause": 0.2 },
+    { "id": "hold2",   "hold": 1.4 },
+    { "id": "now",     "say": "Now. Is it shrinking away from you?", "captions": "quiet", "pause": 1.1 },
+    { "id": "still",   "say": "Nothing on the screen is moving.", "captions": "off", "pause": 0.3 },
+    { "id": "name",    "say": "It's called the motion aftereffect, also known as the waterfall illusion.", "captions": "off", "pause": 0.15 },
+    { "id": "cells",   "say": "Your brain has cells that each detect one direction of motion.", "emph": ["direction"], "pause": 0.1 },
+    { "id": "balance", "say": "Normally, the outward and inward cells balance out.", "emph": ["balance"], "pause": 0.1 },
+    { "id": "tired",   "say": "But staring at outward motion tires out the outward cells.", "emph": ["tires"], "pause": 0.1 },
+    { "id": "wins",    "say": "So when it stops, the inward cells win for a moment, and a still picture seems to sink.", "emph": ["inward", "sink"], "pause": 0.25 },
+    { "id": "edit",    "say": "You don't see motion. You see which cells are shouting loudest.", "captions": "off", "pause": 0.25 },
+    { "id": "loop",    "say": "Watch it again." }
+  ]
+}
