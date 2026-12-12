@@ -24,7 +24,7 @@ import { background, headline, label, kicker, fx, canvas, Lobe, place, rings, fi
 
 export const tail = 0.6;
 export const thumbAt = 0;
-export const thumb = { line: 'THEY LIKED YOU\n*MORE* THAN YOU THINK' };
+export const thumb = { line: 'DID THEY\n*REALLY* LIKE YOU?' };
 export const captionPos = { y: 1310, yQuiet: 1290 };
 
 const BLUE = '#5468FF';
