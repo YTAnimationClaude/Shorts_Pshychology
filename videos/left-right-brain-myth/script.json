@@ -1,0 +1,117 @@
+{
+  "slug": "left-right-brain-myth",
+  "topic": "The left-brain / right-brain personality myth: split-brain origins and what scans of 1,000 people found",
+  "format": "myth-or-real",
+  "title": "Your brain has two halves. Does one run you?",
+  "beats": [
+    {
+      "id": "hook",
+      "say": "Your brain has two halves. People say one of them runs you.",
+      "captions": "off",
+      "pause": 0.2
+    },
+    {
+      "id": "left",
+      "say": "Left-brained: logical, great with numbers.",
+      "emph": [
+        "logical"
+      ],
+      "pause": 0.1
+    },
+    {
+      "id": "right",
+      "say": "Right-brained: creative and artistic.",
+      "emph": [
+        "creative"
+      ],
+      "pause": 0.2
+    },
+    {
+      "id": "guess",
+      "say": "Real or myth?",
+      "captions": "off"
+    },
+    {
+      "id": "think",
+      "hold": 1.0
+    },
+    {
+      "id": "origin",
+      "say": "It started with a real experiment.",
+      "pause": 0.1
+    },
+    {
+      "id": "surgery",
+      "say": "To stop severe seizures, surgeons cut the bridge between the two halves.",
+      "emph": [
+        "bridge"
+      ],
+      "pause": 0.15
+    },
+    {
+      "id": "tests",
+      "say": "Tests on those patients showed some jobs lean to one side.",
+      "emph": [
+        "lean"
+      ],
+      "pause": 0.1
+    },
+    {
+      "id": "language",
+      "say": "In most people, much of language sits on the left.",
+      "emph": [
+        "left"
+      ],
+      "pause": 0.2
+    },
+    {
+      "id": "retold",
+      "say": "Pop culture stretched that into two kinds of people.",
+      "emph": [
+        "two"
+      ],
+      "pause": 0.2
+    },
+    {
+      "id": "verdict",
+      "say": "That part is a myth.",
+      "captions": "off",
+      "pause": 0.25
+    },
+    {
+      "id": "scans",
+      "say": "In one study, researchers scanned over a thousand brains.",
+      "emph": [
+        "thousand"
+      ],
+      "pause": 0.1
+    },
+    {
+      "id": "nobody",
+      "say": "They found no sign of left-brained or right-brained people.",
+      "emph": [
+        "no"
+      ],
+      "pause": 0.2
+    },
+    {
+      "id": "both",
+      "say": "Logic and creativity each use both halves, talking all the time.",
+      "emph": [
+        "both"
+      ],
+      "pause": 0.25
+    },
+    {
+      "id": "true",
+      "say": "Some jobs lean to one side.",
+      "captions": "off",
+      "pause": 0.1
+    },
+    {
+      "id": "loop",
+      "say": "You don't.",
+      "captions": "off"
+    }
+  ]
+}
