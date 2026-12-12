@@ -1,0 +1,124 @@
+{
+  "slug": "kohnstamm-floating-arm",
+  "topic": "The Kohnstamm phenomenon: after pushing the back of your hand against a door frame, your arm floats up by itself",
+  "format": "try-it",
+  "title": "Your brain can lift your arm without you",
+  "beats": [
+    {
+      "id": "hook",
+      "say": "Your brain will probably lift your arm without you.",
+      "captions": "off",
+      "emph": [
+        "without"
+      ],
+      "pause": 0.25
+    },
+    {
+      "id": "setup",
+      "say": "Stand in a doorway, arms straight down.",
+      "captions": "quiet",
+      "pause": 0.15
+    },
+    {
+      "id": "press",
+      "say": "Press the back of one hand out against the frame.",
+      "captions": "quiet",
+      "emph": [
+        "back"
+      ],
+      "pause": 0.3
+    },
+    {
+      "id": "go",
+      "say": "Now push, hard. And keep pushing.",
+      "captions": "quiet",
+      "emph": [
+        "push"
+      ],
+      "pause": 0.5
+    },
+    {
+      "id": "c1",
+      "say": "Like you're trying to move the wall.",
+      "captions": "quiet"
+    },
+    {
+      "id": "h1",
+      "hold": 3.4
+    },
+    {
+      "id": "c2",
+      "say": "Don't stop. Push harder.",
+      "captions": "quiet"
+    },
+    {
+      "id": "h2",
+      "hold": 3.4
+    },
+    {
+      "id": "c4",
+      "say": "Almost there. Three, two, one.",
+      "captions": "quiet",
+      "pause": 0.2
+    },
+    {
+      "id": "step",
+      "say": "Step out. Let both arms hang loose.",
+      "captions": "quiet",
+      "emph": [
+        "loose"
+      ]
+    },
+    {
+      "id": "hang",
+      "hold": 2.0
+    },
+    {
+      "id": "ask",
+      "say": "Rising? Like someone else is lifting it?",
+      "captions": "quiet",
+      "pause": 0.3
+    },
+    {
+      "id": "name",
+      "say": "It's called the Kohnstamm phenomenon.",
+      "tts": "It's called the Kohnshtam phenomenon.",
+      "captions": "off",
+      "pause": 0.2
+    },
+    {
+      "id": "cmd",
+      "say": "One leading idea: your brain kept sending the push after you stopped.",
+      "emph": [
+        "sending"
+      ],
+      "pause": 0.15
+    },
+    {
+      "id": "why",
+      "say": "But that leftover command isn't one you started.",
+      "emph": [
+        "started"
+      ],
+      "pause": 0.15
+    },
+    {
+      "id": "feel",
+      "say": "So your arm moves, and it doesn't feel like yours.",
+      "emph": [
+        "yours"
+      ],
+      "pause": 0.2
+    },
+    {
+      "id": "line",
+      "say": "Not every move you make is one you chose.",
+      "captions": "off",
+      "pause": 0.3
+    },
+    {
+      "id": "loop",
+      "say": "Want to feel it?"
+    }
+  ]
+}
