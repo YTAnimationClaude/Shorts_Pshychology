@@ -1,0 +1,21 @@
+{
+  "slug": "stopped-clock",
+  "topic": "Chronostasis: the stopped clock illusion; the first tick after you move your eyes to a clock seems to last longer",
+  "format": "try-it",
+  "title": "Your brain can freeze a clock's second hand",
+  "beats": [
+    { "id": "hook",   "say": "Your brain may freeze this clock's second hand for a moment.", "captions": "off", "pause": 0.25 },
+    { "id": "look",   "say": "Look at the yellow dot. Keep your eyes there.", "captions": "quiet", "pause": 0.3 },
+    { "id": "when",   "say": "When I say now, jump your eyes straight to the clock.", "captions": "quiet", "emph": ["now"], "pause": 0.6 },
+    { "id": "go",     "say": "Ready? Now!", "captions": "quiet" },
+    { "id": "watch",  "hold": 3.2 },
+    { "id": "ask",    "say": "Did that first tick seem to hang, a little longer than the rest?", "captions": "quiet", "emph": ["first"], "pause": 0.25 },
+    { "id": "equal",  "say": "Every tick is exactly one second.", "captions": "off", "pause": 0.3 },
+    { "id": "name",   "say": "It's called chronostasis, the stopped clock illusion.", "captions": "off", "pause": 0.2 },
+    { "id": "blur",   "say": "While your eyes jump, the view is a smear, so your brain hides it.", "emph": ["smear", "hides"], "pause": 0.15 },
+    { "id": "fill",   "say": "Then it fills that gap with what you landed on, dated back to the start of the jump.", "emph": ["fills", "back"], "pause": 0.2 },
+    { "id": "study",  "say": "In one study, that first second felt longer, and the bigger the eye jump, the longer it felt.", "emph": ["longer", "bigger"], "pause": 0.25 },
+    { "id": "line",   "say": "Every glance starts with a moment your brain made up.", "captions": "off", "pause": 0.3 },
+    { "id": "loop",   "say": "Want to catch it?" }
+  ]
+}
