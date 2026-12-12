@@ -381,7 +381,7 @@ export default function build(ctx) {
   lobe.lookTo(tl, tT, 0, 0, 0.3);
   tl.to(lobe.state, { lid: 0.45, duration: 0.25, onUpdate: lobe.apply }, cue('tears:happy') - 0.2);
   tl.to(lobe.state, { lid: 0, duration: 0.25, onUpdate: lobe.apply }, tLine - 0.2);
-  const tearLbl = headline(L, '*HAPPY* ~TEARS~', { y: 1110, size: 92 });
+  const tearLbl = headline(L, '*JOY*, ~TEARS~', { y: 1110, size: 92 });
   gsap.set(tearLbl, { autoAlpha: 0 });
   fx.words(tl, tearLbl, cue('tears:happy') - 0.1, { stagger: 0.15 });
   ctx.sfx('shimmer', cue('tears:tears') - 0.1, { gain: 0.5 });
