@@ -19,7 +19,7 @@ import { background, headline, label, kicker, fx, canvas, arrow, ring, Lobe, pla
 
 export const tail = 0.3;
 export const thumbAt = 0;
-export const thumb = { line: 'YOUR ARM WILL\n*FLOAT UP*' };
+export const thumb = { line: 'YOUR ARM WILL\n*FLOAT* *UP*' };
 export const captionPos = { y: 1310, yQuiet: 1290 };
 
 const PX = 540, PY = 1180;          // person's feet (centre) at frame 0
