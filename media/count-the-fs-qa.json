@@ -1,0 +1,49 @@
+{
+ "file": "videos/count-the-fs/out/final.mp4",
+ "width": 1080,
+ "height": 1920,
+ "fps": 60.0,
+ "duration": 49.2,
+ "size_mb": 17.2,
+ "vcodec": "h264",
+ "pix_fmt": "yuv420p",
+ "acodec": "aac",
+ "lufs": -13.9,
+ "true_peak_db": -1.3,
+ "transcript_match": 0.962,
+ "transcript_diffs": [
+  [
+   "f's",
+   "fs"
+  ],
+  [
+   "'of'",
+   "of"
+  ],
+  [
+   "'of'",
+   "of"
+  ],
+  [
+   "sentence's",
+   "sentences"
+  ]
+ ],
+ "contact_sheet": "videos/count-the-fs/out/qa-final.png",
+ "loop_seam_diff": 1.52,
+ "frames": 2952,
+ "frame_flashes_at": [],
+ "min_mean_luma": 26.5,
+ "dense_sheet": "videos/count-the-fs/out/qa-final-dense.png",
+ "audio_balance": {
+  "voice_db": -16.3,
+  "music_sfx_under_voice_db": -34.4,
+  "music_in_holds_db": -28.2,
+  "sfx_peak_db": -12.3
+ },
+ "overall_wpm": 151,
+ "errors": [],
+ "warnings": [
+  "check pronunciation of: [(\"f's\", 'fs'), (\"'of'\", 'of'), (\"'of'\", 'of'), (\"sentence's\", 'sentences')] (script -> heard)"
+ ]
+}
