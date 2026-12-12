@@ -49,6 +49,16 @@ def main():
             return e
         bed = render_bed(dur, seed, energy)
         bed *= db(v_level + a.music_db) / (np.sqrt(np.mean(bed ** 2)) + 1e-9)
+        # beats marked "music": "off" in script.json (e.g. while the video plays a sound the viewer must
+        # listen to) silence the bed, with 0.3 s fades either side
+        script = json.loads((ROOT / "videos" / a.slug / "script.json").read_text())
+        off = {x["id"] for x in script["beats"] if x.get("music") == "off"}
+        if off:
+            tt = np.arange(n) / SR; keep = np.ones(n)
+            for x in timing["beats"]:
+                if x["id"] in off:
+                    keep = np.minimum(keep, 1 - np.clip((tt - x["start"] + 0.3) / 0.3, 0, 1) * np.clip((x["end"] + 0.3 - tt) / 0.3, 0, 1))
+            bed *= keep[:, None]
         # sidechain duck under the voice: -10 dB, 60 ms attack, 450 ms release
         blk = 64; env = np.zeros(n); lvl = 0.0; aa = np.exp(-blk / (SR * 0.06)); rr = np.exp(-blk / (SR * 0.45)); av = np.abs(v)
         for i in range(0, n, blk):

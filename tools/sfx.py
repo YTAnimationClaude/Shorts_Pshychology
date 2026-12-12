@@ -2,7 +2,7 @@
 is nothing to license and nothing for Content ID to claim.
 
 SFX names usable from scene.js via ctx.sfx(name, at, {gain, pan, pitch}):
-  pop  tick  whoosh  swish  rise  thud  brake  ding  drop  wipe  shimmer  crunch
+  pop  tick  whoosh  swish  rise  thud  brake  ding  drop  wipe  shimmer  crunch  shepard
 `pitch` is in semitones. All functions return stereo float32 arrays at 48 kHz.
 """
 import numpy as np
@@ -98,11 +98,24 @@ def crunch(pitch=0, rng=None):
     else: x = _lp(x, 2200 * 2 ** (pitch / 12))
     return x * _env(n, 0.001, 0.06)
 
+def shepard(pitch=0, rng=None):
+    """one step of a Shepard tone: the same note in every octave at once, loudest in the middle
+    (bell curve over log-frequency, centred near 520 Hz) and fading to nothing at both ends.
+    pitch = step number in semitones; only pitch % 12 matters, so step 12 sounds exactly like step 0
+    and a run of steps 0, 1, 2, ... seems to climb forever."""
+    d = 0.42; t = _t(d); x = np.zeros(len(t)); pc = int(round(pitch)) % 12
+    for k in range(10):
+        f = 27.5 * 2 ** (k + pc / 12)                       # A0 upward, one partial per octave
+        if f > 16000: break
+        w = np.exp(-0.5 * ((np.log2(f) - np.log2(520)) / 1.0) ** 2)
+        x += w * np.sin(2 * np.pi * f * t + 1.3 * k)
+    return x * _env(len(t), 0.012, 0.07) * (1 - 0.35 * t / d)
 
-SFX = dict(pop=pop, tick=tick, whoosh=whoosh, swish=swish, rise=rise, thud=thud, brake=brake, ding=ding, drop=drop, wipe=wipe, shimmer=shimmer, crunch=crunch)
+
+SFX = dict(pop=pop, tick=tick, whoosh=whoosh, swish=swish, rise=rise, thud=thud, brake=brake, ding=ding, drop=drop, wipe=wipe, shimmer=shimmer, crunch=crunch, shepard=shepard)
 # Peak level (dBFS) each effect is normalised to before the SFX bus gain: broadband noise
 # sounds much louder than a tone at the same peak, so sweeps sit lower.
-LEVEL = dict(pop=-7, tick=-9, whoosh=-13, swish=-15, rise=-15, thud=-5, brake=-11, ding=-9, drop=-9, wipe=-13, shimmer=-13, crunch=-8)
+LEVEL = dict(pop=-7, tick=-9, whoosh=-13, swish=-15, rise=-15, thud=-5, brake=-11, ding=-9, drop=-9, wipe=-13, shimmer=-13, crunch=-8, shepard=-8)
 
 
 def render_sfx(events, duration, seed=1):

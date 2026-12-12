@@ -1,0 +1,22 @@
+{
+  "slug": "shepard-tone",
+  "topic": "Shepard tone: a note that seems to climb forever but never gets higher",
+  "format": "try-it",
+  "title": "Your ears hear this note climb forever",
+  "beats": [
+    { "id": "hook", "say": "Your ears will hear this note climb and never top out.", "captions": "off", "pause": 0.2 },
+    { "id": "sound", "say": "Sound on. Follow the yellow dot up the stairs.", "captions": "quiet", "pause": 0.1 },
+    { "id": "listen", "hold": 5.0, "music": "off" },
+    { "id": "still", "say": "Higher and higher. Still climbing?", "captions": "quiet", "music": "off" },
+    { "id": "listen2", "hold": 3.0, "music": "off" },
+    { "id": "never", "say": "But it never got any higher.", "captions": "off", "pause": 0.25 },
+    { "id": "first", "say": "Here's the first step.", "pause": 0.75, "music": "off" },
+    { "id": "again", "say": "And here's the thirteenth.", "pause": 0.75, "music": "off" },
+    { "id": "same", "say": "The exact same sound.", "captions": "off", "pause": 0.25 },
+    { "id": "name", "say": "It's called the Shepard tone.", "captions": "off", "pause": 0.2 },
+    { "id": "stack", "say": "Every step is the same note, played in every octave at once.", "emph": [   "every" ], "pause": 0.1 },
+    { "id": "fade", "say": "As it rises, the highest notes fade out, and new low ones quietly fade in.", "emph": [   "out",   "in" ], "pause": 0.15 },
+    { "id": "brain", "say": "Your brain hears the closest way to the next note, and here, that's always up.", "emph": [   "closest",   "up" ], "pause": 0.2 },
+    { "id": "line", "say": "The stairs go in a circle, but your brain only hears up.", "captions": "off", "pause": 0.3 }
+  ]
+}
