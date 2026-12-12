@@ -123,7 +123,7 @@ export default function build(ctx) {
   const M = mouth(L, M0.x, M0.y, M0.s, { s: 1, open: 0.55 });
   mouths.push(M);
   const h1 = headline(T, 'HOLD A PEN BETWEEN\n*YOUR* *TEETH*', { y: H1Y, size: 96 });
-  fx.pulse(tl, M, cue('hook:teeth') - 0.1, { scale: 1.04 });
+  fx.pulse(tl, M, cue('hook:teeth') - 0.1, { scale: M0.s * 1.04 });
   ctx.sfx('pop', cue('hook:teeth') - 0.1, { gain: 0.4 });
 
   // ---------------------------------------------------------- 2 feel that? your face is smiling
@@ -157,7 +157,7 @@ export default function build(ctx) {
   gsap.set(aMD.head, { autoAlpha: 0 });
   const tMk = cue('claim:makes') - 0.2;
   fx.draw(tl, aMD.path, tMk, 0.25); tl.to(aMD.head, { autoAlpha: 1, duration: 0.1 }, tMk + 0.2);
-  fx.pulse(tl, M, cue('claim:forced') - 0.1, { scale: 1.08 });
+  fx.pulse(tl, M, cue('claim:forced') - 0.1, { scale: 1.05 * 1.08 });
   const tHap = cue('claim:happier') - 0.25;
   tl.fromTo(D1.st, { a: 0 }, { a: 80, duration: 0.6, ease: 'back.out(2)', immediateRender: false }, tHap);
   fx.pulse(tl, hap1, tHap + 0.35, { scale: 1.2 });
@@ -191,7 +191,7 @@ export default function build(ctx) {
   fx.in(tl, k1, tO);
   const lT = label(L, 'PEN IN TEETH', { x: XL, y: 650, size: 34, color: C.cyan, cls: 't-mono' });
   fx.in(tl, lT, cue('origin:pen') - 0.1);
-  fx.pulse(tl, M, cue('origin:pen') - 0.1, { scale: 1.08 });
+  fx.pulse(tl, M, cue('origin:pen') - 0.1, { scale: 0.68 * 1.1 });
   ctx.sfx('pop', cue('origin:pen') - 0.1, { gain: 0.45 });
   const ppl0 = [380, 540, 700].map((x) => figure(L, { x, y: 900, size: 150, color: C.paper }));
   const tPo = cue('origin:people') - 0.12;
