@@ -1,0 +1,22 @@
+{
+  "slug": "wake-before-alarm",
+  "topic": "Waking up just before your alarm: when people expect to wake early, a stress hormone starts rising about an hour before the expected time",
+  "format": "why-you",
+  "title": "Your brain can wake you before your alarm",
+  "beats": [
+    { "id": "hook",   "say": "Your brain can wake you up right before your alarm.", "captions": "off", "pause": 0.25 },
+    { "id": "set",    "say": "You set your alarm for 6.", "emph": ["6"], "pause": 0.15 },
+    { "id": "open",   "say": "Then your eyes open. Two minutes before it rings.", "emph": ["open", "before"], "pause": 0.25 },
+    { "id": "why",    "say": "So how did your brain know?", "captions": "off", "pause": 0.2 },
+    { "id": "clock",  "say": "It runs a body clock, about 24 hours long.", "emph": ["clock"], "pause": 0.1 },
+    { "id": "rise",   "say": "Near morning, it raises a stress hormone that helps get you up.", "emph": ["raises"], "pause": 0.2 },
+    { "id": "study",  "say": "In one study, 15 sleepers were told they'd be woken at 6.", "emph": ["6"], "pause": 0.1 },
+    { "id": "other",  "say": "On another night, they were told 9.", "emph": ["9"], "pause": 0.2 },
+    { "id": "result", "say": "Expecting 6, that hormone started climbing about an hour early.", "emph": ["climbing", "early"], "pause": 0.2 },
+    { "id": "nine",   "say": "Expecting 9, it didn't, even when they were woken at 6 by surprise.", "emph": ["didn't", "surprise"], "pause": 0.25 },
+    { "id": "idea",   "say": "One leading idea: your sleeping brain tracks the time you expect.", "emph": ["tracks"], "pause": 0.1 },
+    { "id": "ready",  "say": "And it starts getting your body ready to wake.", "emph": ["ready"], "pause": 0.25 },
+    { "id": "line",   "say": "Your brain sets its own alarm.", "captions": "off", "pause": 0.3 },
+    { "id": "loop",   "say": "So tomorrow, chances are..." }
+  ]
+}
