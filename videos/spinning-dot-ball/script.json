@@ -1,0 +1,24 @@
+{
+  "slug": "spinning-dot-ball",
+  "topic": "Kinetic depth effect: a flat cloud of sliding dots looks like a 3D ball whose spin direction is ambiguous and can flip",
+  "format": "try-it",
+  "title": "Your brain may flip this ball's spin",
+  "beats": [
+    { "id": "hook",   "say": "Your brain may flip this ball's spin while you watch.", "captions": "off", "pause": 0.3 },
+    { "id": "ask",    "say": "Watch it. Is the front turning left, or right?", "captions": "quiet", "pause": 0.2 },
+    { "id": "hold1",  "hold": 3.0 },
+    { "id": "keep",   "say": "Keep watching. It may reverse.", "captions": "quiet", "pause": 0.2 },
+    { "id": "hold2",  "hold": 1.6 },
+    { "id": "noball", "say": "There is no ball.", "captions": "off", "pause": 0.2 },
+    { "id": "flat",   "say": "Every dot only slides left and right.", "emph": ["left", "right"], "pause": 0.15 },
+    { "id": "nocue",  "say": "Nothing says which dots are in front.", "captions": "off", "pause": 0.2 },
+    { "id": "front",  "say": "Make the front dots bigger, and the spin locks.", "emph": ["bigger"], "pause": 0.4 },
+    { "id": "back",   "say": "Make the back ones bigger, and it reverses.", "emph": ["back", "reverses"], "pause": 0.4 },
+    { "id": "name",   "say": "It's called the kinetic depth effect.", "captions": "off", "pause": 0.15 },
+    { "id": "builds", "say": "Your brain builds a solid shape from dots that speed up and slow down.", "emph": ["solid"], "pause": 0.1 },
+    { "id": "guess",  "say": "But with no clue to front or back, it has to guess.", "emph": ["guess"], "pause": 0.1 },
+    { "id": "mind",   "say": "And sometimes, it changes its mind.", "emph": ["changes"], "pause": 0.25 },
+    { "id": "line",   "say": "You don't see the ball. You see your brain's guess.", "captions": "off", "pause": 0.25 },
+    { "id": "loop",   "say": "Watch it again." }
+  ]
+}
