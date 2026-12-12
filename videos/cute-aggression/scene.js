@@ -21,7 +21,7 @@ import { background, headline, label, kicker, fx, canvas, Lobe, place, rings, C,
 
 export const tail = 0.35;
 export const thumbAt = 0;
-export const thumb = { line: 'WHY CUTE MAKES YOU\nWANT TO _SQUEEZE_' };
+export const thumb = { line: 'YOU WANT TO\n_SQUEEZE_ IT. WHY?' };
 export const captionPos = { y: 1310, yQuiet: 1290 };
 
 const FUR = '#E9BE86', FUR_LITE = '#F6DDB8', EAR = '#A86F45', NAVY = '#3A4680';
