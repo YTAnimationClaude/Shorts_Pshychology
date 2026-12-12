@@ -9,9 +9,9 @@ Collection `ideas`, one document per idea, id = the idea's **slug** (lowercase l
 
 | Field | Who writes it | Meaning |
 |---|---|---|
-| `title` | Claude | Working title, as it could appear on YouTube; never gives away the reveal |
+| `title` | Claude | Working title, as it could appear on YouTube: states the hook's claim (2026-12-12); never gives away the reveal |
 | `summary` | Claude | **Required.** 2 to 4 plain sentences that explain the idea on their own: the effect or experiment, what the viewer sees or does, and the mechanism it ends on |
-| `hook` | Claude | The first spoken line: one short, concrete, surprising claim, written like a title |
+| `hook` | Claude | The first spoken line: a "Your brain…" claim, one short, concrete, surprising claim about what the viewer's brain does, 6 to 12 words, never the reveal (owner, 2026-12-12; `docs/SCRIPT_GUIDE.md`, "Hooks") |
 | `reveal` | Claude | The payoff (the mechanism or the result), held to the last line |
 | `why` | Claude | Why it can work, in one line, from the channel's data where there is some |
 | `format` | Claude | `try-it`, `experiment`, `myth-or-real` or `why-you` (`docs/SCRIPT_GUIDE.md`) |

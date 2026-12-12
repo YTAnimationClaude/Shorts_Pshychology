@@ -37,7 +37,9 @@ def main():
     if est > DUR_MAX: E(f"estimated duration {est:.0f}s exceeds {DUR_MAX:.0f}s (Shorts over 60s lose the loop and risk claim blocks)")
     if script.get("format") not in ("try-it", "experiment", "myth-or-real", "why-you"): E("script.format must be one of: try-it, experiment, myth-or-real, why-you")
     first = next((b["say"] for b in beats if b.get("say")), "")
-    if len(first.split()) > 14: Wn(f"hook line is {len(first.split())} words; keep the first line under ~12 words")
+    if len(first.split()) > 12: Wn(f"hook line is {len(first.split())} words; keep the first line to 6-12 words")
+    if re.match(r"(stare|look|count|close|hold|watch|read|say|try|find|listen|sit|keep|cross|press|cover|follow|touch|circle|pick|meet|remember|imagine|here)\b", first.strip(), re.I) or re.match(r"(a|an|the|they)\s", first.strip(), re.I):
+        Wn("hook opens on an instruction or a scene; open on a 'Your brain...' claim and put the instruction or scene second (docs/SCRIPT_GUIDE.md, Hooks)")
     post = (d / "post.md").read_text() if (d / "post.md").exists() else ""
     if not post: E("post.md missing (title, description, hashtags)")
     for label, text in (("script", said + " " + script.get("title", "")), ("post.md", post)):

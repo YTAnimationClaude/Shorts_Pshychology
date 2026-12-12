@@ -233,6 +233,7 @@ Confidence: **H** = high, **M** = medium, **L** = low.
 
 1. **Length:** target **35–50 s**, hard cap **59 s** (M-H). Script **100–135 words** at about **160–180 wpm** (M). Use 10–20 s only for pure illusions or tests. No licensed music on anything over 60 s (H).
 2. **Hook rules (first 1–2 s)** (M-H):
+   - **Channel decision (owner, 2026-12-12), replaces the first bullet below:** the first line is a "Your brain…" claim, a short, concrete, surprising claim about what the viewer's brain does ("Your brain is about to delete three dots you're looking at."); the instruction or scene comes second. Reason: 16 of the first 22 Shorts, which opened on an instruction or scene, stalled at 1,000 to 1,400 views; the experiment and myth videos did worst. Full rule: `docs/SCRIPT_GUIDE.md`, "Hooks".
    - Open on a concrete scene or action in second person or in medias res. Never open with the concept name, "Did you know", or "N psychology facts".
    - The spoken line, the on-screen caption and the visual must all show the same striking thing at frame 1.
    - Within about 5 s, state the question the video will answer ("So why does this happen?" or "But the results shocked everyone").
