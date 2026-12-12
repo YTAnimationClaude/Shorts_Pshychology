@@ -1,0 +1,121 @@
+{
+  "slug": "cute-aggression",
+  "topic": "Cute aggression: why cute things trigger an urge to squeeze, and one leading idea about why",
+  "format": "why-you",
+  "title": "Your brain wants to squeeze cute things",
+  "beats": [
+    {
+      "id": "hook",
+      "say": "Your brain meets something cute with an urge to squeeze it.",
+      "captions": "off",
+      "pause": 0.25
+    },
+    {
+      "id": "puppy",
+      "say": "A tiny puppy. Big round eyes. Floppy ears.",
+      "emph": [
+        "tiny"
+      ],
+      "pause": 0.15
+    },
+    {
+      "id": "urge",
+      "say": "Suddenly you want to pinch it and squeeze it.",
+      "emph": [
+        "pinch",
+        "squeeze"
+      ],
+      "pause": 0.15
+    },
+    {
+      "id": "eat",
+      "say": "You might even say, I could eat you up!",
+      "captions": "off",
+      "pause": 0.3
+    },
+    {
+      "id": "why",
+      "say": "So why does sweet turn into squeeze?",
+      "captions": "off",
+      "pause": 0.25
+    },
+    {
+      "id": "name",
+      "say": "It even has a name.",
+      "pause": 0.1
+    },
+    {
+      "id": "effect",
+      "say": "Cute aggression.",
+      "captions": "off",
+      "pause": 0.3
+    },
+    {
+      "id": "study",
+      "say": "In one study, people rated cute photos.",
+      "pause": 0.1
+    },
+    {
+      "id": "cuter",
+      "say": "The cuter the photo, the stronger the urge to squeeze and pinch.",
+      "emph": [
+        "cuter",
+        "stronger"
+      ],
+      "pause": 0.15
+    },
+    {
+      "id": "harm",
+      "say": "But they didn't want to hurt anything.",
+      "emph": [
+        "hurt"
+      ],
+      "pause": 0.25
+    },
+    {
+      "id": "brain",
+      "say": "In another, the urge rose with brain signals for emotion and reward.",
+      "emph": [
+        "emotion",
+        "reward"
+      ],
+      "pause": 0.2
+    },
+    {
+      "id": "idea",
+      "say": "One leading idea: the feeling gets too big.",
+      "emph": [
+        "big"
+      ],
+      "pause": 0.1
+    },
+    {
+      "id": "down",
+      "say": "So your brain adds a rough-looking reaction to bring it back down.",
+      "emph": [
+        "rough-looking",
+        "down"
+      ],
+      "pause": 0.2
+    },
+    {
+      "id": "tears",
+      "say": "It may be the same twist as happy tears.",
+      "emph": [
+        "happy",
+        "tears"
+      ],
+      "pause": 0.25
+    },
+    {
+      "id": "line",
+      "say": "Too much sweet, so a little squeeze.",
+      "captions": "off",
+      "pause": 0.3
+    },
+    {
+      "id": "loop",
+      "say": "That's why..."
+    }
+  ]
+}
