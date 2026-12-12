@@ -1,0 +1,25 @@
+{
+  "slug": "dominant-eye-test",
+  "topic": "Eye dominance: hide a dot behind your thumb with both eyes open, then close each eye in turn; with one eye the thumb stays on the dot, with the other it jumps (sighting dominance)",
+  "format": "try-it",
+  "title": "Your brain trusts one eye more than the other",
+  "beats": [
+    { "id": "hook",  "say": "Your brain trusts one of your eyes more than the other.", "captions": "off", "pause": 0.25 },
+    { "id": "setup", "say": "Prop your phone up, then step back.", "captions": "quiet", "pause": 0.15 },
+    { "id": "thumb", "say": "Keep both eyes open, and hide the yellow dot behind your thumb.", "captions": "quiet", "emph": ["both"], "pause": 0.1 },
+    { "id": "aim",   "hold": 1.3 },
+    { "id": "left",  "say": "Keep your thumb still. Close your left eye.", "captions": "quiet", "emph": ["left"] },
+    { "id": "lhold", "hold": 1.1 },
+    { "id": "right", "say": "Now open it, and close your right eye.", "captions": "quiet", "emph": ["right"] },
+    { "id": "rhold", "hold": 1.1 },
+    { "id": "ask",   "say": "With one eye, your thumb stayed put. With the other, it jumped.", "emph": ["stayed", "jumped"], "pause": 0.2 },
+    { "id": "name",  "say": "The eye that kept it there is your dominant eye.", "captions": "off", "pause": 0.2 },
+    { "id": "most",  "say": "About two in three people are right-eye dominant.", "emph": ["two", "three"], "pause": 0.1 },
+    { "id": "hand",  "say": "And it doesn't always match the hand you write with.", "emph": ["doesn't"], "pause": 0.2 },
+    { "id": "why",   "say": "Each eye sees your thumb in a slightly different spot.", "emph": ["different"], "pause": 0.1 },
+    { "id": "pick",  "say": "When you aim, your brain mostly goes with one eye's picture.", "emph": ["one"], "pause": 0.1 },
+    { "id": "lean",  "say": "The other eye's picture quietly gets pushed aside.", "emph": ["aside"], "pause": 0.25 },
+    { "id": "line",  "say": "You see with two eyes. You aim with one.", "captions": "off", "pause": 0.3 },
+    { "id": "loop",  "say": "Which one is yours?" }
+  ]
+}
