@@ -171,8 +171,8 @@ export default function build(ctx) {
   const lobe = Lobe(L, { x: 540, y: 1070, size: 220 });
   lobe.idle(ctx);
   fx.in(tl, k2, tC + 0.02);
-  fx.in(tl, lobe, cue('cells:cells') - 0.15, { from: 0.4 });
-  ctx.sfx('pop', cue('cells:cells') - 0.15, { gain: 0.6 });
+  fx.in(tl, lobe, tC + 0.05, { from: 0.4 });
+  ctx.sfx('pop', tC + 0.05, { gain: 0.6 });
   lobe.look(0, -0.8);
   fx.in(tl, outT, cue('cells:one') - 0.1, { from: 0.85 });
   fx.in(tl, lblOut, cue('cells:one') - 0.02);
