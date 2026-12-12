@@ -278,7 +278,7 @@ export default function build(ctx) {
   chart.appendChild(vline);
   tl.to(vline, { opacity: 0.6, duration: 0.3 }, tRs);
   const c6 = curve(pathOf((h) => 0.15 + 0.63 * smooth(5, 6.05, h), 3, 6.05), C.sun);
-  fx.draw(tl, c6, cue('result:hormone') - 0.1, 1.0);
+  fx.draw(tl, c6, cue('result:that') - 0.1, 1.4);
   ctx.sfx('rise', cue('result:climbing') - 0.2, { gain: 0.5 });
   const l6 = label(L, 'EXPECTING 6', { x: 720, y: Y(0.8), size: 44, color: C.sun, cls: 't-display' });
   fx.in(tl, l6, cue('result:Expecting') - 0.05);
