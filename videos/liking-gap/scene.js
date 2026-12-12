@@ -191,9 +191,10 @@ export default function build(ctx) {
   const SA = { x: 300, y: 790 }, SB = { x: 780, y: 790 };
   const sA = figure(L, { x: SA.x, y: SA.y, size: 230, color: C.paper });
   const sB = figure(L, { x: SB.x, y: SB.y, size: 230, color: BLUE });
-  fx.in(tl, sA, cue('study:strangers') - 0.12);
-  fx.in(tl, sB, cue('study:strangers') + 0.02);
-  ctx.sfx('pop', cue('study:strangers') - 0.12, { gain: 0.5 });
+  fx.in(tl, sA, tSt + 0.05);
+  fx.in(tl, sB, tSt + 0.17);
+  ctx.sfx('pop', tSt + 0.05, { gain: 0.5 });
+  for (const n of [sA, sB]) fx.pulse(tl, n, cue('study:strangers') - 0.08, { scale: 1.08 });
   const tCh = cue('study:chatted') - 0.1;
   const bA = bubble(L, 410, 600, { w: 170, h: 96, fill: C.paper, dot: C.ink, tx: -70, ty: 80 });
   const bB = bubble(L, 670, 600, { w: 170, h: 96, fill: BLUE, dot: C.paper, tx: 70, ty: 80 });
