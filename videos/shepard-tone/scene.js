@@ -40,7 +40,7 @@ export default function build(ctx) {
     const a = cue(id), b = cue(id + '.end');
     for (let t = a + 0.12; t < b - 0.3; t += STEP) steps.push({ t, k: steps.length });
   }
-  for (const s of steps) ctx.sfx('shepard', s.t, { pitch: s.k, gain: 1.0 });
+  for (const s of steps) ctx.sfx('shepard', s.t, { pitch: s.k, gain: 1.6 });
   const hops = (t) => { let s = 0; for (const x of steps) if (x.k > 0) s += ease.inOut(clamp((t - x.t) / HOP)); return s; };
   const started = (t) => { let n = 0; for (const x of steps) if (x.k > 0 && t >= x.t) n++; return n; };
 
@@ -129,8 +129,8 @@ export default function build(ctx) {
   fx.in(tl, cLbl, cue('first:first') - 0.1);
   fx.in(tl, cNum, cue('first:first') - 0.05);
   const tTone1 = cue('first.end') + 0.08, tTone2 = cue('again.end') + 0.08;
-  ctx.sfx('shepard', tTone1, { pitch: 0, gain: 1.0 });
-  ctx.sfx('shepard', tTone2, { pitch: 12, gain: 1.0 });
+  ctx.sfx('shepard', tTone1, { pitch: 0, gain: 1.6 });
+  ctx.sfx('shepard', tTone2, { pitch: 12, gain: 1.6 });
   // the dot goes once round the ring during "And here's the", landing back on step 1 for "thirteenth"
   const tR0 = cue('again') - 0.05, tR1 = Math.max(tR0 + 0.6, cue('again:thirteenth') - 0.05);
   const tB0 = cue('brain:closest') - 0.1;
@@ -173,7 +173,7 @@ export default function build(ctx) {
   for (const n of [h3, eq, cNum, cLbl]) fx.out(tl, n, tName - 0.2);
   tl.to(ringG, { autoAlpha: 0, scale: 0.85, duration: 0.25, ease: 'power2.in' }, tName - 0.2);
   ctx.sfx('whoosh', tName - 0.2, { gain: 0.6 });
-  const k1 = kicker(L, 'IT HAS A NAME', { y: 640 });
+  const k1 = kicker(L, 'IT HAS A NAME', { y: 560 });
   const h4 = headline(L, 'THE *SHEPARD*\n*TONE*', { y: 790, size: 150 });
   gsap.set([k1, h4], { autoAlpha: 0 });
   fx.in(tl, k1, cue('name:called') - 0.1);

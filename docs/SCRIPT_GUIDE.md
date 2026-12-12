@@ -87,6 +87,7 @@ End on the payoff line. The final line or half-line should make sense when follo
 - `say`: the caption text and what the voice reads. `tts`: optional respelling for the voice only (same word count).
 - `pause`: extra silence after the beat (seconds). `hold`: a silent beat.
 - `captions`: `normal` (default), `quiet`, `off`. `emph`: words to colour coral.
+- `"music": "off"`: silence the music bed during that beat (0.3 s fades), for beats where the viewer must listen to a sound the scene plays (the Shepard tone).
 - Write years and numbers as digits ("2001"); both voices read them correctly.
 
 ## Titles and post texts (`post.md`)
