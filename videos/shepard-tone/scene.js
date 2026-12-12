@@ -17,7 +17,7 @@ import { background, headline, label, kicker, fx, canvas, arrow, Lobe, place, C,
 
 export const tail = 0.5;
 export const thumbAt = 0;
-export const thumb = { line: 'THIS NOTE\nNEVER *STOPS* RISING' };
+export const thumb = { line: 'IT NEVER\n*TOPS* *OUT*' };
 export const captionPos = { y: 1300, yQuiet: 1290 };
 
 const BLUE = '#5468FF';
