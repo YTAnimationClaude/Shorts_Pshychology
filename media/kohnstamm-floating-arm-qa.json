@@ -1,0 +1,30 @@
+{
+ "file": "videos/kohnstamm-floating-arm/out/final.mp4",
+ "width": 1080,
+ "height": 1920,
+ "fps": 60.0,
+ "duration": 54.27,
+ "size_mb": 20.9,
+ "vcodec": "h264",
+ "pix_fmt": "yuv420p",
+ "acodec": "aac",
+ "lufs": -14.0,
+ "true_peak_db": -1.4,
+ "contact_sheet": "videos/kohnstamm-floating-arm/out/qa-final.png",
+ "loop_seam_diff": 1.6,
+ "frames": 3256,
+ "frame_flashes_at": [],
+ "min_mean_luma": 27.3,
+ "dense_sheet": "videos/kohnstamm-floating-arm/out/qa-final-dense.png",
+ "audio_balance": {
+  "voice_db": -16.1,
+  "music_sfx_under_voice_db": -35.2,
+  "music_in_holds_db": -28.3,
+  "sfx_peak_db": -11.3
+ },
+ "overall_wpm": 145,
+ "errors": [],
+ "warnings": [
+  "transcript check skipped: Got: HfHubHTTPError: (Request ID: Root=1-6b1d76ae-3d5179da4720f4164e22d0cd;c6324a76-9430-4797-b403-2eefb689c32c)\n\n429 Too Many Requests: you have reached your 'api' rate limit.\nRetry after 169 seconds (0/500 requests remaining in current 300s window).\nUrl: https://huggingface.co/api/models/Systran/faster-whisper-small.en/revision/main.\nWe had to rate limit your IP (160.79.106.145). To continue using our service, create a HF account or login to your existing account, and make sure you pass a HF_TOKEN if you're using the API.\nAn error happened while trying to locate the files on the Hub, and we cannot find the appropriate snapshot folder for the specified revision on the local disk. Please check your internet connection and try again."
+ ]
+}
