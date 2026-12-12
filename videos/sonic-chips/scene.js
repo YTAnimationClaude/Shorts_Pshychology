@@ -117,6 +117,7 @@ export default function build(ctx) {
   const lobe = Lobe(L, { x: 890, y: 1110, size: 170 });
   lobe.idle(ctx);
   lobe.look(-0.8, -0.7);
+  if (ctx.mode === 'thumb') lobe.style.visibility = 'hidden';   // the thumbnail adds its own Lobe
   const tH = cue('hook:fresher');
   fx.pulse(tl, chip, tH - 0.05, { scale: 1.08, dur: 0.4 });
   const sparkRings = [[300, 700], [770, 690], [690, 960]].map(([x, y]) => svg('circle', { cx: x, cy: y, r: 10, fill: 'none', stroke: C.sun, 'stroke-width': 6, opacity: 0 }));
