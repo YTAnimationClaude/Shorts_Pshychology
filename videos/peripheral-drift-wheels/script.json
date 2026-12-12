@@ -1,0 +1,23 @@
+{
+  "slug": "peripheral-drift-wheels",
+  "topic": "Peripheral drift illusion: still rings of stepped shading seem to rotate in side vision",
+  "format": "try-it",
+  "title": "Your side vision makes these rings spin",
+  "beats": [
+    { "id": "hook",  "say": "Your side vision is about to set these rings spinning.", "captions": "off", "pause": 0.3 },
+    { "id": "look",  "say": "Look at the white dot, not at the rings.", "captions": "quiet", "pause": 0.2 },
+    { "id": "hold1", "hold": 2.6 },
+    { "id": "creep", "say": "Do they start to creep around?", "captions": "quiet", "pause": 0.2 },
+    { "id": "blink", "say": "If not, blink, or let your eyes drift.", "captions": "quiet", "pause": 0.2 },
+    { "id": "hold2", "hold": 1.2 },
+    { "id": "stare", "say": "Now look straight at one ring. It stops.", "captions": "quiet", "emph": ["stops"], "pause": 0.5 },
+    { "id": "still", "say": "Nothing here moves. Not one pixel.", "captions": "off", "pause": 0.3 },
+    { "id": "name",  "say": "It's called the peripheral drift illusion.", "captions": "off", "pause": 0.15 },
+    { "id": "steps", "say": "Each ring repeats four steps: black, blue, white, yellow.", "emph": ["four"], "pause": 0.15 },
+    { "id": "speed", "say": "One leading idea: your brain handles dark and bright at different speeds.", "emph": ["different"], "pause": 0.1 },
+    { "id": "delay", "say": "The steps arrive a moment apart, and that reads as motion.", "emph": ["motion"], "pause": 0.15 },
+    { "id": "edge",  "say": "Side vision falls for it most, and blinks restart it.", "emph": ["blinks"], "pause": 0.25 },
+    { "id": "line",  "say": "The spin isn't on your screen. It's in your brain's timing.", "captions": "off", "pause": 0.25 },
+    { "id": "loop",  "say": "Look at the white dot again." }
+  ]
+}
