@@ -23,7 +23,7 @@ import { background, headline, label, kicker, fx, canvas, ring, rings, Lobe, arr
 
 export const tail = 0.4;
 export const thumbAt = 0;
-export const thumb = { line: 'DOES A FORCED SMILE\nMAKE YOU *HAPPIER?*' };
+export const thumb = { line: 'FORCE A SMILE.\nFEEL *HAPPIER?*' };
 export const captionPos = { y: 1310, yQuiet: 1290 };
 
 const M0 = { x: 540, y: 740, s: 1.7 };   // the big mouth, frame 0
