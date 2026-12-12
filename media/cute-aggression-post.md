@@ -2,7 +2,7 @@
 Your brain wants to squeeze cute things
 
 ## Description
-A tiny puppy looks at you, and suddenly you want to squeeze it, pinch it and say "I could eat you up", without wanting to hurt it at all. It's called cute aggression, and one leading idea is that it helps your brain bring an overwhelming feeling back down.
+A tiny puppy looks at you, and suddenly you want to squeeze it, pinch it and say "I could eat you up", without wanting to hurt it at all. It's called cute aggression.
 
 Sources:
 Aragón, Clark, Dyer & Bargh (2015), Psychological Science 26(3), 259–273. https://doi.org/10.1177/0956797614561044
