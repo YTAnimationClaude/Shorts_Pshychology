@@ -1,10 +1,9 @@
 {
   "youtube": {
     "done": true,
-    "at": "2026-12-12T16:27:59Z",
+    "at": "2026-12-12T16:31:35Z",
     "id": "m1DrnzrQuxQ",
     "url": "https://youtube.com/shorts/m1DrnzrQuxQ",
-    "scheduled_for": "2026-12-16T21:00:00Z",
-    "thumbnail": "set"
+    "note": "found existing"
   }
 }
