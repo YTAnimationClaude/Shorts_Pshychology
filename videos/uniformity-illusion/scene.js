@@ -12,7 +12,7 @@
 //  8 fuzzy       field back to mid size: edge shapes turn into soft blurs (what side vision gets); dashed ring round the
 //                sharp middle; SHARP / FUZZY pills; Lobe enters bottom-left.
 //  9 guess       arrows out from the middle; neat circles spread outward in a wave over the blurs: "BEST GUESS".
-// 10 study       field small inside a timer ring that fills: "A FEW SECONDS".
+// 10 study       field small inside a timer ring that fills over "a few seconds" (captions carry the words).
 // 11 idea        the neat pattern keeps going past the frame, outward on every side; Lobe looks around.
 // 12 line        Lobe + "YOU SEE THE MIDDLE." / "YOUR BRAIN PAINTS IN THE REST." (captions off).
 // 13 loop        back to frame 0.
@@ -286,16 +286,13 @@ export default function build(ctx) {
   gsap.set(timer, { autoAlpha: 0 });
   fx.fadeIn(tl, timer, tS + 0.05, 0.25);
   const tT0 = cue('study:kicked') - 0.1, tT1 = cue('study:seconds.end');
-  const fewL = headline(L, 'A FEW *SECONDS*', { y: 1060, size: 96 });
-  gsap.set(fewL, { autoAlpha: 0 });
-  fx.in(tl, fewL, cue('study:few') - 0.1);
   ctx.sfx('tick', cue('study:few') - 0.1, { gain: 0.6 });
   lobe.lookTo(tl, tS + 0.1, 1, -0.6, 0.3);
   ctx.onFrame((t) => timer.set(clamp((t - tT0) / (tT1 - tT0))));
 
   // ---------------------------------------------------------- phase 11: one leading idea, the same all over
   const tI = cue('idea');
-  fx.out(tl, k4, tI - 0.2); fx.out(tl, fewL, tI - 0.2);
+  fx.out(tl, k4, tI - 0.2);
   fx.fadeOut(tl, timer, tI - 0.2, 0.2);
   tl.to(stim, { scale: 0.62, y: 700, duration: 0.6, ease: ctx.EASE.move }, tI - 0.15);
   ctx.sfx('swish', tI - 0.15, { gain: 0.55 });
