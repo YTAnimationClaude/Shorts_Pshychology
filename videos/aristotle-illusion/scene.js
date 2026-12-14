@@ -22,7 +22,7 @@ import { background, headline, label, kicker, fx, canvas, arrow, Lobe, panel, C,
 
 export const tail = 0.3;
 export const thumbAt = 0;
-export const thumb = { line: 'YOU WILL FEEL\n*TWO* *NOSES*' };
+export const thumb = { line: 'CAN YOU FEEL\n*TWO* *NOSES?*' };
 export const captionPos = { y: 1310, yQuiet: 1290 };
 
 const PAPER2 = '#D9D3C4';
