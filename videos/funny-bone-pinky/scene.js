@@ -177,7 +177,7 @@ export default function build(ctx) {
   const tNerve = cue('nerve');
   fx.out(tl, h3b, tNerve - 0.15);
   tl.to([glow, buzz], { opacity: 0, duration: 0.25 }, tNerve - 0.1);
-  const k2 = kicker(T, 'THE ULNAR NERVE', { y: 262, color: C.sun });
+  const k2 = headline(T, 'THE *ULNAR* *NERVE*', { y: 262, size: 96 });
   gsap.set(k2, { autoAlpha: 0 });
   fx.in(tl, k2, cue('nerve:nerve') - 0.12);
   ctx.sfx('ding', cue('nerve:nerve') - 0.1, { gain: 0.5 });
