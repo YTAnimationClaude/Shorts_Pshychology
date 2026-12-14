@@ -1,0 +1,23 @@
+{
+  "slug": "upside-down-glasses",
+  "topic": "Upside-down glasses: a psychologist wore an inverting lens for 8 days and his movements adapted (Stratton 1897); a modern repeat found the world never looked upright again, the brain adapted action, not the picture (Linden et al. 1999)",
+  "format": "experiment",
+  "title": "Your brain can live in an upside-down world",
+  "beats": [
+    { "id": "hook", "say": "Your brain can get used to a world turned upside down.", "captions": "off", "pause": 0.25 },
+    { "id": "lens", "say": "Over a century ago, a psychologist strapped a lens over one eye.", "emph": ["lens"], "pause": 0.15 },
+    { "id": "flip", "say": "It flipped everything upside down and back to front.", "emph": ["flipped"], "pause": 0.2 },
+    { "id": "days", "say": "He kept it on for 8 days.", "emph": ["8"], "pause": 0.2 },
+    { "id": "first", "say": "At first, he reached left for things on his right.", "emph": ["left"], "pause": 0.15 },
+    { "id": "sick", "say": "Walking made him feel sick.", "emph": ["sick"], "pause": 0.2 },
+    { "id": "later", "say": "But within days, he moved almost normally.", "emph": ["normally"], "pause": 0.25 },
+    { "id": "story", "say": "The famous story says his brain flipped the world back upright.", "pause": 0.25 },
+    { "id": "again", "say": "So researchers tried it again, with modern goggles.", "pause": 0.15 },
+    { "id": "adapt", "say": "People wore them for days, and their movements adapted.", "emph": ["adapted"], "pause": 0.2 },
+    { "id": "never", "say": "But the world never turned upright. Not for anyone.", "emph": ["never"], "pause": 0.3 },
+    { "id": "why", "say": "One leading idea: your brain doesn't fix the picture.", "emph": ["picture"], "pause": 0.15 },
+    { "id": "move", "say": "It relearns how to move inside it.", "emph": ["move"], "pause": 0.25 },
+    { "id": "line", "say": "The picture never flipped back.", "captions": "off", "pause": 0.2 },
+    { "id": "loop", "say": "Your brain just learned to live in it.", "captions": "off" }
+  ]
+}
