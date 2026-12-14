@@ -26,7 +26,7 @@ import { background, headline, label, kicker, fx, canvas, arrow, Lobe, panel, pl
 
 export const tail = 0.35;
 export const thumbAt = 0;
-export const thumb = { line: 'YOU HIT YOUR ELBOW.\nWHY THE *PINKY*?' };
+export const thumb = { line: 'ELBOW HIT.\nWHY THE *PINKY*?' };
 export const captionPos = { y: 1310, yQuiet: 1290 };
 
 const ARMC = '#3E4B8C', TABLE = '#222B5C', TABLE_TOP = '#33407A', NERVE = C.paper;
