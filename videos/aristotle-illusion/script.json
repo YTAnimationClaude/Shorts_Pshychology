@@ -1,0 +1,22 @@
+{
+  "slug": "aristotle-illusion",
+  "topic": "Aristotle's illusion: cross your middle finger over your index finger, touch the tip of your nose in the gap, and many people feel two noses",
+  "format": "try-it",
+  "title": "Your brain can feel a second nose",
+  "beats": [
+    { "id": "hook", "say": "Your brain can feel a second nose on your face.", "captions": "off", "emph": ["second"], "pause": 0.25 },
+    { "id": "cross", "say": "Cross your middle finger over your index finger.", "captions": "quiet", "emph": ["over"], "pause": 0.2 },
+    { "id": "touch", "say": "Touch the tip of your nose, right in the gap.", "captions": "quiet", "emph": ["gap"], "pause": 0.15 },
+    { "id": "rub", "say": "Rub up and down, slowly.", "captions": "quiet" },
+    { "id": "feel", "hold": 2.2 },
+    { "id": "ask", "say": "Two noses? Two little tips, side by side?", "captions": "quiet", "pause": 0.3 },
+    { "id": "check", "say": "Uncross your fingers. Just one nose again.", "captions": "quiet", "pause": 0.25 },
+    { "id": "name", "say": "It's called Aristotle's illusion, and it's over 2000 years old.", "captions": "off", "pause": 0.2 },
+    { "id": "map", "say": "Your brain reads touch from a map of where your fingers usually sit.", "emph": ["usually"], "pause": 0.15 },
+    { "id": "sides", "say": "Crossed, the two outer sides of those fingers face each other.", "emph": ["outer"], "pause": 0.15 },
+    { "id": "never", "say": "Normally, one small object can never touch both of those sides.", "emph": ["never"], "pause": 0.15 },
+    { "id": "two", "say": "So your brain reports two things, one on each side.", "emph": ["two"], "pause": 0.2 },
+    { "id": "line", "say": "Your fingers moved. The map didn't.", "captions": "off", "pause": 0.3 },
+    { "id": "loop", "say": "So, how many noses do you have?" }
+  ]
+}
