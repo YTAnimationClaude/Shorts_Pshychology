@@ -1,0 +1,18 @@
+{
+  "slug": "funny-bone-pinky",
+  "topic": "Funny bone: a bump on the ulnar nerve at the elbow is felt in the little and ring fingers, because the brain reads any signal on a nerve as coming from the nerve's far end",
+  "format": "why-you",
+  "title": "Your brain blames your pinky for your elbow",
+  "beats": [
+    { "id": "hook",   "say": "Your brain feels an elbow bump in your little finger.", "captions": "off", "pause": 0.2 },
+    { "id": "moment", "say": "You clip your elbow on a table. A jolt zaps to your pinky.", "emph": ["pinky"], "pause": 0.25 },
+    { "id": "why",    "say": "So why do your fingers buzz?", "captions": "off", "pause": 0.2 },
+    { "id": "name",   "say": "People call it the funny bone. But it's not a bone.", "captions": "off", "pause": 0.2 },
+    { "id": "nerve",  "say": "It's a nerve. It carries feeling from your pinky and half your ring finger up to your brain.", "emph": ["nerve"], "pause": 0.15 },
+    { "id": "groove", "say": "At the elbow, it runs through a shallow groove with almost no padding.", "emph": ["padding"], "pause": 0.1 },
+    { "id": "hit",    "say": "So the bump lands right on the nerve.", "emph": ["nerve"], "pause": 0.25 },
+    { "id": "rule",   "say": "Your brain can't tell where on a nerve a signal starts. It treats every signal as news from the far end.", "emph": ["far", "end"], "pause": 0.25 },
+    { "id": "study",  "say": "In one study, researchers zapped single nerve fibers in the arm. People felt it in their hand.", "emph": ["hand"], "pause": 0.3 },
+    { "id": "loop",   "say": "Your nerve takes the hit at your elbow. But..." }
+  ]
+}
