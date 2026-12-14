@@ -173,7 +173,7 @@ export default function build(ctx) {
   // ---------------------------------------------------------------- rub / feel
   fx.out(tl, h2, tRub - 0.15);
   const h3 = head('RUB *SLOWLY*', tRub - 0.05, { size: 96 });
-  const tip = label(L, 'EYES CLOSED HELPS', { x: 540, y: 470, size: 44, color: C.cyan, cls: 't-display' });
+  const tip = label(L, 'EYES CLOSED\nHELPS', { x: 800, y: 620, size: 46, color: C.cyan, cls: 't-display', width: 300 });
   fx.in(tl, tip, tFeel + 0.1);
   ctx.sfx('shimmer', tFeel + 0.1, { gain: 0.3 });
 
