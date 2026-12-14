@@ -1,0 +1,100 @@
+{
+  "slug": "uniformity-illusion",
+  "topic": "Uniformity illusion: neat circles in the middle, wobbly mixed shapes at the edges; stare at the center and the edges start to look neat too",
+  "format": "try-it",
+  "title": "Your brain will repaint the edges of this picture",
+  "beats": [
+    {
+      "id": "hook",
+      "say": "Your brain is about to repaint the edges of this picture.",
+      "captions": "off",
+      "pause": 0.3
+    },
+    {
+      "id": "look",
+      "say": "Stare at the yellow dot. Bring your phone a little closer.",
+      "captions": "quiet",
+      "pause": 0.2
+    },
+    {
+      "id": "hold1",
+      "hold": 1.8
+    },
+    {
+      "id": "keep",
+      "say": "Keep your eyes on the dot. Don't check the edges.",
+      "captions": "quiet",
+      "pause": 0.2
+    },
+    {
+      "id": "hold2",
+      "hold": 2.4
+    },
+    {
+      "id": "same",
+      "say": "Is everything turning into neat circles?",
+      "captions": "quiet",
+      "pause": 0.5
+    },
+    {
+      "id": "now",
+      "say": "Now look at a corner.",
+      "captions": "quiet",
+      "pause": 0.6
+    },
+    {
+      "id": "never",
+      "say": "The edges never changed. Wobbly shapes, every size.",
+      "captions": "off",
+      "pause": 0.2
+    },
+    {
+      "id": "name",
+      "say": "It's called the uniformity illusion.",
+      "captions": "off",
+      "pause": 0.15
+    },
+    {
+      "id": "fuzzy",
+      "say": "Away from the center, your vision is fuzzy.",
+      "emph": [
+        "fuzzy"
+      ],
+      "pause": 0.1
+    },
+    {
+      "id": "guess",
+      "say": "So your brain fills the edges with its best guess, copied from the sharp middle.",
+      "emph": [
+        "guess"
+      ],
+      "pause": 0.1
+    },
+    {
+      "id": "study",
+      "say": "In one study, it kicked in after just a few seconds.",
+      "emph": [
+        "seconds"
+      ],
+      "pause": 0.1
+    },
+    {
+      "id": "idea",
+      "say": "One leading idea: your brain bets the world looks the same all over.",
+      "emph": [
+        "bets"
+      ],
+      "pause": 0.25
+    },
+    {
+      "id": "line",
+      "say": "You see the middle. Your brain paints in the rest.",
+      "captions": "off",
+      "pause": 0.25
+    },
+    {
+      "id": "loop",
+      "say": "Watch it happen again."
+    }
+  ]
+}
