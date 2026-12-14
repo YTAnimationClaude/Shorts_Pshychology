@@ -1,0 +1,24 @@
+{
+  "slug": "nose-blind",
+  "topic": "Olfactory adaptation: your nose stops reporting your own home's smell, which guests notice at once",
+  "format": "why-you",
+  "title": "Your brain can't smell your own home",
+  "beats": [
+    {"id": "hook", "say": "Your brain can't smell your own home. Guests can.", "captions": "off", "emph": ["home"], "pause": 0.25},
+    {"id": "friend", "say": "A friend walks in and notices a smell right away.", "emph": ["smell"], "pause": 0.15},
+    {"id": "you", "say": "You sniff. Nothing.", "emph": ["Nothing"], "pause": 0.25},
+    {"id": "why", "say": "So why does this happen?", "captions": "off", "pause": 0.2},
+    {"id": "change", "say": "Your sense of smell is built to notice change.", "emph": ["change"], "pause": 0.1},
+    {"id": "fire", "say": "When a smell never changes, the cells in your nose respond less.", "emph": ["less"], "pause": 0.1},
+    {"id": "tune", "say": "Then your brain tunes it out.", "emph": ["out"], "pause": 0.15},
+    {"id": "name", "say": "It's called olfactory adaptation.", "captions": "off", "pause": 0.2},
+    {"id": "minutes", "say": "A new smell can fade within minutes.", "emph": ["minutes"], "pause": 0.1},
+    {"id": "smoke", "say": "So a new smell, like smoke, still stands out.", "emph": ["smoke"], "pause": 0.2},
+    {"id": "study", "say": "In one study, people kept a new scent in their homes for two weeks.", "emph": ["two"], "pause": 0.1},
+    {"id": "less", "say": "Their noses became less sensitive to that one smell.", "emph": ["less"], "pause": 0.1},
+    {"id": "back", "say": "And it took days to come back.", "emph": ["days"], "pause": 0.2},
+    {"id": "trip", "say": "That's why home smells strange after a trip.", "emph": ["strange"], "pause": 0.25},
+    {"id": "line1", "say": "Your home still has a smell.", "emph": ["still"], "pause": 0.1},
+    {"id": "line2", "say": "Your brain just stopped telling you.", "captions": "off", "pause": 0.3}
+  ]
+}
