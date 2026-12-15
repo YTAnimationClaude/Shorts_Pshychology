@@ -1,0 +1,22 @@
+{
+  "slug": "swearing-ice-water",
+  "topic": "Swearing raises pain tolerance in the ice-water test (Stephens et al. 2009); invented swear words do not (Stephens & Robertson 2020)",
+  "format": "experiment",
+  "title": "Your hand lasts longer in ice water if you swear",
+  "beats": [
+    { "id": "hook", "say": "Your hand can stand ice water longer if you swear.", "captions": "off", "pause": 0.25 },
+    { "id": "bucket", "say": "Researchers had students plunge one hand into ice water.", "emph": ["ice"], "pause": 0.15 },
+    { "id": "calm", "say": "First, they repeated a plain, boring word.", "emph": ["boring"], "pause": 0.2 },
+    { "id": "swear", "say": "Then they tried again, repeating a swear word.", "emph": ["swear"], "pause": 0.25 },
+    { "id": "longer", "say": "On average, they held on longer while swearing.", "emph": ["longer"], "pause": 0.15 },
+    { "id": "hurt", "say": "They said it hurt less, and their hearts beat faster.", "emph": ["less", "faster"], "pause": 0.25 },
+    { "id": "again", "say": "Later studies found the same thing.", "pause": 0.15 },
+    { "id": "fake", "say": "Then researchers tested made-up swear words, like fouch and twizpipe.", "tts": "Then researchers tested made-up swear words, like fowch and twizpipe.", "emph": ["fouch", "twizpipe"], "pause": 0.2 },
+    { "id": "flop", "say": "They didn't work nearly as well.", "emph": ["didn't"], "pause": 0.3 },
+    { "id": "why", "say": "One leading idea: a real swear word sets off a burst of emotion.", "emph": ["emotion"], "pause": 0.15 },
+    { "id": "jolt", "say": "A tiny fight-or-flight jolt.", "emph": ["jolt"], "pause": 0.15 },
+    { "id": "dull", "say": "And that jolt seems to turn your pain down.", "emph": ["down"], "pause": 0.3 },
+    { "id": "line", "say": "It's not the word that helps.", "captions": "off", "pause": 0.15 },
+    { "id": "loop", "say": "It's the jolt behind it.", "captions": "off" }
+  ]
+}
