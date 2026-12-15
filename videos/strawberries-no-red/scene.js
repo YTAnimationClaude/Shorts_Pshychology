@@ -147,7 +147,7 @@ export default function build(ctx) {
 
   // ---------------------------------------------------------- phase 2: ask + guess
   const tA = cue('ask');
-  fx.out(tl, h1, tA - 0.15);
+  fx.out(tl, h1, cue('ask:What') - 0.25);
   const h2 = headline(L, 'WHAT *COLOR*\nARE THEY?', { y: 238, size: 88 });
   gsap.set(h2, { autoAlpha: 0 });
   fx.words(tl, h2, cue('ask:What') - 0.1, { stagger: 0.08 });
@@ -270,8 +270,8 @@ export default function build(ctx) {
   const k2 = kicker(L, 'WHAT YOUR BRAIN DOES', { y: 400 });
   const TY = 640;
   const t1 = tile(L, 200, TY, SWATCH), t2 = tile(L, 540, TY, TINT), t3 = tile(L, 880, TY, RED);
-  const op1 = headline(L, '−', { x: 370, y: TY, size: 110, color: C.coral });
-  const op2 = headline(L, '=', { x: 710, y: TY, size: 110, color: C.coral });
+  const op1 = headline(L, '−', { x: 370, y: TY - 8, size: 170, color: C.coral });
+  const op2 = headline(L, '=', { x: 710, y: TY - 8, size: 170, color: C.coral });
   const l1 = label(L, 'hits your eye', { x: 200, y: TY + 140, size: 40, color: C.paper });
   const l2 = label(L, 'the light', { x: 540, y: TY + 140, size: 40, color: C.paper });
   const l3 = label(L, 'you see', { x: 880, y: TY + 140, size: 40, color: C.sun });
@@ -322,7 +322,7 @@ export default function build(ctx) {
   ]);
   // bananas: a crescent with dark tips
   const BAN = 'M-130 -30 C-90 50 70 70 135 -40 C140 -50 128 -58 120 -50 C60 20 -60 22 -112 -44 C-118 -52 -134 -42 -130 -30 Z';
-  const banana = (cx, cy, fillC, shadeC) => svg('g', { transform: `translate(${cx} ${cy}) rotate(-8)` }, [
+  const banana = (cx, cy, fillC, shadeC) => svg('g', { transform: `translate(${cx} ${cy}) rotate(-8) scale(1.35)` }, [
     svg('path', { d: BAN, fill: fillC }),
     svg('path', { d: 'M-120 -36 C-70 34 60 44 124 -44', fill: 'none', stroke: shadeC, 'stroke-width': 8, 'stroke-linecap': 'round', opacity: 0.7 }),
     svg('circle', { cx: 128, cy: -48, r: 8, fill: '#4A3A20' }),
