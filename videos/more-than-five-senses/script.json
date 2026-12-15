@@ -1,0 +1,25 @@
+{
+  "slug": "more-than-five-senses",
+  "topic": "The five-senses myth: body position, balance, signals from inside, temperature and pain",
+  "format": "myth-or-real",
+  "title": "Your brain supposedly runs on just five senses",
+  "beats": [
+    { "id": "hook", "say": "Your brain supposedly runs on just five senses.", "captions": "off", "pause": 0.15 },
+    { "id": "list", "say": "Sight, hearing, smell, taste and touch.", "pause": 0.2 },
+    { "id": "guess", "say": "Real or myth?", "captions": "off" },
+    { "id": "think", "hold": 1.0 },
+    { "id": "test", "say": "Close your eyes and touch your nose.", "emph": ["nose"] },
+    { "id": "doit", "hold": 1.4 },
+    { "id": "found", "say": "You found it in the dark.", "pause": 0.1 },
+    { "id": "which", "say": "So which of the five guided your finger?", "emph": ["five"], "pause": 0.2 },
+    { "id": "verdict", "say": "Only five? That's a myth.", "captions": "off", "pause": 0.2 },
+    { "id": "origin", "say": "That neat list is over 2,000 years old.", "captions": "off", "pause": 0.15 },
+    { "id": "muscles", "say": "Your muscles and joints keep reporting where every part of you is.", "emph": ["where"], "pause": 0.1 },
+    { "id": "thats", "say": "That's what found your nose.", "pause": 0.15 },
+    { "id": "balance", "say": "Your inner ear senses balance and which way is down.", "emph": ["balance"], "pause": 0.1 },
+    { "id": "inside", "say": "Other sensors report from inside: heartbeat, hunger, a full bladder.", "emph": ["inside"], "pause": 0.1 },
+    { "id": "heat", "say": "Heat, cold and pain have sensors of their own.", "emph": ["pain"], "pause": 0.15 },
+    { "id": "count", "say": "Depending on how you split them, some researchers count over 20.", "emph": ["20"], "pause": 0.2 },
+    { "id": "loop", "say": "Five was only where the counting started.", "captions": "off" }
+  ]
+}
