@@ -1,0 +1,37 @@
+{
+ "file": "videos/more-than-five-senses/out/draft.mp4",
+ "width": 1080,
+ "height": 1920,
+ "fps": 30.0,
+ "duration": 45.1,
+ "size_mb": 19.7,
+ "vcodec": "h264",
+ "pix_fmt": "yuv420p",
+ "acodec": "aac",
+ "lufs": -14.1,
+ "true_peak_db": -1.5,
+ "transcript_match": 0.991,
+ "transcript_diffs": [
+  [
+   "myth",
+   "miss"
+  ]
+ ],
+ "contact_sheet": "videos/more-than-five-senses/out/qa-draft.png",
+ "loop_seam_diff": 1.46,
+ "frames": 1353,
+ "frame_flashes_at": [],
+ "min_mean_luma": 28.4,
+ "dense_sheet": "videos/more-than-five-senses/out/qa-draft-dense.png",
+ "audio_balance": {
+  "voice_db": -20.3,
+  "music_sfx_under_voice_db": -39.3,
+  "music_in_holds_db": -32.4,
+  "sfx_peak_db": -15.1
+ },
+ "overall_wpm": 158,
+ "errors": [],
+ "warnings": [
+  "check pronunciation of: [('myth', 'miss')] (script -> heard)"
+ ]
+}
