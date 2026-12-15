@@ -1,0 +1,116 @@
+{
+  "slug": "hand-twist-wrong-finger",
+  "topic": "The Japanese hands illusion: with arms crossed, hands clasped and twisted, you often move the wrong finger, because the brain picks fingers partly by where they appear",
+  "format": "try-it",
+  "title": "Your brain will move the wrong finger",
+  "beats": [
+    {
+      "id": "hook",
+      "say": "Your brain is about to move the wrong finger.",
+      "captions": "off",
+      "pause": 0.25
+    },
+    {
+      "id": "cross",
+      "say": "Prop your phone up. Arms out, cross them at the wrists.",
+      "captions": "quiet",
+      "emph": [
+        "wrists"
+      ],
+      "pause": 0.1
+    },
+    {
+      "id": "clasp",
+      "say": "Palms together. Lace your fingers.",
+      "captions": "quiet",
+      "pause": 0.1
+    },
+    {
+      "id": "roll",
+      "say": "Roll them down, in, and up to your chest.",
+      "captions": "quiet",
+      "emph": [
+        "chest"
+      ]
+    },
+    {
+      "id": "twist",
+      "hold": 1.0
+    },
+    {
+      "id": "test",
+      "say": "Quick! Wiggle this finger.",
+      "captions": "quiet",
+      "emph": [
+        "this"
+      ]
+    },
+    {
+      "id": "try",
+      "hold": 1.6
+    },
+    {
+      "id": "result",
+      "say": "Did the wrong hand twitch?",
+      "captions": "quiet",
+      "pause": 0.3
+    },
+    {
+      "id": "most",
+      "say": "For many people, the other hand moves instead.",
+      "emph": [
+        "other"
+      ],
+      "pause": 0.2
+    },
+    {
+      "id": "name",
+      "say": "It's called the Japanese hands illusion.",
+      "captions": "off",
+      "pause": 0.2
+    },
+    {
+      "id": "look",
+      "say": "Look down. Your right hand's fingers are on your left.",
+      "emph": [
+        "right",
+        "left"
+      ],
+      "pause": 0.2
+    },
+    {
+      "id": "why",
+      "say": "One leading idea: your brain picks a finger partly by where it sees it.",
+      "emph": [
+        "where"
+      ],
+      "pause": 0.1
+    },
+    {
+      "id": "send",
+      "say": "So the order goes to the wrong hand.",
+      "emph": [
+        "wrong"
+      ],
+      "pause": 0.2
+    },
+    {
+      "id": "touch",
+      "say": "Touch the finger first, and most people get it right.",
+      "emph": [
+        "Touch"
+      ],
+      "pause": 0.25
+    },
+    {
+      "id": "line",
+      "say": "Your brain doesn't just feel your fingers. It looks for them.",
+      "captions": "off",
+      "pause": 0.3
+    },
+    {
+      "id": "loop",
+      "say": "Think you'll get it right this time?"
+    }
+  ]
+}
