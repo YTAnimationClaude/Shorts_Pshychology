@@ -16,7 +16,7 @@
     { "id": "swing", "say": "They swing your eyes the opposite way, in about a hundredth of a second.", "emph": ["opposite"], "pause": 0.1 },
     { "id": "still", "say": "So the word stays put on the back of your eye.", "emph": ["put"], "pause": 0.2 },
     { "id": "phone", "say": "But your ears can't feel the phone move.", "emph": ["can't"], "pause": 0.1 },
-    { "id": "chase", "say": "Your eyes must see it slip, then chase it. That's about ten times slower.", "emph": ["ten"], "pause": 0.25 },
+    { "id": "chase", "say": "Your eyes must see it drift, then chase it. That's about ten times slower.", "emph": ["ten"], "pause": 0.25 },
     { "id": "line", "say": "Your head shakes. Your eyes stay put.", "captions": "off", "pause": 0.3 },
     { "id": "loop", "say": "Go on, shake it again." }
   ]
