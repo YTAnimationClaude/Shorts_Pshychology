@@ -199,7 +199,9 @@ def sound_onset(audio, lo, c0, loud_db=38.0, pad=0.03):
     while i > i0:
         i -= 1
         quiet = 0 if loud[i] else quiet + 1
-        if quiet > 3: break                                    # more than 15 ms of quiet: the sound starts after it
+        if quiet > 8: break                                    # more than 40 ms of quiet: the sound starts after it
+        # (not 15 ms: a stop closure inside the word is 20-40 ms; "Researchers" lost "Resear-" at its "ch" gap and
+        # was heard as "cheers", swearing-ice-water, 2026-12-15. The search still never goes back past lo.)
     start = (i + quiet) * 0.005
     return max(lo, min(c0, start - pad))
 

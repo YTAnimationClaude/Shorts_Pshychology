@@ -23,7 +23,7 @@ import { background, headline, label, kicker, fx, canvas, arrow, ring, Lobe, pla
 
 export const tail = 0.4;
 export const thumbAt = 0;
-export const thumb = { line: 'COULD A BAD WORD\nBEAT *ICE WATER*?', lobe: false };
+export const thumb = { line: 'ONE BAD WORD\nVS *ICE* *WATER*', lobe: false };
 export const captionPos = { y: 1310, yQuiet: 1290 };
 
 const WATER = '#9EEBFF', METAL = '#8D94B8', METAL2 = '#6E76A0';
