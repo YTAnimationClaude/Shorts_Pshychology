@@ -22,7 +22,7 @@ import { background, headline, label, fx, canvas, ring, Lobe, stamp, bigNumber, 
 
 export const tail = 0.45;
 export const thumbAt = 0;
-export const thumb = { line: 'HOW MANY SENSES\nDO YOU *REALLY* HAVE?' };
+export const thumb = { line: 'HOW MANY SENSES\nDO YOU *HAVE?*' };
 export const captionPos = { y: 1310, yQuiet: 1290 };
 
 const smooth = (x) => { x = clamp(x); return x * x * (3 - 2 * x); };
