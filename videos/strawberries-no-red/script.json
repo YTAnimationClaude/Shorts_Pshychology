@@ -1,0 +1,115 @@
+{
+  "slug": "strawberries-no-red",
+  "topic": "Color constancy: cyan-tinted strawberries with no red pixels look red, because the brain estimates the color of the light and takes it out",
+  "format": "try-it",
+  "title": "Your eyes see red that isn't in this picture",
+  "beats": [
+    {
+      "id": "hook",
+      "say": "Your eyes see red in a picture with zero red pixels.",
+      "captions": "off",
+      "pause": 0.25
+    },
+    {
+      "id": "ask",
+      "say": "Look at these strawberries. What color are they?",
+      "captions": "off",
+      "pause": 0.1
+    },
+    {
+      "id": "guess",
+      "hold": 1.0
+    },
+    {
+      "id": "most",
+      "say": "Red, right? For most people, clearly red.",
+      "emph": [
+        "red"
+      ],
+      "pause": 0.2
+    },
+    {
+      "id": "pick",
+      "say": "Now grab the color of one berry.",
+      "pause": 0.3
+    },
+    {
+      "id": "gray",
+      "say": "Gray. A dull, bluish gray.",
+      "captions": "off",
+      "pause": 0.2
+    },
+    {
+      "id": "scan",
+      "say": "Scan every pixel. Not one is red.",
+      "emph": [
+        "Not"
+      ],
+      "pause": 0.3
+    },
+    {
+      "id": "peel",
+      "say": "Here's the same bowl without the blue light.",
+      "emph": [
+        "blue"
+      ],
+      "pause": 0.4
+    },
+    {
+      "id": "name",
+      "say": "It's called color constancy.",
+      "captions": "off",
+      "pause": 0.2
+    },
+    {
+      "id": "light",
+      "say": "Your brain doesn't just read the light hitting your eye.",
+      "emph": [
+        "light"
+      ],
+      "pause": 0.1
+    },
+    {
+      "id": "guess2",
+      "say": "First, it guesses the color of the light. Here, strong blue.",
+      "emph": [
+        "blue"
+      ],
+      "pause": 0.1
+    },
+    {
+      "id": "minus",
+      "say": "Then it takes that blue out.",
+      "emph": [
+        "out"
+      ],
+      "pause": 0.1
+    },
+    {
+      "id": "under",
+      "say": "A gray berry under blue light? It must be red underneath. So you see red.",
+      "emph": [
+        "red"
+      ],
+      "pause": 0.2
+    },
+    {
+      "id": "banana",
+      "say": "It's why a banana looks yellow under any light.",
+      "emph": [
+        "yellow"
+      ],
+      "pause": 0.25
+    },
+    {
+      "id": "line",
+      "say": "You don't see the light. You see the strawberry.",
+      "captions": "off",
+      "pause": 0.3
+    },
+    {
+      "id": "loop",
+      "say": "Look again."
+    }
+  ]
+}
