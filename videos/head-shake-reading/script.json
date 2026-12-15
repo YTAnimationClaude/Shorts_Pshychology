@@ -1,0 +1,23 @@
+{
+  "slug": "head-shake-reading",
+  "topic": "Shake your head and you can still read; shake the phone and the word blurs (vestibulo-ocular reflex)",
+  "format": "try-it",
+  "title": "Your eyes can read through a head shake",
+  "beats": [
+    { "id": "hook", "say": "Your eyes can read this word while your head shakes.", "captions": "off", "pause": 0.25 },
+    { "id": "setup", "say": "Hold your phone still. Shake your head no, quickly, and keep reading.", "captions": "quiet", "emph": ["no"], "pause": 0.1 },
+    { "id": "shake", "hold": 2.4 },
+    { "id": "sharp", "say": "Still sharp.", "captions": "off", "pause": 0.2 },
+    { "id": "swap", "say": "Now keep your head still, and shake the phone instead.", "captions": "quiet", "emph": ["phone"], "pause": 0.1 },
+    { "id": "jiggle", "hold": 2.0 },
+    { "id": "blur", "say": "Same speed, but the word smears into mush.", "captions": "off", "pause": 0.25 },
+    { "id": "name", "say": "It's called the vestibulo-ocular reflex.", "captions": "off", "pause": 0.2 },
+    { "id": "loops", "say": "Inside each ear, tiny loops of fluid feel every turn of your head.", "emph": ["fluid"], "pause": 0.1 },
+    { "id": "swing", "say": "They swing your eyes the opposite way, in about a hundredth of a second.", "emph": ["opposite"], "pause": 0.1 },
+    { "id": "still", "say": "So the word stays put on the back of your eye.", "emph": ["put"], "pause": 0.2 },
+    { "id": "phone", "say": "But your ears can't feel the phone move.", "emph": ["can't"], "pause": 0.1 },
+    { "id": "chase", "say": "Your eyes must see it slip, then chase it. That's about ten times slower.", "emph": ["ten"], "pause": 0.25 },
+    { "id": "line", "say": "Your head shakes. Your eyes stay put.", "captions": "off", "pause": 0.3 },
+    { "id": "loop", "say": "Go on, shake it again." }
+  ]
+}
