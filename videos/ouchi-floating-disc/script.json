@@ -1,0 +1,25 @@
+{
+  "slug": "ouchi-floating-disc",
+  "topic": "Ouchi illusion: a disc of vertical bricks in a field of horizontal bricks seems to float and slide when the phone or the eyes move",
+  "format": "try-it",
+  "title": "Your brain lifts this circle off the screen",
+  "beats": [
+    { "id": "hook", "say": "Your brain will probably lift this circle right off the screen.", "captions": "off", "pause": 0.3 },
+    { "id": "look", "say": "Look around it, and gently jiggle your phone.", "captions": "quiet", "pause": 0.2 },
+    { "id": "hold1", "hold": 2.0 },
+    { "id": "float", "say": "Does the circle slide around on its own?", "captions": "quiet", "pause": 0.3 },
+    { "id": "watch", "say": "Or hold still. I'll shake it for you.", "captions": "quiet", "pause": 0.2 },
+    { "id": "hold2", "hold": 2.4 },
+    { "id": "never", "say": "The circle is glued in place. Nothing slides.", "captions": "off", "pause": 0.3 },
+    { "id": "proof", "say": "Now turn its stripes to match.", "captions": "quiet" },
+    { "id": "still", "hold": 1.6 },
+    { "id": "gone", "say": "No circle. No floating.", "captions": "off", "pause": 0.3 },
+    { "id": "name", "say": "It's called the Ouchi illusion.", "tts": "It's called the Oh-chee illusion.", "captions": "off", "pause": 0.15 },
+    { "id": "why", "say": "One leading idea: each motion cell in your brain sees through a tiny window.", "emph": ["tiny"], "pause": 0.1 },
+    { "id": "across", "say": "Inside it, a stripe can only seem to move across, never along.", "emph": ["across"], "pause": 0.15 },
+    { "id": "two", "say": "So the circle and the background give two different answers.", "emph": ["different"], "pause": 0.1 },
+    { "id": "split", "say": "Your brain splits them into two things, sliding apart.", "emph": ["apart"], "pause": 0.25 },
+    { "id": "line", "say": "One flat picture. Your brain cuts the circle loose.", "captions": "off", "pause": 0.25 },
+    { "id": "loop", "say": "Try it again." }
+  ]
+}
