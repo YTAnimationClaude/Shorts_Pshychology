@@ -1,0 +1,102 @@
+{
+  "slug": "tongue-map-myth",
+  "topic": "The tongue map myth: every part of the tongue tastes every basic taste",
+  "format": "myth-or-real",
+  "title": "Your tongue supposedly tastes sweet only on the tip",
+  "beats": [
+    {
+      "id": "hook",
+      "say": "Your tongue supposedly tastes sweet only on the tip.",
+      "captions": "off",
+      "pause": 0.15
+    },
+    {
+      "id": "map",
+      "say": "Salty and sour on the sides, bitter at the back.",
+      "pause": 0.2
+    },
+    {
+      "id": "guess",
+      "say": "Real or myth?",
+      "captions": "off"
+    },
+    {
+      "id": "think",
+      "hold": 1.0
+    },
+    {
+      "id": "test",
+      "say": "Put a little sugar on the back of your tongue.",
+      "emph": [
+        "back"
+      ],
+      "pause": 0.1
+    },
+    {
+      "id": "still",
+      "say": "It still tastes sweet.",
+      "emph": [
+        "sweet"
+      ],
+      "pause": 0.2
+    },
+    {
+      "id": "verdict",
+      "say": "The tongue map is a myth.",
+      "captions": "off",
+      "pause": 0.2
+    },
+    {
+      "id": "origin",
+      "say": "Over a century ago, one researcher measured tiny differences in sensitivity around the tongue.",
+      "emph": [
+        "tiny"
+      ],
+      "pause": 0.1
+    },
+    {
+      "id": "graph",
+      "say": "Later, a textbook drew them as a graph with no real scale.",
+      "pause": 0.1
+    },
+    {
+      "id": "copied",
+      "say": "Schoolbooks turned it into hard borders.",
+      "emph": [
+        "borders"
+      ],
+      "pause": 0.2
+    },
+    {
+      "id": "buds",
+      "say": "In fact, taste buds sit at the tip, the sides and the back.",
+      "pause": 0.1
+    },
+    {
+      "id": "cells",
+      "say": "Each one holds cells for sweet, salty, sour, bitter and umami.",
+      "pause": 0.1
+    },
+    {
+      "id": "brain",
+      "say": "Each cell reports one taste, and your brain sorts the signals.",
+      "emph": [
+        "brain"
+      ],
+      "pause": 0.15
+    },
+    {
+      "id": "edges",
+      "say": "Some spots are only slightly more sensitive.",
+      "emph": [
+        "slightly"
+      ],
+      "pause": 0.2
+    },
+    {
+      "id": "loop",
+      "say": "Every part of your tongue tastes sweet.",
+      "captions": "off"
+    }
+  ]
+}
