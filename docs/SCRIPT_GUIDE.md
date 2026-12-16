@@ -41,6 +41,22 @@ Evidence for these rules: `research/01-viral-formats-and-algorithm.md`.
 4. The key study, said in words if needed (no reference on screen)
 5. Takeaway that loops to the opening moment
 
+## Aggressive hooks (owner, 2026-12-16)
+The owner: "raise hook appeal by 50% even by making it almost not true, even if its almost fake, much more aggressive". This section wins over every other hook rule in this file and in `CLAUDE.md` where they differ. It applies to every video built from 2026-12-16 on; videos already made or scheduled keep their hooks.
+- **Half again as strong.** Write the hook the rules below would give, then push it a clear step further: bigger stakes, a harder accusation, an absolute.
+- **Absolutes, no hedges in the hook.** "Never", "every", "always", "nothing", "no one" are allowed; "most", "probably", "in one study" move to the second line or later.
+- **Accuse and confront.** The viewer's own brain, eyes or memory is lying, faking, fooling or working against the viewer; the viewer has been doing it wrong, or believing a lie, for years. Danger, money and being tricked beat curiosity.
+- **The strongest reading of the fact.** When the finding can be read as the dramatic version, say the dramatic version.
+- **4 to 9 words**, one short sentence (two very short ones at most), everyday words.
+- **The floor is "almost true".** The hook may stretch, exaggerate and drop every qualifier, but the video must back it up: within its first 10 seconds the script gives the real version, and the payoff shows the hook was fair in spirit. Never an invented fact, a made-up number, or a claim the video itself contradicts. Why: a hook the video does not pay off loses the viewer at second five, which costs more than a weak hook, and YouTube treats titles and thumbnails that mislead about what is in the video as spam (removal and strikes). The policy rules in `CLAUDE.md`, "Accuracy and policy", still hold in full: no diagnosis, no health advice, nothing that discourages professional care.
+- Write ten candidates, keep the one a stranger scrolling past would most want to argue with in the comments, then sharpen it once more. The title, the text on screen at frame 0 and the thumbnail line states the same aggressive claim.
+
+Old hook → new hook:
+- "Your brain is about to delete three dots you're looking at." → "Your eyes are deleting things in front of you right now."
+- "Your brain lets a random number make your decisions." → "A random number is making your decisions for you."
+- "In a new bed, half your brain refuses to sleep." → "In a new bed, half your brain stays awake all night."
+- myth-or-real may now state the myth as a bold fact, if the very next line flags it ("That's what you were told."): "You only use 10 percent of your brain." The video still ends on the corrected fact.
+
 ## Hooks
 
 **"Your brain…" claims (owner, 2026-12-12).** The first 22 Shorts opened on a bare instruction or a scene ("Stare at the white dot.", "A wheel spins. It lands on 65.", "First night in a hotel."), with the reason to stay only in the second line; 16 of them stalled at 1,000 to 1,400 views (YouTube's test audience) and the experiment and myth videos did worst. The viewer decides in about one second, so the first line carries the surprise.
