@@ -1,0 +1,24 @@
+{
+  "slug": "train-window-moving",
+  "topic": "Vection: on a parked train, the neighboring train pulls away and you feel your own train moving",
+  "format": "why-you",
+  "title": "Your brain can feel you moving while you sit still",
+  "beats": [
+    { "id": "hook",   "say": "Your brain can feel you moving while you sit perfectly still.", "captions": "off", "pause": 0.25 },
+    { "id": "scene",  "say": "You're on a parked train.", "emph": ["parked"], "pause": 0.1 },
+    { "id": "roll",   "say": "The train beside you starts rolling.", "emph": ["rolling"], "pause": 0.15 },
+    { "id": "sure",   "say": "And for a second, you'd swear it's you.", "emph": ["you"], "pause": 0.25 },
+    { "id": "why",    "say": "So why does this happen?", "captions": "off", "pause": 0.2 },
+    { "id": "ear",    "say": "Your inner ear senses motion, but only changes in speed.", "emph": ["changes"], "pause": 0.1 },
+    { "id": "steady", "say": "At a steady speed, it feels nothing.", "emph": ["nothing"], "pause": 0.2 },
+    { "id": "eyes",   "say": "So your brain leans on your eyes.", "emph": ["eyes"], "pause": 0.1 },
+    { "id": "side",   "say": "When moving scenery fills your side vision,", "emph": ["side"], "pause": 0.05 },
+    { "id": "decide", "say": "your brain assumes the world stands still, and you're the one moving.", "emph": ["still", "moving"], "pause": 0.25 },
+    { "id": "name",   "say": "It's called vection.", "captions": "off", "pause": 0.2 },
+    { "id": "study",  "say": "In one classic study, people sat inside a spinning striped drum.", "emph": ["drum"], "pause": 0.1 },
+    { "id": "felt",   "say": "Within seconds, most felt their own body turning instead.", "emph": ["turning"], "pause": 0.2 },
+    { "id": "sim",    "say": "Motion simulators use the same trick.", "emph": ["simulators"], "pause": 0.25 },
+    { "id": "line",   "say": "Your eyes can move you without moving you.", "captions": "off", "pause": 0.3 },
+    { "id": "loop",   "say": "So on your next train, chances are..." }
+  ]
+}
