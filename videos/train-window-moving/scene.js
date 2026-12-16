@@ -309,7 +309,7 @@ export default function build(ctx) {
   ctx.sfx('thud', tTu, { gain: 0.55 });
   lobe.surprise(tl, tTu, 0.6);
   fx.pulse(tl, who, cue('felt:body') - 0.1, { scale: 1.08 });
-  const lSec = label(L, 'WITHIN SECONDS', { x: 540, y: 420, size: 40, color: C.sun, cls: 't-display' });
+  const lSec = label(L, 'WITHIN SECONDS', { x: 540, y: 360, size: 40, color: C.sun, cls: 't-display' });
   fx.out(tl, k2, tF - 0.12);
   fx.in(tl, lSec, tF - 0.05);
 
@@ -344,7 +344,7 @@ export default function build(ctx) {
   fx.in(tl, rider, tM + 0.1);
   const k3 = kicker(L, 'SIMULATOR', { y: 450 });
   fx.in(tl, k3, cue('sim:simulators') - 0.1);
-  const lTrick = label(L, 'SAME TRICK', { x: 840, y: 1000, size: 46, color: C.sun, cls: 't-display' });
+  const lTrick = label(L, 'SAME TRICK', { x: 280, y: 1070, size: 46, color: C.sun, cls: 't-display' });
   fx.in(tl, lTrick, cue('sim:trick') - 0.1);
   ctx.sfx('ding', cue('sim:trick') - 0.1, { gain: 0.5 });
   lobe.lookTo(tl, tM + 0.3, -1, -0.5, 0.3);
