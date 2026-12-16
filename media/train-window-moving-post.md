@@ -2,7 +2,7 @@
 Your brain can feel you moving while you sit still
 
 ## Description
-The train beside yours pulls away and for a second you are sure your own train is moving. Your inner ear can't feel steady motion, so when moving scenery fills your side vision, your brain decides you are the one moving. It's called vection.
+The train beside yours pulls away and for a second you're sure your own train is moving. Your inner ear can't feel steady motion, so your brain trusts the moving view and decides it's you, an illusion called vection.
 
 Sources:
 Brandt, Dichgans & Koenig (1973), Experimental Brain Research 16(5), 476–491. https://doi.org/10.1007/BF00234474
