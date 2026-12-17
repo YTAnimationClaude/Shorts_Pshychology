@@ -1,0 +1,119 @@
+{
+  "slug": "phantom-vibration",
+  "topic": "Phantom vibration: feeling your phone buzz when it didn't",
+  "format": "why-you",
+  "title": "Your phone didn't buzz. Your brain faked it.",
+  "beats": [
+    {
+      "id": "hook",
+      "say": "Your phone didn't buzz. Your brain faked it.",
+      "captions": "off",
+      "pause": 0.25
+    },
+    {
+      "id": "scene",
+      "say": "You feel it on your leg.",
+      "emph": [
+        "leg"
+      ],
+      "pause": 0.1
+    },
+    {
+      "id": "grab",
+      "say": "You grab your phone. Nothing.",
+      "emph": [
+        "Nothing"
+      ],
+      "pause": 0.25
+    },
+    {
+      "id": "real",
+      "say": "In one survey, nearly 9 in 10 students felt this.",
+      "emph": [
+        "9",
+        "10"
+      ],
+      "pause": 0.25
+    },
+    {
+      "id": "why",
+      "say": "So why does this happen?",
+      "captions": "off",
+      "pause": 0.2
+    },
+    {
+      "id": "detect",
+      "say": "Your brain keeps a buzz detector on your leg.",
+      "emph": [
+        "detector"
+      ],
+      "pause": 0.1
+    },
+    {
+      "id": "noise",
+      "say": "But legs are noisy. Muscles twitch. Fabric rubs.",
+      "emph": [
+        "noisy"
+      ],
+      "pause": 0.15
+    },
+    {
+      "id": "bar",
+      "say": "So it needs a bar for what counts as a buzz.",
+      "emph": [
+        "bar"
+      ],
+      "pause": 0.2
+    },
+    {
+      "id": "cost",
+      "say": "One leading idea: missing a message costs more than a false alarm.",
+      "emph": [
+        "missing",
+        "false"
+      ],
+      "pause": 0.2
+    },
+    {
+      "id": "lower",
+      "say": "So your brain sets the bar low.",
+      "emph": [
+        "low"
+      ],
+      "pause": 0.1
+    },
+    {
+      "id": "pass",
+      "say": "A tiny twitch clears it, and you feel your phone.",
+      "emph": [
+        "phone"
+      ],
+      "pause": 0.25
+    },
+    {
+      "id": "name",
+      "say": "It's called phantom vibration.",
+      "captions": "off",
+      "pause": 0.2
+    },
+    {
+      "id": "study",
+      "say": "In one hospital, about two thirds of staff felt it too.",
+      "emph": [
+        "two",
+        "thirds"
+      ],
+      "pause": 0.25
+    },
+    {
+      "id": "line",
+      "say": "Your brain would rather fake a buzz than miss one.",
+      "captions": "off",
+      "pause": 0.3
+    },
+    {
+      "id": "loop",
+      "say": "So next time your leg buzzes..."
+    }
+  ]
+}
