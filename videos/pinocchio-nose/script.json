@@ -1,0 +1,23 @@
+{
+  "slug": "pinocchio-nose",
+  "topic": "The Pinocchio illusion: blindfolded volunteers hold their nose while the biceps tendon is vibrated; the arm feels like it swings away, and some feel their nose grow (Lackner 1988)",
+  "format": "experiment",
+  "title": "Your brain will grow your nose to cover a lie",
+  "beats": [
+    { "id": "hook", "say": "Your brain will grow your nose to cover a lie.", "captions": "off", "emph": ["lie"], "pause": 0.25 },
+    { "id": "scene", "say": "In one experiment, blindfolded volunteers held the tip of their nose.", "emph": ["nose"], "pause": 0.15 },
+    { "id": "buzz", "say": "Then researchers buzzed the arm, right at the elbow.", "emph": ["buzzed"], "pause": 0.15 },
+    { "id": "fool", "say": "The buzz fools the muscle into reporting it's stretching.", "emph": ["fools"], "pause": 0.15 },
+    { "id": "arm", "say": "So the brain feels the arm swinging away from the face.", "emph": ["away"], "pause": 0.15 },
+    { "id": "but", "say": "But the fingers still feel the nose.", "emph": ["still"], "pause": 0.2 },
+    { "id": "give", "say": "Something has to give.", "captions": "off", "pause": 0.2 },
+    { "id": "some", "say": "For some volunteers, it was the nose.", "emph": ["nose"], "pause": 0.15 },
+    { "id": "grow", "say": "It felt like it was growing, longer and longer.", "emph": ["longer"], "pause": 0.2 },
+    { "id": "name", "say": "It's called the Pinocchio illusion.", "captions": "off", "pause": 0.25 },
+    { "id": "why", "say": "Your brain builds your body's shape from these reports.", "emph": ["shape"], "pause": 0.15 },
+    { "id": "clash", "say": "When two of them clash, it picks a story that fits.", "emph": ["clash"], "pause": 0.15 },
+    { "id": "cost", "say": "Even if that story needs a longer nose.", "emph": ["longer"], "pause": 0.3 },
+    { "id": "line", "say": "The lie came from your arm.", "captions": "off", "pause": 0.2 },
+    { "id": "loop", "say": "Your nose paid for it.", "emph": ["nose"] }
+  ]
+}
