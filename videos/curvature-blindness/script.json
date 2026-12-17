@@ -1,0 +1,27 @@
+{
+  "slug": "curvature-blindness",
+  "topic": "Curvature blindness illusion: identical gentle waves look like zigzags when the line's color flips at each bend",
+  "format": "try-it",
+  "title": "Your eyes can't tell a wave from a zigzag",
+  "beats": [
+    { "id": "hook", "say": "Your eyes can't tell a wave from a zigzag.", "captions": "off", "pause": 0.3 },
+    { "id": "look", "say": "Some lines here are waves. Some are zigzags.", "captions": "quiet", "pause": 0.2 },
+    { "id": "pick", "say": "Find the zigzags.", "captions": "quiet" },
+    { "id": "hold1", "hold": 1.8 },
+    { "id": "answer", "say": "These three, right?", "captions": "quiet", "pause": 0.2 },
+    { "id": "follow", "say": "Follow the dot along one.", "captions": "quiet" },
+    { "id": "hold2", "hold": 1.4 },
+    { "id": "corner", "say": "It never hits a corner.", "captions": "off", "pause": 0.3 },
+    { "id": "paint", "say": "Now paint them one color.", "captions": "quiet" },
+    { "id": "hold3", "hold": 1.0 },
+    { "id": "same", "say": "Every line is the same wave.", "captions": "off", "pause": 0.3 },
+    { "id": "name", "say": "It's called curvature blindness.", "captions": "off", "pause": 0.2 },
+    { "id": "why", "say": "The trick is where the color flips.", "emph": ["flips"], "pause": 0.1 },
+    { "id": "mid", "say": "On the waves, it flips halfway up the slope.", "emph": ["halfway"], "pause": 0.1 },
+    { "id": "top", "say": "On the zigzags, it flips right at each bend.", "emph": ["bend"], "pause": 0.2 },
+    { "id": "idea", "say": "One leading idea: your brain has curve detectors and corner detectors.", "emph": ["curve", "corner"], "pause": 0.1 },
+    { "id": "win", "say": "A flip right at the bend fires the corner detectors, and they win.", "emph": ["win"], "pause": 0.25 },
+    { "id": "line", "say": "A smooth curve, and your brain draws a corner.", "captions": "off", "pause": 0.25 },
+    { "id": "loop", "say": "Look again." }
+  ]
+}
