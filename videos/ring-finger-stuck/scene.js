@@ -25,9 +25,9 @@
 //            the hands come back in the frame-0 pose; near the end the hook headline returns: last frame = frame 0.
 import { background, headline, label, kicker, fx, canvas, Lobe, panel, ring, C, svg } from '/engine/js/kit.js';
 
-export const tail = 0.35;
+export const tail = 0.6;
 export const thumbAt = 0;
-export const thumb = { line: 'TRY TO FREE\nYOUR *RING FINGER*' };
+export const thumb = { line: 'IT WILL *NOT*\n*BUDGE*' };
 export const captionPos = { y: 1300, yQuiet: 1285 };
 
 const SKIN = '#4A58A8', SHADE = '#1C2550', FOLD = '#36428A';
@@ -376,7 +376,7 @@ export default function build(ctx) {
   const tTeam = cue('line:team') - 0.1;
   pulseAt(...S(0, 0), tTeam, C.sun, { r1: 120, r2: 300, dur: 0.6 });
   ctx.sfx('tick', tTeam, { gain: 0.45 });
-  const tBack = Math.max(cue('line:team') + 0.35, END - 0.55);
+  const tBack = Math.min(cue("line:team") + 0.3, END - 0.5);
   fx.out(tl, hL, tBack - 0.2);
-  tl.fromTo(h1, { autoAlpha: 0, scale: 0.92 }, { autoAlpha: 1, scale: 1, duration: 0.3, ease: 'power3.out', immediateRender: false }, tBack);
+  tl.fromTo(h1, { autoAlpha: 0, scale: 0.92, y: 330 }, { autoAlpha: 1, scale: 1, y: 330, duration: 0.3, ease: 'power3.out', immediateRender: false }, tBack);
 }
