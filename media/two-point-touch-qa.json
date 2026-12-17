@@ -1,0 +1,30 @@
+{
+ "file": "videos/two-point-touch/out/final.mp4",
+ "width": 1080,
+ "height": 1920,
+ "fps": 60.0,
+ "duration": 52.07,
+ "size_mb": 20.1,
+ "vcodec": "h264",
+ "pix_fmt": "yuv420p",
+ "acodec": "aac",
+ "lufs": -14.0,
+ "true_peak_db": -1.4,
+ "transcript_match": 1.0,
+ "transcript_diffs": [],
+ "contact_sheet": "videos/two-point-touch/out/qa-final.png",
+ "loop_seam_diff": 1.74,
+ "frames": 3124,
+ "frame_flashes_at": [],
+ "min_mean_luma": 26.9,
+ "dense_sheet": "videos/two-point-touch/out/qa-final-dense.png",
+ "audio_balance": {
+  "voice_db": -16.7,
+  "music_sfx_under_voice_db": -36.1,
+  "music_in_holds_db": -29.8,
+  "sfx_peak_db": -14.6
+ },
+ "overall_wpm": 146,
+ "errors": [],
+ "warnings": []
+}
