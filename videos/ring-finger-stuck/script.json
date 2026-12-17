@@ -1,0 +1,24 @@
+{
+  "slug": "ring-finger-stuck",
+  "topic": "Fingertips together, middle fingers folded: the ring fingers can't pull apart, because the ring finger has no lifting muscle of its own, its tendon is tied to its neighbors', and the brain moves fingers in overlapping groups",
+  "format": "try-it",
+  "title": "Your ring finger is trapped. You can't free it",
+  "beats": [
+    { "id": "hook", "say": "Your ring finger is trapped. You can't free it.", "captions": "off", "pause": 0.25 },
+    { "id": "palms", "say": "Press your palms together, fingertips touching.", "captions": "quiet", "pause": 0.1 },
+    { "id": "fold", "say": "Fold both middle fingers down, knuckle to knuckle.", "captions": "quiet", "emph": ["middle"], "pause": 0.15 },
+    { "id": "thumbs", "say": "Pull your thumbs apart. Easy.", "captions": "quiet", "pause": 0.1 },
+    { "id": "others", "say": "Index fingers. Pinkies. Easy.", "captions": "quiet", "pause": 0.15 },
+    { "id": "ring", "say": "Now pull your ring fingers apart.", "captions": "quiet", "emph": ["ring"] },
+    { "id": "try", "hold": 2.0 },
+    { "id": "stuck", "say": "Stuck? For most people, they barely budge.", "emph": ["Stuck"], "pause": 0.2 },
+    { "id": "wiring", "say": "It's not weakness. It's wiring.", "captions": "off", "pause": 0.2 },
+    { "id": "muscle", "say": "Your ring finger has no lifting muscle of its own.", "emph": ["own"], "pause": 0.1 },
+    { "id": "share", "say": "It shares one with its neighbors, tied by tendon bands.", "emph": ["bands"], "pause": 0.1 },
+    { "id": "pin", "say": "Fold the middle finger down, and those bands pin the ring finger.", "emph": ["pin"], "pause": 0.2 },
+    { "id": "brain", "say": "And your brain doesn't steer fingers one at a time.", "emph": ["brain"], "pause": 0.1 },
+    { "id": "map", "say": "Its map moves them in overlapping groups.", "emph": ["overlapping"], "pause": 0.1 },
+    { "id": "least", "say": "In one study, ring fingers were among the least independent.", "emph": ["least"], "pause": 0.25 },
+    { "id": "line", "say": "Your fingers feel separate. Your brain moves them as a team.", "captions": "off" }
+  ]
+}
