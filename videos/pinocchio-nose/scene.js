@@ -26,7 +26,7 @@ import { background, headline, label, kicker, fx, canvas, Lobe, C, svg, clamp } 
 
 export const tail = 0.4;
 export const thumbAt = 0;
-export const thumb = { line: 'YOUR NOSE\nIS *LYING*' };
+export const thumb = { line: 'WHY IS YOUR\nNOSE *GROWING?*' };
 export const captionPos = { y: 1310, yQuiet: 1290 };
 
 const PAPER2 = '#D9D3C4';
