@@ -279,7 +279,7 @@ export default function build(ctx) {
   tl.to(zone, { attr: { height: BASE - LO - 560 }, duration: 0.55, ease: 'power3.inOut' }, tDrop);
   tl.to(lBar, { y: '+=' + dy, duration: 0.55, ease: 'power3.inOut' }, tDrop);
   ctx.sfx('drop', tDrop, { gain: 0.5 });
-  const pLow = pill(T, 'LOW', C.coral, 760, BASE - LO - 50, 46);
+  const pLow = pill(T, 'LOW', C.coral, 470, BASE - LO - 50, 46);
   fx.in(tl, pLow, cue('lower:low') + 0.05);
 
   // ---------------------------------------------------------- phase 11: a tiny twitch clears it, and you feel your phone
@@ -290,7 +290,7 @@ export default function build(ctx) {
   const pr = rings(over, [[ux(0.84), BASE - 168]], { color: C.sun, width: 7 });
   fx.rings(tl, pr, tCl, { r1: 40, r2: 130, dur: 0.6 });
   ctx.sfx('ding', tCl, { gain: 0.5 });
-  const mini = box(T, 120, 200, 700, 600);
+  const mini = box(T, 120, 200, 850, 690);
   const mp = phoneArt(mini, 92, 168);
   mp.lit.setAttribute('opacity', 1);
   gsap.set(mini, { autoAlpha: 0 });
@@ -309,7 +309,7 @@ export default function build(ctx) {
   for (const n of [chart, lDet, lLeg, lBar]) tl.to(n, { autoAlpha: 0, duration: 0.22 }, tN - 0.2);
   fx.out(tl, mini, tN - 0.2);
   ctx.sfx('whoosh', tN - 0.18, { gain: 0.55 });
-  const h3 = headline(T, "IT'S CALLED\n*PHANTOM VIBRATION*", { y: 400, size: 92 });
+  const h3 = headline(T, "IT'S CALLED\n*PHANTOM* *VIBRATION*", { y: 400, size: 92 });
   gsap.set(h3, { autoAlpha: 0 });
   fx.words(tl, h3, tN - 0.05, { stagger: 0.1 });
   ctx.sfx('ding', cue('name:phantom') - 0.1, { gain: 0.5 });
