@@ -1,0 +1,17 @@
+# Sources — two-point touch (two fingertips feel like one on the forearm)
+
+Format: try-it. Status of the effect: a robust, textbook demonstration. The two-point threshold (the smallest gap at which two touches feel like two) is a few millimeters on the fingertips and lips and several centimeters on the forearm, back and calf (Weinstein 1968; the whole-body map of Mancini et al. 2014). Skin with small, densely packed receptive fields and a large share of the somatosensory cortex (Penfield's "homunculus") resolves fine gaps; skin with sparse, large receptive fields does not. The script hedges ("for most people").
+
+| Claim (as worded in the script) | Source | DOI | Status | Checked |
+|---|---|---|---|---|
+| "Your arm can't even count to two." / "Press them on your lips. Clearly two." / "Now the back of your forearm... For most people, the two blur into one." / "Your fingertips can split two points just millimeters apart. Your forearm needs them more than an inch apart." (two-point thresholds of about 2 to 5 mm on fingertips and lips, about 35 to 45 mm on the forearm) | Weinstein, S. (1968). Intensive and extensive aspects of tactile sensitivity as a function of body part, sex, and laterality. In D. R. Kenshalo (Ed.), *The Skin Senses* (pp. 195–222). Springfield, IL: Charles C Thomas. | none (book chapter) | classic measurement | Written from the idea card and the channel's notes (automatic flow, no web verification). |
+| as above (whole-body map of tactile spatial acuity: fingertips and face sharpest, limbs and trunk far coarser) | Mancini, F., Bauleo, A., Cole, J., Lui, F., Porro, C. A., Haggard, P., & Iannetti, G. D. (2014). Whole-body mapping of spatial acuity for pain and touch. *Annals of Neurology*, 75(6), 917–924. | 10.1002/ana.24179 | replication / mapping study | as above |
+| "It's called two-point discrimination." | Weinstein (1968), as above; the standard name of the test. | — | textbook | as above |
+| "Lips and fingertips are packed with touch sensors, each watching a tiny patch. On your forearm, they're sparse, each watching a wide patch. Both fingers hit one patch. One touch." (receptor density and receptive-field size set tactile acuity) | Johansson, R. S., & Vallbo, Å. B. (1979). Tactile sensibility in the human hand: relative and absolute densities of four types of mechanoreceptive units in glabrous skin. *The Journal of Physiology*, 286(1), 283–300. | 10.1113/jphysiol.1979.sp012619 | experiment | as above |
+| "Your brain's touch map agrees: huge for lips and hands, tiny for your arm." / "Your brain spends its touch on your face and hands." (the somatosensory cortex gives the lips, face and hands far more area than the arm or trunk) | Penfield, W., & Boldrey, E. (1937). Somatic motor and sensory representation in the cerebral cortex of man as studied by electrical stimulation. *Brain*, 60(4), 389–443. | 10.1093/brain/60.4.389 | classic, widely replicated | as above |
+
+Notes
+
+- "Your arm can't even count to two" is the hook's strong reading of the finding: at a finger-width gap, most people feel two touches on the forearm as one. The video backs it up within about ten seconds ("For most people, the two blur into one") and gives the real numbers right after.
+- "Sensors ... watching a patch" is the plain-words version of receptive fields. "Touch map" is the plain-words name of the somatosensory cortex's body map.
+- No advice, no health claim, no diagnosis. No flicker is used. All graphics were drawn for this video.

@@ -1,0 +1,120 @@
+{
+  "slug": "two-point-touch",
+  "topic": "Two fingertips feel like two on your lips but often like one on your forearm (two-point threshold), because touch sensors and the brain's touch map are densest on lips and fingertips",
+  "format": "try-it",
+  "title": "Your arm can't even count to two",
+  "beats": [
+    {
+      "id": "hook",
+      "say": "Your arm can't even count to two.",
+      "captions": "off",
+      "pause": 0.25
+    },
+    {
+      "id": "spread",
+      "say": "Spread two fingertips, about a finger-width apart.",
+      "captions": "quiet",
+      "pause": 0.1
+    },
+    {
+      "id": "lips",
+      "say": "Press them on your lips. Clearly two.",
+      "captions": "quiet",
+      "emph": [
+        "two"
+      ],
+      "pause": 0.15
+    },
+    {
+      "id": "arm",
+      "say": "Now the back of your forearm. Don't look.",
+      "captions": "quiet",
+      "emph": [
+        "forearm"
+      ]
+    },
+    {
+      "id": "feel",
+      "hold": 1.6
+    },
+    {
+      "id": "ask",
+      "say": "Two points? Or one?",
+      "captions": "quiet",
+      "pause": 0.2
+    },
+    {
+      "id": "most",
+      "say": "For most people, the two blur into one.",
+      "emph": [
+        "one"
+      ],
+      "pause": 0.2
+    },
+    {
+      "id": "name",
+      "say": "It's called two-point discrimination.",
+      "captions": "off",
+      "pause": 0.2
+    },
+    {
+      "id": "tips",
+      "say": "Your fingertips can split two points just millimeters apart.",
+      "emph": [
+        "millimeters"
+      ],
+      "pause": 0.1
+    },
+    {
+      "id": "fore",
+      "say": "Your forearm needs them more than an inch apart.",
+      "emph": [
+        "inch"
+      ],
+      "pause": 0.2
+    },
+    {
+      "id": "dense",
+      "say": "Lips and fingertips are packed with touch sensors, each watching a tiny patch.",
+      "emph": [
+        "tiny"
+      ],
+      "pause": 0.1
+    },
+    {
+      "id": "sparse",
+      "say": "On your forearm, they're sparse, each watching a wide patch.",
+      "emph": [
+        "wide"
+      ],
+      "pause": 0.1
+    },
+    {
+      "id": "both",
+      "say": "Both fingers hit one patch. One touch.",
+      "emph": [
+        "One"
+      ],
+      "pause": 0.2
+    },
+    {
+      "id": "map",
+      "say": "Your brain's touch map agrees: huge for lips and hands, tiny for your arm.",
+      "emph": [
+        "huge",
+        "tiny"
+      ],
+      "pause": 0.25
+    },
+    {
+      "id": "line",
+      "say": "Your brain spends its touch on your face and hands.",
+      "captions": "off",
+      "pause": 0.3
+    },
+    {
+      "id": "loop",
+      "say": "So, two fingers on your forearm?"
+    }
+  ]
+}
