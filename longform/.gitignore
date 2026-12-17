@@ -9,3 +9,7 @@ video4/build/*
 !video4/build/elevenlabs/
 !video4/build/elevenlabs_approval.txt
 video4/out/
+# automatic builds (longform/<slug>/, slugs start with long-; AUTOMATION.md): build/ and out/ stay local,
+# except the paid voice cache, force-added on the branch longform/<slug> only (never on main)
+/long-*/build/
+/long-*/out/

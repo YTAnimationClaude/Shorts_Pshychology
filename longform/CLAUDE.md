@@ -2,6 +2,8 @@
 
 Long-form videos (about 10 minutes, 16:9, 1080p) for the same YouTube channel as the Shorts. Everything for them lives in `longform/` on a `longform/<slug>` branch. The root `CLAUDE.md` describes the Shorts; its format rules do not apply here, but its policy rules do. The first video is `video/`: **"This Video Will Plant a False Memory in Your Brain"**.
 
+**Fully automatic since 2026-12-17** (owner: "please move lobe e behold long form to fully automatic to post at 8 and 20 CET, also here the learner should be fully automatic"): two long videos a day, published at **08:00 and 20:00 Central European time**, made, voiced (one ElevenLabs take each) and published with no owner review, by the sessions of **`longform/AUTOMATION.md`** (a daily round, one build session per video, refill, and a learner every 3 days). That file is their complete instruction. Automatic videos live in `longform/<slug>/` (slugs start with `long-`), are built on the branch `longform/<slug>` and come to `main` when they are handed to the hub. Every video-quality rule below holds for them.
+
 ## Videos so far (each in its own folder; run every tool with `LF_VIDEO=<folder>`)
 
 | Folder | Title | Topic used | Published |
@@ -25,14 +27,17 @@ Lessons from video 4:
 
 ## Limits (owner, 2026-12-08)
 
+Each limit holds for every session, **except the automatic sessions of `longform/AUTOMATION.md` (owner, 2026-12-17), as far as that file allows**: they commit to `main` and write post kits in `videos/<slug>/` (limit 1), make exactly one ElevenLabs take per video without a yes in chat (limit 2), and publish without a yes in chat (limit 4). A chat session still asks the owner.
+
+
 1. **Never touch** `main`, the Shorts pipeline (`short`, `tools/`, `engine/`, `videos/`), `publish/`, `.github/`, `ideas/` or the idea board. Copy from them into `longform/` if useful.
-2. **Voice: the free local voice** (Kokoro `af_heart`) unless the owner says yes in chat to a paid take. The owner said yes to one ElevenLabs take for the first video (2026-12-09, Nichalia Schwartz, about 7,440 credits); it is cached in `video/build/elevenlabs/` (committed), so `tools/tts.py --engine elevenlabs` re-cuts and re-times it for free as long as the script text is unchanged. Changing narration text costs credits: never without a new yes. Subagents never call a paid voice.
+2. **Voice: the free local voice** (Kokoro `af_heart`) unless the owner says yes in chat to a paid take (the automatic pipeline is that yes for one take per video, owner 2026-12-17). The owner said yes to one ElevenLabs take for the first video (2026-12-09, Nichalia Schwartz, about 7,440 credits); it is cached in `video/build/elevenlabs/` (committed), so `tools/tts.py --engine elevenlabs` re-cuts and re-times it for free as long as the script text is unchanged. Changing narration text costs credits: never without a new yes. Subagents never call a paid voice.
 3. **No paid AI image or video service** without a key from the owner.
-4. **Nothing is published or scheduled** without the owner's yes in chat for that video; no accounts are changed. The first video was posted and this folder merged to `main` on the owner's "post it and merge to main" (2026-12-09): through the Shorts publishing hub, with `videos/false-memory/post.json` (YouTube only) and the file on `media/false-memory`. The hub itself (`publish/`, `.github/`) is still never edited.
+4. **Nothing is published or scheduled** without the owner's yes in chat for that video (except the automatic sessions, above); no accounts are changed. The first video was posted and this folder merged to `main` on the owner's "post it and merge to main" (2026-12-09): through the Shorts publishing hub, with `videos/false-memory/post.json` (YouTube only) and the file on `media/false-memory`. The hub itself (`publish/`, `.github/`) is still never edited.
 5. **No YouTube downloads**, no other creators' footage or scripts.
 6. **Policy:** explain how the mind works; never diagnose, treat or advise; nothing that could harm viewers; no flashes above 3 per second; hedged, quantified wording ("in one study of 24", "about a third").
 7. **Subagents run on Opus 5.5 at high effort.**
-8. **Files:** nothing over 90 MB in git. Finished video, thumbnail and voice track go on `longform-media/<slug>` (never on `main` or a `media/` branch, which the Shorts hub reads).
+8. **Files:** nothing over 90 MB in git. Finished video, thumbnail and voice track go on `longform-media/<slug>`, never on `main`; the upload copy for the hub goes on `media/<slug>` through `publish/stage_media.sh` (as every long video so far). Automatic videos keep the MP4 only on `media/<slug>` and the paid voice cache only on their branch `longform/<slug>` (`AUTOMATION.md`, steps 8, 10 and 12).
 
 ## What a long-form video is (evidence in `research/`)
 
@@ -68,3 +73,7 @@ node tools/render.cjs --sfx                 # collect sound-effect cues -> build
 - `tools/stray_check.py` clean on the voice track (run by `tts.py`); transcript of the final audio compared with the script.
 - Every number on screen and in the narration found in `video/sources.md`.
 - Flash check on the final file.
+
+## Lessons from the learner
+
+Written by the `learn` job every 3 days (`AUTOMATION.md`, job `learn`; log in `LEARN_LOG.md`). Newest last.
