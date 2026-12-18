@@ -10,7 +10,7 @@ ch = []
 # ---------------------------------------------------------------- 1. hook, the shelf, test 1: a gradual change (first payoff inside a minute)
 ch.append({"id": "c1_slow", "title": "Something is changing", "lead": 0.35, "music": "intro", "beats": [
  S("h1", "Something in this video is changing. Right now, while you watch. And I bet you won't see it."),
- S("h2", "No tricks, no hidden cuts. It changes slowly, in plain sight, and at the end I'll show you the proof.", pause=0.2),
+ S("h2", "No tricks. It changes slowly, in plain sight, and at the end I'll show you the proof.", pause=0.2),
  S("h3", "This is my shelf. Do me a favor. Keep an eye on the yellow mug. I'll ask you about it at the end.", pause=0.3),
  S("h4", "Until then, five tests on your own eyes. Each one hides a change in a different way, and each one tells you something about how your brain decides what you see. Here's the first.", pause=0.3),
  S("g1", "Something in this picture is changing, right now. Find it.", music="stare"),
