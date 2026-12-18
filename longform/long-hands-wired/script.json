@@ -1,0 +1,356 @@
+{
+ "slug": "long-hands-wired",
+ "voice": {
+  "speed": 0.9,
+  "gap": 0.34
+ },
+ "chapters": [
+  {
+   "id": "c1_wipers",
+   "title": "Your fingers switch by themselves",
+   "lead": 0.35,
+   "music": "intro",
+   "beats": [
+    {
+     "id": "h1",
+     "say": "Your body won't let you do this. And it's not because it's hard. Your brain simply won't allow it."
+    },
+    {
+     "id": "h2",
+     "say": "In the next ten minutes, you'll feel it refuse, on your own hands, five times. Keep a pen and a piece of paper nearby. You'll need them soon.",
+     "pause": 0.2
+    },
+    {
+     "id": "h3",
+     "say": "And at the end, I'll tell you about a small group of people whose hands don't have this problem at all.",
+     "pause": 0.4
+    },
+    {
+     "id": "f1",
+     "say": "First one. Hold up both index fingers, side by side, pointing up.",
+     "music": "stare"
+    },
+    {
+     "id": "f2",
+     "say": "Now wag them together, like windshield wipers. Both point left, then both point right. Follow the yellow dot.",
+     "pause": 0.2
+    },
+    {
+     "id": "wip1",
+     "hold": 4.0
+    },
+    {
+     "id": "f3",
+     "say": "Good. It's going to speed up. Keep both fingers moving the same way, and don't stop.",
+     "pause": 0.2
+    },
+    {
+     "id": "wip2",
+     "hold": 13.0
+    },
+    {
+     "id": "f4",
+     "say": "What are your fingers doing now?",
+     "pause": 1.2
+    },
+    {
+     "id": "f5",
+     "say": "For most people, somewhere along the way, the fingers stop going the same way. They flip into a mirror pattern. Both in toward each other, then both out. Nobody decided that. It just happened.",
+     "pause": 0.3,
+     "music": "explain"
+    },
+    {
+     "id": "f6",
+     "say": "Now try the reverse. Start in the mirror pattern, and go as fast as you like.",
+     "pause": 0.2
+    },
+    {
+     "id": "wip3",
+     "hold": 5.0
+    },
+    {
+     "id": "f7",
+     "say": "It holds. The mirror pattern doesn't flip back. The switch only goes one way."
+    },
+    {
+     "id": "f8",
+     "say": "If your fingers never flipped, try it again after the video, faster, without the dot. Most people get there.",
+     "pause": 0.3,
+     "music": "calm"
+    }
+   ]
+  },
+  {
+   "id": "c2_switch",
+   "title": "A switch nobody pressed",
+   "music": "explain",
+   "beats": [
+    {
+     "id": "s1",
+     "say": "In the early nineteen eighties, a scientist named Scott Kelso tested this in a lab. People moved their hands back and forth in the parallel pattern, in time with a metronome that kept getting faster."
+    },
+    {
+     "id": "s2",
+     "say": "At a certain speed, the parallel pattern broke, and the hands jumped into the mirror pattern. Not slowly. Suddenly. And it never went the other way."
+    },
+    {
+     "id": "s3",
+     "say": "In the mirror pattern, the same muscles on both sides work at the same time. In the parallel pattern, they take turns. And at speed, your brain has a clear favorite."
+    },
+    {
+     "id": "s4",
+     "say": "Kelso and two physicists later described the jump with the kind of math used for sudden changes of state, like water turning to ice."
+    },
+    {
+     "id": "s5",
+     "say": "As the parallel pattern speeds up, it gets wobblier and wobblier, until a small push tips it over. The mirror pattern barely wobbles at all.",
+     "pause": 0.3
+    },
+    {
+     "id": "s6",
+     "say": "So your two hands aren't run as two separate things. They behave like one system, with a favorite way to move."
+    },
+    {
+     "id": "s7",
+     "say": "But wagging fingers is just timing. What happens when your hands try to draw two different shapes? Get your pen.",
+     "pause": 0.3,
+     "music": "calm"
+    }
+   ]
+  },
+  {
+   "id": "c3_circle",
+   "title": "The line that won't stay straight",
+   "music": "explain",
+   "beats": [
+    {
+     "id": "c1",
+     "say": "Pen in your writing hand, on the paper. Put one fingertip of your other hand on the table next to it."
+    },
+    {
+     "id": "c2",
+     "say": "Your pen draws a straight line, up and down, over and over. Your fingertip draws circles. Both at the same time. Go.",
+     "pause": 0.2,
+     "music": "stare"
+    },
+    {
+     "id": "draw1",
+     "hold": 8.0
+    },
+    {
+     "id": "c3",
+     "say": "Keep going. Line, and circle. Together.",
+     "pause": 0.2
+    },
+    {
+     "id": "draw2",
+     "hold": 6.0
+    },
+    {
+     "id": "c4",
+     "say": "Stop. Look at your line.",
+     "pause": 1.4
+    },
+    {
+     "id": "c5",
+     "say": "For most people, it isn't a straight line anymore. It bulges out into an oval. And the circle often gets squashed flat.",
+     "pause": 0.3,
+     "music": "explain"
+    },
+    {
+     "id": "c6",
+     "say": "In one study, people drew circles with one hand and lines with the other, at the same time. The shapes bent toward each other. The lines got rounder, and the circles got flatter."
+    },
+    {
+     "id": "c7",
+     "say": "Each hand can draw its own shape on its own. Together, they leak into each other, as if both hands were following one plan."
+    },
+    {
+     "id": "c8",
+     "say": "If your line stayed straight, you're in the minority. Hold on to that. It matters at the end.",
+     "pause": 0.3
+    },
+    {
+     "id": "c9",
+     "say": "So what leaks? The muscles? Or something else?",
+     "music": "calm"
+    }
+   ]
+  },
+  {
+   "id": "c4_looks",
+   "title": "Your brain copies what it sees",
+   "music": "explain",
+   "beats": [
+    {
+     "id": "m1",
+     "say": "Back to your fingers. This time, turn one hand palm up, and keep the other palm down. Point both index fingers forward."
+    },
+    {
+     "id": "m2",
+     "say": "Now wag them side to side, and let them fall into whatever feels easiest. Go a little faster.",
+     "pause": 0.2,
+     "music": "stare"
+    },
+    {
+     "id": "palm1",
+     "hold": 7.0
+    },
+    {
+     "id": "m3",
+     "say": "Which way did they settle? Do they look like mirror images?",
+     "pause": 0.8
+    },
+    {
+     "id": "m4",
+     "say": "In one study, people did exactly this. With one palm up, the pattern that looks like a mirror uses different muscles on the two sides. People still fell into it.",
+     "music": "explain"
+    },
+    {
+     "id": "m5",
+     "say": "So a big part of the pull is about how the movement looks. Your brain plans one shape, mirrored. Other labs have shown the muscles matter too. It's probably both."
+    },
+    {
+     "id": "m6",
+     "say": "And it isn't only your hands. Sit down, lift your right foot, and circle it clockwise. Keep it going. Now, with your right hand, draw a six in the air.",
+     "pause": 0.2,
+     "music": "stare"
+    },
+    {
+     "id": "foot1",
+     "hold": 6.0
+    },
+    {
+     "id": "m7",
+     "say": "For many people, the foot turns around. A hand and a foot on the same side like to move the same way.",
+     "music": "explain"
+    },
+    {
+     "id": "m8",
+     "say": "Shapes leak. Directions leak. So what about timing? Can each hand keep its own beat?",
+     "pause": 0.3,
+     "music": "calm"
+    }
+   ]
+  },
+  {
+   "id": "c5_rhythm",
+   "title": "Two beats, one brain",
+   "music": "explain",
+   "beats": [
+    {
+     "id": "r1",
+     "say": "Put both hands on the table. Your right hand taps the yellow dots. Your left hand taps the blue ones."
+    },
+    {
+     "id": "r2",
+     "say": "Yellow has three beats, blue has two, in the same stretch of time. Start with just the right hand, on yellow.",
+     "pause": 0.2,
+     "music": "stare"
+    },
+    {
+     "id": "tap1",
+     "hold": 5.0
+    },
+    {
+     "id": "r3",
+     "say": "Now add your left hand, on blue. Keep both going.",
+     "pause": 0.2
+    },
+    {
+     "id": "tap2",
+     "hold": 9.0
+    },
+    {
+     "id": "r4",
+     "say": "Did your hands keep two separate beats? Or did they melt into one?",
+     "pause": 0.8,
+     "music": "explain"
+    },
+    {
+     "id": "r5",
+     "say": "For most people without musical training, it's hard. The hands don't keep two clocks. They tend to blend into one combined rhythm, a single lopsided pattern."
+    },
+    {
+     "id": "r6",
+     "say": "Musicians have a trick for this. Say, pass the golden butter. Both hands on pass. Then right, left, right.",
+     "pause": 0.2,
+     "music": "stare"
+    },
+    {
+     "id": "tap3",
+     "hold": 7.0
+    },
+    {
+     "id": "r7",
+     "say": "Easier? Notice what the trick does. It doesn't give each hand its own rhythm. It turns two rhythms into one.",
+     "music": "explain"
+    },
+    {
+     "id": "r8",
+     "say": "Your brain seems to prefer one plan for both hands. Practice helps a lot, and trained musicians can do far more. But it takes work, because sharing is the default.",
+     "pause": 0.3
+    },
+    {
+     "id": "r9",
+     "say": "So where is that one shared plan? A strange clue comes from people who have lost a hand.",
+     "music": "calm"
+    }
+   ]
+  },
+  {
+   "id": "c6_bridge",
+   "title": "The people whose hands are free",
+   "tail": 1.3,
+   "music": "explain",
+   "beats": [
+    {
+     "id": "x1",
+     "say": "In one small study, people who had lost an arm, but could still feel it, a phantom arm, drew lines with their real hand, while making circles with the hand that wasn't there."
+    },
+    {
+     "id": "x2",
+     "say": "Those who felt they could move their phantom drew lines that bent into ovals, like yours did. A hand that doesn't exist pulled on the one that does."
+    },
+    {
+     "id": "x3",
+     "say": "So the leak isn't in your muscles. It's in the plan, in the brain.",
+     "pause": 0.3
+    },
+    {
+     "id": "x4",
+     "say": "Now, the people I promised. Your brain has two halves, and each one mostly runs the hand on the opposite side. They're joined by a thick bridge of nerve fibers, around two hundred million of them, called the corpus callosum.",
+     "tts": "Now, the people I promised. Your brain has two halves, and each one mostly runs the hand on the opposite side. They're joined by a thick bridge of nerve fibers, around two hundred million of them, called the corpus kallosum."
+    },
+    {
+     "id": "x5",
+     "say": "In a few people with severe epilepsy, surgeons cut that bridge, to stop seizures from spreading. Afterwards, the two halves can hardly talk to each other.",
+     "pause": 0.3,
+     "music": "tension"
+    },
+    {
+     "id": "x6",
+     "say": "In one small study, a few of these patients drew two different shapes at the same time, one with each hand. In most people, the shapes bend toward each other. In the patients, they didn't. Each hand drew its own shape, as if the other one wasn't there."
+    },
+    {
+     "id": "x7",
+     "say": "But their hands lost something too. In another study, when they drew circles with both hands, the two hands drifted out of step, which most people's hands don't."
+    },
+    {
+     "id": "x8",
+     "say": "So the bridge that keeps your hands in time is the same bridge that bends your line.",
+     "pause": 0.4,
+     "music": "finale"
+    },
+    {
+     "id": "x9",
+     "say": "And most of the time, that's what you want. Two hands that clap, and catch, and carry, as one."
+    },
+    {
+     "id": "x10",
+     "say": "Hold up your fingers one more time. Parallel. And speed up. Your brain will let you, until it won't."
+    }
+   ]
+  }
+ ]
+}
