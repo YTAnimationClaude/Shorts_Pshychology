@@ -50,13 +50,13 @@
     },
     {
      "id": "b4",
-     "say": "There it is. A teddy bear, sitting down. Now try to see only blobs, the way you did ten seconds ago.",
+     "say": "There it is. A teddy bear, sitting down. Now try to see only blobs, the way you did a moment ago.",
      "pause": 1.4,
      "music": "explain"
     },
     {
      "id": "b5",
-     "say": "You can't. Not one pixel changed. Black is still black, white is still white. The only thing that changed is your brain."
+     "say": "Most people can't. Not one pixel changed. Black is still black, white is still white. The only thing that changed is your brain."
     },
     {
      "id": "b6",
@@ -90,7 +90,7 @@
     },
     {
      "id": "w4",
-     "say": "There's a lot of that traffic. At the relay station between your eyes and your visual cortex, at most one connection in ten comes from the eyes. The rest come from the brain itself."
+     "say": "There's a lot of traffic from the brain. At the relay station between your eyes and your visual cortex, at most one connection in ten comes from the eyes. The rest come from the brain itself."
     },
     {
      "id": "w5",
@@ -99,7 +99,7 @@
     },
     {
      "id": "w5b",
-     "say": "An older brain-scanning study found the same jump. Objects in two-tone pictures were recognized thirteen percent of the time before people saw the originals, and eighty-seven percent after. And the brain areas that recognize objects became more active, and more tightly linked with other areas."
+     "say": "An older brain-scanning study found the same jump. Objects in two-tone pictures were recognized thirteen percent of the time before people saw the originals, and eighty-seven percent after. And the brain areas that recognize objects and faces became more active, and for faces, more tightly linked with other areas."
     },
     {
      "id": "w6",
@@ -107,7 +107,7 @@
     },
     {
      "id": "w7",
-     "say": "In a third, five people with severe memory loss saw pictures like these once. Later, they could barely remember the pictures at all. But they still saw what was in them, just as well as everyone else, more than five months later.",
+     "say": "In a third, five people with severe memory loss saw pictures like these once. Later, they struggled to remember the pictures. But they still saw what was in them, just as well as everyone else, more than five months later.",
      "pause": 0.3
     },
     {
@@ -301,7 +301,7 @@
     },
     {
      "id": "r7",
-     "say": "Now you can almost hear the tune, can't you? It feels obvious. A minute ago, it wasn't.",
+     "say": "Now you can almost hear the tune, can't you? It feels obvious. Half a minute ago, it wasn't.",
      "music": "explain"
     },
     {
@@ -373,7 +373,7 @@
     },
     {
      "id": "z8",
-     "say": "Now try to see only blobs, the way you did at the start. You can't."
+     "say": "Now try to see only blobs, the way you did at the start. Most likely, you can't."
     }
    ]
   }

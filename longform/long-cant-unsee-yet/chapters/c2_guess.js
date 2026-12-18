@@ -329,7 +329,7 @@ export default function build(ctx) {
   const halo = NODES.filter((n) => n[2]).map(([x, y]) => { const h = svg('circle', { cx: x, cy: y, r: 80, fill: 'rgba(255,210,63,.22)' }); diag.appendChild(h); gsap.set(h, { autoAlpha: 0 }); return h; });
   nodeEls.forEach((n, i) => { diag.appendChild(n); gsap.set(n, { autoAlpha: 0, transformOrigin: '50% 50%', transformBox: 'fill-box' }); tl.fromTo(n, { autoAlpha: 0, scale: 0.5 }, { autoAlpha: 1, scale: 1, duration: 0.3, ease: 'back.out(2)', immediateRender: false }, cue('w5b:areas') - 0.2 + i * 0.06); });
   ctx.sfx('pop', cue('w5b:areas') - 0.15, { gain: 0.35 });
-  const objA = label(world, 'OBJECT AREAS', { x: 820, y: 150, size: 52, color: C.cyan, cls: 't-mono' });
+  const objA = label(world, 'OBJECT + FACE AREAS', { x: 820, y: 150, size: 52, color: C.cyan, cls: 't-mono' });
   fx.in(tl, objA, cue('w5b:recognize') - 0.15);
   nodeEls.forEach((n, i) => { if (NODES[i][2]) tl.to(n, { attr: { fill: C.sun }, duration: 0.35 }, cue('w5b:active') - 0.2); });
   tl.to(halo, { autoAlpha: 1, duration: 0.4 }, cue('w5b:active') - 0.2); ctx.sfx('shimmer', cue('w5b:active') - 0.2, { gain: 0.3 });

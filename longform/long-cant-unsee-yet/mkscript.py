@@ -17,8 +17,8 @@ ch.append({"id": "c1_blobs", "title": "A picture you can't see. Yet", "lead": 0.
  S("b2", "Nothing yet? Here's the original."),
  H("borig", 3.0),
  S("b3", "And now, the same blobs again.", pause=1.6),
- S("b4", "There it is. A teddy bear, sitting down. Now try to see only blobs, the way you did ten seconds ago.", pause=1.4, music="explain"),
- S("b5", "You can't. Not one pixel changed. Black is still black, white is still white. The only thing that changed is your brain."),
+ S("b4", "There it is. A teddy bear, sitting down. Now try to see only blobs, the way you did a moment ago.", pause=1.4, music="explain"),
+ S("b5", "Most people can't. Not one pixel changed. Black is still black, white is still white. The only thing that changed is your brain."),
  S("b6", "And if you saw the bear straight away, you're in the lucky few. In one study, people recognized pictures like this only about four percent of the time. After a look or two at the original, eighty-three percent.", pause=0.3),
  S("b7", "Over the next few minutes, I'll do the same thing to your ears, to a playing card you'll swear you saw, and to a song. And then, we'll come back to that first picture.", music="calm"),
 ]})
@@ -28,11 +28,11 @@ ch.append({"id": "c2_guess", "title": "Your brain sees with what it knows", "mus
  S("w1", "Pictures like these are old. In the nineteen fifties, a psychologist named Craig Mooney made faces out of pure black and white, and tested how well children and adults could see them."),
  S("w2", "Here's why they're so hard. From a picture like this, your eyes send your brain patches of light and dark, nothing more. And in these pictures, the edge of a shadow looks exactly like the edge of a thing. So the real outlines are broken, and the shadows draw fake ones."),
  S("w3", "To make sense of patches like that, your brain doesn't just wait for your eyes. It guesses. It sends predictions back down to the parts of your brain that see, about what's probably out there.", pause=0.2),
- S("w4", "There's a lot of that traffic. At the relay station between your eyes and your visual cortex, at most one connection in ten comes from the eyes. The rest come from the brain itself."),
+ S("w4", "There's a lot of traffic from the brain. At the relay station between your eyes and your visual cortex, at most one connection in ten comes from the eyes. The rest come from the brain itself."),
  S("w5", "When you saw the original, you handed your brain a much better guess. And you can watch it land. In that study, the researchers recorded single brain cells, and after a look or two at the original, the cells responded differently to the very same blobs.", pause=0.3),
- S("w5b", "An older brain-scanning study found the same jump. Objects in two-tone pictures were recognized thirteen percent of the time before people saw the originals, and eighty-seven percent after. And the brain areas that recognize objects became more active, and more tightly linked with other areas."),
+ S("w5b", "An older brain-scanning study found the same jump. Objects in two-tone pictures were recognized thirteen percent of the time before people saw the originals, and eighty-seven percent after. And the brain areas that recognize objects and faces became more active, and for faces, more tightly linked with other areas."),
  S("w6", "And it sticks. In another study, about half of the pictures people had solved were still solved a week later, from the blobs alone."),
- S("w7", "In a third, five people with severe memory loss saw pictures like these once. Later, they could barely remember the pictures at all. But they still saw what was in them, just as well as everyone else, more than five months later.", pause=0.3),
+ S("w7", "In a third, five people with severe memory loss saw pictures like these once. Later, they struggled to remember the pictures. But they still saw what was in them, just as well as everyone else, more than five months later.", pause=0.3),
  S("w7b", "You know this feeling outside of pictures too. A word on a bad phone line that you only catch once someone repeats it. A face in a crowd that jumps out, once you know who you're looking for."),
  S("w8", "So one look can change what you see for months. Does the same thing work on sound?", music="calm"),
 ]})
@@ -81,7 +81,7 @@ ch.append({"id": "c5_knock", "title": "A song only you can hear", "music": "expl
  S("r5", "Any idea? Most people have none.", pause=0.6),
  S("r6", "It was happy birthday. Listen again.", pause=0.2),
  H("knock2", 5.0),
- S("r7", "Now you can almost hear the tune, can't you? It feels obvious. A minute ago, it wasn't.", music="explain"),
+ S("r7", "Now you can almost hear the tune, can't you? It feels obvious. Half a minute ago, it wasn't.", music="explain"),
  S("r8", "In a study at Stanford in nineteen ninety, students tapped well-known songs, like happy birthday, and other students tried to name them. The tappers expected about half to be guessed. Out of a hundred and twenty songs, the listeners got three."),
  S("r9", "The tappers heard the tune in their heads the whole time. They couldn't imagine hearing only knocks. Researchers call this the curse of knowledge. Once you know something, it's very hard to imagine not knowing it.", pause=0.3),
  S("r9b", "There's a twin of this for events. In a classic study from nineteen seventy-five, people who were told how a historical event turned out judged that outcome as more likely than people who weren't told. And they didn't realize the knowledge had changed their judgment. It's called hindsight bias. Once you know the ending, it looks obvious all along.", pause=0.3),
@@ -99,7 +99,7 @@ ch.append({"id": "c6_unsee", "title": "You can't go back", "tail": 1.3, "music":
  S("z5", "For many people, it's suddenly there. An elephant. Trunk down, facing left.", pause=0.4),
  S("z6", "I never told you. But you did see it. During the short break, a few minutes ago. The same picture, in color. One look was enough, and that kind of learning can last for months.", pause=0.4),
  S("z7", "If it still looks like blobs, look for the trunk on the left. Once you find it, you won't lose it."),
- S("z8", "Now try to see only blobs, the way you did at the start. You can't."),
+ S("z8", "Now try to see only blobs, the way you did at the start. Most likely, you can't."),
 ]})
 
 json.dump({"slug": "long-cant-unsee-yet", "voice": {"speed": 0.9, "gap": 0.34}, "chapters": ch}, open(Path(__file__).parent / "script.json", "w"), indent=1)
