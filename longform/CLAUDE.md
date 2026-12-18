@@ -41,7 +41,7 @@ Each limit holds for every session, **except the automatic sessions of `longform
 
 ## What a long-form video is (evidence in `research/`)
 
-- **One concrete, testable promise** in the title, kept in the video ("plant a false memory"); the big idea ("your brain guesses") is the explanation, not the title (`research/01`).
+- **One concrete, testable promise** in the title, kept in the video ("plant a false memory"); the big idea ("your brain guesses") is the explanation, not the title (`research/01`). **Build the title on words people type into YouTube search** (YouTube autocomplete, `research/04` 1.4: "read your mind", "optical illusion test", "memory test", "see things that aren't there"), the searched phrase first, the promise around it; of two true titles, take the one closer to a searched phrase (learn, 2026-12-18: the only long video with any views, "This Video Will Read Your Mind", 104 at 7 days, is a common search phrase; the other three were 0 at 6 to 7 days; one video, so a tilt, not proof). Search carries a new channel's long videos (`research/04`, search vs browse); description line 1 carries the same keywords.
 - **Confirm the click in 7 seconds, first payoff inside the first minute**, an open loop planted early and paid off at the end, a re-hook near 3:00 and 6:00, an abrupt ending that echoes the opening (`research/02`).
 - **Experiments the viewer runs on themselves**, each: setup, run, reveal, mechanism, bridge. Say what most people get, hedged, and give one line to viewers it did not work on.
 - **Real studies shown as they happened**, with sample sizes; every factual sentence maps to a row in `video/sources.md`. Researchers may be named in the narration; no citations on screen.
@@ -77,3 +77,6 @@ node tools/render.cjs --sfx                 # collect sound-effect cues -> build
 ## Lessons from the learner
 
 Written by the `learn` job every 2 days (`AUTOMATION.md`, job `learn`; log in `LEARN_LOG.md`). Newest last.
+
+- **2026-12-18 (first run; 4 long videos, all made by hand, none by the automatic pipeline yet).** Views at 6 to 7 days: "This Video Will Read Your Mind" 104 (8 at 24 h, 68 at 72 h, then flat; 1 comment), the other three exactly 0 (false memory, see colors, seeing the past), while the channel's Shorts got about 1,000 each. The audience the Shorts built does not follow to long videos by itself; the one that got views is the one whose title is a phrase people search. Too thin to change format, length or cadence; titles now lean on searched phrases (above). Exactly 0 views on three public videos for a week is unusual: the owner is asked to check them in YouTube Studio (restrictions, "limited", region blocks). Snapshot: `research/metrics/2026-12-18.tsv`.
+- **The hub can be refused by GitHub for billing** (from 2026-12-17 20:17 UTC every run failed in seconds): `tools/hub_blocked.sh` tells; while it says `BLOCKED`, the round starts no new builds and a build pauses before its paid take (`AUTOMATION.md`, round steps 1 and 5, build steps 8 and 13).
