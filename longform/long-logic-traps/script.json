@@ -1,0 +1,392 @@
+{
+ "slug": "long-logic-traps",
+ "voice": {
+  "speed": 0.9,
+  "gap": 0.34
+ },
+ "chapters": [
+  {
+   "id": "c1_look",
+   "title": "Who's looking at whom",
+   "lead": 0.35,
+   "music": "intro",
+   "beats": [
+    {
+     "id": "h1",
+     "say": "Your first answer to these puzzles will be wrong."
+    },
+    {
+     "id": "h2",
+     "say": "Not because you're not smart. Because your brain is fast. Seven quick puzzles. Answer each one out loud, and keep score.",
+     "pause": 0.3
+    },
+    {
+     "id": "m1",
+     "say": "Puzzle one. Jack is looking at Anne. Anne is looking at George.",
+     "music": "explain"
+    },
+    {
+     "id": "m2",
+     "say": "Jack is married. George is not."
+    },
+    {
+     "id": "m3",
+     "say": "Is a married person looking at an unmarried person? Yes, no, or can't tell?",
+     "pause": 0.3,
+     "music": "stare"
+    },
+    {
+     "id": "think1",
+     "hold": 6.0
+    },
+    {
+     "id": "m4",
+     "say": "Most people say: can't tell. We don't know if Anne is married.",
+     "music": "explain"
+    },
+    {
+     "id": "m5",
+     "say": "But you don't need to know. Anne is either married, or she isn't. Try both."
+    },
+    {
+     "id": "m6",
+     "say": "If Anne is married, then she is looking at George, who isn't. Yes."
+    },
+    {
+     "id": "m7",
+     "say": "If Anne isn't married, then Jack, who is, is looking at her. Yes again."
+    },
+    {
+     "id": "m8",
+     "say": "Either way, the answer is yes. Your brain spotted a missing fact and stopped. It never tried the two possibilities, one at a time.",
+     "pause": 0.3
+    },
+    {
+     "id": "m9",
+     "say": "That's the trap in every puzzle here. A fast answer shows up on its own. Checking it takes effort. And most of the time, we don't check.",
+     "music": "calm"
+    }
+   ]
+  },
+  {
+   "id": "c2_cards",
+   "title": "Four cards",
+   "music": "explain",
+   "beats": [
+    {
+     "id": "w1",
+     "say": "Puzzle two is one of the most famous logic tests in psychology. And it's the one I want you to remember."
+    },
+    {
+     "id": "w2",
+     "say": "Four cards. Each one has a letter on one side, and a number on the other. You can see E, K, four and seven."
+    },
+    {
+     "id": "w3",
+     "say": "The rule: if a card has a vowel on one side, it has an even number on the other side."
+    },
+    {
+     "id": "w4",
+     "say": "Which cards must you turn over to find out if the rule is broken? Only the ones you really need. Pick now.",
+     "pause": 0.3,
+     "music": "stare"
+    },
+    {
+     "id": "think2",
+     "hold": 8.0
+    },
+    {
+     "id": "w5",
+     "say": "Lock it in. Remember your cards.",
+     "pause": 0.4,
+     "music": "explain"
+    },
+    {
+     "id": "w6",
+     "say": "In the classic early studies, the most popular answer was E and four. Almost half of people chose those two. About a third chose E on its own."
+    },
+    {
+     "id": "w7",
+     "say": "And the right pair? Only about four people in a hundred found it."
+    },
+    {
+     "id": "w8",
+     "say": "So if you picked E and four, you're in the biggest crowd. And the biggest crowd is wrong.",
+     "pause": 0.3
+    },
+    {
+     "id": "w9",
+     "say": "I'm not telling you the answer yet. By the end of this video, you'll solve it in about two seconds, without even trying. Keep your cards in mind.",
+     "pause": 0.3,
+     "music": "tension"
+    },
+    {
+     "id": "w10",
+     "say": "Because first, there's a trap that isn't about logic at all. It's about what you choose to test.",
+     "music": "calm"
+    }
+   ]
+  },
+  {
+   "id": "c3_rule",
+   "title": "The secret rule",
+   "music": "explain",
+   "beats": [
+    {
+     "id": "r1",
+     "say": "Puzzle three is a game. I have a secret rule for sets of three numbers. Two, four, six follows my rule."
+    },
+    {
+     "id": "r2",
+     "say": "Your move. To find my rule, you can test one set of three numbers of your own. Which set would you try? Pick it now.",
+     "pause": 0.3,
+     "music": "stare"
+    },
+    {
+     "id": "think3",
+     "hold": 5.0
+    },
+    {
+     "id": "r3",
+     "say": "Something like ten, twelve, fourteen? Or one, three, five? Many people test a set that fits the rule they already suspect. Up by two.",
+     "music": "explain"
+    },
+    {
+     "id": "r4",
+     "say": "And yes, it fits my rule. So does eight, ten, twelve. Every yes makes you more sure."
+    },
+    {
+     "id": "r5",
+     "say": "But my rule was simpler. Any three numbers that go up. One, two, three fits. Five, fifty, five hundred fits.",
+     "pause": 0.3
+    },
+    {
+     "id": "r6",
+     "say": "The only way to find that out was to test a set you expected to fail. Like one, two, three. Or six, four, two."
+    },
+    {
+     "id": "r7",
+     "say": "In the first experiment with this game, people could test as many sets as they liked. Of twenty-nine people, only six named the right rule on their first try."
+    },
+    {
+     "id": "r8",
+     "say": "Most kept testing sets that fit their own idea, got yes after yes, and announced it. Wrong."
+    },
+    {
+     "id": "r9",
+     "say": "Psychologists still argue about what this shows. One idea: we look for evidence that we're right, not that we're wrong. Another: testing what you expect is often sensible, and it only fails when the real rule is broader than your guess.",
+     "pause": 0.3
+    },
+    {
+     "id": "r10",
+     "say": "Either way, your brain asked: does my idea work? It never asked: how could it fail? Hold on to that question. It's the key to the four cards.",
+     "music": "calm"
+    }
+   ]
+  },
+  {
+   "id": "c4_story",
+   "title": "When a story feels true",
+   "music": "explain",
+   "beats": [
+    {
+     "id": "b1",
+     "say": "Puzzle four. Meet Sam. Sam is thirty-four, stays up late reading star maps, and drives out of town on clear nights to watch meteor showers."
+    },
+    {
+     "id": "b2",
+     "say": "Which is more likely? A: Sam is a baker. Or B: Sam is a baker who owns a telescope.",
+     "pause": 0.3,
+     "music": "stare"
+    },
+    {
+     "id": "think4",
+     "hold": 5.0
+    },
+    {
+     "id": "b3",
+     "say": "If you said B, it felt right. The telescope fits Sam.",
+     "music": "explain"
+    },
+    {
+     "id": "b4",
+     "say": "But draw it. Here are all the bakers. Inside them, the bakers who own a telescope. Every baker with a telescope is also a baker. So B can never be more likely than A."
+    },
+    {
+     "id": "b5",
+     "say": "In the classic version of this puzzle, the character was Linda, described as an outspoken student who cared about social justice. Was she more likely a bank teller, or a bank teller active in the feminist movement? Eighty-five percent of a hundred and forty-two students picked the second.",
+     "pause": 0.3
+    },
+    {
+     "id": "b6",
+     "say": "Your brain quietly swapped the question. Instead of how likely is this, it answered: how well does this fit the story?"
+    },
+    {
+     "id": "b7",
+     "say": "The good news: ask it as a count. Out of a hundred people like Sam, how many are bakers, and how many are bakers with a telescope? In many studies, far fewer people fall for it that way. Not none, but far fewer.",
+     "pause": 0.3
+    },
+    {
+     "id": "b8",
+     "say": "Puzzle five is quick. Is this argument logically valid? All flowers need water. Roses need water. So, roses are flowers.",
+     "pause": 0.3,
+     "music": "stare"
+    },
+    {
+     "id": "think5",
+     "hold": 4.0
+    },
+    {
+     "id": "b9",
+     "say": "Most people say valid. The conclusion is true, so the whole thing feels right. Now keep the shape, and change the words.",
+     "music": "explain"
+    },
+    {
+     "id": "b10",
+     "say": "All insects need air. Mice need air. So, mice are insects. Same logic, and now it's obviously broken. Needing water never made anything a flower."
+    },
+    {
+     "id": "b11",
+     "say": "In one classic study, people accepted broken arguments like this about seven times in ten when the conclusion was believable, and only about one time in ten when it wasn't. They were judging the conclusion, not the logic.",
+     "pause": 0.3
+    },
+    {
+     "id": "b12",
+     "say": "So far, your brain has stopped at a missing fact, tested only what fits, and trusted whatever sounds right. The next one catches almost everyone. And this one matters in real life.",
+     "music": "tension"
+    }
+   ]
+  },
+  {
+   "id": "c5_spam",
+   "title": "The spam filter",
+   "music": "explain",
+   "beats": [
+    {
+     "id": "s1",
+     "say": "Puzzle six. One email in a hundred is spam."
+    },
+    {
+     "id": "s2",
+     "say": "A spam filter catches ninety percent of spam. But it also flags nine percent of normal emails, by mistake."
+    },
+    {
+     "id": "s3",
+     "say": "An email just got flagged. Roughly, what's the chance it really is spam?",
+     "pause": 0.3,
+     "music": "stare"
+    },
+    {
+     "id": "think6",
+     "hold": 6.0
+    },
+    {
+     "id": "s4",
+     "say": "Ninety percent? In puzzles like this, many people answer with something close to how good the filter is.",
+     "music": "explain"
+    },
+    {
+     "id": "s5",
+     "say": "The real answer is about nine percent. Let's count. Take a thousand emails."
+    },
+    {
+     "id": "s6",
+     "say": "One in a hundred is spam. That's ten. The filter catches nine of them."
+    },
+    {
+     "id": "s7",
+     "say": "The other nine hundred and ninety are normal. Nine percent of those get flagged anyway. That's about eighty-nine."
+    },
+    {
+     "id": "s8",
+     "say": "So the flagged pile holds about ninety-eight emails, and only nine of them are spam. Under one in ten.",
+     "pause": 0.4
+    },
+    {
+     "id": "s9",
+     "say": "Your brain grabbed the ninety percent, and forgot how rare spam was to begin with. Psychologists call it base rate neglect."
+    },
+    {
+     "id": "s10",
+     "say": "And look at what fixed it. Counting emails, instead of juggling percentages. A large review of these studies found that with counts, about six times as many people got puzzles like this right in the simplest versions. From about four percent, to about twenty-four.",
+     "pause": 0.3
+    },
+    {
+     "id": "s11",
+     "say": "Percentages are a recent invention. Counting things is old. Your brain does better with the kind of problem it knows. Which brings us back to the cards.",
+     "music": "calm"
+    }
+   ]
+  },
+  {
+   "id": "c6_bar",
+   "title": "The same puzzle",
+   "tail": 1.3,
+   "music": "explain",
+   "beats": [
+    {
+     "id": "x1",
+     "say": "Last puzzle. I run a bar. The rule: if someone is drinking beer, they must be over eighteen."
+    },
+    {
+     "id": "x2",
+     "say": "Four customers, on four cards. Each card has their drink on one side, and their age on the other. Beer. Cola. Twenty-five. Sixteen."
+    },
+    {
+     "id": "x3",
+     "say": "Whose card must you check?",
+     "pause": 0.3,
+     "music": "stare"
+    },
+    {
+     "id": "think7",
+     "hold": 4.0
+    },
+    {
+     "id": "x4",
+     "say": "The beer drinker, obviously. And the sixteen-year-old. The cola drinker can't break the rule, and a twenty-five-year-old can drink whatever they like.",
+     "music": "explain"
+    },
+    {
+     "id": "x5",
+     "say": "Easy, right? In one classic study, about three in four people got a version like this right."
+    },
+    {
+     "id": "x6",
+     "say": "Now watch the cards.",
+     "pause": 0.8,
+     "music": "tension"
+    },
+    {
+     "id": "x7",
+     "say": "It's the same puzzle. E is the beer. Seven is the sixteen-year-old. The only cards that can break the rule are E, and seven."
+    },
+    {
+     "id": "x8",
+     "say": "Not four. A four with a consonant on the back breaks nothing. Just like a twenty-five-year-old drinking cola.",
+     "pause": 0.3
+    },
+    {
+     "id": "x9",
+     "say": "Same logic. With letters and numbers, only about four people in a hundred found it. In a bar, you found it in seconds.",
+     "pause": 0.3,
+     "music": "calm"
+    },
+    {
+     "id": "x10",
+     "say": "Why? Nobody knows for sure. One leading idea is that human brains are tuned to rules about who's allowed to do what, and to spotting someone who breaks them. Another says any familiar situation helps. Either way, your brain isn't a logic machine. It reasons with situations it knows."
+    },
+    {
+     "id": "x11",
+     "say": "So if your first answers were wrong today, that's not a flaw. Fast answers are how a brain gets through the day. The trick is knowing when to stop and ask: how could this be wrong?",
+     "pause": 0.4,
+     "music": "finale"
+    },
+    {
+     "id": "x12",
+     "say": "E, K, four, seven. You'd flip E and seven. Your first answer was wrong. Look how fast your second one was."
+    }
+   ]
+  }
+ ]
+}
