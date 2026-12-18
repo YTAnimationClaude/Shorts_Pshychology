@@ -29,7 +29,13 @@ attempt() {   # $1 = 4-second checks while waiting for the run to start, $2 = 5-
   [ "$run" != "$before" ] || { echo "The uploads run did not start." >&2; return 1; }
   for _ in $(seq 1 "$2"); do st=$(gh api "repos/$repo/actions/runs/$run" --jq .status) || st=""; [ "$st" = completed ] && break; sleep 5; done
   [ "$st" = completed ] || { echo "The uploads run $run did not finish in time." >&2; return 1; }
-  [ "$(gh api "repos/$repo/actions/runs/$run" --jq .conclusion)" = success ] || { echo "The uploads run $run did not succeed." >&2; return 1; }
+  if [ "$(gh api "repos/$repo/actions/runs/$run" --jq .conclusion)" != success ]; then
+    echo "The uploads run $run did not succeed." >&2
+    # Say why when GitHub refused to start it (e.g. billing): the job's annotations carry the reason (learn, 2026-12-18).
+    job=$(gh api "repos/$repo/actions/runs/$run/jobs" --jq '.jobs[0].id' 2>/dev/null) && \
+      gh api "repos/$repo/check-runs/$job/annotations" --jq '.[].message' 2>/dev/null | grep -i . | sed 's/^/  GitHub says: /' >&2 || true
+    return 1
+  fi
   job=$(gh api "repos/$repo/actions/runs/$run/jobs" --jq '.jobs[0].id') || return 1
   out=$(gh api "repos/$repo/actions/jobs/$job/logs" | grep -E "UPLOAD|STATS|TEXT|videos$|not set up|ERROR" | sed -E 's/^[0-9TZ:.-]+ //') || true
   [ -n "$out" ] || { echo "The uploads run $run printed no list." >&2; return 1; }

@@ -9,7 +9,12 @@ Evidence for these rules: `research/01-viral-formats-and-algorithm.md`.
 - Second person, present tense, American spelling (the voice is American). Sentences of 4–12 words. One idea per sentence.
 - Read it aloud in your head: if a sentence needs a breath in the middle, split it.
 
-## The four formats (rotate them)
+## The four formats (the mix: two in three are try-it)
+
+**The mix (learn, 2026-12-18).** Upload order: try-it, try-it, other, repeating (never three try-its in a row, never two others in a row); the other slot alternates `why-you` and `myth-or-real`; an `experiment` takes it only when the viewer runs it live. The evidence, every Short to 2026-12-17 at 1.5 days or older: try-it n=19, median 1,066 views, 1 under 600; experiment n=9, median 256, 7 under 600 (only the two the viewer could feel, self-tickle and rubber hand, reached 1,000); why-you n=8, median 898, but all 3 since 2026-12-12 under 200; myth-or-real n=4, median 737, and the two with a live test (multitasking 1,056, memory span 957) beat the two without (10 percent 121, goldfish 516). No Short has yet passed about 1,400 views (YouTube's test audience); the formats differ in whether they get that audience at all.
+
+**A live test in every Short.** Whatever the format, the viewer does something to their own eyes, ears, body or memory within the first 10 seconds where the topic allows (a myth checked by a quick test, a why-you that recreates the moment on screen, an experiment the viewer joins). Ideas that cannot give one are ranked last.
+
 
 **1. `try-it`** — the viewer is the subject. Best performer type for this channel (illusions and self-tests reach 10–32 M views in the niche).
 1. The hook: a "Your brain…" claim, stimulus already on screen ("Your brain is about to delete three dots you're looking at.")
@@ -66,7 +71,7 @@ Do:
 - Concrete verbs ("deletes three dots", "refuses to sleep"), not "plays tricks on you". Vary the openings ("Your brain…", "Your eyes…", "Your memory…", "In a new bed, half your brain…"); the viewer's brain is always the subject.
 - True and hedged where the effect is not universal ("most brains", "will probably").
 - The instruction or the scene comes in the second line.
-- Frame 0 already shows the stimulus or scene, and its text hook says the same as the spoken hook. The YouTube title states the same claim (it can be shorter).
+- Frame 0 already shows the stimulus or scene, and its text hook says the same as the spoken hook. **The YouTube title is the spoken hook, word for word** (owner's note, 2026-12-09: "The hook should be actually the title!!"; learn, 2026-12-18): write the hook to fit 60 characters and use it unchanged as the title.
 
 Examples, one per format: try-it "Your brain is about to delete three dots you're looking at."; experiment "Your brain lets a random number make your decisions."; myth-or-real "Your brain has a famous 90 percent nobody can find."; why-you "In a new bed, half your brain refuses to sleep."
 
@@ -108,7 +113,7 @@ End on the payoff line. The final line or half-line should make sense when follo
 
 ## Titles and post texts (`post.md`)
 
-- Title under 60 characters, ideally about 40, promising only what the video shows. Patterns that work: "Why you ___", "Stare at the dot and ___ vanishes", "The ___ experiment". **No emojis in titles** (owner, 2026-12-04) and no hashtags in the title.
+- **The title is the spoken hook, word for word** (owner, 2026-12-09; see "Hooks"), under 60 characters, ideally about 40, promising only what the video shows. **No emojis in titles** (owner, 2026-12-04) and no hashtags in the title.
 - Description (owner's edit of the first video, 2026-12-05): one or two sentences that tell what happens, then one hashtag line. No "Sources:" block, no disclaimer line, no tags. Sources stay in `sources.md` (and the `## Description` section of `post.md` may still list them: `./short kit` leaves them out of the upload).
 - 0–3 hashtags, specific ones (`#psychology #illusion`).
 - Tags (`## Tags`, comma-separated): 5–8 phrases people search for, including the effect's name. The hub sends them as YouTube tags.
