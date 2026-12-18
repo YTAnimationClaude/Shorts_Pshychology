@@ -193,8 +193,8 @@ export default function build(ctx) {
     gsap.set(mk, { autoAlpha: 0, transformOrigin: '50% 50%' }); tl.fromTo(mk, { autoAlpha: 0, scaleY: 0.3 }, { autoAlpha: 1, scaleY: 1, duration: 0.2, ease: 'back.out(3)', immediateRender: false }, a + 0.8);
     ctx.sfx('pop', a + 0.8, { gain: 0.4, pitch: i * 2 });
   });
-  const kDiff = keyPhrase(ppl, '*Different* for every person', { x: 960, y: 820, size: 84 });
-  fx.in(tl, kDiff, cue('s3:different') - 0.15);
+  const kDiff = keyPhrase(ppl, '*Differs* person to person', { x: 960, y: 820, size: 84 });
+  fx.in(tl, kDiff, cue('s3:differs') - 0.15);
   sceneOut(S3, cue('s4') - 0.35);
 
   // ================================================================ s4: Kelso + 2, sudden change of state

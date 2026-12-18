@@ -10,7 +10,7 @@ ch = []
 # ---------------------------------------------------------------- 1. hook + the finger switch (first payoff inside the first minute)
 ch.append({"id": "c1_wipers", "title": "Your fingers switch by themselves", "lead": 0.35, "music": "intro", "beats": [
  S("h1", "Your body won't let you do this. Not fast, anyway. And it's not because it's hard. Your brain simply pulls you out of it."),
- S("h2", "In the next ten minutes, you'll feel it refuse, on your own hands, five times. Keep a pen and a piece of paper nearby. You'll need them soon.", pause=0.2),
+ S("h2", "In the next ten minutes, you'll feel it pull on your own body, five times. Keep a pen and a piece of paper nearby. You'll need them soon.", pause=0.2),
  S("h3", "And at the end, I'll tell you about a rare group of people whose two hands don't pull on each other the way yours do.", pause=0.4),
  S("f1", "First one. Hold up both index fingers, side by side, pointing up.", music="stare"),
  S("f2", "Now wag them together, like windshield wipers. Both point left, then both point right. Follow the yellow dot.", pause=0.2),
@@ -29,9 +29,9 @@ ch.append({"id": "c1_wipers", "title": "Your fingers switch by themselves", "lea
 ch.append({"id": "c2_switch", "title": "A switch nobody pressed", "music": "explain", "beats": [
  S("s1", "In the early nineteen eighties, a scientist named Scott Kelso tested this in a lab. People moved their hands back and forth in the parallel pattern, in time with a metronome that kept getting faster."),
  S("s2", "At a certain speed, the parallel pattern broke, and the hands jumped into the mirror pattern. Not slowly. Suddenly. And when people started in the mirror pattern, there was no jump at all. Even slowing down again didn't bring the parallel pattern back."),
- S("s3", "In the mirror pattern, the same muscles on both sides work at the same time. In the parallel pattern, they take turns. Slowly, you can do either one. But at speed, your brain has a clear favorite. And the speed where the switch happens is different for every person."),
+ S("s3", "In the mirror pattern, the same muscles on both sides work at the same time. In the parallel pattern, they take turns. Slowly, you can do either one. But at speed, your brain has a clear favorite. And the speed where the switch happens differs from person to person."),
  S("s4", "Kelso and two colleagues later described the jump by borrowing the math physicists use for sudden changes of state, the kind of change that turns water into ice."),
- S("s5", "That math made a prediction. Just before the switch, the parallel pattern should get wobblier and wobblier, until a small push tips it over. Later experiments found exactly those warning signs. The mirror pattern barely wobbles at all.", pause=0.3),
+ S("s5", "That math made a prediction. Just before the switch, the parallel pattern should get wobblier and wobblier, until a small push tips it over. Later experiments found those warning signs. The mirror pattern barely wobbles at all.", pause=0.3),
  S("s6", "So your two hands aren't run as two separate things. They behave like one system, with a favorite way to move."),
  S("s7", "But wagging fingers is just timing. What happens when your hands try to draw two different shapes? Get your pen.", pause=0.3, music="calm"),
 ]})
@@ -46,8 +46,8 @@ ch.append({"id": "c3_circle", "title": "The line that won't stay straight", "mus
  S("c4", "Stop. Look at your line.", pause=1.4),
  S("c5", "For most people, it isn't a straight line anymore. It bulges out into an oval. And the circle often gets squashed flat.", pause=0.3, music="explain"),
  S("c6", "Researchers have measured this many times. When people draw circles with one hand and lines with the other, at the same time, the shapes bend toward each other. The lines get rounder, and the circles get flatter."),
- S("c7", "Each hand can draw its own shape on its own, easily. Try it, and the line comes out straight. Together, they leak into each other, as if both hands were following one plan."),
- S("c8", "If your line stayed straight, you're in the minority. Hold on to that. It matters at the end.", pause=0.3),
+ S("c7", "Each hand can draw its own shape on its own, easily. Try it, and the line usually comes out straight. Together, they leak into each other, as if both hands were following one plan."),
+ S("c8", "If your line stayed straight, you're in the minority. Some people's lines barely bend. But for most of us, the pull is there.", pause=0.3),
  S("c9", "So what leaks? The muscles? Or something else?", music="calm"),
 ]})
 
@@ -73,11 +73,11 @@ ch.append({"id": "c5_rhythm", "title": "Two beats, one brain", "music": "explain
  S("r3", "Now add your left hand, on blue. Keep both going.", pause=0.2),
  H("tap2", 9.0),
  S("r4", "Did your hands keep two separate beats? Or did they melt into one?", pause=0.8, music="explain"),
- S("r5", "Most people find this surprisingly hard. In experiments, tapping three against two is much less accurate than tapping the same beat with both hands. And when researchers looked at how people manage it, even trained musicians didn't seem to run two separate clocks. They built one combined pattern, with one hand's beats fitted in between the other's."),
+ S("r5", "Most people find this surprisingly hard. In experiments, tapping three against two is much less accurate than simpler patterns, like one hand tapping twice as fast as the other. And when researchers looked at how people manage it, even people with musical training mostly didn't seem to run two separate clocks. They built one combined pattern, with the slower hand's beats fitted in between the faster hand's."),
  S("r6", "Musicians have a trick for this. Say, pass the golden butter. Both hands on pass. Then right, left, right.", pause=0.2, music="stare"),
  H("tap3", 7.0),
  S("r7", "Easier? Notice what the trick does. It doesn't give each hand its own rhythm. It turns two rhythms into one.", music="explain"),
- S("r8", "Your brain seems to prefer one plan for both hands. Practice helps a lot, and trained drummers keep their hands far steadier. But in one study, days of practice shrank the pull between the hands without making it go away.", pause=0.3),
+ S("r8", "Your brain seems to prefer one plan for both hands. Practice helps. In one study, professional drummers kept fast two-hand patterns steadier than non-drummers. But in another study, days of practice shrank the pull between the hands without making it go away.", pause=0.3),
  S("r9", "So where is that one shared plan? A strange clue comes from people who have lost a hand.", music="calm"),
 ]})
 

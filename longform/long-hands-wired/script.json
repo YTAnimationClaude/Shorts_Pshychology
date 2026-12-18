@@ -17,7 +17,7 @@
     },
     {
      "id": "h2",
-     "say": "In the next ten minutes, you'll feel it refuse, on your own hands, five times. Keep a pen and a piece of paper nearby. You'll need them soon.",
+     "say": "In the next ten minutes, you'll feel it pull on your own body, five times. Keep a pen and a piece of paper nearby. You'll need them soon.",
      "pause": 0.2
     },
     {
@@ -95,7 +95,7 @@
     },
     {
      "id": "s3",
-     "say": "In the mirror pattern, the same muscles on both sides work at the same time. In the parallel pattern, they take turns. Slowly, you can do either one. But at speed, your brain has a clear favorite. And the speed where the switch happens is different for every person."
+     "say": "In the mirror pattern, the same muscles on both sides work at the same time. In the parallel pattern, they take turns. Slowly, you can do either one. But at speed, your brain has a clear favorite. And the speed where the switch happens differs from person to person."
     },
     {
      "id": "s4",
@@ -103,7 +103,7 @@
     },
     {
      "id": "s5",
-     "say": "That math made a prediction. Just before the switch, the parallel pattern should get wobblier and wobblier, until a small push tips it over. Later experiments found exactly those warning signs. The mirror pattern barely wobbles at all.",
+     "say": "That math made a prediction. Just before the switch, the parallel pattern should get wobblier and wobblier, until a small push tips it over. Later experiments found those warning signs. The mirror pattern barely wobbles at all.",
      "pause": 0.3
     },
     {
@@ -163,11 +163,11 @@
     },
     {
      "id": "c7",
-     "say": "Each hand can draw its own shape on its own, easily. Try it, and the line comes out straight. Together, they leak into each other, as if both hands were following one plan."
+     "say": "Each hand can draw its own shape on its own, easily. Try it, and the line usually comes out straight. Together, they leak into each other, as if both hands were following one plan."
     },
     {
      "id": "c8",
-     "say": "If your line stayed straight, you're in the minority. Hold on to that. It matters at the end.",
+     "say": "If your line stayed straight, you're in the minority. Some people's lines barely bend. But for most of us, the pull is there.",
      "pause": 0.3
     },
     {
@@ -269,7 +269,7 @@
     },
     {
      "id": "r5",
-     "say": "Most people find this surprisingly hard. In experiments, tapping three against two is much less accurate than tapping the same beat with both hands. And when researchers looked at how people manage it, even trained musicians didn't seem to run two separate clocks. They built one combined pattern, with one hand's beats fitted in between the other's."
+     "say": "Most people find this surprisingly hard. In experiments, tapping three against two is much less accurate than simpler patterns, like one hand tapping twice as fast as the other. And when researchers looked at how people manage it, even people with musical training mostly didn't seem to run two separate clocks. They built one combined pattern, with the slower hand's beats fitted in between the faster hand's."
     },
     {
      "id": "r6",
@@ -288,7 +288,7 @@
     },
     {
      "id": "r8",
-     "say": "Your brain seems to prefer one plan for both hands. Practice helps a lot, and trained drummers keep their hands far steadier. But in one study, days of practice shrank the pull between the hands without making it go away.",
+     "say": "Your brain seems to prefer one plan for both hands. Practice helps. In one study, professional drummers kept fast two-hand patterns steadier than non-drummers. But in another study, days of practice shrank the pull between the hands without making it go away.",
      "pause": 0.3
     },
     {

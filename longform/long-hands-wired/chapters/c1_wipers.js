@@ -106,7 +106,7 @@ export default function build(ctx) {
     fx.words(tl, h, cue(a) - 0.2, { stagger: 0.08 }); fx.out(tl, h, cue(b) - 0.3);
   }
   ctx.sfx('whoosh', cue('h2:ten') - 0.3, { gain: 0.35 });
-  const h5 = headline(world, '*5* tests\non your hands', { x: HX, y: HY - 60, size: 130, width: 860, align: 'left' });
+  const h5 = headline(world, '*5* tests\non your body', { x: HX, y: HY - 60, size: 130, width: 860, align: 'left' });
   fx.words(tl, h5, cue('h2:five') - 0.2, { stagger: 0.08 }); fx.out(tl, h5, cue('h2:Keep') - 0.3);
   for (let i = 0; i < 5; i++) {
     const p = el('div', 'abs', { left: 110 + i * 92 + 'px', top: '640px', width: '60px', height: '60px', borderRadius: '50%', background: C.sun, boxShadow: '0 8px 14px rgba(2,4,14,.45)' });

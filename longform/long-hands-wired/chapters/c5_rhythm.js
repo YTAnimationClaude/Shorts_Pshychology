@@ -193,11 +193,11 @@ export default function build(ctx) {
   const bar = (x, h, color) => { const r = svg('rect', { x: x - 100, y: 716, width: 200, height: 0, rx: 16, fill: color }); bs.appendChild(r); return { r, h }; };
   const b32 = bar(760, 230, C.coral), bSame = bar(1160, 440, C.mint);
   const grow = (b, at) => tl.to(b.r, { attr: { y: 716 - b.h, height: b.h }, duration: 0.7, ease: 'power3.out' }, at);
-  grow(b32, cue('r5:three') - 0.1); grow(bSame, cue('r5:same') - 0.1);
+  grow(b32, cue('r5:three') - 0.1); grow(bSame, cue('r5:simpler') - 0.1);
   const l32 = label(world, '3 AGAINST 2', { x: 760, y: 785, size: 52, color: C.paper, cls: 't-mono' });
-  const lSame = label(world, 'SAME BEAT', { x: 1160, y: 785, size: 52, color: C.paper, cls: 't-mono' });
-  fx.in(tl, l32, cue('r5:three') - 0.15); fx.in(tl, lSame, cue('r5:same') - 0.15);
-  ctx.sfx('pop', cue('r5:three') - 0.1, { gain: 0.35 }); ctx.sfx('pop', cue('r5:same') - 0.1, { gain: 0.35, pitch: 4 });
+  const lSame = label(world, 'SIMPLER', { x: 1160, y: 785, size: 52, color: C.paper, cls: 't-mono' });
+  fx.in(tl, l32, cue('r5:three') - 0.15); fx.in(tl, lSame, cue('r5:simpler') - 0.15);
+  ctx.sfx('pop', cue('r5:three') - 0.1, { gain: 0.35 }); ctx.sfx('pop', cue('r5:simpler') - 0.1, { gain: 0.35, pitch: 4 });
   const tOutBars = cue('r5:And') - 0.25;
   for (const n of [acc, l32, lSame]) fx.out(tl, n, tOutBars);
   tl.to(bs, { autoAlpha: 0, duration: 0.25 }, tOutBars);
@@ -205,9 +205,9 @@ export default function build(ctx) {
   const pawn = figure(world, { x: 560, y: 500, size: 300, color: C.paper });
   fx.in(tl, pawn, cue('r5:researchers') - 0.1);
   const qm = headline(world, '_?_', { x: 690, y: 290, size: 130, width: 200 });
-  fx.in(tl, qm, cue('r5:how') - 0.1); fx.out(tl, qm, cue('r5:musicians') - 0.3);
-  const mus = label(world, 'TRAINED MUSICIANS', { x: 560, y: 730, size: 52, color: C.cyan, cls: 't-mono' });
-  fx.in(tl, mus, cue('r5:musicians') - 0.15);
+  fx.in(tl, qm, cue('r5:how') - 0.1); fx.out(tl, qm, cue('r5:training') - 0.3);
+  const mus = label(world, 'MUSICAL TRAINING', { x: 560, y: 730, size: 52, color: C.cyan, cls: 't-mono' });
+  fx.in(tl, mus, cue('r5:training') - 0.15);
   const dials = svgLayer(world);
   const mkDial = (cx, color) => {
     const gd = svg('g');
@@ -327,8 +327,8 @@ export default function build(ctx) {
   for (const n of [drummer, steady, helps, drm]) fx.out(tl, n, tB);
   tl.to(rg, { autoAlpha: 0, duration: 0.22 }, tB);
   // the pull meter
-  const study = label(world, 'ONE STUDY', { x: 960, y: 180, size: 52, color: C.cyan, cls: 't-mono' });
-  fx.in(tl, study, cue('r8:study') - 0.15);
+  const study = label(world, 'ANOTHER STUDY', { x: 960, y: 180, size: 52, color: C.cyan, cls: 't-mono' });
+  fx.in(tl, study, cue('r8:study#2') - 0.15);
   const pm = svgLayer(world);
   const track = svg('rect', { x: 620, y: 410, width: 800, height: 70, rx: 35, fill: 'rgba(244,241,234,.08)' });
   const zero = svg('line', { x1: 620, y1: 386, x2: 620, y2: 504, stroke: 'rgba(244,241,234,.5)', 'stroke-width': 5, 'stroke-dasharray': '10 8' });
@@ -336,9 +336,9 @@ export default function build(ctx) {
   pm.append(track, pull, zero);
   const dayDots = [0, 1, 2, 3, 4, 5].map((i) => { const c = svg('circle', { cx: 700 + i * 128, cy: 600, r: 18, fill: 'rgba(244,241,234,.18)' }); pm.appendChild(c); return c; });
   gsap.set(pm, { autoAlpha: 0 });
-  tl.to(pm, { autoAlpha: 1, duration: 0.3 }, cue('r8:study') - 0.05);
+  tl.to(pm, { autoAlpha: 1, duration: 0.3 }, cue('r8:study#2') - 0.05);
   const pullL = label(world, 'PULL', { x: 520, y: 445, size: 52, color: C.coral, cls: 't-mono' });
-  fx.in(tl, pullL, cue('r8:study') - 0.05);
+  fx.in(tl, pullL, cue('r8:study#2') - 0.05);
   const daysL = label(world, 'DAYS OF PRACTICE', { x: 1020, y: 680, size: 52, color: C.cyan, cls: 't-mono' });
   fx.in(tl, daysL, cue('r8:days') - 0.15);
   const tD0 = cue('r8:days') - 0.1, tD1 = cue('r8:pull') + 0.2;

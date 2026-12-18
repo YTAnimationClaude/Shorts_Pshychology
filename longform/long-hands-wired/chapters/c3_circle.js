@@ -290,7 +290,7 @@ export default function build(ctx) {
   // you're in the minority: a row of pawns, one lit
   const row = [0, 1, 2, 3, 4, 5, 6].map((i) => {
     const f = figure(S8, { x: 600 + i * 120, y: 560, size: 110, color: i === 5 ? C.sun : '#8A8FA6' });
-    fx.in(tl, f, cue('c8:minority') - 0.3 + i * 0.05, { dur: 0.3 }); fx.out(tl, f, cue('c8:Hold') - 0.25);
+    fx.in(tl, f, cue('c8:minority') - 0.3 + i * 0.05, { dur: 0.3 }); fx.out(tl, f, cue('c8:Some') - 0.25);
     return f;
   });
   ctx.sfx('pop', cue('c8:minority') - 0.05, { gain: 0.35, pitch: 4 });
@@ -298,14 +298,16 @@ export default function build(ctx) {
     svg('path', { d: 'M-44 -70 L44 -70 L44 74 L0 40 L-44 74 Z', fill: C.sun }),
     svg('path', { d: 'M8 -70 L44 -70 L44 74 L8 46 Z', fill: '#D9A514' }),
   ]);
-  v8.appendChild(bm); gsap.set(bm, { autoAlpha: 0 });
-  tl.fromTo(bm, { autoAlpha: 0, scale: 0.4, svgOrigin: '700 640' }, { autoAlpha: 1, scale: 1, duration: 0.35, ease: 'back.out(2.5)', immediateRender: false }, cue('c8:Hold') - 0.1);
-  const kRem = keyPhrase(S8, 'Remember *it*', { x: 1030, y: 640, size: 96 });
-  fx.in(tl, kRem, cue('c8:Hold') - 0.05); ctx.sfx('ding', cue('c8:Hold'), { gain: 0.4 });
-  tl.to(bm, { scale: 1.15, svgOrigin: '700 640', duration: 0.15, yoyo: true, repeat: 1 }, cue('c8:end') - 0.1);
+  gsap.set(bm, { autoAlpha: 0 });
+  tl.fromTo(bm, { autoAlpha: 0, scale: 0.4, svgOrigin: '700 640' }, { autoAlpha: 1, scale: 1, duration: 0.35, ease: 'back.out(2.5)', immediateRender: false }, cue('c8:Some') - 0.1);
+  const kSlow = keyPhrase(S8, 'Some stay *straight*', { x: 960, y: 560, size: 96 });
+  fx.in(tl, kSlow, cue('c8:Some') - 0.05); fx.out(tl, kSlow, cue('c8:most') - 0.35);
+  const kRem = keyPhrase(S8, 'Most people *bend*', { x: 960, y: 640, size: 96 });
+  fx.in(tl, kRem, cue('c8:most') - 0.1); ctx.sfx('ding', cue('c8:most'), { gain: 0.4 });
+  tl.to(bm, { scale: 1.15, svgOrigin: '700 640', duration: 0.15, yoyo: true, repeat: 1 }, cue('c8:pull') - 0.1);
   const lobe = Lobe(lobeL, { x: 1640, y: 740, size: 230 }); lobe.idle(ctx, { amp: 6 }); lobe.look(-0.8, -0.4);
   fx.in(tl, lobe, T8 + 0.1);
-  lobe.lookTo(tl, cue('c8:minority'), -0.7, 0.2); lobe.blink(tl, cue('c8:Hold') + 0.2); lobe.lookTo(tl, cue('c8:matters'), -0.5, -0.2); lobe.surprise(tl, cue('c8:end'), 0.4);
+  lobe.lookTo(tl, cue('c8:minority'), -0.7, 0.2); lobe.blink(tl, cue('c8:Some') + 0.2); lobe.lookTo(tl, cue('c8:barely'), -0.5, -0.2); lobe.surprise(tl, cue('c8:pull'), 0.4);
 
   // ================================================================ c9: what leaks?
   const T9 = cue('c9');
