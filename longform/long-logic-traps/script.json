@@ -13,7 +13,7 @@
    "beats": [
     {
      "id": "h1",
-     "say": "Your first answer to these puzzles will be wrong."
+     "say": "Your first answer to most of these puzzles will be wrong."
     },
     {
      "id": "h2",
@@ -107,7 +107,7 @@
     },
     {
      "id": "w7",
-     "say": "And the right pair? Only about four people in a hundred found it."
+     "say": "And the right pair? In those studies, only about four people in a hundred found it."
     },
     {
      "id": "w8",
@@ -166,7 +166,7 @@
     },
     {
      "id": "r7",
-     "say": "In the first experiment with this game, people could test as many sets as they liked. Of twenty-nine people, only six named the right rule on their first try."
+     "say": "In the first experiment with this game, people tested sets of their own, with no time limit, and announced the rule when they felt sure. Of twenty-nine people, only six got it right the first time they announced a rule."
     },
     {
      "id": "r8",
@@ -214,7 +214,7 @@
     },
     {
      "id": "b5",
-     "say": "In the classic version of this puzzle, the character was Linda, described as an outspoken student who cared about social justice. Was she more likely a bank teller, or a bank teller active in the feminist movement? Eighty-five percent of a hundred and forty-two students picked the second.",
+     "say": "In the classic version of this puzzle, the character was Linda: thirty-one, single, outspoken and very bright, and as a student she cared deeply about social justice. Was she more likely a bank teller, or a bank teller active in the feminist movement? Eighty-five percent of a hundred and forty-two people picked the second.",
      "pause": 0.3
     },
     {
@@ -223,7 +223,7 @@
     },
     {
      "id": "b7",
-     "say": "The good news: ask it as a count. Out of a hundred people like Sam, how many are bakers, and how many are bakers with a telescope? In many studies, far fewer people fall for it that way. Not none, but far fewer.",
+     "say": "The good news: ask it as a count. Out of a hundred people like Sam, how many are bakers, and how many are bakers with a telescope? In many studies, fewer people fall for it that way. Not none, and not in every study, but fewer.",
      "pause": 0.3
     },
     {
@@ -313,7 +313,7 @@
     },
     {
      "id": "s11",
-     "say": "Percentages are a recent invention. Counting things is old. Your brain does better with the kind of problem it knows. Which brings us back to the cards.",
+     "say": "One idea is that percentages are new to our brains, while counting things is old. Your brain does better with the kind of problem it knows. Which brings us back to the cards.",
      "music": "calm"
     }
    ]
@@ -349,7 +349,7 @@
     },
     {
      "id": "x5",
-     "say": "Easy, right? In one classic study, about three in four people got a version like this right."
+     "say": "Easy, right? In one classic study, nearly three in four people got a version like this right."
     },
     {
      "id": "x6",
@@ -368,13 +368,13 @@
     },
     {
      "id": "x9",
-     "say": "Same logic. With letters and numbers, only about four people in a hundred found it. In a bar, you found it in seconds.",
+     "say": "Same logic. In those classic studies, with letters and numbers, only about four people in a hundred found it. In a bar, you found it in seconds.",
      "pause": 0.3,
      "music": "calm"
     },
     {
      "id": "x10",
-     "say": "Why? Nobody knows for sure. One leading idea is that human brains are tuned to rules about who's allowed to do what, and to spotting someone who breaks them. Another says any familiar situation helps. Either way, your brain isn't a logic machine. It reasons with situations it knows."
+     "say": "Why? Nobody knows for sure. One leading idea is that human brains are tuned to rules about who's allowed to do what, and to catching someone who breaks them. Another says the situation is simply familiar. Either way, your brain isn't a logic machine. It reasons with situations it knows."
     },
     {
      "id": "x11",

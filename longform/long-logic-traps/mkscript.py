@@ -9,7 +9,7 @@ ch = []
 
 # ---------------------------------------------------------------- 1. hook + who's looking at whom (first payoff inside the first minute)
 ch.append({"id": "c1_look", "title": "Who's looking at whom", "lead": 0.35, "music": "intro", "beats": [
- S("h1", "Your first answer to these puzzles will be wrong."),
+ S("h1", "Your first answer to most of these puzzles will be wrong."),
  S("h2", "Not because you're not smart. Because your brain is fast. Seven quick puzzles. Answer each one out loud, and keep score.", pause=0.3),
  S("m1", "Puzzle one. Jack is looking at Anne. Anne is looking at George.", music="explain"),
  S("m2", "Jack is married. George is not."),
@@ -32,7 +32,7 @@ ch.append({"id": "c2_cards", "title": "Four cards", "music": "explain", "beats":
  H("think2", 8.0),
  S("w5", "Lock it in. Remember your cards.", pause=0.4, music="explain"),
  S("w6", "In the classic early studies, the most popular answer was E and four. Almost half of people chose those two. About a third chose E on its own."),
- S("w7", "And the right pair? Only about four people in a hundred found it."),
+ S("w7", "And the right pair? In those studies, only about four people in a hundred found it."),
  S("w8", "So if you picked E and four, you're in the biggest crowd. And the biggest crowd is wrong.", pause=0.3),
  S("w9", "I'm not telling you the answer yet. By the end of this video, you'll solve it in about two seconds, without even trying. Keep your cards in mind.", pause=0.3, music="tension"),
  S("w10", "Because first, there's a trap that isn't about logic at all. It's about what you choose to test.", music="calm"),
@@ -47,7 +47,7 @@ ch.append({"id": "c3_rule", "title": "The secret rule", "music": "explain", "bea
  S("r4", "And yes, it fits my rule. So does eight, ten, twelve. Every yes makes you more sure."),
  S("r5", "But my rule was simpler. Any three numbers that go up. One, two, three fits. Five, fifty, five hundred fits.", pause=0.3),
  S("r6", "The only way to find that out was to test a set you expected to fail. Like one, two, three. Or six, four, two."),
- S("r7", "In the first experiment with this game, people could test as many sets as they liked. Of twenty-nine people, only six named the right rule on their first try."),
+ S("r7", "In the first experiment with this game, people tested sets of their own, with no time limit, and announced the rule when they felt sure. Of twenty-nine people, only six got it right the first time they announced a rule."),
  S("r8", "Most kept testing sets that fit their own idea, got yes after yes, and announced it. Wrong."),
  S("r9", "Psychologists still argue about what this shows. One idea: we look for evidence that we're right, not that we're wrong. Another: testing what you expect is often sensible, and it only fails when the real rule is broader than your guess.", pause=0.3),
  S("r10", "Either way, your brain asked: does my idea work? It never asked: how could it fail? Hold on to that question. It's the key to the four cards.", music="calm"),
@@ -60,9 +60,9 @@ ch.append({"id": "c4_story", "title": "When a story feels true", "music": "expla
  H("think4", 5.0),
  S("b3", "If you said B, it felt right. The telescope fits Sam.", music="explain"),
  S("b4", "But draw it. Here are all the bakers. Inside them, the bakers who own a telescope. Every baker with a telescope is also a baker. So B can never be more likely than A."),
- S("b5", "In the classic version of this puzzle, the character was Linda, described as an outspoken student who cared about social justice. Was she more likely a bank teller, or a bank teller active in the feminist movement? Eighty-five percent of a hundred and forty-two students picked the second.", pause=0.3),
+ S("b5", "In the classic version of this puzzle, the character was Linda: thirty-one, single, outspoken and very bright, and as a student she cared deeply about social justice. Was she more likely a bank teller, or a bank teller active in the feminist movement? Eighty-five percent of a hundred and forty-two people picked the second.", pause=0.3),
  S("b6", "Your brain quietly swapped the question. Instead of how likely is this, it answered: how well does this fit the story?"),
- S("b7", "The good news: ask it as a count. Out of a hundred people like Sam, how many are bakers, and how many are bakers with a telescope? In many studies, far fewer people fall for it that way. Not none, but far fewer.", pause=0.3),
+ S("b7", "The good news: ask it as a count. Out of a hundred people like Sam, how many are bakers, and how many are bakers with a telescope? In many studies, fewer people fall for it that way. Not none, and not in every study, but fewer.", pause=0.3),
  S("b8", "Puzzle five is quick. Is this argument logically valid? All flowers need water. Roses need water. So, roses are flowers.", pause=0.3, music="stare"),
  H("think5", 4.0),
  S("b9", "Most people say valid. The conclusion is true, so the whole thing feels right. Now keep the shape, and change the words.", music="explain"),
@@ -84,7 +84,7 @@ ch.append({"id": "c5_spam", "title": "The spam filter", "music": "explain", "bea
  S("s8", "So the flagged pile holds about ninety-eight emails, and only nine of them are spam. Under one in ten.", pause=0.4),
  S("s9", "Your brain grabbed the ninety percent, and forgot how rare spam was to begin with. Psychologists call it base rate neglect."),
  S("s10", "And look at what fixed it. Counting emails, instead of juggling percentages. A large review of these studies found that with counts, about six times as many people got puzzles like this right in the simplest versions. From about four percent, to about twenty-four.", pause=0.3),
- S("s11", "Percentages are a recent invention. Counting things is old. Your brain does better with the kind of problem it knows. Which brings us back to the cards.", music="calm"),
+ S("s11", "One idea is that percentages are new to our brains, while counting things is old. Your brain does better with the kind of problem it knows. Which brings us back to the cards.", music="calm"),
 ]})
 
 # ---------------------------------------------------------------- 6. Lobe's bar: the twist + ending
@@ -94,12 +94,12 @@ ch.append({"id": "c6_bar", "title": "The same puzzle", "tail": 1.3, "music": "ex
  S("x3", "Whose card must you check?", pause=0.3, music="stare"),
  H("think7", 4.0),
  S("x4", "The beer drinker, obviously. And the sixteen-year-old. The cola drinker can't break the rule, and a twenty-five-year-old can drink whatever they like.", music="explain"),
- S("x5", "Easy, right? In one classic study, about three in four people got a version like this right."),
+ S("x5", "Easy, right? In one classic study, nearly three in four people got a version like this right."),
  S("x6", "Now watch the cards.", pause=0.8, music="tension"),
  S("x7", "It's the same puzzle. E is the beer. Seven is the sixteen-year-old. The only cards that can break the rule are E, and seven."),
  S("x8", "Not four. A four with a consonant on the back breaks nothing. Just like a twenty-five-year-old drinking cola.", pause=0.3),
- S("x9", "Same logic. With letters and numbers, only about four people in a hundred found it. In a bar, you found it in seconds.", pause=0.3, music="calm"),
- S("x10", "Why? Nobody knows for sure. One leading idea is that human brains are tuned to rules about who's allowed to do what, and to spotting someone who breaks them. Another says any familiar situation helps. Either way, your brain isn't a logic machine. It reasons with situations it knows."),
+ S("x9", "Same logic. In those classic studies, with letters and numbers, only about four people in a hundred found it. In a bar, you found it in seconds.", pause=0.3, music="calm"),
+ S("x10", "Why? Nobody knows for sure. One leading idea is that human brains are tuned to rules about who's allowed to do what, and to catching someone who breaks them. Another says the situation is simply familiar. Either way, your brain isn't a logic machine. It reasons with situations it knows."),
  S("x11", "So if your first answers were wrong today, that's not a flaw. Fast answers are how a brain gets through the day. The trick is knowing when to stop and ask: how could this be wrong?", pause=0.4, music="finale"),
  S("x12", "E, K, four, seven. You'd flip E and seven. Your first answer was wrong. Look how fast your second one was."),
 ]})
