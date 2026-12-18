@@ -30,8 +30,9 @@ function eye(parent, x, y, s = 1) {
 function ear(parent, x, y) {
   return icon(parent, 260, 300, [
     shadowE(110, 292, 80),
-    svg('path', { d: 'M60 120 C60 40 200 30 200 120 C200 180 150 190 140 230 C132 262 96 270 80 250', fill: 'none', stroke: C.paper, 'stroke-width': 44, 'stroke-linecap': 'round' }),
-    svg('path', { d: 'M100 125 C100 85 160 80 160 122 C160 150 130 150 126 172', fill: 'none', stroke: SHADE, 'stroke-width': 18, 'stroke-linecap': 'round' }),
+    svg('path', { d: 'M52 130 C40 40 210 10 214 126 C216 186 168 196 154 238 C144 272 102 284 84 258 C70 238 64 200 52 130 Z', fill: C.paper }),
+    svg('path', { d: 'M92 132 C90 80 170 70 172 124 C174 160 140 164 132 196 C126 214 110 216 104 200 C98 184 112 172 120 160 C130 146 132 120 116 116 C104 114 96 124 92 132 Z', fill: SHADE }),
+    svg('path', { d: 'M150 236 C142 266 104 278 88 256', fill: 'none', stroke: SHADE, 'stroke-width': 8, 'stroke-linecap': 'round' }),
     svg('path', { d: 'M228 80 Q252 130 228 180', fill: 'none', stroke: C.sun, 'stroke-width': 12, 'stroke-linecap': 'round' }),
     svg('path', { d: 'M250 50 Q290 130 250 210', fill: 'none', stroke: C.sun, 'stroke-width': 12, 'stroke-linecap': 'round', opacity: 0.6 }),
   ], x, y);
@@ -81,10 +82,11 @@ export default function build(ctx) {
   const bCard = picCard(world, 'B', 'two', 540, 470, 0.5);
   fx.in(tl, bCard, cue('w1:Pictures') - 0.25); ctx.sfx('swish', cue('w1:Pictures') - 0.25, { gain: 0.4 });
   const y1950 = headline(world, '*1950s*', { x: 1110, y: 250, size: 150, width: 700 });
+  y1950.style.textTransform = 'none';
   fx.in(tl, y1950, cue('w1:nineteen') - 0.15); ctx.sfx('pop', cue('w1:nineteen') - 0.1, { gain: 0.4 });
   const moon = label(world, 'CRAIG MOONEY', { x: 1110, y: 400, size: 56, color: C.cyan, cls: 't-mono' });
   fx.in(tl, moon, cue('w1:Craig') - 0.15);
-  fx.pulse(tl, bCard, cue('w1:black') - 0.05, { scale: 1.05 });
+  fx.pulse(tl, bCard, cue('w1:black') - 0.05, { scale: 0.53 });
   const kids = [930, 1030].map((x) => figure(world, { x, y: 675, size: 100 }));
   const adults = [1190, 1330].map((x) => figure(world, { x, y: 645, size: 160 }));
   kids.forEach((f, i) => fx.in(tl, f, cue('w1:children') - 0.15 + i * 0.08, { dur: 0.3 }));
@@ -149,8 +151,8 @@ export default function build(ctx) {
     c.fillStyle = '#E8E3D6'; c.fillRect(0, 0, SW, 150);    // far floor, a touch lighter
     c.fillStyle = '#6E6A60'; c.beginPath(); c.ellipse(SHX, SHY, SRX, SRY, 0.12, 0, TAU); c.fill();
     c.beginPath(); c.moveTo(BX - BR * 0.55, BY + BR * 0.9); c.lineTo(BX + BR * 0.9, BY + BR * 0.4); c.lineTo(SHX + 60, SHY); c.lineTo(SHX - 140, SHY + 40); c.closePath(); c.fill();
-    const gr = c.createRadialGradient(BX - 60, BY - 70, 10, BX + 20, BY + 20, BR * 1.25);
-    gr.addColorStop(0, '#FFF1B8'); gr.addColorStop(0.35, '#FFD23F'); gr.addColorStop(0.7, '#B88A0E'); gr.addColorStop(1, '#5C4406');
+    const gr = c.createRadialGradient(BX - 70, BY - 70, 8, BX - 70, BY - 70, BR * 2.0);
+    gr.addColorStop(0, '#FFF1B8'); gr.addColorStop(0.42, '#FFD23F'); gr.addColorStop(0.62, '#B88A0E'); gr.addColorStop(1, '#4A3705');
     c.fillStyle = gr; c.beginPath(); c.arc(BX, BY, BR, 0, TAU); c.fill();
     // two-tone: one cut on luminance, so the dark side of the ball and its shadow become one shape
     const id = c.getImageData(0, 0, SW, SH), d = id.data;
@@ -158,13 +160,14 @@ export default function build(ctx) {
     twoCv.getContext('2d').putImageData(id, 0, 0);
   }
   gsap.set(twoCv, { autoAlpha: 0 });
+  const over = svgLayer(world);   // leader lines and outlines drawn over the scene card
   fx.in(tl, sc, cue('w2:in') - 0.1); ctx.sfx('swish', cue('w2:in') - 0.1, { gain: 0.4 });
   tl.to(twoCv, { autoAlpha: 1, duration: 0.6, ease: 'none' }, cue('w2:pictures') - 0.1);
   lobeTo(cue('w2:in') - 0.3, 1680, 820, 190);
   lobe.lookTo(tl, cue('w2:in'), -1, -0.6);
   // leader lines + labels (stage px; card top-left = (SX - SW/2, SY - SH/2))
   const ox = SX - SW / 2, oy = SY - SH / 2;
-  const lead = (x1, y1, x2, y2, color) => { const p = svg('path', { d: `M${x1} ${y1} L${x2} ${y2}`, stroke: color, 'stroke-width': 6, 'stroke-linecap': 'round', fill: 'none' }); diag.appendChild(p); const d = svg('circle', { cx: x2, cy: y2, r: 11, fill: color }); diag.appendChild(d); return [p, d]; };
+  const lead = (x1, y1, x2, y2, color) => { const p = svg('path', { d: `M${x1} ${y1} L${x2} ${y2}`, stroke: color, 'stroke-width': 6, 'stroke-linecap': 'round', fill: 'none' }); over.appendChild(p); const d = svg('circle', { cx: x2, cy: y2, r: 11, fill: color }); over.appendChild(d); return [p, d]; };
   const LX = 1340;
   const shEdge = [ox + SHX + SRX - 6, oy + SHY + 22];
   const obEdge = [ox + BX + BR * Math.cos(-0.15), oy + BY + BR * Math.sin(-0.15)];
@@ -175,16 +178,16 @@ export default function build(ctx) {
   [l2, ...ld2].forEach((n) => fx.fadeIn(tl, n, cue('w2:thing') - 0.15, 0.25));
   ctx.sfx('tick', cue('w2:shadow') - 0.1, { gain: 0.4 }); ctx.sfx('tick', cue('w2:thing') - 0.15, { gain: 0.4 });
   lobe.blink(tl, cue('w2:exactly'));
-  [l1, l2, ...ld1, ...ld2].forEach((n) => fx.fadeOut(tl, n, cue('w2:So') - 0.3, 0.25));
+  [l1, l2, ...ld1, ...ld2].forEach((n) => fx.fadeOut(tl, n, cue('w2:real') - 0.45, 0.25));
   // the real outline, lost on the lit side (sun dashes) / the fake outline drawn by the shadow (coral)
   const a0 = Math.PI * 0.62, a1 = Math.PI * 1.62;
   const arcD = `M${ox + BX + BR * Math.cos(a0)} ${oy + BY + BR * Math.sin(a0)} A${BR} ${BR} 0 0 1 ${ox + BX + BR * Math.cos(a1)} ${oy + BY + BR * Math.sin(a1)}`;
-  const realArc = svg('path', { d: arcD, fill: 'none', stroke: C.sun, 'stroke-width': 9, 'stroke-dasharray': '22 16', 'stroke-linecap': 'round' }); diag.appendChild(realArc);
+  const realArc = svg('path', { d: arcD, fill: 'none', stroke: C.sun, 'stroke-width': 9, 'stroke-dasharray': '22 16', 'stroke-linecap': 'round' }); over.appendChild(realArc);
   gsap.set(realArc, { autoAlpha: 0 }); tl.to(realArc, { autoAlpha: 1, duration: 0.3 }, cue('w2:broken') - 0.2);
   const bl = label(world, 'BROKEN', { x: LX, y: 260, size: 56, color: C.sun, cls: 't-mono' }); fx.in(tl, bl, cue('w2:broken') - 0.15);
   ctx.sfx('pop', cue('w2:broken') - 0.1, { gain: 0.35 });
   const fakeD = (() => { const pts = []; for (let k = 0; k <= 40; k++) { const a = -0.15 + (Math.PI * 1.02) * (k / 40); pts.push(`${(ox + SHX + SRX * Math.cos(a) * Math.cos(0.12) - SRY * Math.sin(a) * Math.sin(0.12)).toFixed(1)} ${(oy + SHY + SRX * Math.cos(a) * Math.sin(0.12) + SRY * Math.sin(a) * Math.cos(0.12)).toFixed(1)}`); } return 'M' + pts.join(' L'); })();
-  const fake = svg('path', { d: fakeD, fill: 'none', stroke: C.coral, 'stroke-width': 10, 'stroke-linecap': 'round' }); diag.appendChild(fake);
+  const fake = svg('path', { d: fakeD, fill: 'none', stroke: C.coral, 'stroke-width': 10, 'stroke-linecap': 'round' }); over.appendChild(fake);
   fx.draw(tl, fake, cue('w2:shadows') - 0.1, 0.7); gsap.set(fake, { autoAlpha: 1 });
   const fl = label(world, 'FAKE', { x: LX, y: 680, size: 56, color: C.coral, cls: 't-mono' }); fx.in(tl, fl, cue('w2:fake') - 0.15);
   ctx.sfx('swish', cue('w2:shadows') - 0.1, { gain: 0.35 });
