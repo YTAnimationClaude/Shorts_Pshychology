@@ -228,7 +228,7 @@ export default function build(ctx) {
   for (const [p, at] of [[ob1, cue('x6:drawings') - 0.1], [ob2, cue('x6:drawings') - 0.1], [pb1, cue('x6:patients#2') - 0.1], [pb2, cue('x6:patients#2') - 0.1]]) fx.draw(tl, p, at, 0.9);
   ctx.sfx('swish', cue('x6:drawings') - 0.1, { gain: 0.35 }); ctx.sfx('swish', cue('x6:patients#2') - 0.1, { gain: 0.35, pitch: 3 });
   kp('_Bent_ toward each other', cue('x6:bent') - 0.15, tPT - 0.3, { y: 920, size: 72 });
-  kp('Each its *own*', cue('x6:Each#3') - 0.15, X.x7 - 0.35, { y: 920, size: 72 });
+  kp('Each its *own*', cue('x6:drew#2') - 0.7, X.x7 - 0.35, { y: 920, size: 72 });
   for (const n of [op.c, pt.c]) fx.out(tl, n, X.x7 - 0.35);
 
   // ================================================================ x7: started together, then out of step
@@ -269,7 +269,7 @@ export default function build(ctx) {
   fibers.forEach((p, i) => tl.to(p, { strokeDashoffset: 0, duration: 0.45, ease: 'power2.inOut' }, cue('x8:bridge') - 0.05 + i * 0.03));
   ctx.sfx('shimmer', cue('x8:bridge'), { gain: 0.35 });
   const HP = { a: 0, amp: 0 }, SW = schedule(X.x8).to(0.7, X.x8).hold(X.x9 + 1);
-  tl.to(HP, { a: 1, duration: 0.35 }, cue('x8:hands') - 0.2); tl.to(HP, { amp: 1, duration: 0.6 }, cue('x8:Your') - 0.2); tl.to(HP, { a: 0, duration: 0.3 }, X.x9 - 0.35);
+  tl.to(HP, { a: 1, duration: 0.35 }, cue('x8:hands') - 0.2); tl.to(HP, { amp: 1, duration: 0.6 }, (cue('x8:two') - 0.15) - 0.2); tl.to(HP, { a: 0, duration: 0.3 }, X.x9 - 0.35);
   const ya = svgLayer(world);
   const d1 = arrow(ya, 880, 560, 1210, 735, { color: C.cyan, width: 8, bend: 0.1 }), d2 = arrow(ya, 1040, 560, 710, 735, { color: C.cyan, width: 8, bend: -0.1 });
   for (const a of [d1, d2]) { gsap.set(a, { autoAlpha: 0 }); tl.set(a, { autoAlpha: 1 }, cue('x8:hands') - 0.1); fx.draw(tl, a.path, cue('x8:hands') - 0.1, 0.45); fx.out(tl, a, X.x9 - 0.35); }
@@ -277,9 +277,9 @@ export default function build(ctx) {
   gsap.set(k8, { autoAlpha: 1 }); gsap.set(k8.words, { autoAlpha: 0, y: 30 });
   tl.to(k8.words.slice(0, 2), { autoAlpha: 1, y: 0, duration: 0.3, stagger: 0.08, ease: 'back.out(1.6)' }, cue('x8:time') - 0.25);
   tl.to(k8.words.slice(2), { autoAlpha: 1, y: 0, duration: 0.3, stagger: 0.08, ease: 'back.out(1.6)' }, cue('x8:bends') - 0.15);
-  fx.out(tl, k8, cue('x8:Your') - 0.3);
-  kp('Not two *tools*', cue('x8:Your') - 0.05, cue('x8:Your#2') - 0.3, { y: 140, size: 84 });
-  kp('Run as a *pair*', cue('x8:Your#2') - 0.1, X.x9 - 0.35, { y: 140, size: 84 });
+  fx.out(tl, k8, (cue('x8:two') - 0.15) - 0.3);
+  kp('Not two *tools*', (cue('x8:two') - 0.15) - 0.05, (cue('x8:brain') - 0.2) - 0.3, { y: 140, size: 84 });
+  kp('Run as a *pair*', (cue('x8:brain') - 0.2) - 0.1, X.x9 - 0.35, { y: 140, size: 84 });
   tl.to(brain, { scale: 0.68, duration: 0.16, yoyo: true, repeat: 1 }, cue('x8:pair') - 0.05);
   tl.to(brain, { autoAlpha: 0, duration: 0.3 }, X.x9 - 0.35);
 
