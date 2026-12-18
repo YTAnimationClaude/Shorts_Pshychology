@@ -77,43 +77,43 @@ export default function build(ctx) {
       g.fillStyle = C.cyan; g.fillRect(105, 98, 90, 24); g.fillRect(138, 65, 24, 90); },
   ];
   const tiles = tileFns.map((fn, i) => canvasCard(world, 960 + (i - 2) * 340, 500, 300, 210, fn));
-  tiles.forEach((c, i) => { fx.in(tl, c, 0.2 + i * 0.08); tl.to(c, { boxShadow: `0 34px 60px rgba(2,4,14,.5), 0 0 0 8px ${C.sun}`, duration: 0.2 }, cue('w1:five') - 0.15 + i * 0.12); });
-  ctx.sfx('pop', cue('w1:five') - 0.1, { gain: 0.45 });
-  const whatQ = keyPhrase(world, "What's going *on?*", { x: 960, y: 780, size: 96 }); fx.in(tl, whatQ, cue('w1:going') - 0.15);
-  const w1out = cue('w2') - 0.4; tiles.forEach((c) => fx.out(tl, c, w1out)); fx.out(tl, whatQ, w1out);
+  tiles.forEach((c, i) => { fx.in(tl, c, 0.2 + i * 0.08); tl.to(c, { boxShadow: `0 34px 60px rgba(2,4,14,.5), 0 0 0 8px ${C.sun}`, duration: 0.2 }, cue('v1:five') - 0.15 + i * 0.12); });
+  ctx.sfx('pop', cue('v1:five') - 0.1, { gain: 0.45 });
+  const whatQ = keyPhrase(world, "What's going *on?*", { x: 960, y: 780, size: 96 }); fx.in(tl, whatQ, cue('v1:going') - 0.15);
+  const w1out = cue('v2') - 0.4; tiles.forEach((c) => fx.out(tl, c, w1out)); fx.out(tl, whatQ, w1out);
 
   // ============================================================ w2-w3: the shelf, a full picture?, the gist
-  shelfIn(cue('w2') - 0.45);
+  shelfIn(cue('v2') - 0.45);
   const br = svgLayer(world);
   const bx0 = 300, by0 = 200, bx1 = 1790, by1 = 850, L = 90;
   const brP = svg('path', { d: `M${bx0} ${by0 + L} V${by0} H${bx0 + L} M${bx1 - L} ${by0} H${bx1} V${by0 + L} M${bx1} ${by1 - L} V${by1} H${bx1 - L} M${bx0 + L} ${by1} H${bx0} V${by1 - L}`, fill: 'none', stroke: C.paper, 'stroke-width': 10, 'stroke-linecap': 'round', 'stroke-linejoin': 'round' });
   br.appendChild(brP); gsap.set(br, { autoAlpha: 0 });
-  tl.fromTo(br, { autoAlpha: 0, scale: 1.06, transformOrigin: '50% 50%' }, { autoAlpha: 1, scale: 1, duration: 0.4, ease: 'power3.out', immediateRender: false }, cue('w2:full') - 0.15);
-  ctx.sfx('swish', cue('w2:full') - 0.1, { gain: 0.4 });
-  const sharp = keyPhrase(world, 'Full and *sharp?*', { x: 1045, y: 890, size: 80 }); fx.in(tl, sharp, cue('w2:sharp') - 0.1);
-  fx.out(tl, sharp, cue('w2:But') - 0.2); tl.to(br, { autoAlpha: 0, duration: 0.3 }, cue('w2:But') - 0.15);
-  lobe.blink(tl, cue('w2:everything')); lobe.squint(tl, cue('w2:leading'), 0.6, 0.3);
+  tl.fromTo(br, { autoAlpha: 0, scale: 1.06, transformOrigin: '50% 50%' }, { autoAlpha: 1, scale: 1, duration: 0.4, ease: 'power3.out', immediateRender: false }, cue('v2:full') - 0.15);
+  ctx.sfx('swish', cue('v2:full') - 0.1, { gain: 0.4 });
+  const sharp = keyPhrase(world, 'Full and *sharp?*', { x: 1045, y: 890, size: 80 }); fx.in(tl, sharp, cue('v2:sharp') - 0.1);
+  fx.out(tl, sharp, cue('v2:But') - 0.2); tl.to(br, { autoAlpha: 0, duration: 0.3 }, cue('v2:But') - 0.15);
+  lobe.blink(tl, cue('v2:everything')); lobe.squint(tl, cue('v2:leading'), 0.6, 0.3);
   // the dim + gist boxes
-  tl.to(S, { dim: 1, duration: 0.6, ease: 'power2.inOut' }, cue('w2:keeps') - 0.1); ctx.sfx('drop', cue('w2:keeps'), { gain: 0.35 });
+  tl.to(S, { dim: 1, duration: 0.6, ease: 'power2.inOut' }, cue('v2:keeps') - 0.1); ctx.sfx('drop', cue('v2:keeps'), { gain: 0.35 });
   const gist = lab(world, 'GIST', 520, 250), layout = lab(world, 'LAYOUT', 520, 340);
   const attend = lab(world, 'WHAT YOU ATTEND', M.x, 872, { size: 56, color: C.sun });
   const mr = svgLayer(world); const mugRing = ringEl(mr, M.x, M.y, M.r * 1.25);
-  fx.in(tl, gist, cue('w2:gist') - 0.1); fx.in(tl, layout, cue('w2:layout') - 0.1);
-  fx.in(tl, attend, cue('w2:few') - 0.1); fx.draw(tl, mugRing, cue('w2:attention') - 0.25, 0.45); ctx.sfx('ding', cue('w2:attention'), { gain: 0.35 });
-  lobe.lookTo(tl, cue('w2:attention') - 0.2, 1, 0.2);
+  fx.in(tl, gist, cue('v2:gist') - 0.1); fx.in(tl, layout, cue('v2:layout') - 0.1);
+  fx.in(tl, attend, cue('v2:few') - 0.1); fx.draw(tl, mugRing, cue('v2:attention') - 0.25, 0.45); ctx.sfx('ding', cue('v2:attention'), { gain: 0.35 });
+  lobe.lookTo(tl, cue('v2:attention') - 0.2, 1, 0.2);
   // the world is right there: the dim lifts
-  tl.to(S, { dim: 0, duration: 0.5, ease: 'power2.inOut' }, cue('w3:world') - 0.1);
-  for (const n of [gist, layout, attend]) fx.out(tl, n, cue('w3:world') - 0.05);
-  tl.to(mugRing, { opacity: 0, duration: 0.3 }, cue('w3:world'));
-  const there = keyPhrase(world, 'Right *there*', { x: 1045, y: 890, size: 80 }); fx.in(tl, there, cue('w3:right') - 0.1); fx.out(tl, there, cue('w3:Want') - 0.2);
-  const det = keyPhrase(world, 'Want a *detail?*', { x: 1045, y: 890, size: 80 }); fx.in(tl, det, cue('w3:Want') - 0.05); fx.out(tl, det, cue('w3:go') - 0.25);
-  lobe.surprise(tl, cue('w3:detail') - 0.05, 0.5);
-  const look = keyPhrase(world, 'Go and *look*', { x: 1045, y: 890, size: 80 }); fx.in(tl, look, cue('w3:go') - 0.1); fx.out(tl, look, E('w3') + 0.1);
-  shelfOut(E('w3') - 0.5);
+  tl.to(S, { dim: 0, duration: 0.5, ease: 'power2.inOut' }, cue('v3:world') - 0.1);
+  for (const n of [gist, layout, attend]) fx.out(tl, n, cue('v3:world') - 0.05);
+  tl.to(mugRing, { opacity: 0, duration: 0.3 }, cue('v3:world'));
+  const there = keyPhrase(world, 'Right *there*', { x: 1045, y: 890, size: 80 }); fx.in(tl, there, cue('v3:right') - 0.1); fx.out(tl, there, cue('v3:Want') - 0.2);
+  const det = keyPhrase(world, 'Want a *detail?*', { x: 1045, y: 890, size: 80 }); fx.in(tl, det, cue('v3:Want') - 0.05); fx.out(tl, det, cue('v3:go') - 0.25);
+  lobe.surprise(tl, cue('v3:detail') - 0.05, 0.5);
+  const look = keyPhrase(world, 'Go and *look*', { x: 1045, y: 890, size: 80 }); fx.in(tl, look, cue('v3:go') - 0.1); fx.out(tl, look, E('v3') + 0.1);
+  shelfOut(E('v3') - 0.5);
 
   // ============================================================ w2b: the coin trick
   const lk = keyPhrase(world, "Looking isn't *checking*", { x: 960, y: 200, size: 96 });
-  fx.in(tl, lk, cue('w2b:looking') - 0.1); fx.out(tl, lk, cue('w2b:In') - 0.25);
+  fx.in(tl, lk, cue('v2b:looking') - 0.1); fx.out(tl, lk, cue('v2b:In') - 0.25);
   const coinL = el('div', 'layer'); world.appendChild(coinL);
   const HX = 600, HY = 560;
   const ch = canvasCard(coinL, HX, 520, 820, 560, (g, w, h) => { g.fillStyle = '#3B2F4F'; g.fillRect(0, 0, w, h); g.fillStyle = '#4A3B62'; g.fillRect(0, 380, w, 180); }, { fill: '#3B2F4F' });
@@ -129,25 +129,25 @@ export default function build(ctx) {
   const gaze = svg('g', {}, [svg('circle', { cx: HX, cy: HY + 50, r: 70, fill: 'none', stroke: C.sun, 'stroke-width': 7, 'stroke-dasharray': '10 10' }), svg('circle', { cx: HX, cy: HY + 50, r: 9, fill: C.sun })]);
   cs.appendChild(gaze); gsap.set(gaze, { opacity: 0 });
   gsap.set(coinL, { autoAlpha: 0 });
-  tl.to(coinL, { autoAlpha: 1, duration: 0.3 }, cue('w2b:In') - 0.2); ctx.sfx('swish', cue('w2b:In') - 0.2, { gain: 0.35 });
-  tl.to(gaze, { opacity: 1, duration: 0.25 }, cue('w2b:eyes') - 0.1);
-  const eyesOn = lab(coinL, 'EYES ON THE COIN', HX, 170, { size: 52, color: C.sun }); fx.in(tl, eyesOn, cue('w2b:eyes') - 0.05);
+  tl.to(coinL, { autoAlpha: 1, duration: 0.3 }, cue('v2b:In') - 0.2); ctx.sfx('swish', cue('v2b:In') - 0.2, { gain: 0.35 });
+  tl.to(gaze, { opacity: 1, duration: 0.25 }, cue('v2b:eyes') - 0.1);
+  const eyesOn = lab(coinL, 'EYES ON THE COIN', HX, 170, { size: 52, color: C.sun }); fx.in(tl, eyesOn, cue('v2b:eyes') - 0.05);
   // the swap: the other hand passes over, the coin is a different one after
-  tl.to(hand2, { opacity: 1, duration: 0.1 }, cue('w2b:When') - 0.2);
-  tl.to(h2, { x: HX - 560, duration: 0.9, ease: 'power1.inOut', onUpdate: setH2 }, cue('w2b:When') - 0.2);
-  tl.set(coinA, { opacity: 0 }, cue('w2b:When') + 0.25); tl.set(coinB, { opacity: 1 }, cue('w2b:When') + 0.25);
-  tl.to(hand2, { opacity: 0, duration: 0.15 }, cue('w2b:When') + 0.6);
-  ctx.sfx('swish', cue('w2b:When'), { gain: 0.4 });
-  const swp = lab(coinL, 'SWAPPED', HX, 870, { size: 56, color: C.coral }); fx.in(tl, swp, cue('w2b:swapped') - 0.05);
+  tl.to(hand2, { opacity: 1, duration: 0.1 }, cue('v2b:When') - 0.2);
+  tl.to(h2, { x: HX - 560, duration: 0.9, ease: 'power1.inOut', onUpdate: setH2 }, cue('v2b:When') - 0.2);
+  tl.set(coinA, { opacity: 0 }, cue('v2b:When') + 0.25); tl.set(coinB, { opacity: 1 }, cue('v2b:When') + 0.25);
+  tl.to(hand2, { opacity: 0, duration: 0.15 }, cue('v2b:When') + 0.6);
+  ctx.sfx('swish', cue('v2b:When'), { gain: 0.4 });
+  const swp = lab(coinL, 'SWAPPED', HX, 870, { size: 56, color: C.coral }); fx.in(tl, swp, cue('v2b:swapped') - 0.05);
   // 26 viewers, 23 missed it
   const crowd = []; const rowsC = [9, 9, 8];
   rowsC.forEach((n, r) => { for (let i = 0; i < n; i++) crowd.push(figure(world, { x: 1400 + (i - (n - 1) / 2) * 84, y: 330 + r * 100, size: 74, color: C.paper })); });
-  crowd.forEach((f, i) => fx.in(tl, f, cue('w2b:twenty-three') - 0.4 + i * 0.015, { dur: 0.28 }));
+  crowd.forEach((f, i) => fx.in(tl, f, cue('v2b:twenty-three') - 0.4 + i * 0.015, { dur: 0.28 }));
   const lit3 = new Set([4, 12, 21]);
-  crowd.forEach((f, i) => { if (lit3.has(i)) tl.to(f.querySelectorAll('path, circle'), { fill: C.sun, duration: 0.2 }, cue('w2b:missed') - 0.1); else tl.to(f, { opacity: 0.3, duration: 0.3 }, cue('w2b:missed') - 0.1); });
-  const n23 = lab(world, '23 of 26 missed it', 1400, 700, { size: 64, color: C.paper }); fx.in(tl, n23, cue('w2b:twenty-three') - 0.1);
-  ctx.sfx('pop', cue('w2b:twenty-three'), { gain: 0.45 }); ctx.sfx('thud', cue('w2b:missed'), { gain: 0.45 });
-  const w2bout = cue('w4') - 0.3;
+  crowd.forEach((f, i) => { if (lit3.has(i)) tl.to(f.querySelectorAll('path, circle'), { fill: C.sun, duration: 0.2 }, cue('v2b:missed') - 0.1); else tl.to(f, { opacity: 0.3, duration: 0.3 }, cue('v2b:missed') - 0.1); });
+  const n23 = lab(world, '23 of 26 missed it', 1400, 700, { size: 64, color: C.paper }); fx.in(tl, n23, cue('v2b:twenty-three') - 0.1);
+  ctx.sfx('pop', cue('v2b:twenty-three'), { gain: 0.45 }); ctx.sfx('thud', cue('v2b:missed'), { gain: 0.45 });
+  const w2bout = cue('v4') - 0.3;
   for (const n of [coinL, ...crowd, n23]) fx.out(tl, n, w2bout);
 
   // ============================================================ w4: compare before / after
@@ -161,38 +161,38 @@ export default function build(ctx) {
   const after = canvasCard(world, CAX, CY4, 500, 360, (g, w, h) => house(g, w, h, '#8A5BB0'));
   const lB = lab(world, 'BEFORE', CBX, 240), lA = lab(world, 'AFTER', CAX, 240);
   const eqq = lab(world, '=?', 960, CY4, { size: 120, color: C.paper });
-  fx.in(tl, before, cue('w4') - 0.1); fx.in(tl, lB, cue('w4') - 0.05);
-  fx.in(tl, after, cue('w4:change') - 0.1); fx.in(tl, lA, cue('w4:change') - 0.05);
-  fx.in(tl, eqq, cue('w4:compare') - 0.12); ctx.sfx('pop', cue('w4:compare') - 0.1, { gain: 0.45 });
-  const cmp = keyPhrase(world, 'It has to *compare*', { x: 960, y: 870, size: 88 }); fx.in(tl, cmp, cue('w4:compare') - 0.05); fx.out(tl, cmp, cue('w4:Miss') - 0.25);
+  fx.in(tl, before, cue('v4') - 0.1); fx.in(tl, lB, cue('v4') - 0.05);
+  fx.in(tl, after, cue('v4:change') - 0.1); fx.in(tl, lA, cue('v4:change') - 0.05);
+  fx.in(tl, eqq, cue('v4:compare') - 0.12); ctx.sfx('pop', cue('v4:compare') - 0.1, { gain: 0.45 });
+  const cmp = keyPhrase(world, 'It has to *compare*', { x: 960, y: 870, size: 88 }); fx.in(tl, cmp, cue('v4:compare') - 0.05); fx.out(tl, cmp, cue('v4:Miss') - 0.25);
   const r4 = svgLayer(world);
   const rB = ringEl(r4, CBX, CY4 - 30, 150), rA = ringEl(r4, CAX, CY4 - 30, 150);
-  fx.draw(tl, rB, cue('w4:before') - 0.2, 0.4); fx.draw(tl, rA, cue('w4:after') - 0.2, 0.4);
-  ctx.sfx('ding', cue('w4:before') - 0.05, { gain: 0.3 }); ctx.sfx('ding', cue('w4:after') - 0.05, { gain: 0.3, pitch: 3 });
-  tl.to(rB, { opacity: 0, duration: 0.3 }, cue('w4:Miss') - 0.05);
+  fx.draw(tl, rB, cue('v4:before') - 0.2, 0.4); fx.draw(tl, rA, cue('v4:after') - 0.2, 0.4);
+  ctx.sfx('ding', cue('v4:before') - 0.05, { gain: 0.3 }); ctx.sfx('ding', cue('v4:after') - 0.05, { gain: 0.3, pitch: 3 });
+  tl.to(rB, { opacity: 0, duration: 0.3 }, cue('v4:Miss') - 0.05);
   const rBd = svg('circle', { cx: CBX, cy: CY4 - 30, r: 150, fill: 'none', stroke: C.coral, 'stroke-width': 6, 'stroke-dasharray': '14 14', opacity: 0 }); r4.appendChild(rBd);
-  tl.to(rBd, { opacity: 0.8, duration: 0.3 }, cue('w4:Miss') + 0.05);
+  tl.to(rBd, { opacity: 0.8, duration: 0.3 }, cue('v4:Miss') + 0.05);
   const slip = arrow(r4, 300, 740, 1640, 740, { color: C.coral, width: 11, bend: 0.06 });
-  gsap.set(slip, { opacity: 0 }); tl.to(slip, { opacity: 1, duration: 0.01 }, cue('w4:slips') - 0.15); fx.draw(tl, slip.path, cue('w4:slips') - 0.15, 0.6);
-  gsap.set(slip.head, { opacity: 0 }); tl.to(slip.head, { opacity: 1, duration: 0.1 }, cue('w4:slips') + 0.4);
-  ctx.sfx('whoosh', cue('w4:slips') - 0.1, { gain: 0.45 });
-  const slipL = lab(world, 'SLIPS THROUGH', 960, 860, { size: 64, color: C.coral }); fx.in(tl, slipL, cue('w4:straight') - 0.1);
-  const w4out = cue('w4b') - 0.3;
+  gsap.set(slip, { opacity: 0 }); tl.to(slip, { opacity: 1, duration: 0.01 }, cue('v4:slips') - 0.15); fx.draw(tl, slip.path, cue('v4:slips') - 0.15, 0.6);
+  gsap.set(slip.head, { opacity: 0 }); tl.to(slip.head, { opacity: 1, duration: 0.1 }, cue('v4:slips') + 0.4);
+  ctx.sfx('whoosh', cue('v4:slips') - 0.1, { gain: 0.45 });
+  const slipL = lab(world, 'SLIPS THROUGH', 960, 860, { size: 64, color: C.coral }); fx.in(tl, slipL, cue('v4:straight') - 0.1);
+  const w4out = cue('v4b') - 0.3;
   for (const n of [before, after, lB, lA, eqq, r4, slipL]) fx.out(tl, n, w4out);
 
   // ============================================================ w4b: the flood, the gate, one gets through
-  const flawQ = keyPhrase(world, 'A *flaw?*', { x: 960, y: 200, size: 110 }); fx.in(tl, flawQ, cue('w4b:flaw') - 0.15); fx.out(tl, flawQ, cue('w4b:think') - 0.2);
-  const costQ = keyPhrase(world, 'Think of the *cost*', { x: 960, y: 200, size: 96 }); fx.in(tl, costQ, cue('w4b:cost') - 0.15); fx.out(tl, costQ, cue('w4b:Your') - 0.15);
+  const flawQ = keyPhrase(world, 'A *flaw?*', { x: 960, y: 200, size: 110 }); fx.in(tl, flawQ, cue('v4b:flaw') - 0.15); fx.out(tl, flawQ, cue('v4b:think') - 0.2);
+  const costQ = keyPhrase(world, 'Think of the *cost*', { x: 960, y: 200, size: 96 }); fx.in(tl, costQ, cue('v4b:cost') - 0.15); fx.out(tl, costQ, cue('v4b:Your') - 0.15);
   const EYX = 330, EYY = 520;
   const eyeS = svgLayer(world);
   const eye = svg('g', {}, [svg('path', { d: `M${EYX - 130} ${EYY} Q${EYX} ${EYY - 120} ${EYX + 130} ${EYY} Q${EYX} ${EYY + 120} ${EYX - 130} ${EYY} Z`, fill: C.paper }),
     svg('circle', { cx: EYX + 10, cy: EYY, r: 52, fill: C.cyan }), svg('circle', { cx: EYX + 10, cy: EYY, r: 26, fill: C.ink }), svg('circle', { cx: EYX + 24, cy: EYY - 14, r: 9, fill: C.paper })]);
   eyeS.appendChild(eye); gsap.set(eyeS, { autoAlpha: 0 });
-  tl.to(eyeS, { autoAlpha: 1, duration: 0.3 }, cue('w4b:Your') - 0.2);
+  tl.to(eyeS, { autoAlpha: 1, duration: 0.3 }, cue('v4b:Your') - 0.2);
   const lobe2 = Lobe(world, { x: 1520, y: 520, size: 330 }); lobe2.idle(ctx, { amp: 8, phase: 1 }); gsap.set(lobe2, { autoAlpha: 0 }); lobe2.look(-1, 0);
-  fx.in(tl, lobe2, cue('w4b:Your') - 0.1);
+  fx.in(tl, lobe2, cue('v4b:Your') - 0.1);
   const { g: ag } = canvas2d(world); world.insertBefore(ag.canvas, lobe2);
-  const F0 = cue('w4b:Your') + 0.1, GATE = cue('w4b:bets') - 0.2, ONE = cue('w4b:checks') - 0.2, FEND = cue('w5') - 0.3;
+  const F0 = cue('v4b:Your') + 0.1, GATE = cue('v4b:bets') - 0.2, ONE = cue('v4b:checks') - 0.2, FEND = cue('v5') - 0.3;
   const GX = 1250, X0 = EYX + 150, X1 = 1370;
   const lanes = []; { const R = ctx.rng('lanes'); for (let i = 0; i < 30; i++) lanes.push({ y0: EYY + (R() - 0.5) * 60, y1: 380 + R() * 290, ph: R(), v: 0.55 + R() * 0.35, born: F0 + i * 0.13 }); }
   const AST = { a: 1 };
@@ -225,41 +225,41 @@ export default function build(ctx) {
     }
     ag.restore();
   });
-  const swamp = keyPhrase(world, 'It would *swamp* it', { x: 960, y: 880, size: 88 }); fx.in(tl, swamp, cue('w4b:swamp') - 0.15); fx.out(tl, swamp, cue('w4b:So') - 0.2);
-  lobe2.squint(tl, cue('w4b:far') + 0.2, 0.6, 0.3); lobe2.surprise(tl, cue('w4b:swamp') - 0.05, 0.9);
-  tl.to(lobe2, { rotation: 4, duration: 0.12, yoyo: true, repeat: 5, ease: 'sine.inOut' }, cue('w4b:swamp') - 0.05); tl.set(lobe2, { rotation: 0 }, cue('w4b:swamp') + 0.7);
+  const swamp = keyPhrase(world, 'It would *swamp* it', { x: 960, y: 880, size: 88 }); fx.in(tl, swamp, cue('v4b:swamp') - 0.15); fx.out(tl, swamp, cue('v4b:So') - 0.2);
+  lobe2.squint(tl, cue('v4b:far') + 0.2, 0.6, 0.3); lobe2.surprise(tl, cue('v4b:swamp') - 0.05, 0.9);
+  tl.to(lobe2, { rotation: 4, duration: 0.12, yoyo: true, repeat: 5, ease: 'sine.inOut' }, cue('v4b:swamp') - 0.05); tl.set(lobe2, { rotation: 0 }, cue('v4b:swamp') + 0.7);
   // the gate
   const gateS = svgLayer(world);
   const gate = svg('g', {}, [svg('rect', { x: GX - 16, y: 330, width: 32, height: 155, rx: 12, fill: C.cyan }), svg('rect', { x: GX - 16, y: 555, width: 32, height: 170, rx: 12, fill: C.cyan }),
     svg('rect', { x: GX - 30, y: 480, width: 60, height: 12, rx: 6, fill: '#1C9CC4' }), svg('rect', { x: GX - 30, y: 548, width: 60, height: 12, rx: 6, fill: '#1C9CC4' })]);
   gateS.appendChild(gate); gsap.set(gateS, { autoAlpha: 0 });
   tl.fromTo(gateS, { autoAlpha: 0, y: 40 }, { autoAlpha: 1, y: 0, duration: 0.4, ease: 'back.out(1.6)', immediateRender: false }, GATE); ctx.sfx('thud', GATE + 0.1, { gain: 0.45 });
-  const bets = keyPhrase(world, 'The world stays *put*', { x: 960, y: 880, size: 88 }); fx.in(tl, bets, cue('w4b:world') - 0.1); fx.out(tl, bets, cue('w4b:checks') - 0.25);
-  const cwm = keyPhrase(world, 'Check what *matters*', { x: 960, y: 880, size: 96 }); fx.in(tl, cwm, cue('w4b:checks') - 0.1); ctx.sfx('ding', cue('w4b:matters'), { gain: 0.4 });
-  lobe2.lookTo(tl, cue('w4b:checks'), -1, 0, 0.3);
-  const w4bout = cue('w5') - 0.3;
+  const bets = keyPhrase(world, 'The world stays *put*', { x: 960, y: 880, size: 88 }); fx.in(tl, bets, cue('v4b:world') - 0.1); fx.out(tl, bets, cue('v4b:checks') - 0.25);
+  const cwm = keyPhrase(world, 'Check what *matters*', { x: 960, y: 880, size: 96 }); fx.in(tl, cwm, cue('v4b:checks') - 0.1); ctx.sfx('ding', cue('v4b:matters'), { gain: 0.4 });
+  lobe2.lookTo(tl, cue('v4b:checks'), -1, 0, 0.3);
+  const w4bout = cue('v5') - 0.3;
   tl.to(AST, { a: 0, duration: 0.3 }, w4bout);
   for (const n of [eyeS, gateS, cwm]) fx.out(tl, n, w4bout);
   tl.to(lobe2, { x: 1600, y: 600, scale: 0.7, duration: 0.6, ease: 'power3.inOut' }, w4bout);
 
   // ============================================================ w5: motion grabs attention; four ways to hide it
-  const never = keyPhrase(world, 'You never *find* *out*', { x: 860, y: 470, size: 110 }); fx.in(tl, never, cue('w5:never') - 0.15); fx.out(tl, never, cue('w5:Real') - 0.25);
-  lobe2.lookTo(tl, cue('w5:never'), -0.8, -0.2);
+  const never = keyPhrase(world, 'You never *find* *out*', { x: 860, y: 470, size: 110 }); fx.in(tl, never, cue('v5:never') - 0.15); fx.out(tl, never, cue('v5:Real') - 0.25);
+  lobe2.lookTo(tl, cue('v5:never'), -0.8, -0.2);
   const mv = el('div', 'layer'); world.appendChild(mv); const ms = svgLayer(mv);
   const ball = svg('circle', { cx: 520, cy: 520, r: 60, fill: C.sun }); ms.appendChild(ball);
   const lines = svg('g', { opacity: 0 }); for (const [dy, len] of [[-40, 120], [0, 170], [40, 120]]) lines.appendChild(svg('line', { x1: 430, y1: 520 + dy, x2: 430 - len, y2: 520 + dy, stroke: C.paper, 'stroke-width': 10, 'stroke-linecap': 'round' }));
   ms.appendChild(lines);
-  gsap.set(mv, { autoAlpha: 0 }); tl.to(mv, { autoAlpha: 1, duration: 0.2 }, cue('w5:changes') - 0.2);
-  tl.fromTo(ball, { attr: { cx: 300 } }, { attr: { cx: 720 }, duration: 0.5, ease: 'power2.out', immediateRender: false }, cue('w5:motion') - 0.15);
-  tl.fromTo(lines, { opacity: 0, x: -220 }, { opacity: 1, x: 200, duration: 0.5, ease: 'power2.out', immediateRender: false }, cue('w5:motion') - 0.15);
-  tl.to(lines, { opacity: 0.7, duration: 0.2 }, cue('w5:motion') + 0.4);
+  gsap.set(mv, { autoAlpha: 0 }); tl.to(mv, { autoAlpha: 1, duration: 0.2 }, cue('v5:changes') - 0.2);
+  tl.fromTo(ball, { attr: { cx: 300 } }, { attr: { cx: 720 }, duration: 0.5, ease: 'power2.out', immediateRender: false }, cue('v5:motion') - 0.15);
+  tl.fromTo(lines, { opacity: 0, x: -220 }, { opacity: 1, x: 200, duration: 0.5, ease: 'power2.out', immediateRender: false }, cue('v5:motion') - 0.15);
+  tl.to(lines, { opacity: 0.7, duration: 0.2 }, cue('v5:motion') + 0.4);
   const grab = arrow(ms, 1440, 560, 820, 530, { color: C.sun, width: 10, bend: 0.12 });
-  gsap.set(grab, { opacity: 0 }); tl.to(grab, { opacity: 1, duration: 0.01 }, cue('w5:grabs') - 0.1); fx.draw(tl, grab.path, cue('w5:grabs') - 0.1, 0.25);
-  gsap.set(grab.head, { opacity: 0 }); tl.to(grab.head, { opacity: 1, duration: 0.05 }, cue('w5:grabs') + 0.12);
-  lobe2.lookTo(tl, cue('w5:grabs') - 0.1, -1, -0.1, 0.08); lobe2.surprise(tl, cue('w5:grabs') - 0.05, 0.5);
-  ctx.sfx('pop', cue('w5:grabs'), { gain: 0.45 });
-  const free = keyPhrase(mv, 'For *free*', { x: 1120, y: 300, size: 96 }); fx.in(tl, free, cue('w5:free') - 0.15);
-  const mvOut = cue('w5:Hide') - 0.25; fx.out(tl, mv, mvOut, { y: 0 });
+  gsap.set(grab, { opacity: 0 }); tl.to(grab, { opacity: 1, duration: 0.01 }, cue('v5:grabs') - 0.1); fx.draw(tl, grab.path, cue('v5:grabs') - 0.1, 0.25);
+  gsap.set(grab.head, { opacity: 0 }); tl.to(grab.head, { opacity: 1, duration: 0.05 }, cue('v5:grabs') + 0.12);
+  lobe2.lookTo(tl, cue('v5:grabs') - 0.1, -1, -0.1, 0.08); lobe2.surprise(tl, cue('v5:grabs') - 0.05, 0.5);
+  ctx.sfx('pop', cue('v5:grabs'), { gain: 0.45 });
+  const free = keyPhrase(mv, 'For *free*', { x: 1120, y: 300, size: 96 }); fx.in(tl, free, cue('v5:free') - 0.15);
+  const mvOut = cue('v5:Hide') - 0.25; fx.out(tl, mv, mvOut, { y: 0 });
   // four tiles
   tl.to(lobe2, { x: 1700, y: 820, scale: 0.5, duration: 0.5, ease: 'power3.inOut' }, mvOut);
   const tileX = [405, 775, 1145, 1515];
@@ -276,14 +276,14 @@ export default function build(ctx) {
     return c;
   });
   ftiles.forEach((c, i) => {
-    fx.in(tl, c, cue('w5:' + words[i]) - 0.2);
-    tl.to(c, { boxShadow: `0 34px 60px rgba(2,4,14,.5), 0 0 0 8px ${C.sun}`, duration: 0.2 }, cue('w5:' + words[i]) - 0.05);
-    ctx.sfx('pop', cue('w5:' + words[i]) - 0.1, { gain: 0.45, pitch: i * 2 });
+    fx.in(tl, c, cue('v5:' + words[i]) - 0.2);
+    tl.to(c, { boxShadow: `0 34px 60px rgba(2,4,14,.5), 0 0 0 8px ${C.sun}`, duration: 0.2 }, cue('v5:' + words[i]) - 0.05);
+    ctx.sfx('pop', cue('v5:' + words[i]) - 0.1, { gain: 0.45, pitch: i * 2 });
   });
-  const noM = lab(world, 'NO MOTION', 960, 230, { size: 60, color: C.cyan }); fx.in(tl, noM, cue('w5:Hide') - 0.1);
-  const own = keyPhrase(world, "You're on your *own*", { x: 960, y: 780, size: 96 }); fx.in(tl, own, cue('w5:own') - 0.3);
-  lobe2.lookTo(tl, cue('w5:Hide'), -1, -0.3); lobe2.squint(tl, cue('w5:own') - 0.2, 0.8, 0.35);
-  const w5out = cue('w5b') - 0.3;
+  const noM = lab(world, 'NO MOTION', 960, 230, { size: 60, color: C.cyan }); fx.in(tl, noM, cue('v5:Hide') - 0.1);
+  const own = keyPhrase(world, "You're on your *own*", { x: 960, y: 780, size: 96 }); fx.in(tl, own, cue('v5:own') - 0.3);
+  lobe2.lookTo(tl, cue('v5:Hide'), -1, -0.3); lobe2.squint(tl, cue('v5:own') - 0.2, 0.8, 0.35);
+  const w5out = cue('v5b') - 0.3;
   for (const n of [...ftiles, noM, own, lobe2]) fx.out(tl, n, w5out);
 
   // ============================================================ w5b: the dropped cigarette
@@ -302,26 +302,26 @@ export default function build(ctx) {
   const setCig = () => cig.setAttribute('transform', `translate(${CG.x.toFixed(1)} ${CG.y.toFixed(1)}) rotate(${CG.r.toFixed(1)})`);
   setCig(); mgs.append(cig, mh);
   gsap.set([mag, cig, mh], { autoAlpha: 0 });
-  tl.to(mag, { autoAlpha: 1, duration: 0.3 }, cue('w5b') - 0.15); ctx.sfx('swish', cue('w5b') - 0.1, { gain: 0.35 });
-  const magi = keyPhrase(mag, 'Magicians *know*', { x: TX, y: 120, size: 80 }); fx.in(tl, magi, cue('w5b:live') - 0.1); fx.out(tl, magi, cue('w5b:In') - 0.2);
-  tl.to([cig, mh], { autoAlpha: 1, duration: 0.3 }, cue('w5b:magician') - 0.2);
-  tl.to(CG, { y: 560, r: 70, x: TX + 110, duration: 0.55, ease: 'power2.in', onUpdate: setCig }, cue('w5b:dropping') - 0.05);
-  tl.to(CG, { y: 548, duration: 0.12, ease: 'power2.out', yoyo: true, repeat: 1, onUpdate: setCig }, cue('w5b:dropping') + 0.5);
-  ctx.sfx('drop', cue('w5b:dropping') + 0.45, { gain: 0.4 });
-  const plain = lab(mag, 'IN PLAIN VIEW', TX, 820, { size: 56, color: C.cyan }); fx.in(tl, plain, cue('w5b:plain') - 0.15); fx.out(tl, plain, cue('w5b:And') - 0.25);
+  tl.to(mag, { autoAlpha: 1, duration: 0.3 }, cue('v5b') - 0.15); ctx.sfx('swish', cue('v5b') - 0.1, { gain: 0.35 });
+  const magi = keyPhrase(mag, 'Magicians *know*', { x: TX, y: 120, size: 80 }); fx.in(tl, magi, cue('v5b:live') - 0.1); fx.out(tl, magi, cue('v5b:In') - 0.2);
+  tl.to([cig, mh], { autoAlpha: 1, duration: 0.3 }, cue('v5b:magician') - 0.2);
+  tl.to(CG, { y: 560, r: 70, x: TX + 110, duration: 0.55, ease: 'power2.in', onUpdate: setCig }, cue('v5b:dropping') - 0.05);
+  tl.to(CG, { y: 548, duration: 0.12, ease: 'power2.out', yoyo: true, repeat: 1, onUpdate: setCig }, cue('v5b:dropping') + 0.5);
+  ctx.sfx('drop', cue('v5b:dropping') + 0.45, { gain: 0.4 });
+  const plain = lab(mag, 'IN PLAIN VIEW', TX, 820, { size: 56, color: C.cyan }); fx.in(tl, plain, cue('v5b:plain') - 0.15); fx.out(tl, plain, cue('v5b:And') - 0.25);
   const twenty = []; for (let r = 0; r < 4; r++) for (let i = 0; i < 5; i++) twenty.push(figure(world, { x: 1450 + (i - 2) * 92, y: 300 + r * 100, size: 76, color: C.paper }));
-  twenty.forEach((f, i) => fx.in(tl, f, cue('w5b:twenty') - 0.3 + i * 0.02, { dur: 0.28 }));
+  twenty.forEach((f, i) => fx.in(tl, f, cue('v5b:twenty') - 0.3 + i * 0.02, { dur: 0.28 }));
   const lit2 = new Set([6, 13]);
-  twenty.forEach((f, i) => { if (lit2.has(i)) tl.to(f.querySelectorAll('path, circle'), { fill: C.sun, duration: 0.2 }, cue('w5b:two') - 0.1); else tl.to(f, { opacity: 0.3, duration: 0.3 }, cue('w5b:two') - 0.1); });
-  const n2 = lab(world, '2 of 20 saw it', 1450, 720, { size: 64, color: C.paper }); fx.in(tl, n2, cue('w5b:two') - 0.1); ctx.sfx('pop', cue('w5b:two'), { gain: 0.45 });
+  twenty.forEach((f, i) => { if (lit2.has(i)) tl.to(f.querySelectorAll('path, circle'), { fill: C.sun, duration: 0.2 }, cue('v5b:two') - 0.1); else tl.to(f, { opacity: 0.3, duration: 0.3 }, cue('v5b:two') - 0.1); });
+  const n2 = lab(world, '2 of 20 saw it', 1450, 720, { size: 64, color: C.paper }); fx.in(tl, n2, cue('v5b:two') - 0.1); ctx.sfx('pop', cue('v5b:two'), { gain: 0.45 });
   // the gaze wanders: seeing it did not depend on where the eyes pointed
   const gz = svg('g', { opacity: 0 }, [svg('circle', { cx: 0, cy: 0, r: 46, fill: 'none', stroke: C.sun, 'stroke-width': 6, 'stroke-dasharray': '9 9' }), svg('circle', { cx: 0, cy: 0, r: 8, fill: C.sun })]);
   mgs.appendChild(gz);
-  const GZ0 = cue('w5b:And') - 0.1;
+  const GZ0 = cue('v5b:And') - 0.1;
   ctx.onFrame((t) => { const u = t - GZ0; gz.setAttribute('transform', `translate(${(TX + 230 * Math.sin(u * 1.3) + 60 * Math.sin(u * 3.1)).toFixed(1)} ${(450 + 110 * Math.sin(u * 0.9 + 1) + 30 * Math.cos(u * 2.3)).toFixed(1)})`); });
   tl.to(gz, { opacity: 1, duration: 0.3 }, GZ0);
-  const notW = lab(mag, 'NOT ABOUT WHERE EYES POINTED', TX, 820, { size: 52, color: C.cyan }); fx.in(tl, notW, cue('w5b:depend') - 0.15);
-  const w5bout = cue('w6') - 0.3;
+  const notW = lab(mag, 'NOT ABOUT WHERE EYES POINTED', TX, 820, { size: 52, color: C.cyan }); fx.in(tl, notW, cue('v5b:depend') - 0.15);
+  const w5bout = cue('v6') - 0.3;
   for (const n of [mag, ...twenty, n2]) fx.out(tl, n, w5bout);
 
   // ============================================================ w6: detail on demand
@@ -329,12 +329,12 @@ export default function build(ctx) {
   const BLR = offscreen(1280, 720, (g) => { g.filter = 'blur(16px)'; g.drawImage(SHP, -30, -30, 1340, 780); g.filter = 'none'; });
   const dc = card(world, { x: 960, y: 470, w: 1280, h: 720, fill: '#2A3463', radius: 24, rim: 'rgba(255,255,255,.25)' }); dc.style.overflow = 'hidden'; gsap.set(dc, { scale: 0.82 });
   const dcv = document.createElement('canvas'); dcv.width = 1280; dcv.height = 720; dcv.className = 'abs'; dc.appendChild(dcv); const dg = dcv.getContext('2d');
-  gsap.set(dc, { autoAlpha: 0 }); fx.in(tl, dc, cue('w6') - 0.1);
-  const W60 = cue('w6:Wherever') - 0.15;
+  gsap.set(dc, { autoAlpha: 0 }); fx.in(tl, dc, cue('v6') - 0.1);
+  const W60 = cue('v6:Wherever') - 0.15;
   const spots = [[330, 340], [930, 250], [640, 420], [930, 420], [500, 520]];
   const GS = { all: 0 };
   ctx.onFrame((t) => {
-    if (t < cue('w6') - 0.2 || t > ctx.dur) return;
+    if (t < cue('v6') - 0.2 || t > ctx.dur) return;
     dg.drawImage(BLR, 0, 0);
     let gx = null, gy = null;
     if (t >= W60) {
@@ -349,15 +349,15 @@ export default function build(ctx) {
       dg.beginPath(); dg.arc(gx, gy, 150, 0, Math.PI * 2); dg.stroke(); dg.setLineDash([]); dg.fillStyle = C.sun; dg.beginPath(); dg.arc(gx, gy, 12, 0, Math.PI * 2); dg.fill(); dg.restore();
     }
   });
-  const gaps = keyPhrase(world, 'Never feel the *gaps*', { x: 960, y: 880, size: 88 }); fx.in(tl, gaps, cue('w6:feel') - 0.15); fx.out(tl, gaps, W60 - 0.1);
+  const gaps = keyPhrase(world, 'Never feel the *gaps*', { x: 960, y: 880, size: 88 }); fx.in(tl, gaps, cue('v6:feel') - 0.15); fx.out(tl, gaps, W60 - 0.1);
   const dem = lab(world, 'DETAIL ON DEMAND', 960, 880, { size: 64, color: C.cyan }); fx.in(tl, dem, W60 + 0.05);
-  tl.to(GS, { all: 1, duration: 0.6, ease: 'power2.inOut' }, cue('w6:there#2') - 0.1); ctx.sfx('shimmer', cue('w6:there#2'), { gain: 0.35 });
-  fx.out(tl, dem, cue('w6:all') - 0.1);
-  const along = keyPhrase(world, 'There all *along*', { x: 960, y: 880, size: 88 }); fx.in(tl, along, cue('w6:all') - 0.05);
-  const w6out = E('w6') + 0.05;
+  tl.to(GS, { all: 1, duration: 0.6, ease: 'power2.inOut' }, cue('v6:there#2') - 0.1); ctx.sfx('shimmer', cue('v6:there#2'), { gain: 0.35 });
+  fx.out(tl, dem, cue('v6:all') - 0.1);
+  const along = keyPhrase(world, 'There all *along*', { x: 960, y: 880, size: 88 }); fx.in(tl, along, cue('v6:all') - 0.05);
+  const w6out = E('v6') + 0.05;
   fx.out(tl, dc, w6out); fx.out(tl, along, w6out);
 
   // ============================================================ w7: back to the shelf, to the end of the chapter
-  shelfIn(cue('w7') - 0.55, 0.5); lobe.look(1, 0.15);
-  lobe.blink(tl, cue('w7:back')); lobe.lookTo(tl, cue('w7:shelf') - 0.2, 1, 0.2);
+  shelfIn(cue('v7') - 0.55, 0.5); lobe.look(1, 0.15);
+  lobe.blink(tl, cue('v7:back')); lobe.lookTo(tl, cue('v7:shelf') - 0.2, 1, 0.2);
 }

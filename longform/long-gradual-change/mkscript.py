@@ -76,16 +76,16 @@ ch.append({"id": "c4_count", "title": "Count the touches", "music": "explain", "
 
 # ---------------------------------------------------------------- 5. the mechanism
 ch.append({"id": "c5_keep", "title": "What your brain keeps", "music": "explain", "beats": [
- S("w1", "So what's going on in all five tests?"),
- S("w2", "It feels like you see a full, sharp picture of everything in front of you. But one leading idea is that your brain keeps far less: the gist, the layout, and the few things you're paying attention to."),
- S("w3", "The rest, it doesn't need to copy. The world is right there. Want a detail? Your eyes can go and look."),
- S("w2b", "And looking isn't the same as checking. In one study, people watched a coin trick with their eyes on the coin the whole time. When the coin was swapped for a different one, twenty-three of twenty-six missed it the first time."),
- S("w4", "So to notice a change, your brain has to compare. It needs to have paid attention to that thing before, and again after. Miss either one, and the change slips straight through.", pause=0.3),
- S("w4b", "That sounds like a flaw. But think about the cost. Your eyes take in far more than any brain could check, many times a second. Comparing everything, all the time, would swamp it. So your brain bets that the world stays put, and checks only what matters right now."),
- S("w5", "Most of the time, you never find out. Real changes usually come with motion, and motion grabs your attention for free. Hide the motion with a blink, a splash, a cut, or a change slow enough, and you're on your own."),
- S("w5b", "Magicians live on this. In one study, a magician made a cigarette vanish by simply dropping it, in plain view. Of twenty people, only two saw it fall the first time. And seeing it didn't depend on where their eyes were pointing."),
- S("w6", "And you never feel the gaps. Wherever you look, the detail is there. So it feels like it was there all along.", pause=0.4, music="calm"),
- S("w7", "Which brings us back to my shelf."),
+ S("v1", "So what's going on in all five tests?"),
+ S("v2", "It feels like you see a full, sharp picture of everything in front of you. But one leading idea is that your brain keeps far less: the gist, the layout, and the few things you're paying attention to."),
+ S("v3", "The rest, it doesn't need to copy. The world is right there. Want a detail? Your eyes can go and look."),
+ S("v2b", "And looking isn't the same as checking. In one study, people watched a coin trick with their eyes on the coin the whole time. When the coin was swapped for a different one, twenty-three of twenty-six missed it the first time."),
+ S("v4", "So to notice a change, your brain has to compare. It needs to have paid attention to that thing before, and again after. Miss either one, and the change slips straight through.", pause=0.3),
+ S("v4b", "That sounds like a flaw. But think about the cost. Your eyes take in far more than any brain could check, many times a second. Comparing everything, all the time, would swamp it. So your brain bets that the world stays put, and checks only what matters right now."),
+ S("v5", "Most of the time, you never find out. Real changes usually come with motion, and motion grabs your attention for free. Hide the motion with a blink, a splash, a cut, or a change slow enough, and you're on your own."),
+ S("v5b", "Magicians live on this. In one study, a magician made a cigarette vanish by simply dropping it, in plain view. Of twenty people, only two saw it fall the first time. And seeing it didn't depend on where their eyes were pointing."),
+ S("v6", "And you never feel the gaps. Wherever you look, the detail is there. So it feels like it was there all along.", pause=0.4, music="calm"),
+ S("v7", "Which brings us back to my shelf."),
 ]})
 
 # ---------------------------------------------------------------- 6. the reveal: the shelf, first frame vs now (pays off the open loop), abrupt echo ending
