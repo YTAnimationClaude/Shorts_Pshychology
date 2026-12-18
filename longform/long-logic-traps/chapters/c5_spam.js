@@ -81,7 +81,7 @@ export default function build(ctx) {
   tl.to(big, { x: 330, y: 470, scale: 0.5, duration: 0.5, ease: 'power3.inOut' }, cue('s4') - 0.35);
   const g90 = headline(world, '_90%?_', { x: 960, y: 420, size: 240, width: 900 });
   fx.in(tl, g90, cue('s4:Ninety') - 0.12); ctx.sfx('pop', cue('s4:Ninety') - 0.1, { pitch: -2 });
-  const most = label(world, "MOST PEOPLE'S GUESS", { x: 960, y: 640, size: 52, color: C.paper });
+  const most = label(world, 'A COMMON GUESS', { x: 960, y: 640, size: 52, color: C.paper });
   fx.in(tl, most, cue('s4:many') - 0.15);
   fx.pulse(tl, g90, cue('s4:filter'), { scale: 1.08 });
   lobe.lookTo(tl, cue('s4'), -0.7, -0.2); lobe.squint(tl, cue('s4:answer'), 1.2, 0.3);

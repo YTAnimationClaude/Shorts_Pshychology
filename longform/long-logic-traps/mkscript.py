@@ -98,7 +98,7 @@ ch.append({"id": "c6_bar", "title": "The same puzzle", "tail": 1.3, "music": "ex
  S("x6", "Now watch the cards.", pause=0.8, music="tension"),
  S("x7", "It's the same puzzle. E is the beer. Seven is the sixteen-year-old. The only cards that can break the rule are E, and seven."),
  S("x8", "Not four. A four with a consonant on the back breaks nothing. Just like a twenty-five-year-old drinking cola.", pause=0.3),
- S("x9", "Same logic. In those classic studies, with letters and numbers, only about four people in a hundred found it. In a bar, you found it in seconds.", pause=0.3, music="calm"),
+ S("x9", "Same logic. In those classic studies, with letters and numbers, only about four people in a hundred found it. In a bar, you probably found it in seconds.", pause=0.3, music="calm"),
  S("x10", "Why? Nobody knows for sure. One leading idea is that human brains are tuned to rules about who's allowed to do what, and to catching someone who breaks them. Another says the situation is simply familiar. Either way, your brain isn't a logic machine. It reasons with situations it knows."),
  S("x11", "So if your first answers were wrong today, that's not a flaw. Fast answers are how a brain gets through the day. The trick is knowing when to stop and ask: how could this be wrong?", pause=0.4, music="finale"),
  S("x12", "E, K, four, seven. You'd flip E and seven. Your first answer was wrong. Look how fast your second one was."),
