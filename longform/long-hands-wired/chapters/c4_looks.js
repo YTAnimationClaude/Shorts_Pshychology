@@ -117,7 +117,6 @@ export default function build(ctx) {
   const tipL = HL + 52 * HS, tipR = HR + 52 * HS;
   const dA = dbl(tipL), dB = dbl(tipR);
   fx.in(tl, dA, cue('m2:wag') - 0.1); fx.in(tl, dB, cue('m2:wag') - 0.02);
-  tl.to([dA, dB], { x: 18, duration: 0.25, ease: 'sine.inOut', yoyo: true, repeat: 3 }, cue('m2:side') - 0.05);
   ctx.sfx('swish', cue('m2:wag') - 0.1, { gain: 0.35 });
   fx.out(tl, dA, PAN1); fx.out(tl, dB, PAN1);
   tl.to(H, { a: 0, duration: 0.4, ease: 'none' }, PAN1);

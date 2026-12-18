@@ -74,7 +74,7 @@
     },
     {
      "id": "f8",
-     "say": "If your fingers never flipped, try it again after the video, faster, without the dot. Most people get there.",
+     "say": "If your fingers never flipped, try it again after the video, faster, without the dot. Many people get there.",
      "pause": 0.3,
      "music": "calm"
     }
@@ -288,19 +288,19 @@
     },
     {
      "id": "r8",
-     "say": "Your brain seems to prefer one plan for both hands. Practice helps. In one study, professional drummers kept fast two-hand patterns steadier than non-drummers. But in another study, days of practice shrank the pull between the hands without making it go away.",
+     "say": "Your brain seems to prefer one plan for both hands. Practice helps. In one study, professional drummers kept fast two-hand patterns steadier than non-drummers. But in another study, six days of practice shrank the pull between the hands without making it go away.",
      "pause": 0.3
     },
     {
      "id": "r9",
-     "say": "So where is that one shared plan? A strange clue comes from people who have lost a hand.",
+     "say": "So where is that one shared plan? A strange clue comes from people who have lost an arm.",
      "music": "calm"
     }
    ]
   },
   {
    "id": "c6_bridge",
-   "title": "The people whose hands are free",
+   "title": "When the bridge is cut",
    "tail": 1.3,
    "music": "explain",
    "beats": [
@@ -319,8 +319,8 @@
     },
     {
      "id": "x4",
-     "say": "Now, the people I promised. Your brain has two halves, and each one mostly runs the hand on the opposite side. They're joined by a thick bridge of nerve fibers, well over a hundred million of them, called the corpus callosum.",
-     "tts": "Now, the people I promised. Your brain has two halves, and each one mostly runs the hand on the opposite side. They're joined by a thick bridge of nerve fibers, well over a hundred million of them, called the corpus kallosum."
+     "say": "Now, the people I promised. Your brain has two halves, and each one mostly runs the hand on the opposite side. They're joined by a thick bridge of nerve fibers, more than a hundred million of them, called the corpus callosum.",
+     "tts": "Now, the people I promised. Your brain has two halves, and each one mostly runs the hand on the opposite side. They're joined by a thick bridge of nerve fibers, more than a hundred million of them, called the corpus kallosum."
     },
     {
      "id": "x5",

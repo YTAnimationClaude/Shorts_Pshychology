@@ -22,7 +22,7 @@ ch.append({"id": "c1_wipers", "title": "Your fingers switch by themselves", "lea
  S("f6", "Now try the reverse. Start in the mirror pattern, and go as fast as you like.", pause=0.2),
  H("wip3", 5.0),
  S("f7", "For most people, it holds. The mirror pattern doesn't flip back. The switch only goes one way."),
- S("f8", "If your fingers never flipped, try it again after the video, faster, without the dot. Most people get there.", pause=0.3, music="calm"),
+ S("f8", "If your fingers never flipped, try it again after the video, faster, without the dot. Many people get there.", pause=0.3, music="calm"),
 ]})
 
 # ---------------------------------------------------------------- 2. why: one system with a favorite pattern (Kelso, HKB)
@@ -77,16 +77,16 @@ ch.append({"id": "c5_rhythm", "title": "Two beats, one brain", "music": "explain
  S("r6", "Musicians have a trick for this. Say, pass the golden butter. Both hands on pass. Then right, left, right.", pause=0.2, music="stare"),
  H("tap3", 7.0),
  S("r7", "Easier? Notice what the trick does. It doesn't give each hand its own rhythm. It turns two rhythms into one.", music="explain"),
- S("r8", "Your brain seems to prefer one plan for both hands. Practice helps. In one study, professional drummers kept fast two-hand patterns steadier than non-drummers. But in another study, days of practice shrank the pull between the hands without making it go away.", pause=0.3),
- S("r9", "So where is that one shared plan? A strange clue comes from people who have lost a hand.", music="calm"),
+ S("r8", "Your brain seems to prefer one plan for both hands. Practice helps. In one study, professional drummers kept fast two-hand patterns steadier than non-drummers. But in another study, six days of practice shrank the pull between the hands without making it go away.", pause=0.3),
+ S("r9", "So where is that one shared plan? A strange clue comes from people who have lost an arm.", music="calm"),
 ]})
 
 # ---------------------------------------------------------------- 6. phantom hands, the split brain, ending
-ch.append({"id": "c6_bridge", "title": "The people whose hands are free", "tail": 1.3, "music": "explain", "beats": [
+ch.append({"id": "c6_bridge", "title": "When the bridge is cut", "tail": 1.3, "music": "explain", "beats": [
  S("x1", "Some people who have lost an arm can still feel it, a phantom arm, and some even feel they can move it. In one small study, they drew lines with their real hand, while moving the hand that wasn't there in a different way."),
  S("x2", "Those who felt they could move their phantom drew lines that were pulled out of shape, much like yours. Those whose phantom felt frozen drew normal lines. A hand that doesn't exist pulled on the one that does."),
  S("x3", "So the leak can't be only in your muscles. A big part of it is in the plan, in the brain.", pause=0.3),
- S("x4", "Now, the people I promised. Your brain has two halves, and each one mostly runs the hand on the opposite side. They're joined by a thick bridge of nerve fibers, well over a hundred million of them, called the corpus callosum.", tts="Now, the people I promised. Your brain has two halves, and each one mostly runs the hand on the opposite side. They're joined by a thick bridge of nerve fibers, well over a hundred million of them, called the corpus kallosum."),
+ S("x4", "Now, the people I promised. Your brain has two halves, and each one mostly runs the hand on the opposite side. They're joined by a thick bridge of nerve fibers, more than a hundred million of them, called the corpus callosum.", tts="Now, the people I promised. Your brain has two halves, and each one mostly runs the hand on the opposite side. They're joined by a thick bridge of nerve fibers, more than a hundred million of them, called the corpus kallosum."),
  S("x5", "In a few people with severe epilepsy that medicine couldn't control, surgeons cut that bridge, to stop seizures from spreading. It's rare, a last resort. Afterwards, the two halves can hardly talk to each other.", pause=0.3, music="tension"),
  S("x6", "In one small study, two of these patients drew two different box shapes at the same time, one with each hand. Each half of the brain was shown only its own shape. In other people, the two drawings bent toward each other. In the patients, they didn't. Each hand drew its own shape, as if the other one wasn't there."),
  S("x7", "Their hands still started at the same moment. But they lost something too. In another study, when three patients drew circles with both hands, the hands drifted out of step, circling at slightly different speeds. Most people's hands stay locked together."),

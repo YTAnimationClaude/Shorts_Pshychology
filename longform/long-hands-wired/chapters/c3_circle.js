@@ -12,7 +12,7 @@ import { background, label, keyPhrase, headline, card, Lobe, fx, svgLayer, arrow
 import { scene, topHand, check, sstep, prog, TAU, mix } from './lib/c23_hands.js';
 
 const CYC = 1.1;                     // seconds per line stroke (up and down) = per circle lap
-const LX = 660, CX = 1260, GY = 470, R = 170;
+const LX = 1260, CX = 660, GY = 470, R = 170;
 
 // sketchy loops: n loops of an ellipse whose radii and tilt drift a little (a hand-drawn shape)
 function loopPts(cx, cy, rx, ry, loops, { jx = 6, jy = 6, tilt = 0, seed = 0 } = {}) {

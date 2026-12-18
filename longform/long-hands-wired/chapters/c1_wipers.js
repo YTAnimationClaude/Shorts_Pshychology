@@ -144,7 +144,7 @@ export default function build(ctx) {
   fx.in(tl, atEnd, cue('h3:end') - 0.15);
   const r1 = headline(world, 'A *rare*\ngroup', { x: HX, y: HY, size: 140, width: 860, align: 'left' });
   fx.words(tl, r1, cue('h3:rare') - 0.2, { stagger: 0.08 }); fx.out(tl, r1, cue("h3:don't") - 0.35);
-  const r2 = headline(world, "Hands that\ndon't *pull*", { x: HX, y: HY, size: 140, width: 860, align: 'left' });
+  const r2 = headline(world, "Hands that\npull *less*", { x: HX, y: HY, size: 140, width: 860, align: 'left' });
   fx.words(tl, r2, cue("h3:don't") - 0.2, { stagger: 0.08 }); fx.out(tl, r2, F1 - 0.35);
   tl.to(qc, { rotation: -3, duration: 0.25, ease: 'back.out(3)' }, cue("h3:don't"));
   fx.out(tl, grp, F1 - 0.35); fx.out(tl, atEnd, F1 - 0.35);
@@ -231,5 +231,5 @@ export default function build(ctx) {
   nd.appendChild(ndG); gsap.set(ndG, { autoAlpha: 0 });
   const ndl = label(world, 'NO DOT', { x: 1340, y: 742, size: 56, color: C.cyan, cls: 't-mono' });
   tl.to(ndG, { autoAlpha: 1, duration: 0.25 }, cue('f8:without') - 0.15); fx.in(tl, ndl, cue('f8:without') - 0.1);
-  lobe3.surprise(tl, cue('f8:Most'), 0.5); lobe3.blink(tl, cue('f8:there') + 0.3);
+  lobe3.surprise(tl, cue('f8:Many'), 0.5); lobe3.blink(tl, cue('f8:there') + 0.3);
 }
