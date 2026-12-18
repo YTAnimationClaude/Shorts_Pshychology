@@ -97,6 +97,14 @@ def render_sfx(events, duration, seed=1):
     """events: [{name, t, gain, pan, pitch}] -> stereo track of `duration` seconds."""
     out = np.zeros((int(SR * duration) + SR, 2), np.float32)
     for i, ev in enumerate(events):
+        if ev["name"].startswith("clip:"):      # a sound made for one video: <video>/audio/<name>.wav, mono, 48 kHz
+            import os, soundfile as sf
+            from pathlib import Path
+            w, sr = sf.read(Path(__file__).resolve().parent.parent / os.environ.get("LF_VIDEO", "video") / "audio" / (ev["name"][5:] + ".wav"), dtype="float32")
+            if w.ndim > 1: w = w.mean(1)
+            assert sr == SR, f"{ev['name']}: {sr} Hz, need {SR}"
+            x = _st(w / (np.abs(w).max() + 1e-9) * 10 ** (-6 / 20) * ev.get("gain", 1.0), ev.get("pan", 0.0))
+            i0 = max(0, int(ev["t"] * SR)); i1 = min(len(out), i0 + len(x)); out[i0:i1] += x[: i1 - i0]; continue
         fn = SFX.get(ev["name"])
         if fn is None: raise SystemExit(f"unknown sfx '{ev['name']}' (have: {', '.join(SFX)})")
         rng = np.random.default_rng(seed * 1000 + i)

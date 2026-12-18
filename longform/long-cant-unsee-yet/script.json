@@ -1,0 +1,381 @@
+{
+ "slug": "long-cant-unsee-yet",
+ "voice": {
+  "speed": 0.9,
+  "gap": 0.34
+ },
+ "chapters": [
+  {
+   "id": "c1_blobs",
+   "title": "A picture you can't see. Yet",
+   "lead": 0.35,
+   "music": "intro",
+   "beats": [
+    {
+     "id": "a1",
+     "say": "Look at this picture. What is it?",
+     "pause": 0.8
+    },
+    {
+     "id": "a2",
+     "say": "If all you see is black and white blobs, good. Most people do."
+    },
+    {
+     "id": "a3",
+     "say": "Keep it in mind, because I'm not going to tell you what it is. Not yet. By the end of this video, you'll see it. And you won't be able to stop seeing it.",
+     "pause": 0.4
+    },
+    {
+     "id": "b1",
+     "say": "Let me show you how it works, on a different picture. Same kind of blobs. Take a few seconds. What's in it?",
+     "pause": 0.2,
+     "music": "stare"
+    },
+    {
+     "id": "bhold",
+     "hold": 5.5
+    },
+    {
+     "id": "b2",
+     "say": "Nothing yet? Here's the original."
+    },
+    {
+     "id": "borig",
+     "hold": 3.0
+    },
+    {
+     "id": "b3",
+     "say": "And now, the same blobs again.",
+     "pause": 1.6
+    },
+    {
+     "id": "b4",
+     "say": "There it is. A teddy bear, sitting down. Now try to see only blobs, the way you did ten seconds ago.",
+     "pause": 1.4,
+     "music": "explain"
+    },
+    {
+     "id": "b5",
+     "say": "You can't. Not one pixel changed. Black is still black, white is still white. The only thing that changed is your brain."
+    },
+    {
+     "id": "b6",
+     "say": "And if you saw the bear straight away, you're in the lucky few. In one study, people recognized pictures like this only about four percent of the time. After one look at the original, eighty-three percent.",
+     "pause": 0.3
+    },
+    {
+     "id": "b7",
+     "say": "Over the next few minutes, I'll do the same thing to your ears, to a playing card you'll swear you saw, and to a song. And then, we'll come back to that first picture.",
+     "music": "calm"
+    }
+   ]
+  },
+  {
+   "id": "c2_guess",
+   "title": "Your brain sees with what it knows",
+   "music": "explain",
+   "beats": [
+    {
+     "id": "w1",
+     "say": "Pictures like these are old. In the nineteen fifties, a psychologist named Craig Mooney made faces out of pure black and white, and tested how well children and adults could see them."
+    },
+    {
+     "id": "w2",
+     "say": "Here's why they're so hard. Your eyes send your brain patches of light and dark, nothing more. And in these pictures, the edge of a shadow looks exactly like the edge of a thing. So the real outlines are broken, and the shadows draw fake ones."
+    },
+    {
+     "id": "w3",
+     "say": "To make sense of patches like that, your brain doesn't just wait for your eyes. It guesses. It sends predictions back down to the parts of your brain that see, about what's probably out there.",
+     "pause": 0.2
+    },
+    {
+     "id": "w4",
+     "say": "There's a lot of that traffic. At the relay station between your eyes and your visual cortex, only about one connection in ten comes from the eyes. The rest come from the brain itself."
+    },
+    {
+     "id": "w5",
+     "say": "When you saw the original, you handed your brain a much better guess. And you can watch it land. In that study, the researchers recorded single brain cells, and after one look at the original, the cells responded differently to the very same blobs.",
+     "pause": 0.3
+    },
+    {
+     "id": "w5b",
+     "say": "An older brain-scanning study found the same jump. Objects in two-tone pictures were recognized thirteen percent of the time before people saw the originals, and eighty-seven percent after. And the brain areas that recognize objects became more active, and more tightly linked with other areas."
+    },
+    {
+     "id": "w6",
+     "say": "And it sticks. In another study, about half of the pictures people had solved were still solved a week later, from the blobs alone."
+    },
+    {
+     "id": "w7",
+     "say": "In a third, five people with severe memory loss saw pictures like these once. Later, they could barely remember the pictures at all. But they still saw what was in them, just as well as everyone else, more than five months later.",
+     "pause": 0.3
+    },
+    {
+     "id": "w7b",
+     "say": "You know this feeling outside of pictures too. A word on a bad phone line that you only catch once someone repeats it. A face in a crowd that jumps out, once you know who you're looking for."
+    },
+    {
+     "id": "w8",
+     "say": "So one look can change what you see for months. Does the same thing work on sound?",
+     "music": "calm"
+    }
+   ]
+  },
+  {
+   "id": "c3_whistles",
+   "title": "Whistles that turn into words",
+   "music": "explain",
+   "beats": [
+    {
+     "id": "e1",
+     "say": "Here's a sound made from just three whistling tones, sliding up and down. Listen closely.",
+     "pause": 0.3,
+     "music": "silence"
+    },
+    {
+     "id": "sws1",
+     "hold": 3.2
+    },
+    {
+     "id": "e2",
+     "say": "What was that? Birds? A broken robot? Most people hear whistles.",
+     "pause": 0.4
+    },
+    {
+     "id": "e3",
+     "say": "It was a sentence. This one. Where were you a year ago?",
+     "pause": 0.5
+    },
+    {
+     "id": "e4",
+     "say": "Now listen to the whistles again.",
+     "pause": 0.2
+    },
+    {
+     "id": "sws2",
+     "hold": 3.2
+    },
+    {
+     "id": "e5",
+     "say": "Did they talk this time? For most people, the whistles suddenly say the words. And once they do, it's hard to make them stop.",
+     "music": "explain"
+    },
+    {
+     "id": "e6",
+     "say": "If you heard words both times, or never, that's normal too. Ears and speakers vary."
+    },
+    {
+     "id": "e7",
+     "say": "Sounds like this were first tested in nineteen eighty-one. Listeners who were told nothing mostly heard science fiction sounds, computer bleeps, or whistles. Told it was a sentence, many could write it down."
+    },
+    {
+     "id": "e8",
+     "say": "The whistles never changed. What changed is what your brain was listening for.",
+     "pause": 0.3
+    },
+    {
+     "id": "e8b",
+     "say": "It's the same feeling as a song lyric you've always misheard. Once you read the real words, the song often never sounds the same again.",
+     "pause": 0.2
+    },
+    {
+     "id": "e9",
+     "say": "Let's give your eyes a short break before the next one.",
+     "music": "calm"
+    },
+    {
+     "id": "brk",
+     "hold": 4.0
+    }
+   ]
+  },
+  {
+   "id": "c4_cards",
+   "title": "A card that doesn't exist",
+   "music": "explain",
+   "beats": [
+    {
+     "id": "k1",
+     "say": "Back to your eyes, but faster. I'll show you five playing cards, one at a time. Name each one, out loud if you can."
+    },
+    {
+     "id": "k2",
+     "say": "Ready? Here they come.",
+     "pause": 0.2,
+     "music": "stare"
+    },
+    {
+     "id": "deal",
+     "hold": 4.6
+    },
+    {
+     "id": "k3",
+     "say": "What was the third card?",
+     "pause": 1.4
+    },
+    {
+     "id": "k4",
+     "say": "Many people say a six of hearts. Or a six of spades. Here it is again.",
+     "music": "explain"
+    },
+    {
+     "id": "k5",
+     "say": "It's a six of spades. In red. A card that doesn't exist in a normal deck.",
+     "pause": 0.3
+    },
+    {
+     "id": "k6",
+     "say": "If you caught it, well done. Plenty of people don't, at first."
+    },
+    {
+     "id": "k7",
+     "say": "This trick comes from nineteen forty-nine. Two psychologists, Jerome Bruner and Leo Postman, showed cards like this to twenty-eight students, in flashes that started at a hundredth of a second and slowly got longer."
+    },
+    {
+     "id": "k8",
+     "say": "Normal cards were named after about thirty milliseconds. Trick cards took about four times as long. Even at a full second, about one trick card in ten was still missed."
+    },
+    {
+     "id": "k9",
+     "say": "And while they waited, people named a normal card instead. Twenty-seven of the twenty-eight did that at least once. Some saw in-between colors, like a purple six of spades.",
+     "pause": 0.3
+    },
+    {
+     "id": "k9b",
+     "say": "One student, faced with a trick card, finally gave up and said they didn't even know whether it was a card anymore.",
+     "pause": 0.2
+    },
+    {
+     "id": "k10",
+     "say": "A later study found the slowdown mostly when trick cards were mixed in with normal ones. Which makes the same point. What your brain expects gets there first."
+    },
+    {
+     "id": "k11",
+     "say": "And expecting doesn't only change what you see. It changes what you think other people can see.",
+     "music": "calm"
+    }
+   ]
+  },
+  {
+   "id": "c5_knock",
+   "title": "A song only you can hear",
+   "music": "explain",
+   "beats": [
+    {
+     "id": "r1",
+     "say": "Read this.",
+     "pause": 2.6
+    },
+    {
+     "id": "r2",
+     "say": "Hard? It says, you can read this now.",
+     "pause": 1.2
+    },
+    {
+     "id": "r3",
+     "say": "And now you can. Same broken marks. You can't make them unreadable again."
+    },
+    {
+     "id": "r4",
+     "say": "One more. I'll knock out a song on a table, just the rhythm. Try to name it.",
+     "pause": 0.2,
+     "music": "silence"
+    },
+    {
+     "id": "knock1",
+     "hold": 5.0
+    },
+    {
+     "id": "r5",
+     "say": "Any idea? Most people have none.",
+     "pause": 0.6
+    },
+    {
+     "id": "r6",
+     "say": "It was happy birthday. Listen again.",
+     "pause": 0.2
+    },
+    {
+     "id": "knock2",
+     "hold": 5.0
+    },
+    {
+     "id": "r7",
+     "say": "Now you can almost hear the tune, can't you? It feels obvious. A minute ago, it wasn't.",
+     "music": "explain"
+    },
+    {
+     "id": "r8",
+     "say": "In a study at Stanford in nineteen ninety, students tapped well-known songs, like happy birthday, and other students tried to name them. The tappers expected about half to be guessed. Out of a hundred and twenty songs, the listeners got three."
+    },
+    {
+     "id": "r9",
+     "say": "The tappers heard the tune in their heads the whole time. They couldn't imagine hearing only knocks. Researchers call this the curse of knowledge. Once you know something, it's very hard to imagine not knowing it.",
+     "pause": 0.3
+    },
+    {
+     "id": "r9b",
+     "say": "There's a twin of this for events. In a classic study from nineteen seventy-five, people who were told how a historical event turned out judged that outcome as more likely than people who weren't told. And they didn't realize the knowledge had changed their judgment. It's called hindsight bias. Once you know the ending, it looks obvious all along.",
+     "pause": 0.3
+    },
+    {
+     "id": "r10",
+     "say": "It's the same thing your brain did with the blobs, the whistles and the card. What you know doesn't sit on top of what you sense. It goes into it.",
+     "music": "calm"
+    }
+   ]
+  },
+  {
+   "id": "c6_unsee",
+   "title": "You can't go back",
+   "tail": 1.3,
+   "music": "calm",
+   "beats": [
+    {
+     "id": "z1",
+     "say": "So here's what all of this shares. What you see and hear isn't a recording. Your brain builds it, from what reaches your eyes and ears, and from everything it already knows."
+    },
+    {
+     "id": "z2",
+     "say": "Most of the time, that makes you fast. You recognize a friend in the dark, and a word in a noisy room."
+    },
+    {
+     "id": "z3",
+     "say": "But once your brain has a good guess, it doesn't give it back. That's why you can't unsee it.",
+     "pause": 0.4
+    },
+    {
+     "id": "z3b",
+     "say": "And that's not a flaw. It's how seeing works. The blobs didn't change, the whistles didn't change, and the knocks didn't change. Every time, the new part was in you."
+    },
+    {
+     "id": "z4",
+     "say": "Which brings us back to the first picture. Look at it now.",
+     "music": "finale"
+    },
+    {
+     "id": "zhold",
+     "hold": 4.0
+    },
+    {
+     "id": "z5",
+     "say": "For many people, it's suddenly there. An elephant. Trunk down, facing left.",
+     "pause": 0.4
+    },
+    {
+     "id": "z6",
+     "say": "I never told you. But you did see it. During the short break, a few minutes ago. The same picture, in color. One look was enough, and that kind of learning can last for months.",
+     "pause": 0.4
+    },
+    {
+     "id": "z7",
+     "say": "If it still looks like blobs, look for the trunk on the left. Once you find it, you won't lose it."
+    },
+    {
+     "id": "z8",
+     "say": "Now try to see only blobs, the way you did at the start. You can't."
+    }
+   ]
+  }
+ ]
+}
