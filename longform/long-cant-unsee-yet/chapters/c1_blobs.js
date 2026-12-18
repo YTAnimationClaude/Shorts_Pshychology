@@ -207,7 +207,7 @@ export default function build(ctx) {
   };
   mkBar(860, 4, C.coral, 'BEFORE', cue('b6:four') - 0.15, cue('b6:people') - 0.1);
   mkBar(1200, 83, C.sun, 'AFTER', cue('b6:eighty-three') - 0.15, cue('b6:After') - 0.1);
-  const afterL = label(bars, 'after one look\nat the original', { x: 1580, y: 470, size: 48, color: C.paper, cls: 't-body', width: 420 });
+  const afterL = label(bars, 'after a look or two\nat the original', { x: 1580, y: 470, size: 48, color: C.paper, cls: 't-body', width: 420 });
   fx.in(tl, afterL, cue('b6:look') - 0.15);
   fx.out(tl, bars, B7 - 0.3, { y: 0 }); fx.out(tl, Bp.wrap, B7 - 0.3);
 

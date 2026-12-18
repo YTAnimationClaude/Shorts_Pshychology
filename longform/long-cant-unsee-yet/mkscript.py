@@ -11,7 +11,7 @@ ch = []
 ch.append({"id": "c1_blobs", "title": "A picture you can't see. Yet", "lead": 0.35, "music": "intro", "beats": [
  S("a1", "Look at this picture. What is it?", pause=0.8),
  S("a2", "If all you see is black and white blobs, good. Most people do."),
- S("a3", "Keep it in mind, because I'm not going to tell you what it is. Not yet. By the end of this video, you'll see it. And you won't be able to stop seeing it.", pause=0.4),
+ S("a3", "Keep it in mind, because I'm not going to tell you what it is. Not yet. By the end of this video, you'll see it. And most likely, you won't be able to stop seeing it.", pause=0.4),
  S("b1", "Let me show you how it works, on a different picture. Same kind of blobs. Take a few seconds. What's in it?", pause=0.2, music="stare"),
  H("bhold", 5.5),
  S("b2", "Nothing yet? Here's the original."),
@@ -19,17 +19,17 @@ ch.append({"id": "c1_blobs", "title": "A picture you can't see. Yet", "lead": 0.
  S("b3", "And now, the same blobs again.", pause=1.6),
  S("b4", "There it is. A teddy bear, sitting down. Now try to see only blobs, the way you did ten seconds ago.", pause=1.4, music="explain"),
  S("b5", "You can't. Not one pixel changed. Black is still black, white is still white. The only thing that changed is your brain."),
- S("b6", "And if you saw the bear straight away, you're in the lucky few. In one study, people recognized pictures like this only about four percent of the time. After one look at the original, eighty-three percent.", pause=0.3),
+ S("b6", "And if you saw the bear straight away, you're in the lucky few. In one study, people recognized pictures like this only about four percent of the time. After a look or two at the original, eighty-three percent.", pause=0.3),
  S("b7", "Over the next few minutes, I'll do the same thing to your ears, to a playing card you'll swear you saw, and to a song. And then, we'll come back to that first picture.", music="calm"),
 ]})
 
 # ---------------------------------------------------------------- 2. why: the brain sees with what it knows
 ch.append({"id": "c2_guess", "title": "Your brain sees with what it knows", "music": "explain", "beats": [
  S("w1", "Pictures like these are old. In the nineteen fifties, a psychologist named Craig Mooney made faces out of pure black and white, and tested how well children and adults could see them."),
- S("w2", "Here's why they're so hard. Your eyes send your brain patches of light and dark, nothing more. And in these pictures, the edge of a shadow looks exactly like the edge of a thing. So the real outlines are broken, and the shadows draw fake ones."),
+ S("w2", "Here's why they're so hard. From a picture like this, your eyes send your brain patches of light and dark, nothing more. And in these pictures, the edge of a shadow looks exactly like the edge of a thing. So the real outlines are broken, and the shadows draw fake ones."),
  S("w3", "To make sense of patches like that, your brain doesn't just wait for your eyes. It guesses. It sends predictions back down to the parts of your brain that see, about what's probably out there.", pause=0.2),
- S("w4", "There's a lot of that traffic. At the relay station between your eyes and your visual cortex, only about one connection in ten comes from the eyes. The rest come from the brain itself."),
- S("w5", "When you saw the original, you handed your brain a much better guess. And you can watch it land. In that study, the researchers recorded single brain cells, and after one look at the original, the cells responded differently to the very same blobs.", pause=0.3),
+ S("w4", "There's a lot of that traffic. At the relay station between your eyes and your visual cortex, at most one connection in ten comes from the eyes. The rest come from the brain itself."),
+ S("w5", "When you saw the original, you handed your brain a much better guess. And you can watch it land. In that study, the researchers recorded single brain cells, and after a look or two at the original, the cells responded differently to the very same blobs.", pause=0.3),
  S("w5b", "An older brain-scanning study found the same jump. Objects in two-tone pictures were recognized thirteen percent of the time before people saw the originals, and eighty-seven percent after. And the brain areas that recognize objects became more active, and more tightly linked with other areas."),
  S("w6", "And it sticks. In another study, about half of the pictures people had solved were still solved a week later, from the blobs alone."),
  S("w7", "In a third, five people with severe memory loss saw pictures like these once. Later, they could barely remember the pictures at all. But they still saw what was in them, just as well as everyone else, more than five months later.", pause=0.3),
@@ -47,7 +47,7 @@ ch.append({"id": "c3_whistles", "title": "Whistles that turn into words", "music
  H("sws2", 3.2),
  S("e5", "Did they talk this time? For most people, the whistles suddenly say the words. And once they do, it's hard to make them stop.", music="explain"),
  S("e6", "If you heard words both times, or never, that's normal too. Ears and speakers vary."),
- S("e7", "Sounds like this were first tested in nineteen eighty-one. Listeners who were told nothing mostly heard science fiction sounds, computer bleeps, or whistles. Told it was a sentence, many could write it down."),
+ S("e7", "Sounds like this were first tested in nineteen eighty-one. Listeners who were told nothing often heard science fiction sounds, computer bleeps, or whistles. Told it was a sentence, many could write it down."),
  S("e8", "The whistles never changed. What changed is what your brain was listening for.", pause=0.3),
  S("e8b", "It's the same feeling as a song lyric you've always misheard. Once you read the real words, the song often never sounds the same again.", pause=0.2),
  S("e9", "Let's give your eyes a short break before the next one.", music="calm"),
@@ -66,8 +66,8 @@ ch.append({"id": "c4_cards", "title": "A card that doesn't exist", "music": "exp
  S("k7", "This trick comes from nineteen forty-nine. Two psychologists, Jerome Bruner and Leo Postman, showed cards like this to twenty-eight students, in flashes that started at a hundredth of a second and slowly got longer."),
  S("k8", "Normal cards were named after about thirty milliseconds. Trick cards took about four times as long. Even at a full second, about one trick card in ten was still missed."),
  S("k9", "And while they waited, people named a normal card instead. Twenty-seven of the twenty-eight did that at least once. Some saw in-between colors, like a purple six of spades.", pause=0.3),
- S("k9b", "One student, faced with a trick card, finally gave up and said they didn't even know whether it was a card anymore.", pause=0.2),
- S("k10", "A later study found the slowdown mostly when trick cards were mixed in with normal ones. Which makes the same point. What your brain expects gets there first."),
+ S("k9b", "One student, faced with a trick card, gave up guessing: they weren't sure whether it was a spade or a heart, and said it didn't even look like a card anymore.", pause=0.2),
+ S("k10", "A later study found the slowdown mostly when trick cards were mixed in with normal ones. That still fits the idea. What your brain expects gets there first."),
  S("k11", "And expecting doesn't only change what you see. It changes what you think other people can see.", music="calm"),
 ]})
 

@@ -246,7 +246,7 @@ export default function build(ctx) {
   fx.in(tl, ins.wrap, cue('z6:color') - 0.2, { from: 0.85, y: 20 }); ctx.sfx('swish', cue('z6:color') - 0.2, { gain: 0.35 });
   const one = keyPhrase(ui, 'One *look*', { x: RX, y: 690, size: 84 });
   fx.in(tl, one, cue('z6:One') - 0.12);
-  const mon = label(ui, 'lasts months', { x: RX, y: 800, size: 52, color: C.paper, cls: 't-body' });
+  const mon = label(ui, 'can last months', { x: RX, y: 800, size: 52, color: C.paper, cls: 't-body' });
   fx.in(tl, mon, cue('z6:last') - 0.12);
   for (const n of [ins.wrap, one, mon]) fx.out(tl, n, Z7 - 0.3);
 

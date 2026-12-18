@@ -22,7 +22,7 @@
     },
     {
      "id": "a3",
-     "say": "Keep it in mind, because I'm not going to tell you what it is. Not yet. By the end of this video, you'll see it. And you won't be able to stop seeing it.",
+     "say": "Keep it in mind, because I'm not going to tell you what it is. Not yet. By the end of this video, you'll see it. And most likely, you won't be able to stop seeing it.",
      "pause": 0.4
     },
     {
@@ -60,7 +60,7 @@
     },
     {
      "id": "b6",
-     "say": "And if you saw the bear straight away, you're in the lucky few. In one study, people recognized pictures like this only about four percent of the time. After one look at the original, eighty-three percent.",
+     "say": "And if you saw the bear straight away, you're in the lucky few. In one study, people recognized pictures like this only about four percent of the time. After a look or two at the original, eighty-three percent.",
      "pause": 0.3
     },
     {
@@ -81,7 +81,7 @@
     },
     {
      "id": "w2",
-     "say": "Here's why they're so hard. Your eyes send your brain patches of light and dark, nothing more. And in these pictures, the edge of a shadow looks exactly like the edge of a thing. So the real outlines are broken, and the shadows draw fake ones."
+     "say": "Here's why they're so hard. From a picture like this, your eyes send your brain patches of light and dark, nothing more. And in these pictures, the edge of a shadow looks exactly like the edge of a thing. So the real outlines are broken, and the shadows draw fake ones."
     },
     {
      "id": "w3",
@@ -90,11 +90,11 @@
     },
     {
      "id": "w4",
-     "say": "There's a lot of that traffic. At the relay station between your eyes and your visual cortex, only about one connection in ten comes from the eyes. The rest come from the brain itself."
+     "say": "There's a lot of that traffic. At the relay station between your eyes and your visual cortex, at most one connection in ten comes from the eyes. The rest come from the brain itself."
     },
     {
      "id": "w5",
-     "say": "When you saw the original, you handed your brain a much better guess. And you can watch it land. In that study, the researchers recorded single brain cells, and after one look at the original, the cells responded differently to the very same blobs.",
+     "say": "When you saw the original, you handed your brain a much better guess. And you can watch it land. In that study, the researchers recorded single brain cells, and after a look or two at the original, the cells responded differently to the very same blobs.",
      "pause": 0.3
     },
     {
@@ -166,7 +166,7 @@
     },
     {
      "id": "e7",
-     "say": "Sounds like this were first tested in nineteen eighty-one. Listeners who were told nothing mostly heard science fiction sounds, computer bleeps, or whistles. Told it was a sentence, many could write it down."
+     "say": "Sounds like this were first tested in nineteen eighty-one. Listeners who were told nothing often heard science fiction sounds, computer bleeps, or whistles. Told it was a sentence, many could write it down."
     },
     {
      "id": "e8",
@@ -242,12 +242,12 @@
     },
     {
      "id": "k9b",
-     "say": "One student, faced with a trick card, finally gave up and said they didn't even know whether it was a card anymore.",
+     "say": "One student, faced with a trick card, gave up guessing: they weren't sure whether it was a spade or a heart, and said it didn't even look like a card anymore.",
      "pause": 0.2
     },
     {
      "id": "k10",
-     "say": "A later study found the slowdown mostly when trick cards were mixed in with normal ones. Which makes the same point. What your brain expects gets there first."
+     "say": "A later study found the slowdown mostly when trick cards were mixed in with normal ones. That still fits the idea. What your brain expects gets there first."
     },
     {
      "id": "k11",
