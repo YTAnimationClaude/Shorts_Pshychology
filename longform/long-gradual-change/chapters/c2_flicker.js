@@ -67,7 +67,8 @@ export default function build(ctx) {
   const k2 = keyPhrase(world, '*Find* it', { x: 860, y: 820, size: 92 }); fx.in(tl, k2, cue('f1:Find') - 0.05);
   lobe.lookTo(tl, cue('f1:Two'), -1, -0.3); lobe.lookTo(tl, cue('f1:gray'), -0.6, -0.3); lobe.blink(tl, cue('f1:them'));
   lobe.surprise(tl, cue('f1:different') - 0.1, 0.6); lobe.lookTo(tl, cue('f1:Find'), 0, 0);
-  for (const n of [i1, i2, i3, lA, lG, lB, k2]) fx.out(tl, n, cue('fh1') - 0.95);
+  for (const n of [i1, i2, i3, lA, lG, lB]) fx.out(tl, n, cue('fh1') - 0.95);
+  fx.out(tl, k2, Math.max(cue('f1:Find') + 0.3, cue('fh1') - 0.95));   // the paid voice runs straight into the hold: never exit before entering
   fx.out(tl, lobe, cue('fh1') - 0.95);
 
   // ------------------------------------------------------------ fh1-fh2 (+f2), f3, f4-fh3: the street
@@ -212,7 +213,7 @@ export default function build(ctx) {
   const splC = canvas2d(world); { const R = ctx.rng('f7'); [[520, 330, 40], [1420, 360, 34], [600, 700, 30], [1350, 690, 44], [960, 760, 26]].forEach(([x, y, r], k) => splash(splC.g, x, y, r, k % 2 ? 'rgba(228,222,210,.85)' : 'rgba(150,160,200,.85)', R)); }
   gsap.set(splC.cv, { autoAlpha: 0 }); tl.to(splC.cv, { autoAlpha: 1, duration: 0.2 }, cue('f7:few') - 0.1);
   ctx.sfx('drop', cue('f7:few') - 0.05, { gain: 0.35 });
-  fx.out(tl, kSp, cue('mh') - 0.95); fx.fadeOut(tl, splC.cv, cue('mh') - 0.95, 0.25);
+  fx.out(tl, kSp, Math.max(cue('f7:splashes') + 0.35, cue('mh') - 0.95)); fx.fadeOut(tl, splC.cv, cue('mh') - 0.95, 0.25);
 
   // ------------------------------------------------------------ mh-m1: the house front, splashes at every switch
   const hs = picCard(stim, HOUSE);
