@@ -82,7 +82,7 @@ SCENES.A = {
 // B: a teddy bear sitting, facing us (solved on the spot in chapter 1)
 SCENES.B = {
   cam: { pos: v(0.5, 1.7, -4.4), at: v(0, 1.15, 0), fov: 0.46 },
-  sun: norm(v(-0.8, 0.55, -0.25)), leaf: { scale: 1.0, cut: 0.5, soft: 0.05, seed: 31 }, wall: 1.6, wallAlbedo: 1.15,
+  sun: norm(v(-0.8, 0.55, -0.25)), leaf: { scale: 1.0, cut: 0.5, soft: 0.05, seed: 67 }, wall: 1.6, wallAlbedo: 1.28,
   object(p) {
     let d = sdEll(p, v(0, 0.85, 0), v(0.62, 0.72, 0.5));                     // body
     d = smin(d, sdSphere(p, v(0, 1.82, -0.05), 0.5), 0.18);                   // head
@@ -168,7 +168,7 @@ function blur(src, w, h, r) {
   return a;
 }
 const blurCache = {};
-function blurred(pic, r) { const k = pic.lum.length + ':' + r + ':' + pic.lum[1234]; return blurCache[k] || (blurCache[k] = blur(pic.lum, pic.w, pic.h, r)); }
+function blurred(name, pic, r) { const k = name + ':' + r; return blurCache[k] || (blurCache[k] = blur(pic.lum, pic.w, pic.h, r)); }
 
 function sample(arr, w, h, fx, fy) {   // bilinear
   const x = clamp(fx, 0, w - 1.001), y = clamp(fy, 0, h - 1.001), i = Math.floor(x), j = Math.floor(y), a = x - i, b = y - j;
@@ -183,7 +183,7 @@ const bufCache = new Map();
 function buffers(name, pic, size, level, blurR) {
   const key = `${name}|${size}|${level}|${blurR}`;
   if (bufCache.has(key)) return bufCache.get(key);
-  const bl = blurred(pic, blurR);
+  const bl = blurred(name, pic, blurR);
   const two = new OffscreenCanvas(size, size), col = new OffscreenCanvas(size, size);
   const it = new ImageData(size, size), ic = new ImageData(size, size);
   const S = SCENES[name]; const pal = {}; for (const k in S.colours) pal[k] = S.colours[k].map(hex);

@@ -103,7 +103,7 @@ def render_sfx(events, duration, seed=1):
             w, sr = sf.read(Path(__file__).resolve().parent.parent / os.environ.get("LF_VIDEO", "video") / "audio" / (ev["name"][5:] + ".wav"), dtype="float32")
             if w.ndim > 1: w = w.mean(1)
             assert sr == SR, f"{ev['name']}: {sr} Hz, need {SR}"
-            x = _st(w / (np.abs(w).max() + 1e-9) * 10 ** (-6 / 20) * ev.get("gain", 1.0), ev.get("pan", 0.0))
+            x = _st(w / (np.abs(w).max() + 1e-9) * 10 ** (6 / 20) * ev.get("gain", 1.0), ev.get("pan", 0.0))   # +6 dBFS before the SFX bus (about -13 dB): lands near the voice level
             i0 = max(0, int(ev["t"] * SR)); i1 = min(len(out), i0 + len(x)); out[i0:i1] += x[: i1 - i0]; continue
         fn = SFX.get(ev["name"])
         if fn is None: raise SystemExit(f"unknown sfx '{ev['name']}' (have: {', '.join(SFX)})")
