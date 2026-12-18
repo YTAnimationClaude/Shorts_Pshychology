@@ -64,7 +64,7 @@ export default function build(ctx) {
   gsap.set(spark, { autoAlpha: 0, svgOrigin: '1160 330' });
   tl.fromTo(spark, { autoAlpha: 1, scale: 0.6 }, { autoAlpha: 0, scale: 1.3, duration: 0.6, ease: 'power2.out', immediateRender: false }, cue('k1:hit'));
   ctx.sfx('tick', cue('k1:hit'), { gain: 0.5 });
-  const p1 = label(world, '+1', { x: 1290, y: 300, size: 96, color: C.sun, cls: 't-display' }); fx.in(tl, p1, cue('k1:hit'));
+  const p1 = label(world, 'HIT', { x: 1290, y: 300, size: 96, color: C.sun, cls: 't-display' }); fx.in(tl, p1, cue('k1:hit'));
   const lT = label(world, 'touch!', { x: 1290, y: 390, size: 48, color: C.sun, cls: 't-mono' }); fx.in(tl, lT, cue('k1:edge') - 0.05);
   const lI = label(world, 'ignore', { x: 560, y: 640, size: 48, color: C.cyan, cls: 't-mono' }); fx.in(tl, lI, cue('k1:Ignore') - 0.1);
   tl.to(dC, { autoAlpha: 0.45, duration: 0.3 }, cue('k1:Ignore'));

@@ -85,9 +85,9 @@ export default function build(ctx) {
   tl.to(lobe, { autoAlpha: 1, duration: 0.4, ease: 'none' }, MG + MGD - 0.2);
   lobe.lookTo(tl, MG + 0.5, 1, -0.4); lobe.blink(tl, RH + 1.5); lobe.lookTo(tl, RH + 2.5, 1, -0.1); lobe.blink(tl, RHE - 0.6);
   lobe.lookTo(tl, cue('r5:didn\'t') - 0.1, 0, 0.05); lobe.blink(tl, cue('r5:asked'));
-  lobe.lookTo(tl, cue('r5:watched') - 0.1, 1, 0.05); lobe.squint(tl, cue('r5:filled'), 1.0, 0.35);
+  lobe.lookTo(tl, cue('r5:watched') - 0.1, 1, 0.05); lobe.squint(tl, cue('r5:never'), 1.0, 0.35);
   lobe.lookTo(tl, cue('r6') - 0.1, 0, 0); lobe.blink(tl, cue('r6:checking') + 0.4);
-  lobe.lookTo(tl, cue('r6:only') - 0.1, 1, 0.05); lobe.blink(tl, cue('r7') + 0.2);
+  lobe.lookTo(tl, cue('r6:mostly') - 0.1, 1, 0.05); lobe.blink(tl, cue('r7') + 0.2);
 
   // ------------------------------------------------------------ r1-r2: did it change? it didn't
   const q = headline(world, '*?*', { x: 760, y: 420, size: 180, width: 200 }); fx.in(tl, q, cue('r1:Did') - 0.1); fx.out(tl, q, cue('r2') - 0.1);
@@ -118,8 +118,8 @@ export default function build(ctx) {
   tl.to(br, { opacity: 0.9, duration: 0.3 }, cue('r5:whole') - 0.15); tl.to(br, { opacity: 0, duration: 0.25 }, cue("r5:didn't") - 0.1);
   const lW = label(ui, 'the whole shelf', { x: 1290, y: 880, size: 52, color: C.cyan, cls: 't-body' }); fx.in(tl, lW, cue('r5:whole') - 0.1); fx.out(tl, lW, cue("r5:didn't") - 0.1);
   mugRing(cue('r5:watched') - 0.2, cue('r6') - 0.2);
-  kp('You watched the *mug*', cue('r5:watched') - 0.1, cue('r5:filled') - 0.2);
-  kp('Filled in the *rest*', cue('r5:filled') - 0.1, cue('r6') - 0.2);
+  kp('You watched the *mug*', cue('r5:watched') - 0.1, cue('r5:never') - 0.2);
+  kp('Never *checked*', cue('r5:never') - 0.1, cue('r6') - 0.2);
   const rec = el('div', 'abs'); ui.appendChild(rec);
   const recT = label(rec, 'REC', { x: 556, y: 300, size: 64, color: C.coral, cls: 't-mono' });
   const recS = svgLayer(rec); recS.appendChild(svg('circle', { cx: 450, cy: 300, r: 20, fill: C.coral }));
@@ -128,7 +128,7 @@ export default function build(ctx) {
   fx.out(tl, rec, cue('r7') - 0.2);
   kp('Seeing is *checking*', cue('r6:checking') - 0.12, cue('r7') - 0.2);
   ctx.sfx('thud', cue("r6:It's") - 0.15, { gain: 0.35 });
-  mugRing(cue('r6:only') - 0.15, cue('r7') - 0.25);
+  mugRing(cue('r6:mostly') - 0.15, cue('r7') - 0.25);
 
   // ------------------------------------------------------------ r7: the echo of frame 0
   mugRing(cue('r7:mug') - 0.35, null);

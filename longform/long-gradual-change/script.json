@@ -359,12 +359,12 @@
     },
     {
      "id": "r5",
-     "say": "If you caught them, you were watching the whole shelf. If you didn't, you did exactly what I asked. You watched the mug, and your brain filled in the rest with what it already expected.",
+     "say": "If you caught them, you were watching the whole shelf. If you didn't, you did exactly what I asked. You watched the mug, and your brain never checked the rest.",
      "pause": 0.3
     },
     {
      "id": "r6",
-     "say": "Seeing isn't a recording. It's checking. And your brain only checks what you ask it to."
+     "say": "Seeing isn't a recording. It's checking. And your brain mostly checks what you're paying attention to."
     },
     {
      "id": "r7",

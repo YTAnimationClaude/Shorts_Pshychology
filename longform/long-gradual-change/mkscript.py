@@ -95,8 +95,8 @@ ch.append({"id": "c6_shelf", "title": "The shelf", "tail": 1.3, "music": "tensio
  S("r3", "The plant grew. The sky in the picture turned to sunset. And the little clock is gone."),
  S("r4", "All three changed slowly, the whole video, every time you looked at this shelf. Here's the whole thing again, sped up.", pause=0.2),
  H("rh", 5.0),
- S("r5", "If you caught them, you were watching the whole shelf. If you didn't, you did exactly what I asked. You watched the mug, and your brain filled in the rest with what it already expected.", pause=0.3),
- S("r6", "Seeing isn't a recording. It's checking. And your brain only checks what you ask it to."),
+ S("r5", "If you caught them, you were watching the whole shelf. If you didn't, you did exactly what I asked. You watched the mug, and your brain never checked the rest.", pause=0.3),
+ S("r6", "Seeing isn't a recording. It's checking. And your brain mostly checks what you're paying attention to."),
  S("r7", "So keep an eye on that mug."),
 ]})
 
