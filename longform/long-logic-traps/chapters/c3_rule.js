@@ -201,11 +201,11 @@ export default function build(ctx) {
   const sensible = label(world, 'SENSIBLE…\nUNTIL THE RULE\nIS BIGGER', { x: 1410, y: 400, size: 52, width: 560, color: C.paper });
   fx.in(tl, sensible, cue('r9:sensible', 0.71) - 0.1);
   const brAt = cue('r9:broader', 0.9) - 0.1;
-  const outDot = svg('circle', { cx: 930, cy: 405, r: 26, fill: C.sun }); D.appendChild(outDot);
+  const outDot = svg('circle', { cx: 895, cy: 415, r: 26, fill: C.sun }); D.appendChild(outDot);
   gsap.set(outDot, { opacity: 0 }); tl.fromTo(outDot, { opacity: 0, attr: { r: 6 } }, { opacity: 1, attr: { r: 26 }, duration: 0.35, ease: 'back.out(2)', immediateRender: false }, brAt);
-  const pr = svg('circle', { cx: 930, cy: 405, r: 26, fill: 'none', stroke: C.sun, 'stroke-width': 6, opacity: 0 }); D.appendChild(pr);
+  const pr = svg('circle', { cx: 895, cy: 415, r: 26, fill: 'none', stroke: C.sun, 'stroke-width': 6, opacity: 0 }); D.appendChild(pr);
   tl.fromTo(pr, { attr: { r: 26 }, opacity: 0.9 }, { attr: { r: 90 }, opacity: 0, duration: 0.7, ease: 'power2.out', immediateRender: false }, brAt + 0.15);
-  const l123 = label(world, '1 2 3', { x: 930, y: 340, size: 60, color: C.sun, cls: 't-display' });
+  const l123 = label(world, '1, 2, 3', { x: 880, y: 350, size: 60, color: C.sun, cls: 't-display' });
   fx.in(tl, l123, brAt + 0.05);
   tl.to(big, { attr: { fill: 'rgba(61,220,255,.08)' }, duration: 0.5 }, brAt + 0.2);
   ctx.sfx('ding', brAt + 0.05, { gain: 0.5 });
