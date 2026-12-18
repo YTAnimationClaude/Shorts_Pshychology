@@ -1,0 +1,133 @@
+{
+ "transcript": {
+  "script_words": 1344,
+  "heard_words": 1338,
+  "match": 0.9851,
+  "diffs": [
+   {
+    "script": "twelve",
+    "heard": "12",
+    "context": "photos change slowly over"
+   },
+   {
+    "script": "four hundred",
+    "heard": "400",
+    "context": "a newer study over"
+   },
+   {
+    "script": "eleven",
+    "heard": "11",
+    "context": "about took people about"
+   },
+   {
+    "script": "forty",
+    "heard": "40",
+    "context": "changes went unseen through"
+   },
+   {
+    "script": "would",
+    "heard": "did",
+    "context": "by a different actor"
+   },
+   {
+    "script": "caf",
+    "heard": "cafe",
+    "context": "meeting someone at a"
+   },
+   {
+    "script": "is",
+    "heard": "was",
+    "context": "knew what this video"
+   },
+   {
+    "script": "forty",
+    "heard": "40",
+    "context": "this in one study"
+   },
+   {
+    "script": "ten",
+    "heard": "10",
+    "context": "scarf vanished of the"
+   },
+   {
+    "script": "nine",
+    "heard": "9",
+    "context": "the vanishing scarf about"
+   },
+   {
+    "script": "ten",
+    "heard": "10",
+    "context": "scarf about nine in"
+   },
+   {
+    "script": "twelve",
+    "heard": "12",
+    "context": "you get it was"
+   },
+   {
+    "script": "ninety four percent",
+    "heard": "94",
+    "context": "color people were counting"
+   },
+   {
+    "script": "ball game",
+    "heard": "ballgame",
+    "context": "suit walks through a"
+   },
+   {
+    "script": "twenty three",
+    "heard": "23",
+    "context": "for a different one"
+   },
+   {
+    "script": "twenty six",
+    "heard": "26",
+    "context": "one twenty three of"
+   },
+   {
+    "script": "twenty",
+    "heard": "20",
+    "context": "in plain view of"
+   }
+  ]
+ },
+ "file": {
+  "path": "/home/user/Shorts_Pshychology/longform/long-gradual-change/out/long-gradual-change.mp4",
+  "size_mb": 142.8,
+  "duration": 563.733333,
+  "streams": [
+   {
+    "codec_name": "h264",
+    "width": 1920,
+    "height": 1080,
+    "pix_fmt": "yuv420p",
+    "color_range": "tv",
+    "color_space": "bt709",
+    "r_frame_rate": "60/1"
+   },
+   {
+    "codec_name": "aac",
+    "sample_rate": "48000",
+    "channels": 2,
+    "r_frame_rate": "0/0"
+   }
+  ]
+ },
+ "loudness": {
+  "lufs": -14.02,
+  "true_peak": -1.06,
+  "lra": 5.5
+ },
+ "flash": {
+  "frames": 33824,
+  "fps": 60.0,
+  "large_luminance_transitions": 2,
+  "max_opposing_changes_in_1s": 1,
+  "at": 256.27,
+  "pass": true,
+  "transition_times": [
+   256.27,
+   257.23
+  ]
+ }
+}

@@ -1,0 +1,600 @@
+1
+00:00:00,350 --> 00:00:03,490
+Something in this video is changing. Right now,
+
+2
+00:00:03,510 --> 00:00:06,880
+while you watch. And I bet you won't see it.
+
+3
+00:00:06,910 --> 00:00:10,500
+No tricks. It changes slowly, in plain sight,
+
+4
+00:00:10,610 --> 00:00:12,620
+and at the end I'll show you the proof.
+
+5
+00:00:13,370 --> 00:00:17,720
+This is my shelf. Do me a favor. Keep an eye on the yellow mug.
+
+6
+00:00:17,910 --> 00:00:19,520
+I'll ask you about it at the end.
+
+7
+00:00:19,890 --> 00:00:22,660
+Until then, five tests on your own eyes.
+
+8
+00:00:22,950 --> 00:00:25,450
+Each one hides a change in a different way,
+
+9
+00:00:25,470 --> 00:00:28,870
+and each one tells you something about how your brain decides what
+
+10
+00:00:28,890 --> 00:00:30,860
+you see. Here's the first.
+
+11
+00:00:31,590 --> 00:00:34,500
+Something in this picture is changing, right now.
+
+12
+00:00:34,790 --> 00:00:35,380
+Find it.
+
+13
+00:00:46,560 --> 00:00:47,265
+Got it?
+
+14
+00:00:48,175 --> 00:00:51,425
+Here's the picture from the start, and here it is now.
+
+15
+00:00:51,715 --> 00:00:55,525
+The whole hill changed color. From green to purple.
+
+16
+00:00:55,895 --> 00:00:58,945
+If you caught it, nice. You were hunting for it.
+
+17
+00:00:59,115 --> 00:01:01,095
+Plenty of people search the whole time,
+
+18
+00:01:01,115 --> 00:01:02,145
+and miss it.
+
+19
+00:01:02,355 --> 00:01:05,445
+In one study, people watched photos change slowly,
+
+20
+00:01:05,475 --> 00:01:08,445
+over twelve seconds, while they searched for the change.
+
+21
+00:01:08,615 --> 00:01:12,145
+For slow color changes, they missed about two out of three.
+
+22
+00:01:12,335 --> 00:01:16,215
+The same changes made in an instant? They caught more than nine in
+
+23
+00:01:16,235 --> 00:01:16,825
+ten.
+
+24
+00:01:17,075 --> 00:01:20,815
+In a newer study, over four hundred people kept their eyes on the
+
+25
+00:01:20,835 --> 00:01:24,775
+center of a video while a big patch right in the middle slowly changed
+
+26
+00:01:24,795 --> 00:01:28,005
+color. Only about three in a hundred noticed.
+
+27
+00:01:28,435 --> 00:01:32,885
+Here's why. Normally, a change comes with a tiny jolt of motion,
+
+28
+00:01:32,915 --> 00:01:35,705
+and that jolt pulls your eyes straight to it.
+
+29
+00:01:35,795 --> 00:01:39,555
+A slow change never makes that jolt. Nothing tells your eyes where
+
+30
+00:01:39,575 --> 00:01:40,225
+to go.
+
+31
+00:01:40,495 --> 00:01:43,925
+So what if we take that jolt away from a fast change?
+
+32
+00:01:45,065 --> 00:01:50,200
+Test two. Two versions of one picture, with a short gray blink between
+
+33
+00:01:50,220 --> 00:01:53,790
+them. One big thing is different. Find it.
+
+34
+00:02:06,080 --> 00:02:08,105
+Still looking? Keep going.
+
+35
+00:02:14,435 --> 00:02:18,105
+Here it is. The big tree behind the houses was there,
+
+36
+00:02:18,335 --> 00:02:21,565
+then gone, then back again. The whole time.
+
+37
+00:02:22,135 --> 00:02:25,225
+Now watch the same two pictures without the gray blink.
+
+38
+00:02:29,130 --> 00:02:33,290
+Instant. Without the blink, the change jumps out at you as a little
+
+39
+00:02:33,310 --> 00:02:36,710
+flicker of motion. The blink covers that flicker,
+
+40
+00:02:36,730 --> 00:02:39,920
+so your brain has to search the picture piece by piece.
+
+41
+00:02:40,390 --> 00:02:43,740
+Try one more. Same kind of picture, a different change.
+
+42
+00:02:43,910 --> 00:02:46,700
+But this time, a hint. Watch the boat.
+
+43
+00:02:52,070 --> 00:02:56,750
+Easy, right? The sail changed color. When your attention is already
+
+44
+00:02:56,770 --> 00:02:59,320
+on the right spot, the change is obvious.
+
+45
+00:03:00,170 --> 00:03:01,880
+Attention is what does the comparing.
+
+46
+00:03:02,370 --> 00:03:05,990
+In the classic version of this test, changes to things nobody in the
+
+47
+00:03:06,010 --> 00:03:09,510
+scene cared about took people about eleven seconds to find,
+
+48
+00:03:09,530 --> 00:03:12,220
+on average. Some took close to a minute.
+
+49
+00:03:12,670 --> 00:03:15,820
+Without the blink, they found them in under a second.
+
+50
+00:03:16,630 --> 00:03:20,220
+Test three. No blink this time. Just a few splashes.
+
+51
+00:03:29,710 --> 00:03:30,880
+Did anything change?
+
+52
+00:03:31,890 --> 00:03:34,580
+The window on the left was there, then gone,
+
+53
+00:03:34,810 --> 00:03:37,720
+then back. Every time the splashes landed.
+
+54
+00:03:38,150 --> 00:03:41,590
+The splashes never touched the window. They just gave your eyes something
+
+55
+00:03:41,610 --> 00:03:46,830
+else to jump to. In one study, splashes like these hid changes in plain
+
+56
+00:03:46,850 --> 00:03:51,120
+view. Some changes went unseen through forty seconds of looking.
+
+57
+00:03:51,610 --> 00:03:54,320
+Quick check on my shelf. Is the mug still yellow?
+
+58
+00:03:54,670 --> 00:03:57,080
+Still there? Good. Keep watching it.
+
+59
+00:03:58,010 --> 00:04:01,000
+A question first. You're watching a short film,
+
+60
+00:04:01,020 --> 00:04:04,340
+following one person. Between two shots,
+
+61
+00:04:04,360 --> 00:04:07,030
+that person is replaced by a different actor.
+
+62
+00:04:07,380 --> 00:04:08,210
+Would you notice?
+
+63
+00:04:08,780 --> 00:04:11,830
+Most people are sure they would. Let's test it.
+
+64
+00:04:12,080 --> 00:04:15,690
+Here's me, meeting someone at a café. We say hello.
+
+65
+00:04:15,880 --> 00:04:18,650
+I check the menu. And we keep talking.
+
+66
+00:04:19,600 --> 00:04:21,070
+Same person the whole time?
+
+67
+00:04:21,940 --> 00:04:25,610
+Here are the two shots side by side. New shirt.
+
+68
+00:04:25,940 --> 00:04:29,170
+New hair. A different person after the cut.
+
+69
+00:04:29,620 --> 00:04:32,130
+The cut did the same job as the gray blink.
+
+70
+00:04:32,360 --> 00:04:36,510
+It hid the jolt of motion, so nothing pulled your eyes to the change.
+
+71
+00:04:36,860 --> 00:04:40,150
+If you caught it, good. You knew what this video is about.
+
+72
+00:04:40,560 --> 00:04:42,390
+Now imagine you didn't.
+
+73
+00:04:42,720 --> 00:04:46,190
+Researchers ran exactly this. In one study,
+
+74
+00:04:46,340 --> 00:04:50,380
+forty people watched a short film. A man walks into an empty classroom
+
+75
+00:04:50,400 --> 00:04:53,980
+and starts to sit down. The camera cuts to a closer view,
+
+76
+00:04:54,000 --> 00:04:56,650
+and a different actor finishes sitting down.
+
+77
+00:04:57,000 --> 00:04:59,230
+Only a third of the viewers noticed.
+
+78
+00:04:59,675 --> 00:05:03,140
+In another film, a lunch scene changed between shots.
+
+79
+00:05:03,570 --> 00:05:07,960
+Plates changed color. A scarf vanished. Of the ten viewers,
+
+80
+00:05:08,130 --> 00:05:10,340
+not one spotted either change.
+
+81
+00:05:10,870 --> 00:05:15,040
+Then researchers described those films to a big class and asked:
+
+82
+00:05:15,150 --> 00:05:18,040
+would you notice? For the vanishing scarf,
+
+83
+00:05:18,110 --> 00:05:23,240
+about nine in ten said yes. Researchers call that change blindness
+
+84
+00:05:23,770 --> 00:05:27,185
+blindness. We're blind to how blind we are.
+
+85
+00:05:27,205 --> 00:05:29,660
+Which makes the next test fair game.
+
+86
+00:05:30,715 --> 00:05:34,365
+One more look at the shelf. The mug? Same as ever.
+
+87
+00:05:34,655 --> 00:05:35,025
+Good.
+
+88
+00:05:35,975 --> 00:05:39,205
+Test five. Shapes will bounce around this box.
+
+89
+00:05:39,595 --> 00:05:42,145
+Count how many times the yellow ones hit the edge.
+
+90
+00:05:42,655 --> 00:05:44,325
+Ignore the blue ones. Ready?
+
+91
+00:06:00,255 --> 00:06:02,565
+How many did you get? It was twelve.
+
+92
+00:06:03,515 --> 00:06:07,575
+And did you see anything else? A blue cross slid straight through
+
+93
+00:06:07,595 --> 00:06:08,745
+the middle of the box.
+
+94
+00:06:09,175 --> 00:06:13,035
+Here it is again, slowed down. Right past the yellow shapes you were
+
+95
+00:06:13,055 --> 00:06:13,645
+counting.
+
+96
+00:06:14,075 --> 00:06:17,715
+In one study like this, when the surprise cross matched the color
+
+97
+00:06:17,735 --> 00:06:21,245
+people were counting, ninety-four percent saw it.
+
+98
+00:06:21,395 --> 00:06:23,425
+When it matched the color they were ignoring,
+
+99
+00:06:23,675 --> 00:06:25,005
+almost nobody did.
+
+100
+00:06:25,515 --> 00:06:28,545
+Your attention isn't only a spotlight on a place.
+
+101
+00:06:28,735 --> 00:06:31,265
+It's also a filter for what you're looking for.
+
+102
+00:06:31,735 --> 00:06:34,695
+Things that don't fit the filter can pass right through the middle
+
+103
+00:06:34,715 --> 00:06:35,425
+of it.
+
+104
+00:06:35,795 --> 00:06:37,955
+It's the same idea behind a famous video,
+
+105
+00:06:37,975 --> 00:06:41,325
+where a person in a gorilla suit walks through a ball game.
+
+106
+00:06:41,675 --> 00:06:45,105
+In the original study, close to half the viewers missed it.
+
+107
+00:06:46,090 --> 00:06:48,780
+So what's going on in all five tests?
+
+108
+00:06:49,130 --> 00:06:52,990
+It feels like you see a full, sharp picture of everything in front
+
+109
+00:06:53,010 --> 00:06:57,440
+of you. But one leading idea is that your brain keeps far less:
+
+110
+00:06:57,770 --> 00:07:01,660
+the gist, the layout, and the few things you're paying attention to.
+
+111
+00:07:01,850 --> 00:07:05,880
+The rest, it doesn't need to copy. The world is right there.
+
+112
+00:07:06,230 --> 00:07:08,700
+Want a detail? Your eyes can go and look.
+
+113
+00:07:09,110 --> 00:07:11,380
+And looking isn't the same as checking.
+
+114
+00:07:11,850 --> 00:07:15,330
+In one study, people watched a coin trick with their eyes on the coin
+
+115
+00:07:15,350 --> 00:07:18,960
+the whole time. When the coin was swapped for a different one,
+
+116
+00:07:19,110 --> 00:07:22,180
+twenty-three of twenty-six missed it the first time.
+
+117
+00:07:22,510 --> 00:07:25,700
+So to notice a change, your brain has to compare.
+
+118
+00:07:26,110 --> 00:07:28,470
+It needs to have paid attention to that thing before,
+
+119
+00:07:28,490 --> 00:07:33,580
+and again after. Miss either one, and the change slips straight through.
+
+120
+00:07:33,900 --> 00:07:37,335
+That sounds like a flaw. But think about the cost.
+
+121
+00:07:37,785 --> 00:07:41,025
+Your eyes take in far more than any brain could check,
+
+122
+00:07:41,045 --> 00:07:43,945
+many times a second. Comparing everything,
+
+123
+00:07:43,965 --> 00:07:48,605
+all the time, would swamp it. So your brain bets that the world stays
+
+124
+00:07:48,625 --> 00:07:51,675
+put, and checks only what matters right now.
+
+125
+00:07:51,985 --> 00:07:56,705
+Most of the time, you never find out. Real changes usually come with
+
+126
+00:07:56,725 --> 00:08:00,155
+motion, and motion grabs your attention for free.
+
+127
+00:08:00,645 --> 00:08:03,445
+Hide the motion with a blink, a splash, a cut,
+
+128
+00:08:03,465 --> 00:08:06,575
+or a change slow enough, and you're on your own.
+
+129
+00:08:07,105 --> 00:08:11,645
+Magicians live on this. In one study, a magician made a cigarette vanish
+
+130
+00:08:11,665 --> 00:08:15,925
+by simply dropping it, in plain view. Of twenty people,
+
+131
+00:08:15,945 --> 00:08:20,205
+only two saw it fall the first time. And seeing it didn't depend on
+
+132
+00:08:20,225 --> 00:08:21,795
+where their eyes were pointing.
+
+133
+00:08:22,245 --> 00:08:25,405
+And you never feel the gaps. Wherever you look,
+
+134
+00:08:25,425 --> 00:08:29,435
+the detail is there. So it feels like it was there all along.
+
+135
+00:08:29,825 --> 00:08:31,595
+Which brings us back to my shelf.
+
+136
+00:08:32,775 --> 00:08:35,955
+At the start, I asked you to watch the yellow mug.
+
+137
+00:08:36,345 --> 00:08:37,055
+Did it change?
+
+138
+00:08:38,145 --> 00:08:42,745
+It didn't. Not once. But here's my shelf from the first second of this
+
+139
+00:08:42,765 --> 00:08:45,095
+video. And here it is now.
+
+140
+00:08:46,145 --> 00:08:49,455
+The plant grew. The sky in the picture turned to sunset.
+
+141
+00:08:49,545 --> 00:08:51,235
+And the little clock is gone.
+
+142
+00:08:51,665 --> 00:08:54,815
+All three changed slowly, the whole video,
+
+143
+00:08:54,845 --> 00:08:58,445
+every time you looked at this shelf. Here's the whole thing again,
+
+144
+00:08:58,465 --> 00:08:59,215
+sped up.
+
+145
+00:09:04,475 --> 00:09:07,425
+If you caught them, you were watching the whole shelf.
+
+146
+00:09:07,755 --> 00:09:10,665
+If you didn't, you did exactly what I asked.
+
+147
+00:09:10,935 --> 00:09:13,885
+You watched the mug, and your brain never checked the rest.
+
+148
+00:09:14,535 --> 00:09:17,145
+Seeing isn't a recording. It's checking.
+
+149
+00:09:17,555 --> 00:09:20,465
+And your brain mostly checks what you're paying attention to.
+
+150
+00:09:20,695 --> 00:09:22,465
+So keep an eye on that mug.
+
