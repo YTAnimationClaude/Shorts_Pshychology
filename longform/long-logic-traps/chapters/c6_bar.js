@@ -231,7 +231,7 @@ export default function build(ctx) {
   ['x12:E', 'x12:K', 'x12:four', 'x12:seven'].forEach((w, i) => { fx.in(tl, end[i], cue(w) - 0.15, { dur: 0.35 }); ctx.sfx('pop', cue(w) - 0.1, { pitch: i * 2, gain: 0.45 }); });
   end[0].markIn(tl, cue('x12:E#2') - 0.05); end[3].markIn(tl, cue('x12:seven#2') - 0.05);
   ctx.sfx('ding', cue('x12:E#2'), { gain: 0.4 }); ctx.sfx('ding', cue('x12:seven#2'), { gain: 0.4, pitch: 3 });
-  const h1 = headline(ui, 'YOUR FIRST ANSWER WAS _WRONG_', { x: 960, y: 205, size: 120, width: 1720 });
+  const h1 = headline(ui, 'FIRST ANSWER _WRONG?_', { x: 960, y: 205, size: 120, width: 1720 });
   fx.words(tl, h1, cue('x12:Your') - 0.1, { stagger: 0.09 });
   fx.out(tl, h1, cue('x12:Look') - 0.15);
   const h2 = headline(ui, 'LOOK HOW FAST YOUR\n*SECOND* ONE WAS', { x: 960, y: 200, size: 104, width: 1720 });

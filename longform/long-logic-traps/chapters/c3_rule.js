@@ -141,8 +141,8 @@ export default function build(ctx) {
   pawns.forEach((p, i) => fx.in(tl, p, pAt + i * 0.025, { dur: 0.3 }));
   ctx.sfx('shimmer', pAt, { gain: 0.3 });
   lobe.lookTo(tl, pAt, -1, -0.5);
-  const noLimit = label(world, 'NO TIME LIMIT', { x: 960, y: 790, size: 52, color: C.cyan });
-  fx.in(tl, noLimit, cue('r7:no', 0.33) - 0.1); fx.out(tl, noLimit, cue('r7:twenty-nine', 0.66) - 0.45);
+  const noLimit = label(world, 'ANNOUNCE WHEN SURE', { x: 960, y: 790, size: 52, color: C.cyan });
+  fx.in(tl, noLimit, cue('r7:felt', 0.6) - 0.1); fx.out(tl, noLimit, cue('r7:twenty-nine', 0.66) - 0.45);
   // they announce: a small hop through the crowd
   const annAt = cue('r7:announced', 0.45);
   const tsAt = cue('r7:tested', 0.18);

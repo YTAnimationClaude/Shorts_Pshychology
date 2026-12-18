@@ -7,7 +7,7 @@
 `chapters/thumb1.js`: the four cards E K 4 7, "MOST PEOPLE GET THIS WRONG", Lobe squinting. No hint of the answer.
 
 ## Description
-Seven quick puzzles to test your brain: who's looking at whom, four cards, a secret number rule, a baker with a telescope, roses that need water, a spam filter, and a bar with a strict rule. Answer out loud before each reveal. Most first answers are wrong in the same way, and the last puzzle turns out to be the four cards again, in a form most people solve in seconds.
+Seven quick puzzles to test your brain: who's looking at whom, four cards, a secret number rule, a baker with a telescope, roses that need water, a spam filter, and a bar with a strict rule. Answer out loud before each reveal. Most first answers are wrong in the same way, and the last puzzle turns out to be the four cards again, in a form most people solve easily.
 
 CHAPTERS
 (filled from the final voice)

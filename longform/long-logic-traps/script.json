@@ -166,7 +166,7 @@
     },
     {
      "id": "r7",
-     "say": "In the first experiment with this game, people tested sets of their own, with no time limit, and announced the rule when they felt sure. Of twenty-nine people, only six got it right the first time they announced a rule."
+     "say": "In the first experiment with this game, people tested sets of their own, and announced the rule only when they felt sure. Of twenty-nine people, only six got it right the first time they announced a rule."
     },
     {
      "id": "r8",
@@ -384,7 +384,7 @@
     },
     {
      "id": "x12",
-     "say": "E, K, four, seven. You'd flip E and seven. Your first answer was wrong. Look how fast your second one was."
+     "say": "E, K, four, seven. You'd flip E and seven. If your first answer was wrong, look how fast your second one was."
     }
    ]
   }

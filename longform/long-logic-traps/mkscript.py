@@ -47,7 +47,7 @@ ch.append({"id": "c3_rule", "title": "The secret rule", "music": "explain", "bea
  S("r4", "And yes, it fits my rule. So does eight, ten, twelve. Every yes makes you more sure."),
  S("r5", "But my rule was simpler. Any three numbers that go up. One, two, three fits. Five, fifty, five hundred fits.", pause=0.3),
  S("r6", "The only way to find that out was to test a set you expected to fail. Like one, two, three. Or six, four, two."),
- S("r7", "In the first experiment with this game, people tested sets of their own, with no time limit, and announced the rule when they felt sure. Of twenty-nine people, only six got it right the first time they announced a rule."),
+ S("r7", "In the first experiment with this game, people tested sets of their own, and announced the rule only when they felt sure. Of twenty-nine people, only six got it right the first time they announced a rule."),
  S("r8", "Most kept testing sets that fit their own idea, got yes after yes, and announced it. Wrong."),
  S("r9", "Psychologists still argue about what this shows. One idea: we look for evidence that we're right, not that we're wrong. Another: testing what you expect is often sensible, and it only fails when the real rule is broader than your guess.", pause=0.3),
  S("r10", "Either way, your brain asked: does my idea work? It never asked: how could it fail? Hold on to that question. It's the key to the four cards.", music="calm"),
@@ -101,7 +101,7 @@ ch.append({"id": "c6_bar", "title": "The same puzzle", "tail": 1.3, "music": "ex
  S("x9", "Same logic. In those classic studies, with letters and numbers, only about four people in a hundred found it. In a bar, you probably found it in seconds.", pause=0.3, music="calm"),
  S("x10", "Why? Nobody knows for sure. One leading idea is that human brains are tuned to rules about who's allowed to do what, and to catching someone who breaks them. Another says the situation is simply familiar. Either way, your brain isn't a logic machine. It reasons with situations it knows."),
  S("x11", "So if your first answers were wrong today, that's not a flaw. Fast answers are how a brain gets through the day. The trick is knowing when to stop and ask: how could this be wrong?", pause=0.4, music="finale"),
- S("x12", "E, K, four, seven. You'd flip E and seven. Your first answer was wrong. Look how fast your second one was."),
+ S("x12", "E, K, four, seven. You'd flip E and seven. If your first answer was wrong, look how fast your second one was."),
 ]})
 
 json.dump({"slug": "long-logic-traps", "voice": {"speed": 0.9, "gap": 0.34}, "chapters": ch}, open(Path(__file__).parent / "script.json", "w"), indent=1)
