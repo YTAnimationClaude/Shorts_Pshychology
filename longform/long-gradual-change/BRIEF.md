@@ -22,7 +22,7 @@ Keep it simple and robust; aim to hand back clean chapters within about 60–75 
 
 `drawShelf(g, shelfP(ctx, t), { x, y, s, alpha })` draws Lobe's shelf: a wall picture (mountains under a sky), a plant in a pot, three books, **the yellow mug** and a small clock. Its state follows GLOBAL video time: three things change slowly all video long (the plant grows, the picture's sky turns to sunset, the clock fades out); the mug never changes. **Always pass `shelfP(ctx, t)`** (never a constant) whenever the shelf is shown before c6's reveal, at the **default placement** `SHELF` (x 1290, y 700, s 1) unless this brief says otherwise, so every appearance looks like the same shelf. **Never** highlight, ring, label, zoom on or mention the plant, the picture or the clock before c6. Rings, arrows, Lobe's gaze go to **the mug** only (`mugAt()` gives its screen centre). When the shelf is on screen, Lobe stands to its left (about x 520, y 600, size ~300) looking at the mug. Fade the shelf in and out with `alpha` (0.4–0.6 s), never a cut.
 
-Shelf appearances: c1 frame 0 → end of h4 (then out before g1); c2 beat m4; c4 beat k0; c5 beats w1–w3 and w7; c6 everything (see c6).
+Shelf appearances: c1 frame 0 → end of h4 (then out before g1); c2 beat m4; c4 beat k0; c5 beats w1–w3 and w7 (fade out by the start of w2b); c6 everything (see c6).
 
 ## Chapter specs
 
@@ -35,8 +35,8 @@ Shelf appearances: c1 frame 0 → end of h4 (then out before g1); c2 beat m4; c4
 - g2: picture holds (final state).
 - g3: picture shrinks to two cards side by side: left = the start state, right = the end state, labels "START" / "NOW" (cyan) above; on "hill" a sun ring around the hill in both; "green" / "purple" small labels may appear under on the words.
 - g4: key phrase "Searching isn't enough".
-- g5: one-study illustration: a row of three small photo-frames with a slow color swatch sweep and "12 seconds" (narration says twelve seconds); a "missed" coral cross on most frames vs "spotted when shown" sun check. Keep it diagrammatic.
-- g5b: an eye icon whose gaze dot rests ON a changing object, the object changing anyway; label "looked right at it".
+- g5: one-study illustration: a photo-frame with a slow color sweep and a "12 s" timer (narration: twelve seconds), a magnifier (searching); then three slow-change frames with two coral "missed" crosses and one sun check ("about 2 out of 3 missed"), then an instant-change row with sun checks ("more than 9 in 10 caught"). Labels exactly "slow: 2 of 3 missed" and "instant: 9 in 10 caught" or similar wording of the narration's numbers. Keep it diagrammatic.
+- g5b: a video frame with a fixation dot in the center and a big central patch slowly changing color; then a grid of 100 small figures with 3 lit (sun): label "about 3 in 100 noticed" ("400+ people" may appear on "four hundred").
 - g6: "jolt": a small object changing abruptly with motion lines and an eye snapping to it (sun arrow); vs a slow change with no lines and the eye wandering. Key phrase "No *jolt*" on the second half.
 - g7: Lobe curious, "?"; last 0.3 s fade.
 
@@ -47,10 +47,10 @@ Shelf appearances: c1 frame 0 → end of h4 (then out before g1); c2 beat m4; c4
 - f5: key phrase "The blink hides the *jolt*" next to a small diagram: frame | gray | frame.
 - **f5b–fh4 (the hint test):** a harbor picture: water, a pier, two boats, gulls (static), a lighthouse; the change: **the big sail of the boat on the left switches color, paper `#F4F1EA` ↔ sun `#FFD23F`**. On "Watch the boat" a sun arrow points at the boat for ~1 s, then the still panel holds and the same flicker cycle runs (A 34 frames, blank 14, A′ 34, blank 14) from `cue('fh4')` through the end of `fh4`.
 - f5c: stop on A′; sun ring on the sail; key phrase "Attention *compares*".
-- f6: a strip of many small flicker cycles (a row of 10–14 alternating thumbnail frames, gray gaps between) with a stopwatch ticking — no numbers, the narration says "many rounds", "many seconds". A small label "nobody cared about it" next to a background detail (e.g. a fence) vs "center of interest" next to a big central object.
+- f6: a strip of many small flicker cycles (a row of 10–14 alternating thumbnail frames, gray gaps between) with a stopwatch: "≈ 11 s" on "eleven seconds" (label "things nobody cared about"), "up to ~1 min" on "close to a minute", then a one-frame strip "< 1 s" ("without the blink").
 - **f7–mh–m1 (mudsplash test):** Tag 'Test 3 / 5'. Picture C: a house front with a door, steps, a balcony, flowers, **a big window on the left** (present in A, absent in A′; the wall is plain where it was). From `cue('mh')` through the end of `m1`: A and A′ alternate every 1.0 s with **no blank**; at each switch, 6 small "splashes" (irregular flat blobs, radius 18–34 px, ink `#141A38` or paper `#E4DED2` at 85 % alpha) appear at once at rng positions **away from the window** (never overlapping it, ≥ 60 px from it), stay 0.35 s, vanish. One event per second: safe.
 - m2: stop; sun ring on the window, A / A′ side by side.
-- m3: diagram: splashes with sun arrows showing the eye pulled to them; label "never touched the window".
+- m3: diagram: splashes with sun arrows showing the eye pulled to them; label "never touched the window"; then a stopwatch "40 s" on "forty seconds" with a coral "still unseen".
 - **m4 (shelf check):** shelf at default placement fades in with Lobe; sun ring around the mug; Lobe looks at it; key phrase "Mug: same". Shelf state from `shelfP`. Fade out at the end of the chapter.
 
 ### c3_swap (Test 4 / 5) + the films
@@ -60,9 +60,9 @@ Shelf appearances: c1 frame 0 → end of h4 (then out before g1); c2 beat m4; c4
 - s5: shot 1 and shot 3 side by side, labels "BEFORE THE CUT" / "AFTER THE CUT"; sun rings on the shirt and the hair on the words "shirt" and "hair".
 - s5b: the same diagram as f5 (frame | cut | frame) with "no jolt".
 - s6: Lobe, small nod; key phrase "Now imagine you didn't".
-- s7 (the film study as it happened, drawn with pawns, no faces): shot of a man (pawn) at a desk, a phone ringing (icon wobble, not flashing), he gets up, walks to a door; a cut marker; the hallway, a **different** pawn (different color, different hair shape) at a wall phone. Then "40" with a grid of 40 small figures, and "about a third" with about a third of them lit (13 lit is fine; label "about 1 in 3").
-- s8: two pawns at a lunch table; nine small sun markers appear one by one around the scene ("9" on "nine"); show two of them as changes: a plate changing color, a scarf disappearing; then "0" (sun) on "Not one viewer".
-- s9: two bars: "predicted" tall (sun) vs "noticed" short (coral), **no numbers**; key phrase "Change blindness *blindness*".
+- s7 (the film study as it happened, drawn with pawns, no faces): wide shot of an empty classroom (rows of desks); a pawn walks in and starts to sit down at a desk; a cut marker; a closer view, and a **different** pawn (different color, different hair shape) finishes sitting down. Then "40" with a grid of 40 small figures, and "a third" with 13 of them lit (label "1 in 3 noticed").
+- s8: two pawns at a lunch table, a cut marker between two shots: a plate changes color (on "Plates"), a scarf on one pawn disappears (on "scarf"); then 10 small figures, none lit, "0 of 10" (sun) on "not one".
+- s9: a lecture hall of small figures with raised hands; two bars for the scarf: "said they'd notice: ~9 in 10" tall (sun) vs "noticed: 0 of 10" (coral, empty); key phrase "Change blindness *blindness*".
 - s10: Lobe, a raised eyebrow-squint; fade.
 
 ### c4_count (Test 5 / 5)
@@ -73,17 +73,18 @@ Shelf appearances: c1 frame 0 → end of h4 (then out before g1); c2 beat m4; c4
 - k2: shapes frozen; "12" (sun, bigNumber) on "twelve".
 - k3: on "blue cross", the cross reappears at its mid-path position with a sun ring.
 - k4: replay at half speed of `kh` + 4.0 → `kh` + 11.0 (the same pure function at half speed) with the cross ringed (sun) and the counted squares dimmed; label "slowed down".
-- k5: two bars or two figure groups: "cross = color you counted" → almost all saw it (sun, tall), "cross = color you ignored" → most missed it (coral, short). **No numbers on screen.**
+- k5: two bars: "cross = color counted" → "94%" saw it (sun, tall, on "ninety-four percent"), "cross = color ignored" → "almost nobody" (coral, a sliver, no number).
 - k6: diagram: a spotlight cone on a place vs a filter (sieve) letting only yellow through; key phrase "A *filter*, not just a spotlight" (≤ 4 words: "Attention filters").
-- k7: a ball game with pawns passing a ball and a dark round gorilla-suit figure walking through (flat, simple; no real footage); "about half" with a half-lit group of figures (label "about half missed it").
+- k7: a ball game with pawns passing a ball and a dark round gorilla-suit figure walking through (flat, simple; no real footage); a group of figures, a bit under half dimmed (label "close to half missed it").
 
 ### c5_keep: the mechanism
 - w1: five mini tiles recapping the tests (hill, tree, window, café, cross) lighting up.
 - w2–w3: **the shelf** at default placement (state from `shelfP`!) with Lobe; on "full, sharp picture" a camera-frame bracket around the whole scene; on "keeps much less" the scene dims to a sketchy "gist" overlay (simple boxes over each object: you may draw translucent rectangles OVER the shelf, all objects equally, none singled out) while the mug stays bright (attention = mug); labels "gist", "layout", "what you attend". On "the world is right there" the dim lifts. Shelf fades out by the end of w3.
+- w2b: a magic-trick hand with a coin, an eye gaze dot ON the coin the whole time, the coin swapped (different size/color) after a hand pass; "26" figures, 23 dimmed: label "23 of 26 missed it".
 - w4: compare diagram: snapshot "before" → attention ring → snapshot "after" → "=?" ; a missing ring on one side → the change slips through (coral arrow passing).
 - w4b: many arrows flooding into Lobe from the eye, a small gate that lets only one through; key phrase "Check what matters".
 - w5: four tiles lighting as named: "blink", "splash", "cut", "slow" (the narration says blink, splash, cut, slow enough); motion lines as the default case first.
-- w5b: a magician's table (flat): a hand holds a small white stick (cigarette), drops it below the table edge (it falls in plain view); an eye-gaze dot (sun) sits near the hand. Label "in plain view". No numbers.
+- w5b: a magician's table (flat): a hand holds a small white stick (cigarette), drops it (it falls in plain view); then 20 small figures, 2 lit (sun): "2 of 20 saw it"; an eye-gaze dot that wanders, with label "not about where the eyes pointed" (≤ 5 words ok here).
 - w6: an eye moving over a blurred-then-sharp scene: wherever the gaze dot lands, a sharp patch appears ("detail on demand"). Pre-render blur on a canvas (no CSS filter).
 - w7: the shelf fades back in at default placement, Lobe looking at the mug; it stays to the end of the chapter (fade only in the last 0.3 s).
 

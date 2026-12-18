@@ -56,11 +56,11 @@
     },
     {
      "id": "g5",
-     "say": "In one study, people looked at photos that changed just like this, slowly, over twelve seconds. Most of them missed changes they spotted easily once they were shown."
+     "say": "In one study, people watched photos change slowly, over twelve seconds, while they searched for the change. For slow color changes, they missed about two out of three. The same changes made in an instant? They caught more than nine in ten."
     },
     {
      "id": "g5b",
-     "say": "And in a later study that tracked people's eyes, many looked right at the changing thing, more than once, and still didn't see it change."
+     "say": "In a newer study, over four hundred people kept their eyes on the center of a video while a big patch right in the middle slowly changed color. Only about three in a hundred noticed."
     },
     {
      "id": "g6",
@@ -133,7 +133,7 @@
     },
     {
      "id": "f6",
-     "say": "In the classic version of this test, people often needed many rounds of flicker, and many seconds, to find changes this big. Especially to things nobody in the scene cared about."
+     "say": "In the classic version of this test, changes to things nobody in the scene cared about took people about eleven seconds to find, on average. Some took close to a minute. Without the blink, they found them in under a second."
     },
     {
      "id": "f7",
@@ -156,7 +156,7 @@
     },
     {
      "id": "m3",
-     "say": "The splashes never touched the window. They just gave your eyes something else to jump to. In one study, little splashes like these were enough to hide big changes, even right out in the open.",
+     "say": "The splashes never touched the window. They just gave your eyes something else to jump to. In one study, splashes like these hid changes in plain view. Some changes went unseen through forty seconds of looking.",
      "pause": 0.3
     },
     {
@@ -207,16 +207,16 @@
     },
     {
      "id": "s7",
-     "say": "Researchers ran exactly this. In one study, forty people watched a short film. A man sits at a desk, hears a phone ring, gets up and walks to the door. The camera cuts to the hallway, and a different actor answers the phone. Only about a third of the viewers noticed."
+     "say": "Researchers ran exactly this. In one study, forty people watched a short film. A man walks into an empty classroom and starts to sit down. The camera cuts to a closer view, and a different actor finishes sitting down. Only a third of the viewers noticed."
     },
     {
      "id": "s8",
-     "say": "In another film from the same study, two people chatted over lunch, and the scene had nine deliberate mistakes. Plates changed color. A scarf vanished. Not one viewer spotted a single change.",
+     "say": "In another film, a lunch scene changed between shots. Plates changed color. A scarf vanished. Of the ten viewers, not one spotted either change.",
      "pause": 0.3
     },
     {
      "id": "s9",
-     "say": "And when researchers asked other people whether they would notice changes like these, most said yes, easily. Researchers call that change blindness blindness. We're blind to how blind we are.",
+     "say": "Then researchers described those films to a big class and asked: would you notice? For the vanishing scarf, about nine in ten said yes. Researchers call that change blindness blindness. We're blind to how blind we are.",
      "pause": 0.3
     },
     {
@@ -263,7 +263,7 @@
     },
     {
      "id": "k5",
-     "say": "In one study like this, the surprise cross was seen by almost everyone when it matched the color they were counting. When it matched the color they were ignoring, most people missed it."
+     "say": "In one study like this, when the surprise cross matched the color people were counting, ninety-four percent saw it. When it matched the color they were ignoring, almost nobody did."
     },
     {
      "id": "k6",
@@ -272,7 +272,7 @@
     },
     {
      "id": "k7",
-     "say": "It's the same idea behind a famous video, where a person in a gorilla suit walks through a ball game. In the original study, about half the viewers missed the gorilla.",
+     "say": "It's the same idea behind a famous video, where a person in a gorilla suit walks through a ball game. In the original study, close to half the viewers missed it.",
      "music": "calm"
     }
    ]
@@ -288,11 +288,15 @@
     },
     {
      "id": "w2",
-     "say": "It feels like you see a full, sharp picture of everything in front of you. But your brain keeps much less than that. One leading idea: it holds the gist, the layout, and the few things you're paying attention to."
+     "say": "It feels like you see a full, sharp picture of everything in front of you. But one leading idea is that your brain keeps far less: the gist, the layout, and the few things you're paying attention to."
     },
     {
      "id": "w3",
      "say": "The rest, it doesn't need to copy. The world is right there. Want a detail? Your eyes can go and look."
+    },
+    {
+     "id": "w2b",
+     "say": "And looking isn't the same as checking. In one study, people watched a coin trick with their eyes on the coin the whole time. When the coin was swapped for a different one, twenty-three of twenty-six missed it the first time."
     },
     {
      "id": "w4",
@@ -309,7 +313,7 @@
     },
     {
      "id": "w5b",
-     "say": "Magicians have used this for centuries. In one study, a magician made a cigarette vanish by simply dropping it below the table, in plain view. Most people missed the drop on their first viewing, and many of them were looking close to his hand when it fell."
+     "say": "Magicians live on this. In one study, a magician made a cigarette vanish by simply dropping it, in plain view. Of twenty people, only two saw it fall the first time. And seeing it didn't depend on where their eyes were pointing."
     },
     {
      "id": "w6",
