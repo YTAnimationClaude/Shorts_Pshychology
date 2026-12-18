@@ -13,7 +13,7 @@
    "beats": [
     {
      "id": "h1",
-     "say": "Your body won't let you do this. And it's not because it's hard. Your brain simply won't allow it."
+     "say": "Your body won't let you do this. Not fast, anyway. And it's not because it's hard. Your brain simply pulls you out of it."
     },
     {
      "id": "h2",
@@ -22,7 +22,7 @@
     },
     {
      "id": "h3",
-     "say": "And at the end, I'll tell you about a small group of people whose hands don't have this problem at all.",
+     "say": "And at the end, I'll tell you about a rare group of people whose two hands don't pull on each other the way yours do.",
      "pause": 0.4
     },
     {
@@ -55,7 +55,7 @@
     },
     {
      "id": "f5",
-     "say": "For most people, somewhere along the way, the fingers stop going the same way. They flip into a mirror pattern. Both in toward each other, then both out. Nobody decided that. It just happened.",
+     "say": "For most people, somewhere along the way, the fingers stop going the same way. They flip into a mirror pattern. Both in toward each other, then both out. Nobody decided that. It just happened. It feels less like a choice, and more like a slip.",
      "pause": 0.3,
      "music": "explain"
     },
@@ -70,7 +70,7 @@
     },
     {
      "id": "f7",
-     "say": "It holds. The mirror pattern doesn't flip back. The switch only goes one way."
+     "say": "For most people, it holds. The mirror pattern doesn't flip back. The switch only goes one way."
     },
     {
      "id": "f8",
@@ -91,19 +91,19 @@
     },
     {
      "id": "s2",
-     "say": "At a certain speed, the parallel pattern broke, and the hands jumped into the mirror pattern. Not slowly. Suddenly. And it never went the other way."
+     "say": "At a certain speed, the parallel pattern broke, and the hands jumped into the mirror pattern. Not slowly. Suddenly. And when people started in the mirror pattern, there was no jump at all. Even slowing down again didn't bring the parallel pattern back."
     },
     {
      "id": "s3",
-     "say": "In the mirror pattern, the same muscles on both sides work at the same time. In the parallel pattern, they take turns. And at speed, your brain has a clear favorite."
+     "say": "In the mirror pattern, the same muscles on both sides work at the same time. In the parallel pattern, they take turns. Slowly, you can do either one. But at speed, your brain has a clear favorite. And the speed where the switch happens is different for every person."
     },
     {
      "id": "s4",
-     "say": "Kelso and two physicists later described the jump with the kind of math used for sudden changes of state, like water turning to ice."
+     "say": "Kelso and two colleagues later described the jump by borrowing the math physicists use for sudden changes of state, the kind of change that turns water into ice."
     },
     {
      "id": "s5",
-     "say": "As the parallel pattern speeds up, it gets wobblier and wobblier, until a small push tips it over. The mirror pattern barely wobbles at all.",
+     "say": "That math made a prediction. Just before the switch, the parallel pattern should get wobblier and wobblier, until a small push tips it over. Later experiments found exactly those warning signs. The mirror pattern barely wobbles at all.",
      "pause": 0.3
     },
     {
@@ -159,11 +159,11 @@
     },
     {
      "id": "c6",
-     "say": "In one study, people drew circles with one hand and lines with the other, at the same time. The shapes bent toward each other. The lines got rounder, and the circles got flatter."
+     "say": "Researchers have measured this many times. When people draw circles with one hand and lines with the other, at the same time, the shapes bend toward each other. The lines get rounder, and the circles get flatter."
     },
     {
      "id": "c7",
-     "say": "Each hand can draw its own shape on its own. Together, they leak into each other, as if both hands were following one plan."
+     "say": "Each hand can draw its own shape on its own, easily. Try it, and the line comes out straight. Together, they leak into each other, as if both hands were following one plan."
     },
     {
      "id": "c8",
@@ -203,12 +203,12 @@
     },
     {
      "id": "m4",
-     "say": "In one study, people did exactly this. With one palm up, the pattern that looks like a mirror uses different muscles on the two sides. People still fell into it.",
+     "say": "In one influential study, people did exactly this. With one palm up, the pattern that looks like a mirror uses different muscles on the two sides. And people still tended to fall into it.",
      "music": "explain"
     },
     {
      "id": "m5",
-     "say": "So a big part of the pull is about how the movement looks. Your brain plans one shape, mirrored. Other labs have shown the muscles matter too. It's probably both."
+     "say": "So the authors argued that the pull is about how the movement looks. Your brain plans one shape, mirrored. Other labs found that the muscles matter too. It's probably some of both."
     },
     {
      "id": "m6",
@@ -222,7 +222,7 @@
     },
     {
      "id": "m7",
-     "say": "For many people, the foot turns around. A hand and a foot on the same side like to move the same way.",
+     "say": "For many people, the foot turns around, or the six falls apart. A hand and a foot on the same side like to move the same way.",
      "music": "explain"
     },
     {
@@ -269,7 +269,7 @@
     },
     {
      "id": "r5",
-     "say": "For most people without musical training, it's hard. The hands don't keep two clocks. They tend to blend into one combined rhythm, a single lopsided pattern."
+     "say": "Most people find this surprisingly hard. In experiments, tapping three against two is much less accurate than tapping the same beat with both hands. And when researchers looked at how people manage it, even trained musicians didn't seem to run two separate clocks. They built one combined pattern, with one hand's beats fitted in between the other's."
     },
     {
      "id": "r6",
@@ -288,7 +288,7 @@
     },
     {
      "id": "r8",
-     "say": "Your brain seems to prefer one plan for both hands. Practice helps a lot, and trained musicians can do far more. But it takes work, because sharing is the default.",
+     "say": "Your brain seems to prefer one plan for both hands. Practice helps a lot, and trained drummers keep their hands far steadier. But in one study, days of practice shrank the pull between the hands without making it go away.",
      "pause": 0.3
     },
     {
@@ -306,39 +306,39 @@
    "beats": [
     {
      "id": "x1",
-     "say": "In one small study, people who had lost an arm, but could still feel it, a phantom arm, drew lines with their real hand, while making circles with the hand that wasn't there."
+     "say": "Some people who have lost an arm can still feel it, a phantom arm, and some even feel they can move it. In one small study, they drew lines with their real hand, while moving the hand that wasn't there in a different way."
     },
     {
      "id": "x2",
-     "say": "Those who felt they could move their phantom drew lines that bent into ovals, like yours did. A hand that doesn't exist pulled on the one that does."
+     "say": "Those who felt they could move their phantom drew lines that were pulled out of shape, much like yours. Those whose phantom felt frozen drew normal lines. A hand that doesn't exist pulled on the one that does."
     },
     {
      "id": "x3",
-     "say": "So the leak isn't in your muscles. It's in the plan, in the brain.",
+     "say": "So the leak can't be only in your muscles. A big part of it is in the plan, in the brain.",
      "pause": 0.3
     },
     {
      "id": "x4",
-     "say": "Now, the people I promised. Your brain has two halves, and each one mostly runs the hand on the opposite side. They're joined by a thick bridge of nerve fibers, around two hundred million of them, called the corpus callosum.",
-     "tts": "Now, the people I promised. Your brain has two halves, and each one mostly runs the hand on the opposite side. They're joined by a thick bridge of nerve fibers, around two hundred million of them, called the corpus kallosum."
+     "say": "Now, the people I promised. Your brain has two halves, and each one mostly runs the hand on the opposite side. They're joined by a thick bridge of nerve fibers, well over a hundred million of them, called the corpus callosum.",
+     "tts": "Now, the people I promised. Your brain has two halves, and each one mostly runs the hand on the opposite side. They're joined by a thick bridge of nerve fibers, well over a hundred million of them, called the corpus kallosum."
     },
     {
      "id": "x5",
-     "say": "In a few people with severe epilepsy, surgeons cut that bridge, to stop seizures from spreading. Afterwards, the two halves can hardly talk to each other.",
+     "say": "In a few people with severe epilepsy that medicine couldn't control, surgeons cut that bridge, to stop seizures from spreading. It's rare, a last resort. Afterwards, the two halves can hardly talk to each other.",
      "pause": 0.3,
      "music": "tension"
     },
     {
      "id": "x6",
-     "say": "In one small study, a few of these patients drew two different shapes at the same time, one with each hand. In most people, the shapes bend toward each other. In the patients, they didn't. Each hand drew its own shape, as if the other one wasn't there."
+     "say": "In one small study, two of these patients drew two different box shapes at the same time, one with each hand. Each half of the brain was shown only its own shape. In other people, the two drawings bent toward each other. In the patients, they didn't. Each hand drew its own shape, as if the other one wasn't there."
     },
     {
      "id": "x7",
-     "say": "But their hands lost something too. In another study, when they drew circles with both hands, the two hands drifted out of step, which most people's hands don't."
+     "say": "Their hands still started at the same moment. But they lost something too. In another study, when three patients drew circles with both hands, the hands drifted out of step, circling at slightly different speeds. Most people's hands stay locked together."
     },
     {
      "id": "x8",
-     "say": "So the bridge that keeps your hands in time is the same bridge that bends your line.",
+     "say": "So the bridge that helps keep your hands in time is also part of what bends your line. Your two hands aren't two separate tools. Your brain runs them as a pair.",
      "pause": 0.4,
      "music": "finale"
     },
