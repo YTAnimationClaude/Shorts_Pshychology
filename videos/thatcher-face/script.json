@@ -1,0 +1,24 @@
+{
+  "slug": "thatcher-face",
+  "topic": "Thatcher illusion: an upside-down face looks fine until it turns upright and the flipped eyes and mouth look grotesque",
+  "format": "try-it",
+  "title": "Your brain is hiding a monster in this face",
+  "beats": [
+    { "id": "hook", "say": "Your brain is hiding a monster in this face.", "captions": "off", "pause": 0.3 },
+    { "id": "look", "say": "Look closely. A bit odd, but basically fine, right?", "captions": "quiet", "pause": 0.2 },
+    { "id": "hold1", "hold": 1.0 },
+    { "id": "turn", "say": "Now turn it the right way up.", "captions": "quiet" },
+    { "id": "hold2", "hold": 1.4 },
+    { "id": "reveal", "say": "The eyes and the mouth were upside down the whole time.", "captions": "off", "pause": 0.3 },
+    { "id": "back", "say": "Turn it back over, and the monster almost disappears.", "emph": ["disappears"], "pause": 0.4 },
+    { "id": "name", "say": "It's called the Thatcher illusion.", "captions": "off", "pause": 0.2 },
+    { "id": "most", "say": "Most people miss it until the face turns.", "pause": 0.5 },
+    { "id": "whole", "say": "Upright, your brain reads a face as one whole pattern, all at once.", "emph": ["whole"], "pause": 0.1 },
+    { "id": "fit", "say": "Eyes here, mouth there, everything fitting together.", "pause": 0.1 },
+    { "id": "inv", "say": "Upside down, that whole-face reading mostly breaks.", "emph": ["breaks"], "pause": 0.1 },
+    { "id": "parts", "say": "So your brain checks the parts one by one.", "pause": 0.1 },
+    { "id": "each", "say": "And each flipped eye, on its own, looks fine.", "emph": ["fine"], "pause": 0.3 },
+    { "id": "line", "say": "The monster was always there. Your brain just needs the face upright to see it.", "captions": "off", "pause": 0.3 },
+    { "id": "loop", "say": "Look again." }
+  ]
+}
