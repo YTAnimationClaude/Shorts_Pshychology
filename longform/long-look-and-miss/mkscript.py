@@ -73,7 +73,7 @@ ch.append({"id": "c5_more", "title": "Stopping too early", "music": "explain", "
  H("z1", 3.0),
  S("m6", "Now find it in this kitchen.", pause=0.1),
  H("z2", 5.0),
- S("m7", "The same mug, the same size. But for most people, the second one takes longer. Why? Because it's on the wall.", music="explain", pause=0.2),
+ S("m7", "The same mug, the same size. But it's on the wall. Where did your eyes go first? If they went to the counter, that's your brain at work.", music="explain", pause=0.2),
  S("m8", "If the mug on the wall jumped out at you anyway, its color helped. But your brain also knows where mugs live. Before you search a kitchen, it sends your eyes to the counters, not the walls or the floor. In eye-tracking studies, people looked first where a thing usually is, and found it faster there.", pause=0.2),
  S("m9", "Researchers count about five things that steer your eyes. What stands out. What you're looking for. The scene. What you've found before. And what's worth finding."),
  S("m10", "All of it makes search fast. And all of it decides, before you even look, what you'll miss.", pause=0.3, music="calm"),

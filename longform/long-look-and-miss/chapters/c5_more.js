@@ -190,7 +190,7 @@ export default function build(ctx) {
     const disc = svg('circle', { cx: x, cy: IY, r: 105, fill: C.ink3, stroke: C.line, 'stroke-width': 8 });
     const gl = svg('g', {}, glyph(i, x, IY));
     const g = group(s9, x, IY, [disc, gl]);
-    gsap.set(g, { opacity: 0 }); tl.fromTo(g, { opacity: 0, scale: 0.6 }, { opacity: 0.35, scale: 1, duration: 0.3, ease: 'back.out(1.6)', immediateRender: false }, cue('m9:things') - 0.1 + i * 0.08);
+    gsap.set(g, { opacity: 0 }); tl.fromTo(g, { opacity: 0, scale: 0.6 }, { opacity: 0.35, scale: 1, duration: 0.3, ease: 'back.out(1.6)', immediateRender: false }, cue('m9') + 0.1 + i * 0.08);
     const at = cue(WORDS[i]) - 0.12;
     tl.to(g, { opacity: 1, duration: 0.2 }, at); tl.to(disc, { attr: { stroke: C.sun }, duration: 0.2 }, at); fx.pulse(tl, g, at, { scale: 1.12 });
     const lb = label(S9, NAMES[i], { x, y: 690, size: 48, color: C.paper, width: 300, cls: 't-body' }); fx.in(tl, lb, at + 0.02);
