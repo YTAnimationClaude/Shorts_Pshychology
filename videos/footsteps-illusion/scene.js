@@ -44,7 +44,15 @@ export default function build(ctx) {
   const TOT = ctx.dur + tail;
   const laps = Math.max(1, Math.round(88 * TOT / FW));
   const V = laps * FW / TOT;
-  const U0 = 0.30 * FW;                // start position of the blocks' left edge, from the field's left edge
+  // start position of the blocks' left edge (from the field's left edge): chosen so the blocks sit mid-field
+  // while "same speed" is said, and are whole (not split by the wrap) at frame 0, the thumbnail
+  const mod = (v) => ((v % FW) + FW) % FW;
+  const tSame = cue('same:speed');
+  let U0 = mod(0.32 * FW - V * tSame);
+  for (let k = 0; k <= 20; k++) {
+    const u = mod((0.22 + 0.01 * k) * FW - V * tSame);
+    if (u > 60 && u < FW - BL - 60) { U0 = u; break; }
+  }
 
   // ---------------------------------------------------------- the field (frame 0)
   const field = svg('svg', { width: 1080, height: 1920, viewBox: '0 0 1080 1920' });
@@ -76,6 +84,7 @@ export default function build(ctx) {
   gsap.set(stim, { transformOrigin: `${CX}px ${CY}px` });
 
   const h0 = headline(L, 'YOUR EYES ARE *FAKING*\nEVERY STEP THESE\nBLOCKS TAKE', { y: 296, size: 80 });
+  const h0x = gsap.getProperty(h0, 'x'), h0y = gsap.getProperty(h0, 'y');
 
   // ---------------------------------------------------------- phase 2: watch both
   const swapHead = (from, to, at, opts = {}) => { fx.out(tl, from, at - 0.12); fx.words(tl, to, at, opts); };
@@ -252,7 +261,7 @@ export default function build(ctx) {
   for (const n of [hL1, hL2, lobe]) fx.out(tl, n, tLoop - 0.1);
   tl.set(stim, { y: 960, scale: 0.6 }, tLoop - 0.05);
   tl.to(stim, { autoAlpha: 1, scale: 1, duration: 0.5, ease: 'power3.out' }, tLoop);
-  tl.fromTo(h0, { autoAlpha: 0, scale: 0.9 }, { autoAlpha: 1, scale: 1, duration: 0.35, immediateRender: false }, tLoop + 0.2);
+  tl.fromTo(h0, { autoAlpha: 0, scale: 0.9, x: h0x, y: h0y }, { autoAlpha: 1, scale: 1, x: h0x, y: h0y, duration: 0.35, immediateRender: false }, tLoop + 0.2);
   ctx.sfx('whoosh', tLoop - 0.05, { gain: 0.6 });
 
   // ---------------------------------------------------------- per-frame: steady motion
