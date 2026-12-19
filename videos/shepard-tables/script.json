@@ -1,0 +1,27 @@
+{
+  "slug": "shepard-tables",
+  "topic": "Shepard tables: two tabletops look very different in length but are the exact same shape; the brain reads the drawing as 3D and stretches sides that recede in depth",
+  "format": "try-it",
+  "title": "Your eyes are lying about these two tables.",
+  "beats": [
+    { "id": "hook", "say": "Your eyes are lying about these two tables.", "captions": "off", "pause": 0.3 },
+    { "id": "ask", "say": "Which tabletop is longer?", "captions": "off" },
+    { "id": "guess", "hold": 1.2 },
+    { "id": "most", "say": "Most people say the left one. By a lot.", "pause": 0.2 },
+    { "id": "lift", "say": "Lift the left top off its legs.", "captions": "quiet", "pause": 0.1 },
+    { "id": "turn", "say": "Turn it.", "captions": "quiet", "pause": 0.2 },
+    { "id": "drop", "say": "Now set it on the right table.", "captions": "quiet" },
+    { "id": "land", "hold": 0.6 },
+    { "id": "same", "say": "A perfect fit. The exact same shape.", "captions": "off", "pause": 0.3 },
+    { "id": "back", "say": "Put it back on its legs.", "captions": "quiet" },
+    { "id": "grows", "say": "And it stretches again.", "captions": "off", "pause": 0.3 },
+    { "id": "name", "say": "It's called the Shepard tables illusion.", "captions": "off", "pause": 0.2 },
+    { "id": "flat", "say": "Your brain doesn't see lines on a flat screen.", "emph": ["flat"], "pause": 0.1 },
+    { "id": "room", "say": "It sees two real tables, standing in a room.", "emph": ["real"], "pause": 0.1 },
+    { "id": "away", "say": "And a side that runs away from you must be longer than it looks.", "emph": ["away", "longer"], "pause": 0.1 },
+    { "id": "stretch", "say": "So your brain stretches it. Automatically.", "emph": ["stretches"], "pause": 0.2 },
+    { "id": "know", "say": "Knowing the trick doesn't switch it off.", "emph": ["off"], "pause": 0.25 },
+    { "id": "line", "say": "Your eyes see the drawing. Your brain sees the table.", "captions": "off", "pause": 0.3 },
+    { "id": "loop", "say": "Look again." }
+  ]
+}
