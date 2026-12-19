@@ -102,7 +102,7 @@ export function drawClock(g, secs, { x = CLOCK.x, y = CLOCK.y, alpha = 1 } = {})
   g.lineWidth = 10; g.strokeStyle = 'rgba(244,241,234,.22)'; g.beginPath(); g.arc(x, y, 62, 0, Math.PI * 2); g.stroke();
   const u = ((Math.max(0, secs) % 10) / 10);
   g.strokeStyle = C.cyan; g.lineCap = 'round'; g.beginPath(); g.arc(x, y, 62, -Math.PI / 2, -Math.PI / 2 + u * Math.PI * 2); g.stroke();
-  g.fillStyle = C.paper; g.font = '700 52px "JetBrains Mono", monospace'; g.textAlign = 'center'; g.textBaseline = 'middle';
+  g.fillStyle = C.paper; g.font = '700 52px JBMono, monospace'; g.textAlign = 'center'; g.textBaseline = 'middle';
   g.fillText(Math.max(0, secs).toFixed(1), x, y + 120);
   g.restore();
 }
