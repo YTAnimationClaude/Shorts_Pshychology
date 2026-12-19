@@ -7,10 +7,15 @@
 `chapters/thumb1.js`: "WHERE IS 1 MILLION?" (sun on 1 MILLION) over a number line from 1,000 to 1 BILLION with a big coral "?" pin over the middle; Lobe wide-eyed. It asks test 1 without giving the answer; backed in the first minute.
 
 ## Description
-How big is a billion? Your brain can't picture it, and five quick tests prove it on you: place one million on a line from a thousand to a billion, guess a picture of dots, work out how long a million seconds lasts, and fold a sheet of paper forty-two times. Then see why a brain built for small numbers squashes millions and billions together, and find out how old you are on your billionth second.
+How big is a billion? Your brain can't picture it, and five quick tests prove it on you: place one million on a line from a thousand to a billion, find the middle of a line of dots, guess a picture of dots, work out how long a million seconds lasts, and fold a sheet of paper forty-two times. Then see why a brain built for small numbers squashes millions and billions together, and find out how old you are on your billionth second.
 
 CHAPTERS
-CHAPTERS_FROM_FINAL_VOICE
+0:00 Where does a million go?
+1:22 Why a million feels halfway
+3:32 Too many dots to count
+4:56 How long is a million seconds?
+5:59 Fold it forty-two times
+7:40 Your billionth second
 
 #psychology #brain #numbers
 
