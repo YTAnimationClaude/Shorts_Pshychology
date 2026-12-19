@@ -29,7 +29,7 @@ ch.append({"id": "c2_both", "title": "Color plus shape", "music": "explain", "be
  H("q2", 11.0),
  S("t3", "There it is. How long did that take you?", music="explain", pause=0.6),
  S("t4", "For most people, a lot longer than the dot. And the more letters there are, the longer it takes. If you found it fast, your eyes may simply have landed near it early. Try counting how many letters you checked first."),
- S("t5", "In nineteen eighty, the psychologists Anne Treisman and Garry Gelade measured exactly this. When the target differed in one feature, adding more items barely slowed people down. When it was a mix of two features, like this yellow T, every extra item added time, as if people had to check them one at a time."),
+ S("t5", "In nineteen eighty, the psychologists Anne Treisman and Garry Gelade measured this kind of search. When the target differed in one feature, adding more items barely slowed people down. When it was a mix of two features, like this yellow T, every extra item added time, as if people had to check them one at a time."),
  S("t6", "Treisman's idea was that your brain registers colors and shapes separately, all over the scene at once. But to know that the yellow and the T belong to the same thing, it has to put its attention right on it.", pause=0.2),
  S("t7", "Later research showed it isn't quite one by one. Your brain uses what it knows. You were looking for yellow, so your eyes mostly skipped the blue letters and checked the yellow ones. The researcher Jeremy Wolfe calls this guided search.", pause=0.3),
  S("t8", "So the more your target shares with everything around it, the less your brain can guide you. And sometimes, the very same two shapes can be easy or hard, depending on which one you look for.", music="calm"),
@@ -41,7 +41,7 @@ ch.append({"id": "c3_missing", "title": "Something that's missing", "music": "ex
  H("s1", 2.5),
  S("a2", "Quick. Now find the circle without a line.", pause=0.1),
  H("s2", 7.0),
- S("a3", "Here. That one was harder for most people. Same two shapes. Just swapped. If both felt easy, you're quick. In the lab, the gap shows up in the timing, and it grows with every circle you add.", music="explain", pause=0.3),
+ S("a3", "Here. That one was harder for most people. Same two shapes. Just swapped. If both felt easy, that's fine. In the lab, the gap shows up in the timing, and it grows with every circle you add.", music="explain", pause=0.3),
  S("a4", "Treisman found this too. A circle with a line, among plain circles, pops out. A plain circle, among circles with lines, has to be searched for."),
  S("a5", "Your brain is good at finding something that's there. The extra line is a signal, in a place where there should be nothing. But a line that's missing sends no signal at all. Nothing to pop out.", pause=0.3),
  S("a6", "And that's a problem, because the hardest thing to find isn't something small, or something hidden. It's something rare. So far, everything you looked for was there every time. Out in the world, what you're looking for usually isn't.", pause=0.3, music="tension"),
@@ -58,7 +58,7 @@ ch.append({"id": "c4_rare", "title": "Rare things slip through", "music": "expla
  S("b5", "In one study, people searched pictures of bags for tools, a bit like airport screeners. When a tool was in half the bags, they missed about seven in a hundred. When it was in just one bag in a hundred, they missed about thirty in a hundred."),
  S("b6", "The same tool. The same bags. Only how often it showed up had changed. When the answer is almost always no, your brain learns to say no, and to stop searching sooner. And most of the time, that pays off. Most bags really are fine. A searcher who quits early is usually right. Usually.", pause=0.2),
  S("b7", "Part of it is a no that comes too fast. In one follow-up study, people could take back their answer, and many of those extra misses went away. But in harder, more realistic bag searches, rare items were still missed more often."),
- S("b8", "Then researchers got millions of searches from a phone game called Airport Scanner. Players hunted for forbidden items in drawn bags. The rarest items, the ones in well under one bag in five hundred, were found only about a quarter of the time. Items that turned up more often were found more than nine times in ten.", pause=0.3),
+ S("b8", "Then researchers got millions of searches from a phone game called Airport Scanner. Players hunted for forbidden items in drawn bags. The rarest items, the ones in fewer than one bag in six hundred, were found only about a quarter of the time. Items that turned up in more than one bag in a hundred were found more than nine times in ten.", pause=0.3),
  S("b9", "So rare things slip through. But what happens after you find something?", music="calm"),
 ]})
 

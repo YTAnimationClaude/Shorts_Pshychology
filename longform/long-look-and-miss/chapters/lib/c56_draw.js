@@ -197,7 +197,7 @@ function bowl(g, x, y) {
   for (const [dx, dy, r, c] of [[-40, -60, 30, '#E0913A'], [8, -70, 32, '#8DB04A'], [44, -56, 28, '#E0913A'], [-8, -50, 26, '#C9503E']]) { g.fillStyle = c; g.beginPath(); g.arc(x + dx, y + dy, r, 0, 7); g.fill(); }
   g.fillStyle = '#E8E2D4'; g.beginPath(); g.moveTo(x - 90, y - 54); g.lineTo(x + 90, y - 54); g.quadraticCurveTo(x + 80, y, x, y); g.quadraticCurveTo(x - 80, y, x - 90, y - 54); g.fill();
 }
-function towel(g, x, y) { g.fillStyle = '#4A9A95'; g.fillRect(x - 34, y, 68, 130); g.fillStyle = '#E6E1D6'; g.fillRect(x - 34, y + 30, 68, 12); g.fillRect(x - 34, y + 90, 68, 12); }
+function towel(g, x, y) { g.fillStyle = '#C9A46A'; g.fillRect(x - 34, y, 68, 130); g.fillStyle = '#E6E1D6'; g.fillRect(x - 34, y + 30, 68, 12); g.fillRect(x - 34, y + 90, 68, 12); }
 function plant(g, x, y) { g.fillStyle = '#B8653F'; g.beginPath(); g.moveTo(x - 30, y - 56); g.lineTo(x + 30, y - 56); g.lineTo(x + 22, y); g.lineTo(x - 22, y); g.fill(); g.fillStyle = '#4E8A57'; for (const [dx, a] of [[-18, -0.5], [0, 0], [18, 0.5]]) { g.beginPath(); g.ellipse(x + dx, y - 92, 14, 40, a, 0, 7); g.fill(); } }
 
 export function drawKitchen(g, v) {

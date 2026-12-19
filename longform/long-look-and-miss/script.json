@@ -96,7 +96,7 @@
     },
     {
      "id": "t5",
-     "say": "In nineteen eighty, the psychologists Anne Treisman and Garry Gelade measured exactly this. When the target differed in one feature, adding more items barely slowed people down. When it was a mix of two features, like this yellow T, every extra item added time, as if people had to check them one at a time."
+     "say": "In nineteen eighty, the psychologists Anne Treisman and Garry Gelade measured this kind of search. When the target differed in one feature, adding more items barely slowed people down. When it was a mix of two features, like this yellow T, every extra item added time, as if people had to check them one at a time."
     },
     {
      "id": "t6",
@@ -140,7 +140,7 @@
     },
     {
      "id": "a3",
-     "say": "Here. That one was harder for most people. Same two shapes. Just swapped. If both felt easy, you're quick. In the lab, the gap shows up in the timing, and it grows with every circle you add.",
+     "say": "Here. That one was harder for most people. Same two shapes. Just swapped. If both felt easy, that's fine. In the lab, the gap shows up in the timing, and it grows with every circle you add.",
      "music": "explain",
      "pause": 0.3
     },
@@ -209,7 +209,7 @@
     },
     {
      "id": "b8",
-     "say": "Then researchers got millions of searches from a phone game called Airport Scanner. Players hunted for forbidden items in drawn bags. The rarest items, the ones in well under one bag in five hundred, were found only about a quarter of the time. Items that turned up more often were found more than nine times in ten.",
+     "say": "Then researchers got millions of searches from a phone game called Airport Scanner. Players hunted for forbidden items in drawn bags. The rarest items, the ones in fewer than one bag in six hundred, were found only about a quarter of the time. Items that turned up in more than one bag in a hundred were found more than nine times in ten.",
      "pause": 0.3
     },
     {

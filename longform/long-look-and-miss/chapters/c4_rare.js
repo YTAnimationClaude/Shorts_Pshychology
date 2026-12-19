@@ -306,9 +306,9 @@ export default function build(ctx) {
     const lr = el('div', 't-mono abs', { left: '860px', top: y + 50 + 'px', fontSize: '50px', color, whiteSpace: 'pre' }, res); B8.appendChild(lr); fx.in(tl, lr, tGrow + 0.1, { y: 0 });
     return ls;
   };
-  const subA = bar(440, 'RAREST ITEMS', '< 1 IN 500 BAGS', 'ABOUT 1 IN 4 FOUND', C.coral, 0.27, cue('b8:rarest') - 0.1, cue('b8:quarter') - 0.4);
-  fx.in(tl, subA, cue('b8:five') - 0.1, { y: 0 });
-  bar(760, 'COMMON ITEMS', null, 'OVER 9 IN 10 FOUND', C.sun, 0.92, cue('b8:turned') - 0.6, cue('b8:nine') - 0.45);
+  const subA = bar(440, 'RAREST ITEMS', '< 1 IN 600 BAGS', 'ABOUT 1 IN 4 FOUND', C.coral, 0.27, cue('b8:rarest') - 0.1, cue('b8:quarter') - 0.4);
+  fx.in(tl, subA, cue('b8:six') - 0.1, { y: 0 });
+  bar(760, '> 1 IN 100 BAGS', null, 'OVER 9 IN 10 FOUND', C.sun, 0.92, cue('b8:turned') - 0.6, cue('b8:nine') - 0.45);
   ctx.sfx('drop', cue('b8:quarter') - 0.3, { gain: 0.35 }); ctx.sfx('rise', cue('b8:nine') - 0.45, { gain: 0.3 });
   fx.out(tl, B8, cue('b9') - 0.4, { y: 0 });
 

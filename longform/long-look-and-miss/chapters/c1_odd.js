@@ -51,14 +51,14 @@ export default function build(ctx) {
     // stopwatch: appears at "Go" - 0.15 reading 0.0; run 1 from Go through p1, run 2 from "here" through p2
     if (t >= GO - 0.15) {
       const secs = t < C2S ? Math.min(t, P1E) - GO : Math.min(t, P2E) - C2S;
-      drawClock(g, secs, { alpha: clamp((t - (GO - 0.15)) / 0.15) });
+      drawClock(g, secs, { alpha: clamp((t - (GO - 0.15)) / 0.15) * (1 - clamp((t - (R2 + 0.2)) / 0.3)) });
     }
   });
   const n10 = label(S, '10', { x: 395, y: 186, size: 48, color: C.cyan, cls: 't-mono' });
   const n150 = label(S, '150', { x: 405, y: 186, size: 48, color: C.cyan, cls: 't-mono' });
   fx.fadeIn(tl, n10, GO - 0.15, 0.15); fx.fadeOut(tl, n10, SW, 0.2); fx.fadeIn(tl, n150, SW, 0.2);
   fx.pulse(tl, n150, cue('h3:Fifteen') - 0.05, { scale: 1.3, dur: 0.4 });
-  const under = label(S, '< 1 s', { x: 1745, y: 430, size: 56, color: C.cyan, cls: 't-mono' });
+  const under = label(S, '< 1 s', { x: 1715, y: 430, size: 56, color: C.cyan, cls: 't-mono' });
   fx.in(tl, under, cue('h3:Under') - 0.1);
   ctx.sfx('tick', GO, { gain: 0.35 }); ctx.sfx('ding', R1 + 0.05, { gain: 0.4 }); ctx.sfx('swish', SW, { gain: 0.3 });
   ctx.sfx('ding', R2 + 0.05, { gain: 0.4, pitch: 3 }); ctx.sfx('pop', PULSE, { gain: 0.4, pitch: 5 });

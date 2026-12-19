@@ -106,8 +106,8 @@ export default function build(ctx) {
   const quick = svgLayer(top);
   const qk = svg('g', {}, [svg('circle', { cx: 960, cy: 450, r: 52, fill: C.mint }), svg('path', { d: 'M936 452 L954 470 L986 432', fill: 'none', stroke: C.ink, 'stroke-width': 12, 'stroke-linecap': 'round', 'stroke-linejoin': 'round' })]);
   quick.appendChild(qk); gsap.set(qk, { svgOrigin: '960 450' });
-  fx.in(tl, qk, cue('a3:quick') - 0.15, { y: 0 }); fx.out(tl, qk, M1, { y: 0 });
-  ctx.sfx('pop', cue('a3:quick') - 0.1, { gain: 0.4, pitch: 5 });
+  fx.in(tl, qk, cue('a3:fine') - 0.15, { y: 0 }); fx.out(tl, qk, M1, { y: 0 });
+  ctx.sfx('pop', cue('a3:fine') - 0.1, { gain: 0.4, pitch: 5 });
 
   // ------------------------------------------------------------ a3: the chart (time vs number of circles)
   const CH = el('div', 'layer'); world.appendChild(CH);
