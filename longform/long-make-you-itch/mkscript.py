@@ -51,7 +51,7 @@ ch.append({"id": "c3_hands", "title": "Your hands are already buzzing", "music":
 
 # ---------------------------------------------------------------- 4. the wince (Osborn & Derbyshire 2010) and the phantom buzz
 ch.append({"id": "c4_wince", "title": "The pin and the phone", "music": "tension", "beats": [
- S("p1", "This one is quick, and nothing will touch you. If you don't like needles, look away for a few seconds."),
+ S("p1", "This one is quick, and nothing will touch you. If you don't like sharp things, look away for a few seconds."),
  S("p2", "Hold up one finger. Now watch this fingertip. The pin is getting closer.", music="stare"),
  H("pin1", 4.0),
  S("p3", "Did you flinch? Did your own fingertip feel anything? A prickle, a little jolt?", pause=0.8, music="explain"),
