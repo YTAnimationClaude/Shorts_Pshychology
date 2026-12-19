@@ -1,0 +1,124 @@
+{
+  "slug": "scrambled-words-cambridge",
+  "topic": "The Cambridge scrambled-words meme: you can read jumbled words, but slower, and no Cambridge study exists",
+  "format": "myth-or-real",
+  "title": "Your brain doesn't care what order letters are in",
+  "beats": [
+    {
+      "id": "hook",
+      "say": "Your brain doesn't care what order letters are in.",
+      "captions": "off",
+      "pause": 0.15
+    },
+    {
+      "id": "claim",
+      "say": "That's what a famous Cambridge study said.",
+      "pause": 0.2
+    },
+    {
+      "id": "read",
+      "say": "Read this, fast.",
+      "captions": "off"
+    },
+    {
+      "id": "readhold",
+      "hold": 2.2
+    },
+    {
+      "id": "easy",
+      "say": "Easy, right?",
+      "pause": 0.15
+    },
+    {
+      "id": "guess",
+      "say": "Real or myth?",
+      "captions": "off"
+    },
+    {
+      "id": "think",
+      "hold": 1.0
+    },
+    {
+      "id": "test",
+      "say": "Now the same words, with the first letters moved.",
+      "emph": [
+        "first"
+      ],
+      "captions": "off"
+    },
+    {
+      "id": "hardhold",
+      "hold": 2.0
+    },
+    {
+      "id": "hard",
+      "say": "Much harder.",
+      "emph": [
+        "harder"
+      ],
+      "pause": 0.15
+    },
+    {
+      "id": "verdict",
+      "say": "The famous claim is a myth.",
+      "captions": "off",
+      "pause": 0.2
+    },
+    {
+      "id": "origin",
+      "say": "There was never a Cambridge study.",
+      "emph": [
+        "never"
+      ]
+    },
+    {
+      "id": "meme",
+      "say": "It was a chain email that went viral.",
+      "pause": 0.15
+    },
+    {
+      "id": "study",
+      "say": "In one study, researchers tracked readers' eyes."
+    },
+    {
+      "id": "slowed",
+      "say": "Jumbled words slowed them down.",
+      "emph": [
+        "slowed"
+      ]
+    },
+    {
+      "id": "middle",
+      "say": "Mixed-up middle letters cost about 11 percent."
+    },
+    {
+      "id": "first",
+      "say": "Moving the first letters cost over a third.",
+      "emph": [
+        "third"
+      ],
+      "pause": 0.2
+    },
+    {
+      "id": "why",
+      "say": "You read the easy one because your brain guesses.",
+      "emph": [
+        "guesses"
+      ]
+    },
+    {
+      "id": "fill",
+      "say": "It spots the first and last letters, then lets the sentence fill in the rest.",
+      "pause": 0.2
+    },
+    {
+      "id": "loop1",
+      "say": "So the order matters.",
+      "captions": "off"
+    },
+    {
+      "id": "loop2",
+      "say": "Your brain just hides the work."
+    }
+  ]
+}
