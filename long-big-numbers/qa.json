@@ -1,0 +1,80 @@
+{
+ "transcript": {
+  "script_words": 1473,
+  "heard_words": 1467,
+  "match": 0.9925,
+  "diffs": [
+   {
+    "script": "moon doo roo koo",
+    "heard": "munduruku",
+    "context": "researchers worked with the"
+   },
+   {
+    "script": "guess",
+    "heard": "guessed",
+    "context": "without any hint mostly"
+   },
+   {
+    "script": "seventeen",
+    "heard": "17",
+    "context": "thousand seconds is about"
+   },
+   {
+    "script": "forty two",
+    "heard": "42",
+    "context": "you could fold it"
+   },
+   {
+    "script": "forty two",
+    "heard": "42",
+    "context": "a mountain pick one"
+   },
+   {
+    "script": "four hundred thousand",
+    "heard": "400 000",
+    "context": "make it more than"
+   },
+   {
+    "script": "fifty",
+    "heard": "50",
+    "context": "before it for about"
+   }
+  ]
+ },
+ "file": {
+  "path": "/home/user/Shorts_Pshychology/longform/long-big-numbers/out/long-big-numbers.mp4",
+  "size_mb": 160.0,
+  "duration": 574.083333,
+  "streams": [
+   {
+    "codec_name": "h264",
+    "width": 1920,
+    "height": 1080,
+    "pix_fmt": "yuv420p",
+    "color_range": "tv",
+    "color_space": "bt709",
+    "r_frame_rate": "60/1"
+   },
+   {
+    "codec_name": "aac",
+    "sample_rate": "48000",
+    "channels": 2,
+    "r_frame_rate": "0/0"
+   }
+  ]
+ },
+ "loudness": {
+  "lufs": -14.03,
+  "true_peak": -0.7,
+  "lra": 3.7
+ },
+ "flash": {
+  "frames": 34445,
+  "fps": 60.0,
+  "large_luminance_transitions": 0,
+  "max_opposing_changes_in_1s": 0,
+  "at": 0.0,
+  "pass": true,
+  "transition_times": []
+ }
+}
