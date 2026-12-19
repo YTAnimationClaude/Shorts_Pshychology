@@ -163,9 +163,9 @@ export default function build(ctx) {
   c1.appendChild(el('div', 't-display', { position: 'absolute', left: 0, top: 0, width: '1280px', lineHeight: '230px', textAlign: 'center', fontSize: '104px', color: C.ink }, 'NOTHING WILL TOUCH YOU'));
   fx.in(tl, c1, cue('p1:nothing') - 0.2); ctx.sfx('pop', cue('p1:nothing') - 0.15, { gain: 0.4 });
   const la = label(world, 'Look away if you like', { x: 960, y: 650, size: 56, color: C.cyan }); gsap.set(la, { autoAlpha: 0 });
-  fx.in(tl, la, cue('p1:needles') - 0.2);
+  fx.in(tl, la, cue('p1:sharp') - 0.2);
   const lobe1 = Lobe(world, { x: 1600, y: 790, size: 200 }); lobe1.idle(ctx, { amp: 5 }); lobe1.look(-0.8, -0.6);
-  fx.in(tl, lobe1, 0.4); lobe1.blink(tl, cue('p1:quick')); lobe1.lookTo(tl, cue('p1:needles') - 0.2, -0.6, -0.1); lobe1.squint(tl, cue('p1:away'), 0.5, 0.3);
+  fx.in(tl, lobe1, 0.4); lobe1.blink(tl, cue('p1:quick')); lobe1.lookTo(tl, cue('p1:sharp') - 0.2, -0.6, -0.1); lobe1.squint(tl, cue('p1:away'), 0.5, 0.3);
   for (const n of [c1, la, lobe1]) fx.out(tl, n, PANEL1[0] - 0.05);
 
   // ------------------------------------------------------------ p2 -> pin1: the finger and the pin, cut before contact
