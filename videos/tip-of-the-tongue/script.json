@@ -1,0 +1,23 @@
+{
+  "slug": "tip-of-the-tongue",
+  "topic": "Tip of the tongue: knowing a word's first letter but not the word",
+  "format": "why-you",
+  "title": "Your brain knows this word but won't tell you.",
+  "beats": [
+    { "id": "hook", "say": "Your brain knows this word but won't tell you.", "captions": "off", "pause": 0.25 },
+    { "id": "test", "say": "Name the tool sailors used to measure the angle of the sun.", "captions": "off", "pause": 0.1 },
+    { "id": "stuck", "hold": 2.4 },
+    { "id": "feel", "say": "You can almost feel it. Even the first letter.", "emph": ["first"], "pause": 0.2 },
+    { "id": "answer", "say": "It's a sextant.", "captions": "off", "pause": 0.3 },
+    { "id": "why", "say": "So why does this happen?", "captions": "off", "pause": 0.2 },
+    { "id": "twice", "say": "Your brain files a word twice: what it means, and how it sounds.", "emph": ["means", "sounds"], "pause": 0.15 },
+    { "id": "meaning", "say": "You found the meaning just fine.", "emph": ["meaning"], "pause": 0.15 },
+    { "id": "bridge", "say": "One leading idea: the bridge to its sound is weak.", "emph": ["weak"], "pause": 0.15 },
+    { "id": "scraps", "say": "So only scraps get across: the first letter, the number of syllables.", "emph": ["scraps"], "pause": 0.2 },
+    { "id": "study", "say": "In one study, stuck people guessed the first letter about half the time.", "emph": ["half"], "pause": 0.25 },
+    { "id": "name", "say": "It's called the tip of the tongue.", "captions": "off", "pause": 0.2 },
+    { "id": "often", "say": "Most people get it about once a week.", "emph": ["week"], "pause": 0.25 },
+    { "id": "line", "say": "The word isn't gone. Only its sound is stuck.", "captions": "off", "pause": 0.3 },
+    { "id": "loop", "say": "So next time a word gets stuck..." }
+  ]
+}

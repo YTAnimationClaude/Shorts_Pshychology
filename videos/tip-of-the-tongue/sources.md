@@ -1,0 +1,14 @@
+# Sources — tip of the tongue
+
+Format: why-you, with a live induction (the sextant clue from the classic study). Status: robust (the effect is replicated in many lab and diary studies and reviewed twice); the mechanism (meaning found, weak link to the word's sound: the transmission-deficit account) is one of the leading explanations, so the script calls it "one leading idea". Written from what was known at build time (automatic flow, owner 2026-12-05: no web verification).
+
+| Claim (as worded in the script) | Source | DOI | Status | Checked |
+|---|---|---|---|---|
+| "Your brain knows this word but won't tell you." / "Name the tool sailors used to measure the angle of the sun." / "You can almost feel it. Even the first letter." / "It's a sextant." (a definition of a rare word puts many people in a tip-of-the-tongue state; "sextant" was one of the study's targets) | Brown, R., & McNeill, D. (1966). The "tip of the tongue" phenomenon. *Journal of Verbal Learning and Verbal Behavior*, 5(4), 325–337. | 10.1016/S0022-5371(66)80040-3 | robust (classic, replicated) | From the idea card and known literature (automatic flow). |
+| "Your brain files a word twice: what it means, and how it sounds. You found the meaning just fine. One leading idea: the bridge to its sound is weak." (transmission-deficit account: the meaning is retrieved, but the connections to the word's sound are too weak to activate it fully) | Burke, D. M., MacKay, D. G., Worthley, J. S., & Wade, E. (1991). On the tip of the tongue: What causes word finding failures in young and older adults? *Journal of Memory and Language*, 30(5), 542–579. | 10.1016/0749-596X(91)90026-G | leading explanation (hedged in the script) | From known literature (automatic flow). |
+| "So only scraps get across: the first letter, the number of syllables." / "In one study, stuck people guessed the first letter about half the time." (people in the state named the first letter of the target correctly in about half or more of cases, and often the number of syllables) | Brown & McNeill (1966), as above; Brown, A. S. (1991). A review of the tip-of-the-tongue experience. *Psychological Bulletin*, 109(2), 204–223. | 10.1016/S0022-5371(66)80040-3; 10.1037/0033-2909.109.2.204 | robust (review) | as above |
+| "It's called the tip of the tongue." | Brown & McNeill (1966), as above. | 10.1016/S0022-5371(66)80040-3 | name in use | as above |
+| "Most people get it about once a week." (diary studies: young adults about once a week, more often in older adults) | Burke et al. (1991), as above; Brown (1991), as above. | 10.1016/0749-596X(91)90026-G; 10.1037/0033-2909.109.2.204 | robust (diary studies, review) | as above |
+
+Notes
+- Nothing about word-finding problems as a symptom; the video only explains an everyday experience, gives no advice and says nothing about health or ageing as a problem.
