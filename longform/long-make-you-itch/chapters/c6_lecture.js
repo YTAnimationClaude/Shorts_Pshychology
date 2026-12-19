@@ -141,7 +141,7 @@ export default function build(ctx) {
     svg('circle', { cx: 1748, cy: 546, r: 7, fill: C.coral }),
   ]);
   camG.appendChild(tvcam);
-  const tvL = label(hall, '"FOR TV"', { x: 1700, y: 460, size: 52, color: C.cyan, cls: 't-mono', weight: 700 });
+  const tvL = label(hall, 'TV CAMERAS', { x: 1700, y: 460, size: 52, color: C.cyan, cls: 't-mono', weight: 700 });
   const half1 = label(hall, 'FIRST HALF:\nITCHY', { x: 360, y: 250, size: 64, color: C.paper, cls: 't-display', width: 460 });
   const half2 = label(hall, 'SECOND HALF:\nRELAXING', { x: 360, y: 250, size: 64, color: C.paper, cls: 't-display', width: 460 });
   half1.style.lineHeight = half2.style.lineHeight = '1.05';
@@ -155,7 +155,7 @@ export default function build(ctx) {
   fx.out(tl, ger, cue('l2:The') - 0.3);
   fx.in(tl, half1, cue('l2:first') - 0.15); fx.out(tl, half1, cue('l2:second') - 0.3);
   fx.in(tl, half2, cue('l2:second') - 0.1); fx.out(tl, half2, cue('l2:cameras') - 0.3);
-  tl.to(tvcam, { autoAlpha: 1, duration: 0.3 }, cue('l2:cameras') - 0.2); fx.in(tl, tvL, cue('l2:supposedly') - 0.15);
+  tl.to(tvcam, { autoAlpha: 1, duration: 0.3 }, cue('l2:cameras') - 0.2); fx.in(tl, tvL, cue('l2:filmed') - 0.15);
   ctx.sfx('pop', cue('l2:cameras') - 0.1, { gain: 0.35 });
   fx.out(tl, tvL, cue('l3') - 0.3); tl.to(tvcam, { autoAlpha: 0, duration: 0.25 }, cue('l3') - 0.3);
 
@@ -163,10 +163,10 @@ export default function build(ctx) {
   const SCR = { itchy: 0, calm: 0, on: 0 };
   tl.to(SCR, { on: 1, duration: 0.3 }, cue('l2:lecture') - 0.1);
   tl.to(SCR, { itchy: 1, duration: 0.35 }, cue('l2:itchy') - 0.15);
-  tl.to(SCR, { itchy: 0, calm: 1, duration: 0.35 }, cue('l2:relaxing') - 0.3);
+  tl.to(SCR, { itchy: 0, calm: 1, duration: 0.35 }, cue('l2:second') - 0.1);
   tl.to(SCR, { calm: 0, itchy: 1, duration: 0.3 }, cue('l3') - 0.1);             // l3: "during the itchy half"
-  tl.to(SCR, { itchy: 0, calm: 1, duration: 0.3 }, cue('l3:much') - 0.1);
-  const IT0 = cue('l3') - 0.1, IT1 = cue('l3:much') - 0.1, CA1 = cue('l3:Afterwards');
+  tl.to(SCR, { itchy: 0, calm: 1, duration: 0.3 }, cue('l3:clearly') - 0.1);
+  const IT0 = cue('l3') - 0.1, IT1 = cue('l3:clearly') - 0.1, CA1 = cue('l3:Afterwards');
   const rMark = ctx.rng('marks'); const marks = aud.map(() => ({ r: rMark(), d: rMark() * 1.2, side: rMark() < 0.5 ? -1 : 1, ph: rMark() * 6 }));
   const HL = { a: 1 };
   ctx.onFrame((t) => {

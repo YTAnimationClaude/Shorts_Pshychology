@@ -141,7 +141,7 @@
     },
     {
      "id": "s4",
-     "say": "Almost everyone feels something. In experiments with this exact task, people mapped where they felt it, and the feelings were densest toward the fingertips, where your skin has the most touch sensors."
+     "say": "Most people feel something. In experiments with a task like this one, people mapped where they felt it, and the feelings were densest toward the fingertips, where your skin has the most touch sensors."
     },
     {
      "id": "s5",
@@ -153,7 +153,7 @@
     },
     {
      "id": "s7",
-     "say": "If you felt nothing at all, you're in a small group. That happens too.",
+     "say": "If you felt nothing at all, you're not the only one. That happens too.",
      "pause": 0.3
     },
     {
@@ -211,7 +211,7 @@
     },
     {
      "id": "p8",
-     "say": "Most people have felt a buzz that never happened. In one survey of students, nearly nine in ten had. In another, about two thirds of hospital staff had. One idea is that your brain expects that buzz so often that it sometimes feels one that isn't there.",
+     "say": "Most people who carry a phone have felt a buzz that never happened. In one survey of students, nearly nine in ten had. In another, about two in three hospital staff had. One idea is that your brain expects that buzz so often that it sometimes feels one that isn't there.",
      "music": "explain"
     },
     {
@@ -248,7 +248,7 @@
     },
     {
      "id": "y4",
-     "say": "In a much bigger study, three hundred and twenty eight people watched a three minute video of people yawning. About two thirds yawned at least once."
+     "say": "In a much bigger study, three hundred and twenty eight people watched a three minute video of people yawning. About two in three yawned at least once."
     },
     {
      "id": "y5",
@@ -260,7 +260,7 @@
     },
     {
      "id": "y7",
-     "say": "If you yawned, or felt one building, count it. If you didn't, you're in good company. About a third of the people in that big study didn't either.",
+     "say": "If you yawned, or felt one building, count it. If you didn't, you're in good company. About one in three people in that big study didn't either.",
      "pause": 0.3
     },
     {
@@ -283,11 +283,11 @@
     },
     {
      "id": "l2",
-     "say": "Some years ago, researchers in Germany gave a public lecture about itching. The first half showed itchy pictures, like insects. The second half was about relaxing, with soft, pleasant pictures of skin. And cameras filmed the audience, supposedly for television."
+     "say": "Some years ago, researchers in Germany gave a public lecture about itching. The first half showed itchy pictures, like insects. The second half was about relaxing, with soft, pleasant pictures of skin. And television cameras, there for a science program on itching, filmed the audience."
     },
     {
      "id": "l3",
-     "say": "During the itchy half, the audience scratched much more. Afterwards, people said they felt itchier, too. Nobody had touched them.",
+     "say": "During the itchy half, the audience clearly scratched more. Afterwards, people said they felt itchier, too. Nobody had touched them.",
      "pause": 0.3
     },
     {
@@ -301,7 +301,7 @@
     },
     {
      "id": "t1",
-     "say": "And here's the best proof that your brain predicts what you feel. Try to tickle yourself. Run one finger lightly across your other palm, slowly.",
+     "say": "And here's the clearest sign that your brain predicts what you feel. Try to tickle yourself. Run one finger lightly across your other palm, slowly.",
      "music": "stare"
     },
     {
@@ -315,7 +315,7 @@
     },
     {
      "id": "t3",
-     "say": "And when researchers added a tiny delay, a fifth of a second, between the hand's movement and the touch, the prediction stopped fitting, and the touch tickled about as much as someone else's.",
+     "say": "And when researchers added a tiny delay, a fifth of a second, between the hand's movement and the touch, the prediction stopped fitting, and the touch tickled almost as much as the machine's.",
      "pause": 0.3
     },
     {

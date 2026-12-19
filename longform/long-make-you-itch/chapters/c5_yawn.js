@@ -263,7 +263,7 @@ export default function build(ctx) {
   const min3 = label(big, '3 MIN', { x: 600, y: 760, size: 56, color: C.cyan, cls: 't-mono' });
   const crowd = [];
   for (let r = 0; r < 6; r++) for (let c = 0; c < 12; c++) crowd.push(pawn(big, 1000 + c * 64 + (r % 2) * 18, 250 + r * 82, 66, C.paper));
-  const twoL = label(big, '2 IN 3', { x: 1370, y: 800, size: 90, color: C.coral, cls: 't-display' });
+  const twoL = label(big, 'ABOUT 2 IN 3', { x: 1370, y: 800, size: 90, color: C.coral, cls: 't-display' });
   for (const n of [n328, ppl, scr3, min3, twoL, ...crowd]) gsap.set(n, { autoAlpha: 0 });
   fx.in(tl, n328, cue('y4:three') - 0.2); n328.count(tl, cue('y4:three') - 0.1, 1.3); ctx.sfx('rise', cue('y4:three') - 0.2, { gain: 0.25 });
   crowd.forEach((f, i) => fx.in(tl, f, cue('y4:bigger') - 0.1 + (i % 12) * 0.025 + Math.floor(i / 12) * 0.06, { dur: 0.3 }));
@@ -271,7 +271,7 @@ export default function build(ctx) {
   fx.in(tl, scr3, cue('y4:three#2') - 0.2); fx.in(tl, min3, cue('y4:minute') - 0.15);
   const rC = R('y4crowd'), orderC = crowd.map((f, i) => [rC(), i]).sort((a, b) => a[0] - b[0]).slice(0, 48).map((p) => p[1]);
   orderC.forEach((i, k) => recolor(crowd[i], cue('y4:two') - 0.1 + k * 0.014));
-  fx.in(tl, twoL, cue('y4:thirds') - 0.05); ctx.sfx('pop', cue('y4:thirds'), { gain: 0.4 });
+  fx.in(tl, twoL, cue('y4:three#3') - 0.05); ctx.sfx('pop', cue('y4:three#3'), { gain: 0.4 });
   fx.out(tl, big, cue('y5') - 0.3);
 
   // ------------------------------------------------------------ y5: myth chip, not in this study; age
@@ -363,7 +363,7 @@ export default function build(ctx) {
   const third = label(trio, "ABOUT 1 IN 3 DIDN'T", { x: 960, y: 860, size: 64, color: C.paper, cls: 't-display' });
   for (const n of [...tri, third]) gsap.set(n, { autoAlpha: 0 });
   tri.forEach((f, i) => fx.in(tl, f, cue('y7:About') - 0.2 + i * 0.08, { dur: 0.3 }));
-  fx.in(tl, third, cue('y7:third') - 0.1); fx.pulse(tl, tri[2], cue('y7:didn\'t#2') - 0.1, { scale: 1.15 });
+  fx.in(tl, third, cue('y7:three') - 0.1); fx.pulse(tl, tri[2], cue('y7:didn\'t#2') - 0.1, { scale: 1.15 });
   lobe.lookTo(tl, cue('y7:About'), -0.6, 0.8);
   fx.out(tl, cc.node, cue('y8') - 0.3); fx.out(tl, trio, cue('y8') - 0.3);
 

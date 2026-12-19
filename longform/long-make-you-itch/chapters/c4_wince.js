@@ -201,7 +201,7 @@ export default function build(ctx) {
   fx.in(tl, pc, cue('p4:pictures') - 0.2); ctx.sfx('swish', cue('p4:pictures') - 0.2, { gain: 0.35 });
   fx.out(tl, pc, cue('p4:Nearly') - 0.3);
   const nr = headline(world, 'Nearly\n_1/3_', { x: 1440, y: 470, size: 150, width: 700 });
-  fx.words(tl, nr, cue('p4:Nearly') - 0.15, { stagger: 0.2 }); fx.out(tl, nr, cue('p4:same') - 0.35);
+  fx.words(tl, nr, cue('p4:Nearly') - 0.15, { stagger: 0.2 }); fx.out(tl, nr, cue('p4:same') - 0.7);
   ctx.sfx('pop', cue('p4:third') - 0.2, { gain: 0.35 });
   tl.fromTo(BS, { a: 0 }, { a: 1, duration: 0.35, ease: 'none', immediateRender: false }, cue('p4:same') - 0.25);
   const lsp = lab('SAME SPOT', 1435, 860, C.cyan); fx.in(tl, lsp, cue('p4:part') - 0.1);
@@ -259,8 +259,8 @@ export default function build(ctx) {
   hp.forEach((p, i) => fx.in(tl, p, cue('p8:another') - 0.1 + i * 0.07, { dur: 0.3 }));
   const n23 = headline(world, 'About _2_ _in_ _3_', { x: 1240, y: 845, size: 84, width: 1000 });
   fx.words(tl, n23, cue('p8:two') - 0.2, { stagger: 0.08 });
-  hp.forEach((p, i) => { if (i < 2) tl.to(p.querySelectorAll('path, circle'), { fill: C.coral, duration: 0.25 }, cue('p8:thirds') - 0.1 + i * 0.06); });
-  ctx.sfx('pop', cue('p8:thirds') - 0.1, { gain: 0.3, pitch: 2 });
+  hp.forEach((p, i) => { if (i < 2) tl.to(p.querySelectorAll('path, circle'), { fill: C.coral, duration: 0.25 }, cue('p8:three') - 0.1 + i * 0.06); });
+  ctx.sfx('pop', cue('p8:three') - 0.1, { gain: 0.3, pitch: 2 });
   for (const n of [nh, stu, st, ls, hs, n9, n23]) fx.out(tl, n, IDEA);
   tl.to(PH, { a: 0, duration: 0.25, ease: 'none' }, IDEA);
   // the expected buzz: a thought bubble from Lobe

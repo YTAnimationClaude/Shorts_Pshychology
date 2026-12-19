@@ -109,7 +109,7 @@ export default function build(ctx) {
       const s = PL.s, y = PL.y, P = palmPoints(960, y, { s }), glow = [];
       const breath = 0.8 + 0.2 * Math.sin(TAU * 0.45 * t);
       if (GL.tingle > 0) for (const h of [P.L, P.R]) for (const p of h.tips) glow.push({ x: p.x, y: p.y, r: 44 * s, a: GL.tingle * breath });
-      if (GL.warm > 0) for (const h of [P.L, P.R]) glow.push({ x: h.palm.x, y: h.palm.y, r: 170 * s, a: 0.6 * GL.warm * (0.85 + 0.15 * Math.sin(TAU * 0.4 * t)), color: C.coral });
+      if (GL.warm > 0) for (const h of [P.L, P.R]) glow.push({ x: h.palm.x, y: h.palm.y, r: 170 * s, a: 0.6 * GL.warm * (0.85 + 0.15 * Math.sin(TAU * 0.4 * t)), color: '#FFE38A' });
       drawPalms(g, 960, y, { s, alpha: PL.a, glow });
       if (GL.pulse > 0) {                                        // one slow pulse ring (0.9 Hz) at the right middle fingertip
         const p = P.R.tips[2], ph = ((t - cue('s3:pulse')) * 0.9) % 1, u = ph < 0 ? ph + 1 : ph;
@@ -119,7 +119,6 @@ export default function build(ctx) {
       }
       if (GL.itch > 0) {
         const p = P.L.palm, k = 1 + 0.12 * Math.sin(TAU * 0.6 * t);
-        drawGlow(g, p.x - 30 * s, p.y - 40 * s, 60 * s, 0.5 * GL.itch * PL.a, C.coral);
         spark(p.x - 30 * s, p.y - 40 * s, 30 * s * k * GL.itch, PL.a);
       }
     }
@@ -235,7 +234,7 @@ export default function build(ctx) {
   tl.to(MINI, { a: 0, duration: 0.25, ease: 'none' }, S4 - 0.35);
 
   // ------------------------------------------------------------ s4: almost everyone feels something; the map
-  const k4 = keyPhrase(world, 'Almost everyone feels *something*', { x: 960, y: 480, size: 100 });
+  const k4 = keyPhrase(world, 'Most people feel *something*', { x: 960, y: 480, size: 100 });
   fx.in(tl, k4, S4 - 0.1); tl.to(k4, { y: '-=310', scale: 0.82, duration: 0.5, ease: 'power3.inOut' }, cue('s4:experiments') - 0.2);
   fx.out(tl, k4, cue('s4:mapped') - 0.3);
   ctx.sfx('whoosh', S4 - 0.2, { gain: 0.3 });
@@ -316,8 +315,8 @@ export default function build(ctx) {
   // ------------------------------------------------------------ s7: some people rarely feel them
   const lobe7 = Lobe(world, { x: 960, y: 500, size: 300 }); lobe7.idle(ctx, { amp: 6 }); lobe7.look(0, 0.3);
   fx.in(tl, lobe7, S7 - 0.05); ctx.sfx('pop', S7, { gain: 0.3 });
-  const l7 = label(world, 'A SMALL GROUP FEELS NOTHING', { x: 960, y: 800, size: 64, color: C.cyan, cls: 't-mono' });
-  fx.in(tl, l7, cue('s7:small') - 0.2); fx.out(tl, l7, S8 - 0.3);
+  const l7 = label(world, 'SOME PEOPLE FEEL NOTHING', { x: 960, y: 800, size: 64, color: C.cyan, cls: 't-mono' });
+  fx.in(tl, l7, cue('s7:only') - 0.2); fx.out(tl, l7, S8 - 0.3);
   lobe7.blink(tl, cue('s7:nothing')); lobe7.squint(tl, cue('s7:happens'), 0.6, 0.35);
 
   // ------------------------------------------------------------ s8: attention changes what you feel; a pin (bridge)
