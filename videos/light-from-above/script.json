@@ -1,0 +1,26 @@
+{
+  "slug": "light-from-above",
+  "topic": "Shape from shading: discs lit from the top look like bumps, lit from the bottom look like dents; turn them upside down and every shape flips, because the brain assumes light comes from above",
+  "format": "try-it",
+  "title": "Your brain is faking every bump on this screen",
+  "beats": [
+    { "id": "hook", "say": "Your brain is faking every bump on this screen.", "captions": "off", "pause": 0.3 },
+    { "id": "look", "say": "Some circles pop out. Some sink in.", "captions": "quiet", "pause": 0.2 },
+    { "id": "turn", "say": "Now turn your phone upside down.", "captions": "quiet" },
+    { "id": "hold1", "hold": 1.6 },
+    { "id": "flip", "say": "Every bump just became a dent.", "captions": "off", "pause": 0.2 },
+    { "id": "back", "say": "Turn it back.", "captions": "off", "pause": 0.2 },
+    { "id": "watch", "say": "Or watch me turn it.", "captions": "quiet" },
+    { "id": "hold2", "hold": 2.2 },
+    { "id": "same", "say": "Same circles. Just upside down.", "captions": "off", "pause": 0.3 },
+    { "id": "name", "say": "It's called shape from shading.", "captions": "off", "pause": 0.2 },
+    { "id": "guess", "say": "Your screen is flat, so your brain guesses the shape from the light.", "emph": ["guesses"], "pause": 0.1 },
+    { "id": "above", "say": "And it bets the light comes from above.", "emph": ["above"], "pause": 0.2 },
+    { "id": "top", "say": "Bright on top? A bump, catching the light.", "emph": ["bump"], "pause": 0.15 },
+    { "id": "bottom", "say": "Bright underneath? A dent, in its own shadow.", "emph": ["dent"], "pause": 0.2 },
+    { "id": "sky", "say": "Most light in your life comes from overhead.", "emph": ["overhead"], "pause": 0.15 },
+    { "id": "over", "say": "Turn the picture over, and that one bet flips every shape.", "emph": ["flips"], "pause": 0.25 },
+    { "id": "line", "say": "Nothing pops out. Your brain painted the depth.", "captions": "off", "pause": 0.3 },
+    { "id": "loop", "say": "Look again." }
+  ]
+}
