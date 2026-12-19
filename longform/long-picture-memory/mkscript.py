@@ -56,7 +56,7 @@ ch.append({"id": "c3_bike", "title": "Draw a bicycle", "music": "explain", "beat
  S("d5", "Now look at your drawing. Did it go wrong in one of these ways? If it did, you're far from alone."),
  S("d6", "In one study, people drew a bicycle from memory, then picked the right parts from a set of choices. Among people who didn't ride much, close to half drew the chain in the wrong place. And even with the choices right in front of them, more than a third still picked the wrong chain."),
  S("d7", "You've seen thousands of bikes. You'd know one in an instant. But knowing a bike when you see one is a different job from knowing how it goes together.", pause=0.3),
- S("d8", "So far, your memory is losing. It couldn't name most of the pictures. It couldn't draw a bike. Next, it can't even find a word you know.", music="calm"),
+ S("d8", "So far, your memory seems to be losing. It probably couldn't name most of the pictures. It may not have managed to draw a bike that works. Next, it may not even find a word you know.", music="calm"),
 ]})
 
 # ---------------------------------------------------------------- 4. tip of the tongue (re-hook near 6:00)
@@ -81,7 +81,7 @@ ch.append({"id": "c5_key", "title": "Recall and recognition", "music": "explain"
  S("f2", "Recognition is a different job. The thing itself is right in front of you, and it works like a key. Your memory only has to answer: have I seen this?", pause=0.3),
  S("f3", "And for pictures, recognition is huge."),
  S("f4", "In one study, people looked through six hundred and twelve pictures, one at a time. Then they saw pairs: one picture they had seen, and one they hadn't. They picked the right one about ninety-seven percent of the time."),
- S("f5", "Another researcher showed people ten thousand pictures, five seconds each, over five days. Days later, they still picked the right one about eighty-three percent of the time."),
+ S("f5", "Another researcher showed people ten thousand pictures, five seconds each, over five days. Tested afterwards, they still picked the right one about eighty-three percent of the time."),
  S("f6", "And in one study of fourteen people, everyone watched two thousand five hundred objects, three seconds each, for about five and a half hours. Some test pairs had a new object. Some had a different version of the same kind of thing. And some had the exact same object, in a different state, like open versus closed. Even those, they got right about eighty-seven percent of the time."),
  S("f7", "That isn't a vague sense of something like it. That's detail, kept after a single look of a few seconds.", pause=0.4),
  S("f8", "Which brings us back to your forty pictures.", music="calm"),
@@ -96,7 +96,7 @@ ch.append({"id": "c6_test", "title": "Your test", "tail": 1.3, "music": "explain
  H("t2", 33.4),
  S("g4", "How many did you get?", pause=1.0, music="finale"),
  S("g5", "If you're like most people, you got most of them. Maybe nearly all. Even some of the sneaky ones."),
- S("g6", "Think about what you just did. You could only name a few of these pictures. You saw each one for less than two seconds, minutes ago, without trying. And still, you knew them."),
+ S("g6", "Think about what you just did. You could probably name only a few of these pictures. You saw each one for less than two seconds, minutes ago, without trying. And still, you knew them."),
  S("g7", "If you missed a few, most people do. The sneaky pairs are the hardest, and this video threw plenty of other pictures at you in between.", pause=0.3),
  S("g8", "Your memory isn't weak. It's full of things it can't find on its own. Give it the right key, and it opens."),
  S("g9", "This was a memory test. And your memory kept far more than you thought."),

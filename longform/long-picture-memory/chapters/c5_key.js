@@ -183,10 +183,10 @@ export default function build(ctx) {
   fx.in(tl, lEach, cue(S2.eachAt) - 0.1); fx.in(tl, lDays, cue(S2.daysAt) - 0.1);
   ctx.sfx('tick', cue(S2.eachAt) - 0.1, { gain: 0.35 }); ctx.sfx('tick', cue(S2.daysAt) - 0.1, { gain: 0.35 });
   // "days later": the wall dims and drifts back, 83% over it
-  tl.to(wall, { opacity: 0.22, scale: 0.94, duration: 0.6, ease: 'power2.inOut' }, cue('f5:later') - 0.2);
+  tl.to(wall, { opacity: 0.22, scale: 0.94, duration: 0.6, ease: 'power2.inOut' }, cue('f5:afterwards') - 0.2);
   const n83 = bigNumber(f5, { x: 760, y: 430, size: 240, from: S2.pct, to: S2.pct, suffix: '%' });
   fx.in(tl, n83, cue(S2.pctAt) - 0.12); ctx.sfx('pop', cue(S2.pctAt) - 0.1, { gain: 0.5, pitch: 2 });
-  lobe.lookTo(tl, cue('f5'), -1, -0.4); lobe.blink(tl, cue('f5:later')); lobe.surprise(tl, cue(S2.pctAt) + 0.1, 0.6);
+  lobe.lookTo(tl, cue('f5'), -1, -0.4); lobe.blink(tl, cue('f5:afterwards')); lobe.surprise(tl, cue(S2.pctAt) + 0.1, 0.6);
   fx.out(tl, f5, cue('f6') - 0.3, { y: 0 });
 
   // ------------------------------------------------------------ f6 (a): 14 people, 2,500 objects, 3 s each, 5½ hours

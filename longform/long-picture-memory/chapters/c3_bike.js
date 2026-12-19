@@ -436,7 +436,7 @@ export default function build(ctx) {
   // ------------------------------------------------------------ d8: the scoreboard
   const board = card(world, { x: 860, y: 470, w: 940, h: 640, fill: C.ink3, radius: 36, rim: 'rgba(120,140,255,.35)' });
   board.appendChild(el('div', 't-display abs', { left: 0, top: '54px', width: '940px', textAlign: 'center', fontSize: '96px', color: C.paper }, 'Your <span style="color:' + C.coral + '">memory</span>'));
-  const rows = [['Names', 'x'], ['Bike', 'x'], ['Word', '…']].map(([w, m], k) => {
+  const rows = [['Names', 'x'], ['Bike', '?'], ['Word', '…']].map(([w, m], k) => {
     const y = 220 + k * 130;
     const r = el('div', 'abs', { left: '90px', top: y + 'px', width: '760px', height: '104px', borderRadius: '22px', background: 'rgba(244,241,234,.07)' });
     const t = el('div', 't-display abs', { left: '44px', top: '22px', fontSize: '76px', color: C.mute }, w);
@@ -444,7 +444,7 @@ export default function build(ctx) {
     if (m === 'x') {
       mk = svg('svg', { width: 72, height: 72, viewBox: '-36 -36 72 72' }); mk.classList.add('abs'); Object.assign(mk.style, { left: '650px', top: '16px' });
       mk.appendChild(svg('path', { d: 'M-24 -24 L24 24 M24 -24 L-24 24', stroke: C.coral, 'stroke-width': 13, 'stroke-linecap': 'round' }));
-    } else mk = el('div', 't-display abs', { left: '640px', top: '6px', fontSize: '84px', color: C.coral }, '…');
+    } else mk = el('div', 't-display abs', { left: '640px', top: '6px', fontSize: '84px', color: C.coral }, m);
     r.append(t, mk); board.appendChild(r);
     gsap.set(mk, { opacity: 0 });
     return { r, t, mk };
