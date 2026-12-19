@@ -404,7 +404,7 @@ export default function build(ctx) {
   tl.fromTo(TL, { dot: 0 }, { dot: 1, duration: cue('t3:touch') - cue('t3:movement') + 0.2, ease: 'none', immediateRender: false }, cue('t3:movement') - 0.1);
   tl.to(TL, { touch: 1, duration: 0.25, ease: 'power2.out' }, cue('t3:touch') - 0.05);
   tl.to(mf, { scaleY: 0.82, duration: 0.9, ease: 'power3.out' }, cue('t3:tickled') - 0.2); ctx.sfx('rise', cue('t3:tickled') - 0.2, { gain: 0.3 });
-  fx.pulse(tl, mlab, cue("t3:else's") - 0.1);
+  fx.pulse(tl, mlab, cue("t3:machine's") - 0.1);
   for (const n of [lineG, dly, fifth, mt, mline, mlab]) fx.out(tl, n, cue('l6') - 0.3);
   tl.to(TL, { a: 0, duration: 0.25 }, cue('l6') - 0.3);
 
