@@ -219,27 +219,27 @@ export default function build(ctx) {
   const kS = kicker(T, 'UPSIDE DOWN: SAME?', { y: 340 });
   gsap.set(kS, { autoAlpha: 0 });
   fx.in(tl, kS, tMo + 0.15);
-  const tM0 = cue('most:turns') - 0.15, tM1 = tM0 + 0.95;
+  const tM0 = cue('most:turns') - 0.15, tM1 = tM0 + 0.75;
   ctx.sfx('swish', tM0, { gain: 0.55 });
   ctx.sfx('thud', tM1 - 0.05, { gain: 0.8 });
-  const lA = kicker(T, 'NORMAL', { x: 300, y: 1040, color: C.mint });
-  const lB = kicker(T, 'FLIPPED PARTS', { x: 780, y: 1040, color: C.coral });
+  const lA = headline(T, 'NORMAL', { x: 300, y: 1048, size: 60, color: C.mint, width: 420 });
+  const lB = headline(T, 'FLIPPED', { x: 780, y: 1048, size: 60, color: C.coral, width: 420 });
   gsap.set([lA, lB], { autoAlpha: 0 });
-  fx.in(tl, lA, tM1 - 0.1);
-  fx.in(tl, lB, tM1 + 0.05);
+  fx.in(tl, lA, tM0 + 0.5);
+  fx.in(tl, lB, tM0 + 0.58);
   tl.to(kS, { autoAlpha: 0, duration: 0.2 }, tM0);
 
   // ---------------------------------------------------------- whole: one upright normal face
   const tWh = cue('whole');
-  for (const n of [WA.wrap, WB.wrap, lA, lB]) fx.out(tl, n, tWh - 0.25);
+  for (const n of [WA.wrap, WB.wrap, lA, lB]) fx.out(tl, n, tWh + 0.2);
   const XW = makeWindow(L, { cx: 540, cy: 690, w: 720, h: 680, scale: 0.78, thatcher: false });
   XW.setPose(0);
   gsap.set(XW.wrap, { autoAlpha: 0 });
-  fx.in(tl, XW.wrap, tWh - 0.1, { y: 0 });
-  ctx.sfx('whoosh', tWh - 0.15, { gain: 0.55 });
+  fx.in(tl, XW.wrap, tWh + 0.3, { y: 0 });
+  ctx.sfx('whoosh', tWh + 0.25, { gain: 0.55 });
   const kU = kicker(T, 'UPRIGHT', { y: 318 });
   gsap.set(kU, { autoAlpha: 0 });
-  fx.in(tl, kU, tWh);
+  fx.in(tl, kU, tWh + 0.4);
   // whole-face frame (face coords)
   const frame = svg('rect', { x: -262, y: -338, width: 524, height: 640, rx: 70, fill: 'none', stroke: C.cyan, 'stroke-width': 11 });
   XW.pose.appendChild(frame);
