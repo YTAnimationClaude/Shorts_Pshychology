@@ -1,0 +1,292 @@
+{
+ "slug": "long-big-numbers",
+ "voice": {
+  "speed": 0.9,
+  "gap": 0.34
+ },
+ "chapters": [
+  {
+   "id": "c1_line",
+   "title": "Where does a million go?",
+   "lead": 0.35,
+   "music": "intro",
+   "beats": [
+    {
+     "id": "h1",
+     "say": "You can't imagine a billion. Nobody can. Your brain squashes it. And in the next ten minutes, I'll prove it on your own brain, five times."
+    },
+    {
+     "id": "h2",
+     "say": "But first, one guess to keep. How old is a person on the day they've lived one billion seconds? Pick a number of years. Write it down, or just hold on to it. You'll get the answer at the very end.",
+     "pause": 0.4
+    },
+    {
+     "id": "l1",
+     "say": "Now, test one. Here's a line. The left end is one thousand. The right end is one billion.",
+     "music": "stare"
+    },
+    {
+     "id": "l2",
+     "say": "Where on this line does one million go? Point at the screen. Take a few seconds.",
+     "pause": 0.2
+    },
+    {
+     "id": "hold1",
+     "hold": 5.0
+    },
+    {
+     "id": "l3",
+     "say": "Got your spot? Here's where it really goes.",
+     "pause": 0.5
+    },
+    {
+     "id": "l4",
+     "say": "One million sits right here, almost touching the left end. About a tenth of one percent of the way along.",
+     "music": "explain"
+    },
+    {
+     "id": "l5",
+     "say": "Here's why. A billion is a thousand millions. So if you cut this line into a thousand equal steps, one million is the very first step. Everything from one thousand to one million fits inside that thin sliver. Even one hundred million is only a tenth of the way along."
+    },
+    {
+     "id": "l6",
+     "say": "If you pointed near the left end, well done. You probably did the math, instead of trusting the feeling. But many people point much further right, most of them right at the middle.",
+     "pause": 0.3,
+     "music": "calm"
+    }
+   ]
+  },
+  {
+   "id": "c2_ladder",
+   "title": "Why a million feels halfway",
+   "music": "explain",
+   "beats": [
+    {
+     "id": "k1",
+     "say": "Researchers tested exactly this. In one study, American adults placed numbers on a line from one thousand to one billion. About half of them placed the numbers correctly. Nearly all of the rest put one million about halfway."
+    },
+    {
+     "id": "k2",
+     "say": "Their marks didn't follow the size of the numbers. They followed the words. Thousand, million, billion. Three words, spaced out evenly, like the rungs of a ladder. A later study found smaller jumps at those same words in almost everyone it tested, even in people whose answers were close."
+    },
+    {
+     "id": "k3",
+     "say": "But the squash goes deeper than words. Test two. Here's a new line. One dot at the left end, ten dots at the right end. Don't calculate. Which amount belongs right in the middle?",
+     "pause": 0.2,
+     "music": "stare"
+    },
+    {
+     "id": "hold2",
+     "hold": 3.0
+    },
+    {
+     "id": "k4",
+     "say": "If you went to school, you probably said five, or six. On an evenly spaced line, that's right. But that answer may be learned.",
+     "music": "explain"
+    },
+    {
+     "id": "k5",
+     "say": "Researchers worked with the Mundurucu, a people in the Amazon whose language has number words only up to about five. They showed them a line with one dot at one end and ten dots at the other, and asked where other amounts belong. Many of them put three or four dots in the middle, not five or six.",
+     "tts": "Researchers worked with the Moon-doo-roo-koo, a people in the Amazon whose language has number words only up to about five. They showed them a line with one dot at one end and ten dots at the other, and asked where other amounts belong. Many of them put three or four dots in the middle, not five or six."
+    },
+    {
+     "id": "k6",
+     "say": "That's the middle if your gut measures by ratios. From one to about three is roughly three times more. From three to ten is roughly three times more again. On that kind of scale, small numbers get lots of room, and big numbers get crammed together."
+    },
+    {
+     "id": "k7",
+     "say": "Young children in school do something similar. In one study, second graders placing numbers on a line from zero to one thousand gave small numbers far too much room, the same squashed pattern. By sixth grade, most of them spaced the numbers evenly.",
+     "pause": 0.2
+    },
+    {
+     "id": "k8",
+     "say": "One leading idea is that this ratio scale is your brain's first sense of number, and school lays a ruler over it. Not every researcher reads the Amazon results that way. But for numbers you use every day, the ruler holds. For millions and billions, it slips.",
+     "pause": 0.3,
+     "music": "calm"
+    }
+   ]
+  },
+  {
+   "id": "c3_dots",
+   "title": "Too many dots to count",
+   "music": "stare",
+   "beats": [
+    {
+     "id": "d1",
+     "say": "Test three. I'm going to show you a picture of dots, for two seconds. Don't try to count. You won't have time. Just guess how many."
+    },
+    {
+     "id": "d2",
+     "say": "Ready? Now.",
+     "pause": 0.1
+    },
+    {
+     "id": "dots1",
+     "hold": 2.2
+    },
+    {
+     "id": "d3",
+     "say": "How many? Say a number out loud.",
+     "pause": 1.2
+    },
+    {
+     "id": "d4",
+     "say": "There were two hundred and forty.",
+     "pause": 0.3,
+     "music": "explain"
+    },
+    {
+     "id": "d5",
+     "say": "If your number was lower, you're in good company. In lab studies, people shown big sets of dots, without any hint, mostly guess too low. And the bigger the set, the further off their guesses tend to be. In one study, seeing a single display with its true count was enough to pull people's guesses closer, across the board."
+    },
+    {
+     "id": "d6",
+     "say": "Now this one. How many?",
+     "pause": 0.6
+    },
+    {
+     "id": "d7",
+     "say": "Three. You didn't count. You just knew. Up to about four, most people see how many at a glance. Psychologists call it subitizing."
+    },
+    {
+     "id": "d8",
+     "say": "Beyond that, your brain switches to a rough sense of amount. And that sense works by ratio. Ten dots next to twenty is easy to tell apart. A hundred next to a hundred and ten is hard, even though the difference is the same ten dots."
+    },
+    {
+     "id": "d9",
+     "say": "In monkeys, researchers found single brain cells tuned to numbers. One fires most for three things, another for four. The cells for bigger numbers were less precise, and their tuning fit a squashed scale, much like the one your gut used.",
+     "pause": 0.3,
+     "music": "calm"
+    }
+   ]
+  },
+  {
+   "id": "c4_seconds",
+   "title": "How long is a million seconds?",
+   "music": "stare",
+   "beats": [
+    {
+     "id": "s1",
+     "say": "Test four. How long is a million seconds? An afternoon? A week? A month? Pick one."
+    },
+    {
+     "id": "hold4",
+     "hold": 3.0
+    },
+    {
+     "id": "s2",
+     "say": "A million seconds is about eleven and a half days. Eleven days, thirteen hours and forty six minutes.",
+     "pause": 0.3,
+     "music": "explain"
+    },
+    {
+     "id": "s3",
+     "say": "If you picked an afternoon, that's the squash again. A million feels like a lot, and a lot doesn't come with a size."
+    },
+    {
+     "id": "s4",
+     "say": "Here's a trick that helps. Turn big numbers into time, something your body has lived through. A thousand seconds is about seventeen minutes. A coffee break. A million seconds is a long holiday. Counting out loud to a million, one number every second, with no sleep, would take those same eleven and a half days. One step on the ladder, and you went from minutes to almost two weeks."
+    },
+    {
+     "id": "s5",
+     "say": "The next step, from a million to a billion, is just as big. Another thousand times. And that's the guess you made at the start. Hold on to it.",
+     "pause": 0.3,
+     "music": "calm"
+    }
+   ]
+  },
+  {
+   "id": "c5_fold",
+   "title": "Fold it forty-two times",
+   "music": "stare",
+   "beats": [
+    {
+     "id": "f1",
+     "say": "Test five, the last one. A sheet of paper is about a tenth of a millimeter thick. Fold it in half, and it's twice as thick. Fold it again, four times as thick."
+    },
+    {
+     "id": "f2",
+     "say": "Now imagine you could fold it forty two times. Nobody can, but imagine it. How thick is the stack? Taller than you? A house? A mountain? Pick one.",
+     "pause": 0.2
+    },
+    {
+     "id": "hold5",
+     "hold": 4.0
+    },
+    {
+     "id": "f3",
+     "say": "Forty two folds would make it more than four hundred thousand kilometers thick. That's further than from here to the Moon.",
+     "pause": 0.4,
+     "music": "explain"
+    },
+    {
+     "id": "f4",
+     "say": "Watch it grow. Ten folds, about ten centimeters, the height of a mug. Twenty folds, about a hundred meters, a tall building. Thirty folds, about a hundred kilometers, the edge of space. And twelve more folds take it past the Moon."
+    },
+    {
+     "id": "f5",
+     "say": "If your gut answered with a house or a mountain, it was probably adding. A little more with each fold. But each fold doubles everything that came before it."
+    },
+    {
+     "id": "f6",
+     "say": "For about fifty years, studies have asked people to continue numbers that grow like this, and again and again, people guess too low. In one large survey of American adults, about a third treated growth that compounds as if it grew by the same amount each step. A straight line, where the real thing curves up."
+    },
+    {
+     "id": "f7",
+     "say": "And doubling runs straight into your squashed scale. Two, four, eight, sixteen, your gut follows. Somewhere past a million, every number just feels big. And the last few folds, the ones that carry the stack past the Moon, feel like nothing at all.",
+     "pause": 0.3,
+     "music": "calm"
+    }
+   ]
+  },
+  {
+   "id": "c6_billion",
+   "title": "Your billionth second",
+   "tail": 1.3,
+   "music": "explain",
+   "beats": [
+    {
+     "id": "b1",
+     "say": "So why would a brain be built like this? One leading idea: for most of our history, the numbers that mattered were small. Two lions or four. Five berries or ten."
+    },
+    {
+     "id": "b2",
+     "say": "For numbers like those, a ratio is exactly what you need. One extra lion matters a lot when there are two. One extra berry hardly matters when there are three hundred. A ratio scale gives small numbers room, and squashes the big ones you'd almost never meet."
+    },
+    {
+     "id": "b3",
+     "say": "On that idea, millions and billions are new. They arrived with writing, and money, and science. Your brain got words for them, not a feel for them. And the words sit next to each other, so the numbers feel next to each other, even though one is a thousand times the other."
+    },
+    {
+     "id": "b3b",
+     "say": "In one famous survey, people were asked what they would pay to save birds from oil ponds. For two thousand birds, the average answer was about eighty dollars. For twenty thousand, seventy eight. For two hundred thousand, eighty eight. A hundred times more birds, and it felt about the same."
+    },
+    {
+     "id": "b4",
+     "say": "So, the guess you made at the start. How old is a person on the day they've lived one billion seconds?",
+     "pause": 1.0,
+     "music": "silence"
+    },
+    {
+     "id": "b5",
+     "say": "About thirty one years and eight months.",
+     "pause": 0.6,
+     "music": "finale"
+    },
+    {
+     "id": "b6",
+     "say": "If your guess was far off, in either direction, you just felt it. Your gut has no ruler for a billion. Each step from a thousand to a million to a billion is a thousand times bigger, and it feels like one more step."
+    },
+    {
+     "id": "b7",
+     "say": "And if you're older than about thirty two, you've already passed your billionth second. It happened on an ordinary day. Nobody noticed. Not even your brain.",
+     "pause": 0.4
+    },
+    {
+     "id": "b8",
+     "say": "Here's the line again. One thousand. One billion. Where does one million go? Now you know. Your brain still doesn't."
+    }
+   ]
+  }
+ ]
+}
