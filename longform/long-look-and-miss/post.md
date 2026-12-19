@@ -10,7 +10,12 @@
 Find the odd one out: six searches you run against a clock show why some things jump out at once and others take forever, why rare things slip past even airport screeners and radiologists, and why you can look right at something and miss it. And somewhere in the video, a small gold key shows up once. Did you catch it?
 
 CHAPTERS
-(filled from the final voice)
+0:00 Find the odd one out
+1:08 Color plus shape
+2:55 Something that's missing
+4:03 Rare things slip through
+6:18 Stopping too early
+8:04 The key
 
 #psychology #brain #findtheoddoneout
 
