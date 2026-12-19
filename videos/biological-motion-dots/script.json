@@ -1,0 +1,25 @@
+{
+  "slug": "biological-motion-dots",
+  "topic": "Point-light walker: 15 moving dots read instantly as a walking person, while the same dots frozen or scrambled read as nothing (biological motion)",
+  "format": "try-it",
+  "title": "Your brain will invent a person from 15 dots",
+  "beats": [
+    { "id": "hook",    "say": "Your brain will invent a person from 15 dots.", "captions": "off", "pause": 0.25 },
+    { "id": "still",   "say": "Right now, they're frozen. Just dots.", "emph": ["dots"], "pause": 0.15 },
+    { "id": "move",    "say": "Now watch them move.", "captions": "quiet", "pause": 0.1 },
+    { "id": "hold1",   "hold": 2.2 },
+    { "id": "ask",     "say": "Which way is it walking?", "captions": "quiet", "pause": 0.1 },
+    { "id": "hold2",   "hold": 0.9 },
+    { "id": "right",   "say": "Right. You knew it instantly.", "emph": ["Right"], "pause": 0.2 },
+    { "id": "shuffle", "say": "Now shuffle where each dot sits. Same exact motions.", "emph": ["shuffle"], "pause": 0.15 },
+    { "id": "gone",    "say": "Nobody's there.", "captions": "off", "pause": 0.3 },
+    { "id": "back",    "say": "Put them back. Slow it down. Drop the head.", "pause": 0.1 },
+    { "id": "sad",     "say": "It even looks sad.", "emph": ["sad"], "pause": 0.25 },
+    { "id": "name",    "say": "It's called biological motion.", "captions": "off", "pause": 0.15 },
+    { "id": "fast",    "say": "Your brain has a fast system tuned to moving bodies.", "emph": ["fast"], "pause": 0.1 },
+    { "id": "side",    "say": "Researchers found a patch on the side of your brain that responds to walkers.", "emph": ["patch"], "pause": 0.15 },
+    { "id": "babies",  "say": "In one study, babies two days old already looked longer at walking dots than scrambled ones.", "emph": ["two", "days"], "pause": 0.25 },
+    { "id": "line",    "say": "You never saw a person. Your brain built one.", "captions": "off", "pause": 0.25 },
+    { "id": "loop",    "say": "Look at the dots." }
+  ]
+}
