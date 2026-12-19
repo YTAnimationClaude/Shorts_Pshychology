@@ -41,7 +41,7 @@ ch.append({"id": "c2_recall", "title": "Name them", "music": "explain", "beats":
  S("c8", "Things around the house.", pause=1.0),
  S("c9", "Did more come back? A frog, maybe. A drum. A kite.", music="explain", pause=0.3),
  S("c10", "For most people, a hint brings back things they were sure were gone."),
- S("c11", "In one classic study, hundreds of students heard lists of words in categories, like animals or weapons. Asked to recall them freely, they got back only part of each list. Then they were given the category names, and they remembered far more. For the longest lists, about twice as many."),
+ S("c11", "In one classic study, hundreds of students heard lists of words in categories, like animals or weapons. Asked to recall them freely, they got back only part of each list. Then they were given the category names, and they remembered far more. For the longest lists, close to twice as many."),
  S("c12", "The words were in there all along. They just weren't coming out. Researchers called it the difference between what's available in memory, and what's accessible.", pause=0.3),
  S("c13", "Keep that in mind. Because next, you're going to draw something you've seen thousands of times.", music="calm"),
 ]})
@@ -54,7 +54,7 @@ ch.append({"id": "c3_bike", "title": "Draw a bicycle", "music": "explain", "beat
  S("d3", "It's this one. The chain runs from the pedals to the back wheel. And the frame joins the seat, the pedals and the handlebars, while the front wheel is free to turn.", music="explain"),
  S("d4", "The others look fine at a glance. But here, the chain wraps around both wheels. Here, the frame locks the front wheel, so you can't steer. And here, the pedals pull on the front wheel, which has to turn.", pause=0.3),
  S("d5", "Now look at your drawing. Did it go wrong in one of these ways? If it did, you're far from alone."),
- S("d6", "In one study, people drew a bicycle from memory, then picked the right parts from a set of choices. Among people who weren't regular cyclists, close to half put the chain in the wrong place. Even with the right answer in front of them, many still picked a bike that couldn't work."),
+ S("d6", "In one study, people drew a bicycle from memory, then picked the right parts from a set of choices. Among people who didn't ride much, close to half drew the chain in the wrong place. And even with the choices right in front of them, more than a third still picked the wrong chain."),
  S("d7", "You've seen thousands of bikes. You'd know one in an instant. But knowing a bike when you see one is a different job from knowing how it goes together.", pause=0.3),
  S("d8", "So far, your memory is losing. It couldn't name the pictures. It couldn't draw a bike. Next, it can't even find a word you know.", music="calm"),
 ]})
@@ -70,8 +70,8 @@ ch.append({"id": "c4_tongue", "title": "On the tip of your tongue", "music": "st
  S("e7", "Last one. A word that reads the same backwards and forwards.", pause=2.8),
  S("e8", "A palindrome.", pause=0.4),
  S("e9", "If one of those was on the tip of your tongue, you felt something strange. You knew that you knew it. Maybe you even knew how it started.", music="explain"),
- S("e10", "In the first big study of this, students heard definitions of rare words, like sextant. When a word was on the tip of their tongue, they could often guess its first letter, or how many syllables it had, far better than chance."),
- S("e11", "And it's common. In diary studies, people report it roughly once a week."),
+ S("e10", "In the first big study of this, students heard definitions of rare words, like sextant. When a word was on the tip of their tongue, they could often guess its first letter, and roughly how many syllables it had."),
+ S("e11", "And it's common. Most people get stuck like this about once a week."),
  S("e12", "So the word was there. Its first letter was there. What failed was the way in. And that's the pattern in everything you've done so far.", pause=0.3, music="calm"),
 ]})
 
