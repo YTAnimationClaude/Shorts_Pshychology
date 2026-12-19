@@ -16,7 +16,7 @@ Gregory (1997), Philosophical Transactions of the Royal Society B 352, 1121–11
 shepard tables, shepard tables illusion, turning the tables illusion, optical illusion, table illusion, size constancy, psychology, brain
 
 ## Pinned comment
-How much longer did the left tabletop look to you before it moved? (Try it again with your thumb covering the legs: for most people the difference shrinks a little, but it never goes away.)
+How much longer did the left tabletop look to you before it moved? (Knowing they match doesn't fix it: look away for a few seconds, then look back at the two tables.)
 
 ## Notes for upload
 - Audience: not made for kids.
