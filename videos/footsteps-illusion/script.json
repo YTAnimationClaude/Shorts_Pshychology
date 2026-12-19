@@ -1,0 +1,26 @@
+{
+  "slug": "footsteps-illusion",
+  "topic": "Footsteps illusion: two blocks moving at one steady speed over black and white stripes seem to take turns stepping, because contrast changes apparent speed",
+  "format": "try-it",
+  "title": "Your eyes are faking every step these blocks take",
+  "beats": [
+    {"id": "hook", "say": "Your eyes are faking every step these blocks take.", "captions": "off", "pause": 0.3},
+    {"id": "look", "say": "Watch both blocks.", "captions": "quiet", "pause": 0.1},
+    {"id": "turns", "say": "They take turns. One steps, the other stops.", "captions": "quiet"},
+    {"id": "hold1", "hold": 1.6},
+    {"id": "feet", "say": "Like two feet, right?", "captions": "quiet", "pause": 0.2},
+    {"id": "fade", "say": "Now watch the stripes disappear.", "captions": "quiet"},
+    {"id": "hold2", "hold": 1.2},
+    {"id": "same", "say": "Same speed. The whole time.", "captions": "off", "pause": 0.2},
+    {"id": "back", "say": "Stripes back. They walk again.", "captions": "quiet", "pause": 0.3},
+    {"id": "name", "say": "It's called the footsteps illusion.", "captions": "off", "pause": 0.2},
+    {"id": "why", "say": "Your brain judges speed partly by contrast.", "emph": ["contrast"], "pause": 0.1},
+    {"id": "edge", "say": "A sharp edge looks fast. A faint edge looks slow.", "emph": ["fast", "slow"], "pause": 0.2},
+    {"id": "yellow", "say": "Yellow pops on black and fades on white.", "emph": ["pops", "fades"], "pause": 0.1},
+    {"id": "blue", "say": "Blue does the opposite.", "emph": ["opposite"], "pause": 0.2},
+    {"id": "swap", "say": "So the stripes keep swapping which block looks fast.", "emph": ["swapping"], "pause": 0.2},
+    {"id": "idea", "say": "One leading idea: motion sensors fire less for faint edges, and your brain reads that as slow.", "emph": ["less", "slow"], "pause": 0.25},
+    {"id": "line", "say": "Two steady blocks, and your brain adds the footsteps.", "captions": "off", "pause": 0.25},
+    {"id": "loop", "say": "Watch them walk."}
+  ]
+}
