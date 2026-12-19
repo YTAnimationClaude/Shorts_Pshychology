@@ -277,7 +277,7 @@ export default function build(ctx) {
   const kDetail = keyPhrase(f7, 'One look. *Detail.*', { x: 860, y: 860, size: 96 });
   fx.in(tl, kDetail, cue('f7:detail') - 0.1);
   tl.to(kDetail.words.slice(0, 2), { color: C.paper, duration: 0.01 }, 0);
-  lobe.lookTo(tl, cue('f7'), -1, -0.5); lobe.squint(tl, cue('f7:vague'), 0.7, 0.4); lobe.surprise(tl, cue('f7:detail'), 0.5); lobe.blink(tl, cue('f7:trying'));
+  lobe.lookTo(tl, cue('f7'), -1, -0.5); lobe.squint(tl, cue('f7:vague'), 0.7, 0.4); lobe.surprise(tl, cue('f7:detail'), 0.5); lobe.blink(tl, cue('f7:seconds'));
   fx.out(tl, f7, cue('f8') - 0.35, { y: 0 });
 
   // ------------------------------------------------------------ f8: your forty pictures

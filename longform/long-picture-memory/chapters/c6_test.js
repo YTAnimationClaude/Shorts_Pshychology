@@ -250,8 +250,8 @@ export default function build(ctx) {
   const empt = slots.filter((_, i) => EMPTY.has(i)).map((s) => s.g);
   empt.forEach((e, i) => { const x = slots[[...EMPTY][i]].x; gsap.set(e, { svgOrigin: `${x} ${SY}` }); });
   tl.to(empt, { scale: 1.18, duration: 0.22, ease: 'power2.out', yoyo: true, repeat: 3 }, cue('g7:missed') - 0.05);
-  const lNo = label(world, 'normal', { x: 960, y: 640, size: 64, color: C.cyan, cls: 't-body' });
-  fx.in(tl, lNo, cue('g7:normal') - 0.1); fx.out(tl, lNo, cue('g7:threw') - 0.3);
+  const lNo = label(world, 'most people miss a few', { x: 960, y: 640, size: 64, color: C.cyan, cls: 't-body' });
+  fx.in(tl, lNo, cue('g7:most') - 0.1); fx.out(tl, lNo, cue('g7:threw') - 0.3);
   tl.to(marks, { y: -8, duration: 0.18, ease: 'power2.out', yoyo: true, repeat: 1, stagger: 0.06 }, cue('g7:sneaky') - 0.05);
   // abstract "other pictures" (shapes only, none of the test objects) fly past
   const fly = document.createElement('canvas'); fly.width = 1920; fly.height = 260; fly.className = 'abs'; fly.style.top = '515px'; world.insertBefore(fly, lobe);
@@ -273,7 +273,7 @@ export default function build(ctx) {
     }
   });
   ctx.sfx('whoosh', FB, { gain: 0.4 });
-  lobe.lookTo(tl, cue('g7:missed'), -1, -0.8); lobe.blink(tl, cue('g7:normal') + 0.3); lobe.lookTo(tl, FB + 0.2, 1, 0.1); lobe.lookTo(tl, FB + 1.4, -1, 0.1); lobe.lookTo(tl, cue('g8') - 0.2, -0.6, -0.4);
+  lobe.lookTo(tl, cue('g7:missed'), -1, -0.8); lobe.blink(tl, cue('g7:most') + 0.3); lobe.lookTo(tl, FB + 0.2, 1, 0.1); lobe.lookTo(tl, FB + 1.4, -1, 0.1); lobe.lookTo(tl, cue('g8') - 0.2, -0.6, -0.4);
   tl.to(strip, { autoAlpha: 0, duration: 0.25, ease: 'none' }, cue('g8') - 0.25);
 
   // ------------------------------------------------------------ g8: give it the key
@@ -315,8 +315,8 @@ export default function build(ctx) {
   // ------------------------------------------------------------ g9: echo of frame 0, passed
   const hl = headline(world, 'MEMORY\n*TEST*', { x: 560, y: 390, size: 196, align: 'left', width: 860 });
   fx.words(tl, hl, cue('g9:memory') - 0.2, { stagger: 0.12 });
-  const st = stamp(world, 'PASSED', { x: 450, y: 680, size: 110, color: C.sun, rotate: -6 });
-  fx.stamp(tl, st, cue('g9:passed') - 0.08); ctx.sfx('thud', cue('g9:passed') - 0.02, { gain: 0.5 });
+  const st = stamp(world, 'KEPT', { x: 450, y: 680, size: 110, color: C.sun, rotate: -6 });
+  fx.stamp(tl, st, cue('g9:kept') - 0.08); ctx.sfx('thud', cue('g9:kept') - 0.02, { gain: 0.5 });
   const fanCv = canvas2d(world); const BK = backImg(260, 340);
   for (let k = 0; k < 6; k++) { const d = k - 2.5; const g = fanCv.g; g.save(); g.translate(1330 + d * 40, 452 + d * d * 5); g.rotate(d * 0.13); g.drawImage(BK, -PAD - 130, -PAD - 170); g.restore(); }
   // sun tick on the top card
@@ -324,5 +324,5 @@ export default function build(ctx) {
   gsap.set(fanCv.cv, { autoAlpha: 0 }); tl.to(fanCv.cv, { autoAlpha: 1, duration: 0.3, ease: 'none' }, cue('g9') - 0.1);
   tl.fromTo(fanCv.cv, { y: 40 }, { y: 0, duration: 0.45, ease: 'power3.out', immediateRender: false }, cue('g9') - 0.1);
   tl.to(lobe, { x: 1720, y: 836, duration: 0.4, ease: 'power3.inOut' }, cue('g9') - 0.1);
-  lobe.lookTo(tl, cue('g9') + 0.1, -0.75, -0.55); lobe.surprise(tl, cue('g9:passed'), 0.9);
+  lobe.lookTo(tl, cue('g9') + 0.1, -0.75, -0.55); lobe.surprise(tl, cue('g9:kept'), 0.9);
 }

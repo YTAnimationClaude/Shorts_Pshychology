@@ -13,7 +13,7 @@
    "beats": [
     {
      "id": "a1",
-     "say": "This is a memory test. In a moment, you'll see forty pictures, one after another. And at the end of this video, you'll still know them. Almost all of them."
+     "say": "This is a memory test. In a moment, you'll see forty pictures, one after another. And at the end of this video, you'll still know most of them. Maybe almost all."
     },
     {
      "id": "a2",
@@ -61,7 +61,7 @@
     },
     {
      "id": "st2",
-     "hold": 34.2
+     "hold": 35.0
     },
     {
      "id": "a9",
@@ -215,7 +215,7 @@
     },
     {
      "id": "d8",
-     "say": "So far, your memory is losing. It couldn't name the pictures. It couldn't draw a bike. Next, it can't even find a word you know.",
+     "say": "So far, your memory is losing. It couldn't name most of the pictures. It couldn't draw a bike. Next, it can't even find a word you know.",
      "music": "calm"
     }
    ]
@@ -275,7 +275,7 @@
     },
     {
      "id": "e11",
-     "say": "And it's common. Most people get stuck like this about once a week."
+     "say": "And it's common. On average, people get stuck like this about once a week."
     },
     {
      "id": "e12",
@@ -317,7 +317,7 @@
     },
     {
      "id": "f7",
-     "say": "That isn't a vague sense of something like it. That's detail, kept after one look, without trying.",
+     "say": "That isn't a vague sense of something like it. That's detail, kept after a single look of a few seconds.",
      "pause": 0.4
     },
     {
@@ -345,7 +345,7 @@
     },
     {
      "id": "t1",
-     "hold": 33.0
+     "hold": 33.3
     },
     {
      "id": "g3",
@@ -367,11 +367,11 @@
     },
     {
      "id": "g6",
-     "say": "Think about what you just did. You couldn't name these pictures. You saw each one for less than two seconds, minutes ago, without trying. And still, you knew them."
+     "say": "Think about what you just did. You could only name a few of these pictures. You saw each one for less than two seconds, minutes ago, without trying. And still, you knew them."
     },
     {
      "id": "g7",
-     "say": "If you missed a few, that's normal too. The sneaky pairs are the hardest, and this video threw plenty of other pictures at you in between.",
+     "say": "If you missed a few, most people do. The sneaky pairs are the hardest, and this video threw plenty of other pictures at you in between.",
      "pause": 0.3
     },
     {
@@ -380,7 +380,7 @@
     },
     {
      "id": "g9",
-     "say": "This was a memory test. And you passed."
+     "say": "This was a memory test. And your memory kept far more than you thought."
     }
    ]
   }

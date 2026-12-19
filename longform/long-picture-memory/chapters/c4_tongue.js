@@ -308,7 +308,7 @@ export default function build(ctx) {
   // ------------------------------------------------------------ e11: about once a week
   tl.fromTo(lobe, { x: 1700, y: 830, scale: 0.42, autoAlpha: 0 }, { x: 1700, y: 805, scale: 0.6, autoAlpha: 1, duration: 0.4, ease: 'back.out(1.6)', immediateRender: false }, cue('e11') - 0.2); lobe.lookTo(tl, cue('e11'), -1, -0.3);
   const kCommon = keyPhrase(world, "It's *common*", { x: 900, y: 300, size: 110 });
-  fx.in(tl, kCommon, cue('e11:common') - 0.12); fx.out(tl, kCommon, cue('e11:Most') - 0.25);
+  fx.in(tl, kCommon, cue('e11:common') - 0.12); fx.out(tl, kCommon, cue('e11:average') - 0.25);
   const week = el('div', 'layer'); world.appendChild(week);
   const boxes = [];
   for (let i = 0; i < 7; i++) {
@@ -317,8 +317,8 @@ export default function build(ctx) {
     b.appendChild(el('div', 'abs', { left: 0, top: 0, width: '150px', height: '38px', borderRadius: '22px 22px 0 0', background: '#1C9CC4' }));
     boxes.push(b);
   }
-  boxes.forEach((b, i) => fx.in(tl, b, cue('e11:Most') - 0.1 + i * 0.05, { dur: 0.3 }));
-  ctx.sfx('tick', cue('e11:Most'), { gain: 0.3 });
+  boxes.forEach((b, i) => fx.in(tl, b, cue('e11:average') - 0.1 + i * 0.05, { dur: 0.3 }));
+  ctx.sfx('tick', cue('e11:average'), { gain: 0.3 });
   const people = el('div', 'layer'); world.appendChild(people);
   const fewPawns = [0, 1, 2, 3, 4].map((i) => figure(people, { x: 660 + i * 120, y: 720, size: 96, color: C.paper }));
   fewPawns.forEach((p, i) => fx.in(tl, p, cue('e11:people') - 0.1 + i * 0.04, { dur: 0.28 }));

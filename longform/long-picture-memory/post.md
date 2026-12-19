@@ -7,7 +7,7 @@
 `chapters/thumb1.js`: a grid of paper cards with objects from the stream, one bigger with a sun ring, "MEMORY TEST" and "40 PICTURES", Lobe peeking with wide eyes. Spoiler-free: no test pairs, no state changes.
 
 ## Description
-A picture memory test you take on your own brain: watch 40 everyday objects for less than two seconds each, then fail to name them, fail to draw a bicycle and lose a word on the tip of your tongue, before the final test shows what your memory really kept.
+A picture memory test you take on your own brain: watch 40 everyday objects for less than two seconds each, then try to name them, try to draw a bicycle and chase a word on the tip of your tongue, before the final test shows what your memory really kept.
 
 CHAPTERS
 
