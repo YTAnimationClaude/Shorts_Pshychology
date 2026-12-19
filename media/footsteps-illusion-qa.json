@@ -4,7 +4,7 @@
  "height": 1920,
  "fps": 60.0,
  "duration": 49.08,
- "size_mb": 16.7,
+ "size_mb": 16.8,
  "vcodec": "h264",
  "pix_fmt": "yuv420p",
  "acodec": "aac",
@@ -13,7 +13,7 @@
  "transcript_match": 1.0,
  "transcript_diffs": [],
  "contact_sheet": "videos/footsteps-illusion/out/qa-final.png",
- "loop_seam_diff": 4.64,
+ "loop_seam_diff": 1.31,
  "frames": 2945,
  "frame_flashes_at": [],
  "min_mean_luma": 25.6,
@@ -26,7 +26,5 @@
  },
  "overall_wpm": 144,
  "errors": [],
- "warnings": [
-  "last frame differs from first (mean abs diff 4.64): the loop will jump"
- ]
+ "warnings": []
 }
