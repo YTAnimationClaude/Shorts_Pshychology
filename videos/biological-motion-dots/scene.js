@@ -9,7 +9,7 @@
 //  6 shuffle  every dot flies to a random place but keeps its own motion (scrambled walker); "SCRAMBLED".
 //  7 gone     "NOBODY'S THERE." (captions off).
 //  8 back     the dots fly home; "SAME 15 DOTS"; the gait slows, arm swing shrinks, the head drops.
-//  9 sad      the slumped walker; a sun ring pulse on the head dot.
+//  9 sad      the slumped walker; headline "IT LOOKS SAD".
 // 10 name     walker panel shrinks up; kicker + "BIOLOGICAL MOTION" (captions off); gait back to normal.
 // 11 fast     walker panel moves left; Lobe enters right; a coral arrow shoots from the walker to Lobe.
 // 12 side     a sun patch glows on Lobe's side and pulses with every step of the walker.
@@ -247,7 +247,7 @@ export default function build(ctx) {
   fx.draw(tl, zap.path, cue('fast:fast') - 0.1, 0.22);
   ctx.sfx('whoosh', cue('fast:fast') - 0.1, { gain: 0.45, pitch: 4 });
   lobe.surprise(tl, cue('fast:tuned'), 0.5);
-  fx.pulse(tl, W, cue('fast:bodies') - 0.1, { scale: 1.06 });
+  fx.pulse(tl, W, cue('fast:bodies') - 0.1, { scale: 0.48 * 1.06 });
 
   // ---------------------------------------------------------- phase 12: a patch on the side of your brain
   const tS = cue('side');
@@ -277,7 +277,7 @@ export default function build(ctx) {
   ctx.sfx('pop', cue('babies:scrambled') - 0.1, { gain: 0.5 });
   const lk = label(L, 'LOOKED LONGER', { x: 290, y: 1100, size: 58, cls: 't-display', color: C.sun });
   fx.in(tl, lk, cue('babies:longer') - 0.1);
-  fx.pulse(tl, W, cue('babies:longer') - 0.1, { scale: 1.07 });
+  fx.pulse(tl, W, cue('babies:longer') - 0.1, { scale: 0.48 * 1.07 });
   ctx.sfx('ding', cue('babies:longer') - 0.1, { gain: 0.6 });
 
   // ---------------------------------------------------------- phase 14: the line

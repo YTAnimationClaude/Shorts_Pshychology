@@ -6,9 +6,9 @@
   "beats": [
     { "id": "hook",    "say": "Your brain will invent a person from 15 dots.", "captions": "off", "pause": 0.25 },
     { "id": "still",   "say": "Right now, they're frozen. Just dots.", "emph": ["dots"], "pause": 0.15 },
-    { "id": "move",    "say": "Now watch them move.", "captions": "quiet", "pause": 0.1 },
+    { "id": "move",    "say": "Now watch them move.", "captions": "off", "pause": 0.1 },
     { "id": "hold1",   "hold": 2.2 },
-    { "id": "ask",     "say": "Which way is it walking?", "captions": "quiet", "pause": 0.1 },
+    { "id": "ask",     "say": "Which way is it walking?", "captions": "off", "pause": 0.1 },
     { "id": "hold2",   "hold": 0.9 },
     { "id": "right",   "say": "Right. You knew it instantly.", "emph": ["Right"], "pause": 0.2 },
     { "id": "shuffle", "say": "Now shuffle where each dot sits. Same exact motions.", "emph": ["shuffle"], "pause": 0.15 },
