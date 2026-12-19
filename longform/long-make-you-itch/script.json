@@ -26,7 +26,7 @@
     },
     {
      "id": "h4",
-     "say": "Let's begin. Sit still, and don't scratch anything. For the next ten seconds, just notice your skin. Your scalp. Your nose. The back of your neck.",
+     "say": "Let's begin. Sit still, and don't scratch anything. For the next ten seconds, just notice your skin. Your scalp. Your nose. Your neck.",
      "music": "stare"
     },
     {
@@ -238,7 +238,7 @@
     },
     {
      "id": "y2",
-     "say": "A long, slow, wide open yawn. And another one.",
+     "say": "That was a long, slow, wide open yawn. And here comes another one.",
      "pause": 0.6
     },
     {
@@ -333,7 +333,7 @@
     },
     {
      "id": "l8",
-     "say": "So this video made you itch. Or it's about to. Your scalp. Your nose. The back of your neck."
+     "say": "So this video made you itch. Or it's about to. Your scalp. Your nose. Your neck."
     }
    ]
   }

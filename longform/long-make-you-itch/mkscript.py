@@ -12,7 +12,7 @@ ch.append({"id": "c1_count", "title": "Keep count", "lead": 0.35, "music": "intr
  S("h1", "This video will make you itch. I won't touch you, and I won't show you anything gross. Your own brain will do all the work."),
  S("h2", "So let's keep count. Every time you scratch, rub, or touch an itchy spot, count one. Use your fingers, or a pen and paper. And keep a second count, for yawns."),
  S("h3", "I already have a guess about your numbers. I'll show it to you at the end, along with a real experiment that did this to a whole room full of people.", pause=0.4),
- S("h4", "Let's begin. Sit still, and don't scratch anything. For the next ten seconds, just notice your skin. Your scalp. Your nose. The back of your neck.", music="stare"),
+ S("h4", "Let's begin. Sit still, and don't scratch anything. For the next ten seconds, just notice your skin. Your scalp. Your nose. Your neck.", music="stare"),
  H("feel1", 10.0),
  S("h5", "Anything? A tickle, a prickle, a spot that suddenly wants a scratch? Nothing touched you. You only paid attention.", pause=0.3, music="explain"),
  S("h6", "If you scratched, that's your first point. If you didn't, hold on. We're only getting started."),
@@ -68,7 +68,7 @@ ch.append({"id": "c4_wince", "title": "The pin and the phone", "music": "tension
 ch.append({"id": "c5_yawn", "title": "Don't yawn", "music": "calm", "beats": [
  S("y1", "Yawns. Whatever you do, don't yawn. Just watch.", music="stare"),
  H("yawn1", 7.0),
- S("y2", "A long, slow, wide open yawn. And another one.", pause=0.6),
+ S("y2", "That was a long, slow, wide open yawn. And here comes another one.", pause=0.6),
  S("y3", "In a classic study, more than half of the people who watched a five minute video of yawning faces yawned themselves, compared with about one in five who watched smiles.", music="explain"),
  S("y4", "In a much bigger study, three hundred and twenty eight people watched a three minute video of people yawning. About two thirds yawned at least once."),
  S("y5", "You may have heard that catching yawns means you're more caring. In that big study, empathy didn't explain who yawned. Age mattered a little. Older people tended to yawn less."),
@@ -91,7 +91,7 @@ ch.append({"id": "c6_lecture", "title": "The itchy lecture", "tail": 1.3, "music
  S("l6", "So here's one leading idea about why this video works. Your brain doesn't just wait for signals from your skin. It predicts them. The signals are small and noisy, so your brain leans on what it expects. When you see a scratch, or hear the word itch, your brain gets ready for that feeling, and turns its attention to your skin, where small signals are always there.", music="finale"),
  S("l6b", "Prediction can turn a feeling down, like your own finger on your palm. And it can turn one up, like a scratch you only saw."),
  S("l7", "Sometimes that's enough. You feel it, and your hand is already on its way."),
- S("l8", "So this video made you itch. Or it's about to. Your scalp. Your nose. The back of your neck."),
+ S("l8", "So this video made you itch. Or it's about to. Your scalp. Your nose. Your neck."),
 ]})
 
 json.dump({"slug": "long-make-you-itch", "voice": {"speed": 0.9, "gap": 0.34}, "chapters": ch}, open(Path(__file__).parent / "script.json", "w"), indent=1)
