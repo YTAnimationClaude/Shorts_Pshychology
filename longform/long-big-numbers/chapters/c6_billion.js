@@ -53,7 +53,7 @@ export default function build(ctx) {
   fx.in(tl, lobe, 0.1); lobe.blink(tl, cue('b1:built')); lobe.lookTo(tl, cue('b1:this'), -0.9, -0.3); fx.out(tl, lobe, cue('b1:One') - 0.2);
   const why = headline(top, 'Why build\na brain\n*like* *this*?', { x: 700, y: 520, size: 140, width: 1000, align: 'left' });
   fx.words(tl, why, B.b1 + 0.1, { stagger: 0.08 }); fx.out(tl, why, cue('b1:One') - 0.25);
-  const idea = lab('ONE LEADING IDEA', 960, 140, cue('b1:One') - 0.1, B.b3 - 0.3, { cls: 't-mono', size: 52 });
+  const idea = lab('ONE LEADING IDEA', 960, 140, cue('b1:One') - 0.1, cue('b3:Your') - 0.3, { cls: 't-mono', size: 52 });
   ctx.sfx('pop', cue('b1:One') - 0.05, { gain: 0.4 });
   // savanna strip
   const sav = svgLayer(grp());
@@ -136,7 +136,7 @@ export default function build(ctx) {
   fx.out(tl, rs, B.b3 - 0.3);
 
   // ================================================================ b3: new; words, not a feel; word-rungs vs true places
-  const nw = headline(top, 'Millions and billions\nare *new*', { x: 960, y: 260, size: 120, width: 1700 });
+  const nw = headline(top, 'Millions and billions\nare *new*', { x: 960, y: 340, size: 120, width: 1700 });
   fx.words(tl, nw, B.b3 - 0.05, { stagger: 0.08 }); fx.out(tl, nw, cue('b3:Your') - 0.3);
   const icons = grp(); const isv = svgLayer(icons);
   // scroll

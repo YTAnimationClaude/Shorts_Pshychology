@@ -17,7 +17,7 @@ ch.append({"id": "c1_line", "title": "Where does a million go?", "lead": 0.35, "
  S("l3", "Got your spot? Here's where it really goes.", pause=0.5),
  S("l4", "One million sits right here, almost touching the left end. About a tenth of one percent of the way along.", music="explain"),
  S("l5", "Here's why. A billion is a thousand millions. So if you cut this line into a thousand equal steps, one million is the very first step. Everything from one thousand to one million fits inside that thin sliver. Even one hundred million is only a tenth of the way along."),
- S("l6", "If you pointed near the left end, well done. You probably did the math, instead of trusting the feeling. But many people point much further right. Some point right at the middle.", pause=0.3, music="calm"),
+ S("l6", "If you pointed near the left end, well done. You probably did the math, instead of trusting the feeling. But many people point much further right, most of them right at the middle.", pause=0.3, music="calm"),
 ]})
 
 # ---------------------------------------------------------------- 2. why a million feels halfway: words as rungs, the halfway test, a ratio scale
@@ -52,7 +52,7 @@ ch.append({"id": "c4_seconds", "title": "How long is a million seconds?", "music
  S("s1", "Test four. How long is a million seconds? An afternoon? A week? A month? Pick one."),
  H("hold4", 3.0),
  S("s2", "A million seconds is about eleven and a half days. Eleven days, thirteen hours and forty six minutes.", pause=0.3, music="explain"),
- S("s3", "If you picked an afternoon, or even a week, that's the squash again. A million feels like a lot, and a lot doesn't come with a size."),
+ S("s3", "If you picked an afternoon, that's the squash again. A million feels like a lot, and a lot doesn't come with a size."),
  S("s4", "Here's a trick that helps. Turn big numbers into time, something your body has lived through. A thousand seconds is about seventeen minutes. A coffee break. A million seconds is a long holiday. Counting out loud to a million, one number every second, with no sleep, would take those same eleven and a half days. One step on the ladder, and you went from minutes to almost two weeks."),
  S("s5", "The next step, from a million to a billion, is just as big. Another thousand times. And that's the guess you made at the start. Hold on to it.", pause=0.3, music="calm"),
 ]})
@@ -65,7 +65,7 @@ ch.append({"id": "c5_fold", "title": "Fold it forty-two times", "music": "stare"
  S("f3", "Forty two folds would make it more than four hundred thousand kilometers thick. That's further than from here to the Moon.", pause=0.4, music="explain"),
  S("f4", "Watch it grow. Ten folds, about ten centimeters, the height of a mug. Twenty folds, about a hundred meters, a tall building. Thirty folds, about a hundred kilometers, the edge of space. And twelve more folds take it past the Moon."),
  S("f5", "If your gut answered with a house or a mountain, it was probably adding. A little more with each fold. But each fold doubles everything that came before it."),
- S("f6", "For about fifty years, studies have asked people to continue numbers that grow like this, and again and again, people guess far too low. In one large survey of American adults, about a third treated growth that compounds as if it grew by the same amount each step. A straight line, where the real thing curves up."),
+ S("f6", "For about fifty years, studies have asked people to continue numbers that grow like this, and again and again, people guess too low. In one large survey of American adults, about a third treated growth that compounds as if it grew by the same amount each step. A straight line, where the real thing curves up."),
  S("f7", "And doubling runs straight into your squashed scale. Two, four, eight, sixteen, your gut follows. Somewhere past a million, every number just feels big. And the last few folds, the ones that carry the stack past the Moon, feel like nothing at all.", pause=0.3, music="calm"),
 ]})
 
@@ -73,8 +73,8 @@ ch.append({"id": "c5_fold", "title": "Fold it forty-two times", "music": "stare"
 ch.append({"id": "c6_billion", "title": "Your billionth second", "tail": 1.3, "music": "explain", "beats": [
  S("b1", "So why would a brain be built like this? One leading idea: for most of our history, the numbers that mattered were small. Two lions or four. Five berries or ten."),
  S("b2", "For numbers like those, a ratio is exactly what you need. One extra lion matters a lot when there are two. One extra berry hardly matters when there are three hundred. A ratio scale gives small numbers room, and squashes the big ones you'd almost never meet."),
- S("b3", "Millions and billions are new. They arrived with writing, and money, and science. Your brain got words for them, not a feel for them. And the words sit next to each other, so the numbers feel next to each other, even though one is a thousand times the other."),
- S("b3b", "In one famous survey, people were asked what they would pay to save birds from oil ponds. For two thousand birds, the typical answer was about eighty dollars. For twenty thousand, seventy eight. For two hundred thousand, eighty eight. A hundred times more birds, and it felt about the same."),
+ S("b3", "On that idea, millions and billions are new. They arrived with writing, and money, and science. Your brain got words for them, not a feel for them. And the words sit next to each other, so the numbers feel next to each other, even though one is a thousand times the other."),
+ S("b3b", "In one famous survey, people were asked what they would pay to save birds from oil ponds. For two thousand birds, the average answer was about eighty dollars. For twenty thousand, seventy eight. For two hundred thousand, eighty eight. A hundred times more birds, and it felt about the same."),
  S("b4", "So, the guess you made at the start. How old is a person on the day they've lived one billion seconds?", pause=1.0, music="silence"),
  S("b5", "About thirty one years and eight months.", pause=0.6, music="finale"),
  S("b6", "If your guess was far off, in either direction, you just felt it. Your gut has no ruler for a billion. Each step from a thousand to a million to a billion is a thousand times bigger, and it feels like one more step."),

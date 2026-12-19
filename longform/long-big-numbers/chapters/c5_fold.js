@@ -416,7 +416,7 @@ export default function build(ctx) {
   fade(CB, cue('f6:continue') - 0.2, 1, 0.3);
   tl.to(CB, { curve: 0.93, duration: 0.9, ease: 'power2.in' }, cue('f6:grow') - 0.2);
   CB.lines.forEach((ln, i) => tl.to(ln, { p: 1, duration: 0.5, ease: 'power2.out' }, cue('f6:guess') - 0.2 + i * 0.3));
-  const low = label(world, 'FAR TOO LOW', { x: 1570, y: 545, size: 52, color: C.coral, cls: 't-body' });
+  const low = label(world, 'TOO LOW', { x: 1570, y: 545, size: 52, color: C.coral, cls: 't-body' });
   fx.in(tl, low, cue('f6:low') - 0.2);
   fade(CB, cue('f6:In') - 0.35, 0, 0.3);
   for (const n of [y50, low]) fx.out(tl, n, cue('f6:In') - 0.35); tl.to(tlS, { autoAlpha: 0, duration: 0.25 }, cue('f6:In') - 0.35);

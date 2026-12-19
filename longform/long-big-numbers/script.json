@@ -50,7 +50,7 @@
     },
     {
      "id": "l6",
-     "say": "If you pointed near the left end, well done. You probably did the math, instead of trusting the feeling. But many people point much further right. Some point right at the middle.",
+     "say": "If you pointed near the left end, well done. You probably did the math, instead of trusting the feeling. But many people point much further right, most of them right at the middle.",
      "pause": 0.3,
      "music": "calm"
     }
@@ -181,7 +181,7 @@
     },
     {
      "id": "s3",
-     "say": "If you picked an afternoon, or even a week, that's the squash again. A million feels like a lot, and a lot doesn't come with a size."
+     "say": "If you picked an afternoon, that's the squash again. A million feels like a lot, and a lot doesn't come with a size."
     },
     {
      "id": "s4",
@@ -229,7 +229,7 @@
     },
     {
      "id": "f6",
-     "say": "For about fifty years, studies have asked people to continue numbers that grow like this, and again and again, people guess far too low. In one large survey of American adults, about a third treated growth that compounds as if it grew by the same amount each step. A straight line, where the real thing curves up."
+     "say": "For about fifty years, studies have asked people to continue numbers that grow like this, and again and again, people guess too low. In one large survey of American adults, about a third treated growth that compounds as if it grew by the same amount each step. A straight line, where the real thing curves up."
     },
     {
      "id": "f7",
@@ -255,11 +255,11 @@
     },
     {
      "id": "b3",
-     "say": "Millions and billions are new. They arrived with writing, and money, and science. Your brain got words for them, not a feel for them. And the words sit next to each other, so the numbers feel next to each other, even though one is a thousand times the other."
+     "say": "On that idea, millions and billions are new. They arrived with writing, and money, and science. Your brain got words for them, not a feel for them. And the words sit next to each other, so the numbers feel next to each other, even though one is a thousand times the other."
     },
     {
      "id": "b3b",
-     "say": "In one famous survey, people were asked what they would pay to save birds from oil ponds. For two thousand birds, the typical answer was about eighty dollars. For twenty thousand, seventy eight. For two hundred thousand, eighty eight. A hundred times more birds, and it felt about the same."
+     "say": "In one famous survey, people were asked what they would pay to save birds from oil ponds. For two thousand birds, the average answer was about eighty dollars. For twenty thousand, seventy eight. For two hundred thousand, eighty eight. A hundred times more birds, and it felt about the same."
     },
     {
      "id": "b4",

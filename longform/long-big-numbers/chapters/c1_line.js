@@ -246,11 +246,9 @@ export default function build(ctx) {
   fx.in(tl, wd, cue('l6:well') - 0.1); fx.out(tl, wd, cue('l6:math') - 0.35);
   const mt = keyPhrase(top, 'Math, not _feeling_', { x: 960, y: 250, size: 110 });
   fx.in(tl, mt, cue('l6:math') - 0.15); fx.out(tl, mt, cue('l6:many') - 0.3);
-  const mk = keyPhrase(top, '_Many_ point further right', { x: 960, y: 250, size: 100 });
-  fx.in(tl, mk, cue('l6:many') - 0.1); fx.out(tl, mk, cue('l6:Some') - 0.25);
-  const mid = keyPhrase(top, 'Some: the *middle*', { x: 960, y: 250, size: 110 });
-  fx.in(tl, mid, cue('l6:Some') - 0.1);
-  const RX = [1090, 1230, 1330, 1470, 1590, 1170, 1400];
+  const mid = keyPhrase(top, '_Many_ pick the *middle*', { x: 960, y: 250, size: 110 });
+  fx.in(tl, mid, cue('l6:many') - 0.1);
+  const RX = [900, 1015, 940, 1060, 985, 1150, 1290];
   RX.forEach((x, i) => {
     const p = pin(world, { x, color: C.coral, size: 56 }); gsap.set(p, { autoAlpha: 0 });
     const at = cue('l6:point') - 0.1 + i * 0.13;
@@ -261,5 +259,5 @@ export default function build(ctx) {
   tl.fromTo(midPin, { autoAlpha: 0, y: midPin.baseY - 260 }, { autoAlpha: 1, y: midPin.baseY, duration: 0.5, ease: 'bounce.out', immediateRender: false }, cue('l6:right#2') - 0.25);
   ctx.sfx('thud', cue('l6:middle') - 0.1, { gain: 0.45 });
   const lobe2 = Lobe(world, { x: 1700, y: 880, size: 170 }); lobe2.idle(ctx, { amp: 5, phase: 1 }); lobe2.look(-0.6, -0.7);
-  fx.in(tl, lobe2, cue('l6:But') - 0.1); lobe2.surprise(tl, cue('l6:further'), 0.5); lobe2.lookTo(tl, cue('l6:Some') , -1, -0.6); lobe2.blink(tl, cue('l6:middle') + 0.3);
+  fx.in(tl, lobe2, cue('l6:But') - 0.1); lobe2.surprise(tl, cue('l6:further'), 0.5); lobe2.lookTo(tl, cue('l6:most') , -1, -0.6); lobe2.blink(tl, cue('l6:middle') + 0.3);
 }
