@@ -1,0 +1,24 @@
+{
+  "slug": "moon-illusion",
+  "topic": "The moon illusion: why the rising moon looks huge",
+  "format": "why-you",
+  "title": "Your brain fakes the giant moon on the horizon.",
+  "beats": [
+    { "id": "hook", "say": "Your brain fakes the giant moon on the horizon.", "captions": "off", "pause": 0.25 },
+    { "id": "test", "say": "Which moon is bigger?", "emph": ["bigger"], "pause": 0.2 },
+    { "id": "guess", "say": "The low one, right?", "emph": ["low"], "pause": 0.5 },
+    { "id": "same", "say": "They're the exact same size.", "emph": ["same"], "pause": 0.3 },
+    { "id": "real", "say": "The real moon works the same way. In your eye, it never grows.", "emph": ["never"], "pause": 0.15 },
+    { "id": "smaller", "say": "If anything, the rising moon is slightly smaller.", "emph": ["smaller"], "pause": 0.25 },
+    { "id": "name", "say": "It's called the moon illusion.", "captions": "off", "pause": 0.2 },
+    { "id": "why", "say": "So why does this happen?", "captions": "off", "pause": 0.2 },
+    { "id": "bowl", "say": "One leading idea: your brain sees the sky as a flattened bowl.", "emph": ["flattened"], "pause": 0.15 },
+    { "id": "far", "say": "Overhead feels close. The horizon feels far away.", "emph": ["close", "far"], "pause": 0.15 },
+    { "id": "inflate", "say": "Same size in your eye, but farther away? Then it must be huge.", "emph": ["huge"], "pause": 0.1 },
+    { "id": "so", "say": "So your brain inflates it.", "emph": ["inflates"], "pause": 0.25 },
+    { "id": "hide", "say": "In one experiment, people saw the horizon moon with the ground hidden.", "emph": ["hidden"], "pause": 0.1 },
+    { "id": "shrink", "say": "The giant moon shrank.", "emph": ["shrank"], "pause": 0.3 },
+    { "id": "line", "say": "The giant moon was never in the sky.", "captions": "off", "pause": 0.15 },
+    { "id": "loop", "say": "It's in your head." }
+  ]
+}
