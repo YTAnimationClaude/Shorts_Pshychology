@@ -46,7 +46,7 @@
     },
     {
      "id": "l5",
-     "say": "Here's why. A billion is a thousand millions. So if you cut this line into a thousand equal steps, one million is the very first step. Everything from one thousand to one million fits inside that thin sliver."
+     "say": "Here's why. A billion is a thousand millions. So if you cut this line into a thousand equal steps, one million is the very first step. Everything from one thousand to one million fits inside that thin sliver. Even one hundred million is only a tenth of the way along."
     },
     {
      "id": "l6",
@@ -63,15 +63,15 @@
    "beats": [
     {
      "id": "k1",
-     "say": "Researchers tested exactly this. In one study, a few hundred American adults placed numbers on a line from one thousand to one billion. A large share of them put one million somewhere near the middle."
+     "say": "Researchers tested exactly this. In one study, American adults placed numbers on a line from one thousand to one billion. About half of them placed the numbers correctly. Nearly all of the rest put one million about halfway."
     },
     {
      "id": "k2",
-     "say": "Their marks didn't follow the size of the numbers. They followed the words. Thousand, million, billion. Three words, spaced out evenly, like the rungs of a ladder. A later study found the same jumps at those words, again and again."
+     "say": "Their marks didn't follow the size of the numbers. They followed the words. Thousand, million, billion. Three words, spaced out evenly, like the rungs of a ladder. A later study found smaller jumps at those same words in almost everyone it tested, even in people whose answers were close."
     },
     {
      "id": "k3",
-     "say": "But the squash goes deeper than words. Test two. Don't calculate. Just answer with your gut. What number is halfway between one and nine?",
+     "say": "But the squash goes deeper than words. Test two. Here's a new line. One dot at the left end, ten dots at the right end. Don't calculate. Which amount belongs right in the middle?",
      "pause": 0.2,
      "music": "stare"
     },
@@ -81,21 +81,21 @@
     },
     {
      "id": "k4",
-     "say": "Most people who went to school say five. And five is right. But that answer may be learned.",
+     "say": "If you went to school, you probably said five, or six. On an evenly spaced line, that's right. But that answer may be learned.",
      "music": "explain"
     },
     {
      "id": "k5",
-     "say": "Researchers worked with the Mundurucu, a people in the Amazon whose language has exact number words only up to about five. They showed them a line with one dot at one end and ten dots at the other, and asked where other amounts belong. Many put about three dots in the middle.",
-     "tts": "Researchers worked with the Moon-doo-roo-koo, a people in the Amazon whose language has exact number words only up to about five. They showed them a line with one dot at one end and ten dots at the other, and asked where other amounts belong. Many put about three dots in the middle."
+     "say": "Researchers worked with the Mundurucu, a people in the Amazon whose language has exact number words only up to about five. They showed them a line with one dot at one end and ten dots at the other, and asked where other amounts belong. Many of them put three or four dots in the middle, not five or six.",
+     "tts": "Researchers worked with the Moon-doo-roo-koo, a people in the Amazon whose language has exact number words only up to about five. They showed them a line with one dot at one end and ten dots at the other, and asked where other amounts belong. Many of them put three or four dots in the middle, not five or six."
     },
     {
      "id": "k6",
-     "say": "Three is the middle if your gut measures by ratios. From one to three is three times bigger. From three to nine is three times bigger again. On that kind of scale, small numbers get lots of room, and big numbers get crammed together."
+     "say": "That's the middle if your gut measures by ratios. From one to about three is roughly three times more. From three to ten is roughly three times more again. On that kind of scale, small numbers get lots of room, and big numbers get crammed together."
     },
     {
      "id": "k7",
-     "say": "Young children in school do something similar. In one study, second graders placing numbers on a line from zero to one thousand gave small numbers far too much room. By sixth grade, most of them used even spacing.",
+     "say": "Young children in school do something similar. In one study, second graders placing numbers on a line from zero to one thousand gave small numbers far too much room, the same squashed pattern. By sixth grade, most of them spaced the numbers evenly.",
      "pause": 0.2
     },
     {
@@ -137,7 +137,7 @@
     },
     {
      "id": "d5",
-     "say": "If your number was lower, you're in good company. In lab studies, people shown big sets of dots, without any hint, mostly guess too low. And the bigger the set, the further off their guesses tend to be."
+     "say": "If your number was lower, you're in good company. In lab studies, people shown big sets of dots, without any hint, mostly guess too low. And the bigger the set, the further off their guesses tend to be. In one study, seeing a single display with its true count was enough to pull people's guesses closer, across the board."
     },
     {
      "id": "d6",
@@ -146,7 +146,7 @@
     },
     {
      "id": "d7",
-     "say": "Three. You didn't count. You just knew. Up to about four, most people see how many at a glance."
+     "say": "Three. You didn't count. You just knew. Up to about four, most people see how many at a glance. Psychologists call it subitizing."
     },
     {
      "id": "d8",
@@ -185,7 +185,7 @@
     },
     {
      "id": "s4",
-     "say": "Here's a trick that helps. Turn big numbers into time, something your body has lived through. A thousand seconds is about seventeen minutes. A coffee break. A million seconds is a long holiday. One step on the ladder, and you went from minutes to weeks."
+     "say": "Here's a trick that helps. Turn big numbers into time, something your body has lived through. A thousand seconds is about seventeen minutes. A coffee break. A million seconds is a long holiday. Counting out loud to a million, one number every second, with no sleep, would take those same eleven and a half days. One step on the ladder, and you went from minutes to weeks."
     },
     {
      "id": "s5",
@@ -229,7 +229,7 @@
     },
     {
      "id": "f6",
-     "say": "In a classic study, people saw numbers growing like this and were asked where the numbers would be a few steps later. Most of them guessed far too low. Later studies keep finding the same habit. When things double, people's guesses grow in a straight line."
+     "say": "For about fifty years, studies have asked people to continue numbers that grow like this, and again and again, people guess far too low. In one large survey of American adults, about a third treated growth that compounds as if it grew by the same amount each step. A straight line, where the real thing curves up."
     },
     {
      "id": "f7",
@@ -256,6 +256,10 @@
     {
      "id": "b3",
      "say": "Millions and billions are new. They arrived with writing, and money, and science. Your brain got words for them, not a feel for them. And the words sit next to each other, so the numbers feel next to each other, even though one is a thousand times the other."
+    },
+    {
+     "id": "b3b",
+     "say": "In one famous survey, people were asked what they would pay to save birds from oil ponds. For two thousand birds, the typical answer was about eighty dollars. For twenty thousand, seventy eight. For two hundred thousand, eighty eight. A hundred times more birds, and it felt about the same."
     },
     {
      "id": "b4",
