@@ -21,7 +21,7 @@
     },
     {
      "id": "h3",
-     "say": "I already have a guess about your numbers. I'll show it to you at the end.",
+     "say": "I already have a guess about your numbers. I'll show it to you at the end, along with a real experiment that did this to a whole room full of people.",
      "pause": 0.4
     },
     {
@@ -81,15 +81,19 @@
     },
     {
      "id": "w4",
-     "say": "In one study in England, volunteers watched short videos of a person scratching their arm or chest, and other videos of the same person just tapping it. The scratching videos made people itchier. And most of them scratched themselves while they watched."
+     "say": "In one study in England, volunteers watched short videos of a person scratching their arm or chest, and other videos of the same person just tapping it. The scratching videos made people itchier. And about two in three of them scratched themselves at least once."
+    },
+    {
+     "id": "w4b",
+     "say": "Here's the odd part. They mostly didn't scratch the arm they saw. They scratched their own head, and their hair. The itch spread, but not to the same spot."
     },
     {
      "id": "w5",
-     "say": "In another study, just looking at pictures of insects, or of people scratching, made people itchier than calm, neutral pictures did."
+     "say": "In another study, thirty people looked at still pictures. Pictures like ants on a hand made them itchier, and made them scratch more, than calm pictures, like butterflies."
     },
     {
      "id": "w6",
-     "say": "When researchers scanned people's brains while they watched scratching, areas that handle touch, and areas that plan movements, became more active. Seeing a scratch seems to start a small version of it inside your own head."
+     "say": "When researchers scanned people's brains while they watched scratching, areas that handle touch, and areas that plan movements, became more active. And the itchier people said they felt, the more active some of those areas were. Seeing a scratch seems to start a small version of it inside your own head."
     },
     {
      "id": "w7",
@@ -131,30 +135,30 @@
     },
     {
      "id": "s3",
-     "say": "What do you feel? A tingle? A pulse in your fingertips, like a tiny heartbeat? Warmth? Maybe even an itch? Was it stronger this time, than while you looked at the dot?",
+     "say": "What do you feel? A tingle? A pulse in your fingertips, like a tiny heartbeat? Warmth? Maybe even an itch? Was it different from when you looked at the dot?",
      "pause": 1.0,
      "music": "explain"
     },
     {
      "id": "s4",
-     "say": "Most people feel something. In experiments with this exact task, the large majority of people reported at least one sensation, most often a tingling, and most often in the fingertips."
+     "say": "Almost everyone feels something. In experiments with this exact task, people mapped where they felt it, and the feelings were densest toward the fingertips, where your skin has the most touch sensors."
     },
     {
      "id": "s5",
-     "say": "Those feelings were there before you looked. Your nerves send small signals all the time, and your brain usually ignores them. Point your attention at a part of your body, and more of them get through."
+     "say": "One leading idea is that those feelings were there before you looked. Your nerves send small signals all the time, and your brain usually ignores them. Point your attention at a part of your body, and some of them get through. It's a bit like the hum of a fridge. It's there all day, and you only notice it when someone mentions it."
     },
     {
      "id": "s6",
-     "say": "In these experiments, the sensations were stronger, and spread further, when people looked at their hands than when they looked away."
+     "say": "In these experiments, where people looked changed what they felt. Looking at the hand could make the sensations stronger, or make them fade."
     },
     {
      "id": "s7",
-     "say": "If you felt nothing at all, you're in a small group. Some people rarely notice these.",
+     "say": "If you felt nothing at all, you're in a small group. That happens too.",
      "pause": 0.3
     },
     {
      "id": "s8",
-     "say": "So attention turns up the volume on your skin. Now, what happens when your eyes expect pain?",
+     "say": "So attention changes what your skin feels, with nothing touching it. Now, what happens when your eyes expect pain?",
      "music": "calm"
     }
    ]
@@ -185,11 +189,11 @@
     },
     {
      "id": "p4",
-     "say": "In one study of a hundred and eight people, researchers showed pictures and short clips of injuries, like a needle in a hand. About one in three people said they felt real pain themselves, in the same part of the body as in the picture."
+     "say": "In one study of a hundred and eight people, researchers showed pictures and short clips of people getting hurt. Nearly a third said they felt real pain themselves, in the same part of the body as in the picture."
     },
     {
      "id": "p5",
-     "say": "When the researchers scanned the brains of some of them, the areas that handle pain responded more in the people who felt it than in the people who didn't."
+     "say": "Then the researchers scanned ten of those people, and ten who felt nothing. In the ones who felt it, areas that handle pain became active. In the others, very little happened."
     },
     {
      "id": "p6",
@@ -207,7 +211,7 @@
     },
     {
      "id": "p8",
-     "say": "Most people have felt a buzz that never happened. In one survey of students, nearly nine in ten had. Your brain expects that buzz so often that it sometimes feels one that isn't there.",
+     "say": "Most people have felt a buzz that never happened. In one survey of students, nearly nine in ten had. In another, about two thirds of hospital staff had. One idea is that your brain expects that buzz so often that it sometimes feels one that isn't there.",
      "music": "explain"
     },
     {
@@ -239,12 +243,12 @@
     },
     {
      "id": "y3",
-     "say": "In a classic study, more than half of the people who watched a five minute video of yawning faces yawned themselves.",
+     "say": "In a classic study, more than half of the people who watched a five minute video of yawning faces yawned themselves, compared with about one in five who watched smiles.",
      "music": "explain"
     },
     {
      "id": "y4",
-     "say": "In a much bigger study, three hundred and twenty eight people watched a three minute video of people yawning. About two thirds yawned at least once. Some yawned again and again."
+     "say": "In a much bigger study, three hundred and twenty eight people watched a three minute video of people yawning. About two thirds yawned at least once."
     },
     {
      "id": "y5",
@@ -252,7 +256,7 @@
     },
     {
      "id": "y6",
-     "say": "And you don't even need to see one. In experiments, just reading about yawning, or thinking about it, made people yawn. You've heard the word yawn a lot in the last minute."
+     "say": "And you don't even need a face. When researchers hid the yawning mouth, the yawns spread just as well. In another experiment, about three in ten people who read about yawning yawned, against about one in ten who read about hiccups. And you've heard the word yawn a lot in the last minute."
     },
     {
      "id": "y7",
@@ -279,16 +283,16 @@
     },
     {
      "id": "l2",
-     "say": "Some years ago, researchers in Germany gave a public lecture about itching. The first half showed itchy pictures, like fleas, and people scratching. The second half showed calm, pleasant pictures of skin. And they filmed the audience."
+     "say": "Some years ago, researchers in Germany gave a public lecture about itching. The first half showed itchy pictures, like insects. The second half was about relaxing, with soft, pleasant pictures of skin. And cameras filmed the audience, supposedly for television."
     },
     {
      "id": "l3",
-     "say": "During the itchy half, the audience scratched much more. People in the room felt itchier, too. Nobody had touched them.",
+     "say": "During the itchy half, the audience scratched much more. Afterwards, people said they felt itchier, too. Nobody had touched them.",
      "pause": 0.3
     },
     {
      "id": "l4",
-     "say": "This video is that lecture. A scratching arm, ants, a pin, and the word itch, again and again."
+     "say": "This video is that lecture. A scratching arm, ants, a pin, and the word itch, again and again, for about ten minutes."
     },
     {
      "id": "l5",
@@ -306,17 +310,17 @@
     },
     {
      "id": "t2",
-     "say": "It barely tickles, right? In experiments, the very same stroke felt much more tickly when a machine made it, and not the person's own hand. Your brain knew exactly when and where your finger would land, so it turned the feeling down.",
+     "say": "It barely tickles, right? In experiments, the very same stroke felt more tickly when a machine made it than when it came from the person's own hand. Your brain knew exactly when and where your finger would land, so it turned the feeling down.",
      "music": "explain"
     },
     {
      "id": "t3",
-     "say": "And when researchers added a tiny delay, a fifth of a second, between the hand's movement and the touch, the prediction stopped fitting, and it tickled more again.",
+     "say": "And when researchers added a tiny delay, a fifth of a second, between the hand's movement and the touch, the prediction stopped fitting, and the touch tickled about as much as someone else's.",
      "pause": 0.3
     },
     {
      "id": "l6",
-     "say": "So here's one leading idea about why this video works. Your brain doesn't just wait for signals from your skin. It predicts them. When you see a scratch, or hear the word itch, your brain gets ready for that feeling, and turns its attention to your skin, where small signals are always there.",
+     "say": "So here's one leading idea about why this video works. Your brain doesn't just wait for signals from your skin. It predicts them. The signals are small and noisy, so your brain leans on what it expects. When you see a scratch, or hear the word itch, your brain gets ready for that feeling, and turns its attention to your skin, where small signals are always there.",
      "music": "finale"
     },
     {
