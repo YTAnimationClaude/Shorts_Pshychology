@@ -226,7 +226,7 @@ export default function build(ctx) {
   const nums = [1, 2, 3, 4, 5].map((n, i) => { const l = label(AM, String(n), { x: 1100 + i * 115, y: 470, size: 130, color: C.paper, cls: 't-display' }); fx.in(tl, l, cue('k5:exact') - 0.15 + i * 0.38, { dur: 0.3 }); ctx.sfx('tick', cue('k5:exact') - 0.1 + i * 0.38, { gain: 0.4, pitch: i }); return l; });
   const more = svg('g', {}, [0, 1, 2].map((i) => svg('circle', { cx: 1680 + i * 44, cy: 492, r: 10, fill: 'rgba(244,241,234,.28)' }))); am.appendChild(more);
   gsap.set(more, { autoAlpha: 0 }); show(more, cue('k5:five') + 0.05, 0.4);
-  const exact = label(AM, 'EXACT WORDS: UP TO ABOUT 5', { x: 1340, y: 640, size: 50, color: C.cyan, weight: 700 });
+  const exact = label(AM, 'NUMBER WORDS: UP TO ABOUT 5', { x: 1340, y: 640, size: 50, color: C.cyan, weight: 700 });
   fx.in(tl, exact, cue('k5:only') - 0.1);
   hide(AM, cue('k5:They') - 0.35, 0.3);
 
