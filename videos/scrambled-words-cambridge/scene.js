@@ -89,7 +89,6 @@ export default function build(ctx) {
   const lobe = Lobe(L, { x: 150, y: 1130, size: 150 });
   lobe.idle(ctx, { amp: 5 });
   lobe.look(1, -0.5);
-  fx.pulse(tl, h1.words[6], cue('hook:letters') - 0.1, { scale: 1.15 });
   tl.to(easy.spans, { color: C.sun, duration: 0.12, stagger: 0.03, yoyo: true, repeat: 1 }, cue('hook:order') - 0.05);
   ctx.sfx('pop', cue('hook:letters') - 0.1, { gain: 0.35 });
 
@@ -100,7 +99,6 @@ export default function build(ctx) {
   gsap.set(hC, { autoAlpha: 0 });
   fx.words(tl, hC, tC - 0.05, { stagger: 0.1 });
   ctx.sfx('whoosh', tC - 0.15, { gain: 0.5 });
-  fx.pulse(tl, hC.words[2], cue('claim:Cambridge') + 0.05, { scale: 1.12 });
   lobe.lookTo(tl, tC, 0.6, -1, 0.2);
 
   // ---------------------------------------------------------- 3 read it fast (the underline runs through)
