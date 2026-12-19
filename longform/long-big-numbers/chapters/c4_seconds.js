@@ -82,7 +82,7 @@ export default function build(ctx) {
   fx.in(tl, aft, cue('s3:afternoon') - 0.2); ctx.sfx('pop', cue('s3:afternoon') - 0.15, { gain: 0.45 });
   const dayBox = el('div', 'abs', { left: GX - 7 + 'px', top: GY - 7 + 'px', width: CW + 14 + 'px', height: CH + 14 + 'px', borderRadius: '16px', border: `7px solid ${C.coral}` });
   cal.appendChild(dayBox); gsap.set(dayBox, { autoAlpha: 0 });
-  show(dayBox, cue('s3:day') - 0.1, 0.15); fx.pulse(tl, dayBox, cue('s3:day'), { scale: 1.15 });
+  show(dayBox, cue('s3:week') - 0.1, 0.15); fx.pulse(tl, dayBox, cue('s3:week'), { scale: 1.15 });
   tl.to(aft, { backgroundColor: C.coral, duration: 0.2 }, cue('s3:squash') - 0.15);
   const c0 = cellXY(0);
   tl.to(aft, { x: c0.x - 18, y: c0.y, scale: 0.08, duration: 0.75, ease: 'power3.inOut' }, cue('s3:squash') + 0.1);

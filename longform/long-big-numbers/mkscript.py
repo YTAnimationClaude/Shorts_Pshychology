@@ -52,8 +52,8 @@ ch.append({"id": "c4_seconds", "title": "How long is a million seconds?", "music
  S("s1", "Test four. How long is a million seconds? An afternoon? A week? A month? Pick one."),
  H("hold4", 3.0),
  S("s2", "A million seconds is about eleven and a half days. Eleven days, thirteen hours and forty six minutes.", pause=0.3, music="explain"),
- S("s3", "If you picked an afternoon, or a day, that's the squash again. A million feels like a lot, and a lot doesn't come with a size."),
- S("s4", "Here's a trick that helps. Turn big numbers into time, something your body has lived through. A thousand seconds is about seventeen minutes. A coffee break. A million seconds is a long holiday. Counting out loud to a million, one number every second, with no sleep, would take those same eleven and a half days. One step on the ladder, and you went from minutes to weeks."),
+ S("s3", "If you picked an afternoon, or even a week, that's the squash again. A million feels like a lot, and a lot doesn't come with a size."),
+ S("s4", "Here's a trick that helps. Turn big numbers into time, something your body has lived through. A thousand seconds is about seventeen minutes. A coffee break. A million seconds is a long holiday. Counting out loud to a million, one number every second, with no sleep, would take those same eleven and a half days. One step on the ladder, and you went from minutes to almost two weeks."),
  S("s5", "The next step, from a million to a billion, is just as big. Another thousand times. And that's the guess you made at the start. Hold on to it.", pause=0.3, music="calm"),
 ]})
 
