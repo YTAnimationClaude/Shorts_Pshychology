@@ -220,7 +220,7 @@ D.whisk = (g) => {
 
 D.toaster = (g, s) => {
   g.translate(0, 8);
-  const c = '#4F9BC4';
+  const c = '#D9534A';
   ground(g, 0, 37, 42, 5);
   if (s === 'a') {
     for (const x of [-16, 16]) {
@@ -409,25 +409,25 @@ D.frog = (g) => {
 };
 
 // ------------------------------------------------------------------ food
-const BAN_OUT = (g) => { g.moveTo(-4, -42); g.quadraticCurveTo(46, -6, -4, 44); g.quadraticCurveTo(14, -2, -4, -42); g.closePath(); };
+const BAN_OUT = (g) => { g.moveTo(-6, -42); g.quadraticCurveTo(60, -6, -6, 46); g.quadraticCurveTo(12, -2, -6, -42); g.closePath(); };
+const BAN_RIDGE = (g) => { g.moveTo(-1, -34); g.quadraticCurveTo(38, -4, -1, 38); };
 D.banana = (g, s) => {
-  g.translate(-6, 0);
+  g.translate(-12, 0);
   const y = '#F4C430';
   if (s === 'a') {
-    part(g, BAN_OUT, y, { d: 3.5, l: 1.8 }, (g) => strokeP(g, (g) => { g.moveTo(2, -34); g.quadraticCurveTo(28, -4, 2, 36); }, 1.4, tone(y, -0.15)));
-    part(g, Rr(-7, -50, 6, 10, 2), '#6B4A26', thin);
-    flat(g, El(-3, 43, 3, 2.4, 0.6), '#4A3420');
+    part(g, BAN_OUT, y, { d: 3.5, l: 1.8 }, (g) => strokeP(g, BAN_RIDGE, 1.4, tone(y, -0.15)));
+    part(g, Rr(-9, -50, 6, 10, 2), '#6B4A26', thin);
+    flat(g, El(-5, 45, 3, 2.4, 0.6), '#4A3420');
   } else {
-    const flesh = (g) => { g.moveTo(-2, -38); g.quadraticCurveTo(40, -6, 5, 10); g.lineTo(5, 2); g.quadraticCurveTo(14, -4, -2, -38); g.closePath(); };
-    part(g, (g) => { g.moveTo(-1, -40); g.quadraticCurveTo(36, -12, 18, 8); g.lineTo(3, 8); g.quadraticCurveTo(13, -6, -1, -40); g.closePath(); }, '#F3E4BC', { d: 2.8, l: 1.5 });
-    g.save(); g.beginPath(); g.rect(-60, 0, 120, 60); g.clip();
-    part(g, BAN_OUT, y, { d: 3.5, l: 1.8 }, (g) => strokeP(g, (g) => { g.moveTo(2, -34); g.quadraticCurveTo(28, -4, 2, 36); }, 1.4, tone(y, -0.15)));
+    part(g, (g) => { g.moveTo(0, -38); g.quadraticCurveTo(46, -12, 24, 8); g.lineTo(6, 8); g.quadraticCurveTo(15, -8, 0, -38); g.closePath(); }, '#F3E4BC', { d: 2.8, l: 1.5 });
+    g.save(); g.beginPath(); g.rect(-60, 2, 120, 60); g.clip();
+    part(g, BAN_OUT, y, { d: 3.5, l: 1.8 }, (g) => strokeP(g, BAN_RIDGE, 1.4, tone(y, -0.15)));
     g.restore();
-    flat(g, El(-3, 43, 3, 2.4, 0.6), '#4A3420');
-    part(g, (g) => { g.moveTo(4, 0); g.quadraticCurveTo(-8, 6, -18, 26); g.quadraticCurveTo(-20, 30, -16, 30); g.quadraticCurveTo(-6, 14, 10, 4); g.closePath(); }, y, { d: 2, l: 1.1 });
-    part(g, (g) => { g.moveTo(14, 0); g.quadraticCurveTo(32, 4, 40, 26); g.quadraticCurveTo(41, 30, 37, 29); g.quadraticCurveTo(28, 12, 16, 6); g.closePath(); }, y, { d: 2, l: 1.1 });
-    part(g, (g) => { g.moveTo(6, 2); g.quadraticCurveTo(10, 14, 6, 30); g.quadraticCurveTo(10, 32, 12, 30); g.quadraticCurveTo(16, 14, 15, 2); g.closePath(); }, tone(y, -0.06), { d: 1.8, l: 1 });
-    flat(g, El(-17, 29.5, 2.6, 1.6, -0.6), '#6B4A26'); flat(g, El(38.5, 29, 2.6, 1.6, 0.6), '#6B4A26');
+    flat(g, El(-5, 45, 3, 2.4, 0.6), '#4A3420');
+    part(g, (g) => { g.moveTo(5, 0); g.quadraticCurveTo(-8, 6, -18, 28); g.quadraticCurveTo(-20, 32, -15, 31); g.quadraticCurveTo(-6, 16, 12, 4); g.closePath(); }, y, { d: 2, l: 1.1 });
+    part(g, (g) => { g.moveTo(20, 0); g.quadraticCurveTo(40, 4, 46, 28); g.quadraticCurveTo(47, 32, 43, 31); g.quadraticCurveTo(34, 14, 22, 6); g.closePath(); }, y, { d: 2, l: 1.1 });
+    part(g, (g) => { g.moveTo(10, 2); g.quadraticCurveTo(14, 16, 11, 33); g.quadraticCurveTo(15, 35, 17, 33); g.quadraticCurveTo(22, 16, 20, 2); g.closePath(); }, tone(y, -0.06), { d: 1.8, l: 1 });
+    flat(g, El(-17, 31.5, 2.6, 1.6, -0.6), '#6B4A26'); flat(g, El(45, 31, 2.6, 1.6, 0.6), '#6B4A26'); flat(g, El(14, 34.5, 2.4, 1.5), '#6B4A26');
   }
 };
 
@@ -499,7 +499,6 @@ D.drum = (g) => {
     for (let i = 0; i < 6; i++) { const x0 = -30 + i * 12; line(g, [x0, 0, x0 + 6, 18, x0 + 12, 0], 1.7, '#F1E6CF'); }
     for (let i = 0; i < 7; i++) flat(g, Rr(-31 + i * 10.3, -2, 3, 4, 1.4), '#B8BDC6');
   });
-  part(g, Band(0, 23, 0, 0, 0, 0), r);
   g.save(); g.beginPath(); shell(g); g.clip(); flat(g, (g) => { g.rect(-40, 20, 80, 20); }, '#9AA2AE'); flat(g, Rr(-40, 22, 80, 1.5), 'rgba(255,255,255,.35)'); g.restore();
   part(g, El(0, -10, 34, 9), '#9AA2AE', { d: 1.2, l: 0.8 });
   part(g, El(0, -10.5, 31, 7.2), '#EAE0C8', { d: 2.2, l: 1.4, dk: -0.18, lk: 0.4 });
@@ -552,9 +551,8 @@ D.xylophone = (g) => {
 
 // ------------------------------------------------------------------ wear
 D.cap = (g) => {
-  g.translate(8, 8);
+  g.translate(9, 8);
   const c = '#2F5DA8';
-  part(g, (g) => { g.moveTo(-26, 4); g.quadraticCurveTo(-52, 2, -52, 12); g.quadraticCurveTo(-44, 18, -22, 14); g.closePath(); }, tone(c, -0.18), { d: 2, l: 1.2 });
   part(g, (g) => { g.moveTo(-30, 10); g.quadraticCurveTo(-32, -32, 4, -32); g.quadraticCurveTo(38, -30, 38, 10); g.closePath(); }, c, { d: 4, l: 2 }, (g) => {
     strokeP(g, (g) => { g.moveTo(4, -32); g.quadraticCurveTo(-12, -14, -16, 10); }, 1.3, tone(c, -0.35));
     strokeP(g, (g) => { g.moveTo(4, -32); g.quadraticCurveTo(14, -10, 14, 10); }, 1.3, tone(c, -0.35));
@@ -563,6 +561,7 @@ D.cap = (g) => {
   });
   part(g, El(4, -33, 4.5, 2.6), tone(c, -0.1), thin);
   flat(g, Pg([28, 10, 34, 2, 38, 10]), tone(c, -0.5));
+  part(g, (g) => { g.moveTo(-28, 2); g.quadraticCurveTo(-48, 0, -56, 9); g.quadraticCurveTo(-52, 17, -30, 15); g.quadraticCurveTo(-24, 14, -20, 10); g.closePath(); }, tone(c, -0.12), { d: 2.2, l: 1.3 });
 };
 
 D.sock = (g) => {
@@ -592,7 +591,7 @@ D.boot = (g) => {
 D.glove = (g) => {
   g.translate(2, -2);
   const c = '#3E6FC4';
-  g.save(); g.translate(-18, 12); g.rotate(-0.75); part(g, Rr(-5.5, -26, 11, 28, 5.5), c, { d: 2.4, l: 1.2 }); g.restore();
+  g.save(); g.translate(-12, 20); g.rotate(-0.85); part(g, Rr(-7, -34, 14, 36, 7), c, { d: 2.4, l: 1.2 }); g.restore();
   for (const [x, h] of [[-19, 32], [-9, 38], [1, 36], [11, 28]]) part(g, Rr(x - 0.5, -8 - h, 10, h + 14, 5), c, { d: 2.4, l: 1.2 });
   part(g, Rr(-20.5, -12, 42, 42, 12), c, { d: 4, l: 2 });
   part(g, Rr(-21, 26, 42, 20, 5), '#F2B630', { d: 2.4, l: 1.3 }, (g) => { for (let x = -18; x < 22; x += 5) flat(g, Rr(x, 24, 1.8, 24), tone('#F2B630', -0.25)); });
@@ -609,6 +608,7 @@ D.tie = (g) => {
 
 // ------------------------------------------------------------------ outdoors
 D.umbrella = (g, s) => {
+  g.scale(0.92, 0.92); g.translate(0, 2);
   const p = '#7D4CB5', p2 = '#B48AE0', sh = '#3A3340';
   part(g, Rr(-1.8, -4, 3.6, 41, 1.6), sh, thin);
   part(g, Band(-5.6, 37, 7.6, 3.8, 0, Math.PI), '#7A4A2A', { d: 1.6, l: 0.9 });
@@ -710,7 +710,6 @@ D.chair = (g) => {
 
 D.clock = (g) => {
   const rim = '#2E6B5A';
-  part(g, Rr(-4, -50, 8, 8, 3), tone(rim, -0.15), thin);
   part(g, Ci(0, 0, 43), rim, { d: 4, l: 2 });
   part(g, Ci(0, 0, 35), '#FBF3E0', { d: 2.4, l: 1.4, dk: -0.15, lk: 0, }, (g) => {
     for (let i = 0; i < 12; i++) { const a = i * TAU / 12, big = i % 3 === 0; g.save(); g.rotate(a); flat(g, Rr(-(big ? 2 : 1.2), -31, big ? 4 : 2.4, big ? 8 : 5, 1), '#2A2D36'); g.restore(); }
@@ -793,7 +792,6 @@ D.rocket = (g) => {
     flat(g, Rr(-30, 2, 60, 4), red);
   });
   part(g, Ci(0, -12, 7.5), '#7D8796', thin); part(g, Ci(0, -12, 5.2), '#3D7CC9', thin); flat(g, Ci(-1.8, -13.8, 1.5), 'rgba(255,255,255,.7)');
-  part(g, Rr(-1.6, -4, 3.2, 18, 1.5), red, thin);
 };
 
 D.cactus = (g) => {
@@ -802,7 +800,7 @@ D.cactus = (g) => {
   part(g, U(Rr(-31, -22, 10, 26, 5), Rr(-31, -2, 22, 9, 4.5)), gr, { d: 2.4, l: 1.3 }, ribs(-28, -22));
   part(g, U(Rr(21, -33, 10, 25, 5), Rr(9, -16, 22, 9, 4.5)), gr, { d: 2.4, l: 1.3 }, ribs(24, 28));
   part(g, Rr(-11.5, -44, 23, 64, 11.5), gr, { d: 3.4, l: 1.8 }, ribs(-6, 6));
-  for (const [x, y] of [[-12, -30], [12, -22], [-12, -6], [12, 6], [-34, -14], [34, -26], [-2, -38]]) { line(g, [x, y, x + (x < 0 ? -3 : 3), y - 2], 0.9, '#2A3A20'); }
+  for (const [x, y] of [[-6, -30], [6, -22], [-6, -8], [6, 6], [0, -16], [-26, -12], [26, -24]]) { line(g, [x - 1.5, y, x + 1.5, y - 1.5], 0.9, '#E9F2D0'); line(g, [x - 1.5, y - 1.5, x + 1.5, y], 0.9, '#E9F2D0'); }
   part(g, Ci(0, -45, 4), '#E8669A', thin); flat(g, Ci(0, -45, 1.4), '#FFD23F');
   part(g, Pg([-20, 18, 20, 18, 16, 46, -16, 46], 3), pot, { d: 3, l: 1.6 });
   part(g, Rr(-24, 12, 48, 9, 3), tone(pot, 0.08), { d: 2, l: 1.1 });
@@ -903,6 +901,7 @@ D.hourglass = (g) => {
 };
 
 D.snowman = (g) => {
+  g.scale(0.9, 0.9); g.translate(0, 4);
   const sn = '#E6EEF5', o = { d: 4, l: 2, dk: -0.3, lk: 0.6 };
   line(g, [-16, -4, -36, -18, -40, -24], 2.2, '#6B4A2F'); line(g, [-36, -18, -42, -16], 2, '#6B4A2F');
   line(g, [16, -4, 36, -16, 40, -22], 2.2, '#6B4A2F'); line(g, [36, -16, 42, -12], 2, '#6B4A2F');
@@ -944,11 +943,10 @@ D.camera = (g) => {
 // ================================================================== practice
 D.paperplane = (g) => {
   g.translate(-2, 4);
-  const p = '#CFE0F2';
-  strokeP(g, (g) => { g.moveTo(-46, 30); g.quadraticCurveTo(-36, 18, -24, 22); }, 1.6, 'rgba(61,120,190,.45)');
-  part(g, Pg([46, -26, -18, 6, -30, 26]), tone(p, -0.25), { d: 2.4, l: 1.2 });
-  part(g, Pg([46, -26, -18, 6, -12, 16]), tone(p, -0.4), { d: 2, l: 1 });
-  part(g, Pg([46, -26, -44, -14, -18, 6]), p, { d: 3.4, l: 1.8, dk: -0.35 });
+  const p = '#C4D9EF';
+    part(g, Pg([46, -24, -12, 4, -36, 20]), tone(p, -0.22), { d: 2.4, l: 1.2 });
+  part(g, Pg([46, -24, -12, 4, -4, 16]), tone(p, -0.42), { d: 2, l: 1 });
+  part(g, Pg([46, -24, -42, -30, -12, 4]), p, { d: 3.4, l: 1.8, dk: -0.35 });
 };
 
 D.apple = (g) => {
@@ -975,6 +973,6 @@ D.pear = (g) => {
   const c = '#A9C94A';
   strokeP(g, (g) => { g.moveTo(0, -32); g.quadraticCurveTo(-2, -40, 3, -46); }, 3, '#6B4A26');
   part(g, (g) => { g.moveTo(1, -40); g.quadraticCurveTo(-12, -50, -24, -42); g.quadraticCurveTo(-12, -32, 1, -40); g.closePath(); }, '#4C9A3E', { d: 1.8, l: 1 });
-  part(g, (g) => { g.moveTo(0, -34); g.bezierCurveTo(8, -34, 10, -16, 16, -4); g.bezierCurveTo(34, 14, 30, 42, 0, 42); g.bezierCurveTo(-30, 42, -34, 14, -16, -4); g.bezierCurveTo(-10, -16, -8, -34, 0, -34); g.closePath(); }, c, { d: 4.5, l: 2.2 }, (g) => flat(g, El(14, 20, 10, 12), 'rgba(220,120,60,.25)'));
+  part(g, (g) => { g.moveTo(0, -34); g.bezierCurveTo(8, -34, 10, -16, 16, -4); g.bezierCurveTo(34, 14, 30, 42, 0, 42); g.bezierCurveTo(-30, 42, -34, 14, -16, -4); g.bezierCurveTo(-10, -16, -8, -34, 0, -34); g.closePath(); }, c, { d: 4.5, l: 2.2 });
   gloss(g, -12, 8, 4, 9, 0.3, 0.35);
 };
