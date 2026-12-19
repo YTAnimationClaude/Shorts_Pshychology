@@ -24,7 +24,7 @@ Lessons from video 3:
 - Do not claim an afterimage is "more vivid than any screen can show" (no experiment supports it; `research/13` lists what must not be said).
 - The 60 fps master of an 11-minute video is about 165 MB: two-pass encode it (`-b:v 900k`, AAC 128k, same `-g` in both passes) to about 89 MB for `media/<slug>` and `longform-media/<slug>`.
 Lessons from video 4:
-- Order that worked (about 2.5 hours, script to hub): script + sources and one number-checking subagent in parallel; Kokoro; three chapter writers (two chapters each) from a `BRIEF.md`; review every contact sheet; only then the one paid take (the paid call is refused before the chapters are reviewed); render at about 11 fps; mix; qa; two-pass encode.
+- Order that worked (about 2.5 hours, script to hub): script + sources with one number-checking subagent in parallel; Kokoro; three chapter writers (two chapters each) from a `BRIEF.md` (since 2026-12-19 the session does these itself: at most one subagent, the gate reviewer, owner "only 1 on long"); review every contact sheet; only then the one paid take (the paid call is refused before the chapters are reviewed); render at about 11 fps; mix; qa; two-pass encode.
 - Time-critical stimuli (2-frame flashes, 150 ms dots) are written in whole 60 fps frames from cues and checked on the ENCODED file (decode with ffmpeg, count the colored pixels per frame), both the segment and the ~900 kbit/s upload copy.
 - `stray_check` can flag the released final "t" of a word inside one continuous line (no cut there); check the envelope before treating it as a stutter.
 - The engine's stage hue drift (`background(ctx)`) was video 1's final test; video 3 used `background(ctx, { fixed: 0 })` because color was the subject.
