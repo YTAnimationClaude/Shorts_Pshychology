@@ -1,0 +1,110 @@
+{
+ "transcript": {
+  "script_words": 1360,
+  "heard_words": 1355,
+  "match": 0.9878,
+  "diffs": [
+   {
+    "script": "fifteen",
+    "heard": "15",
+    "context": "now find it here"
+   },
+   {
+    "script": "ten",
+    "heard": "10",
+    "context": "you in the next"
+   },
+   {
+    "script": "its",
+    "heard": "it's",
+    "context": "in one simple way"
+   },
+   {
+    "script": "nineteen eighty",
+    "heard": "1980",
+    "context": "you checked first in"
+   },
+   {
+    "script": "garry gelade",
+    "heard": "gary gallaud",
+    "context": "psychologists anne treisman and"
+   },
+   {
+    "script": "wolfe",
+    "heard": "wolf",
+    "context": "ones the researcher jeremy"
+   },
+   {
+    "script": "fourteen",
+    "heard": "14",
+    "context": "time one in bag"
+   },
+   {
+    "script": "six hundred",
+    "heard": "600",
+    "context": "than one bag in"
+   },
+   {
+    "script": "twenty four",
+    "heard": "24",
+    "context": "experts in one study"
+   },
+   {
+    "script": "forty eight",
+    "heard": "48",
+    "context": "had placed a gorilla"
+   },
+   {
+    "script": "twenty",
+    "heard": "20",
+    "context": "of a typical nodule"
+   },
+   {
+    "script": "twenty four",
+    "heard": "24",
+    "context": "nodule twenty of the"
+   },
+   {
+    "script": "t",
+    "heard": "tea",
+    "context": "hunting for the yellow"
+   }
+  ]
+ },
+ "file": {
+  "path": "/home/user/Shorts_Pshychology/longform/long-look-and-miss/out/long-look-and-miss.mp4",
+  "size_mb": 135.6,
+  "duration": 574.033333,
+  "streams": [
+   {
+    "codec_name": "h264",
+    "width": 1920,
+    "height": 1080,
+    "pix_fmt": "yuv420p",
+    "color_range": "tv",
+    "color_space": "bt709",
+    "r_frame_rate": "60/1"
+   },
+   {
+    "codec_name": "aac",
+    "sample_rate": "48000",
+    "channels": 2,
+    "r_frame_rate": "0/0"
+   }
+  ]
+ },
+ "loudness": {
+  "lufs": -14.04,
+  "true_peak": -1.17,
+  "lra": 6.1
+ },
+ "flash": {
+  "frames": 34442,
+  "fps": 60.0,
+  "large_luminance_transitions": 0,
+  "max_opposing_changes_in_1s": 0,
+  "at": 0.0,
+  "pass": true,
+  "transition_times": []
+ }
+}
