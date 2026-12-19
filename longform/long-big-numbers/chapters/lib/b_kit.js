@@ -47,6 +47,7 @@ export function bar(root, x1, x2, y, { h = 14, color = 'rgba(244,241,234,.85)', 
 // sunflower (phyllotaxis) cluster of n dots: compact, no overlap, deterministic
 export function clusterPts(n, r, k = 1.5) {
   const pts = [], c = r * k * 1.25;
+  if (n === 1) return [[0, 0]];
   for (let i = 0; i < n; i++) { const rr = c * Math.sqrt(i + 0.5), a = i * 2.39996323; pts.push([rr * Math.cos(a), rr * Math.sin(a)]); }
   return pts;
 }
