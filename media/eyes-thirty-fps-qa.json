@@ -18,7 +18,7 @@
   ]
  ],
  "contact_sheet": "videos/eyes-thirty-fps/out/qa-final.png",
- "loop_seam_diff": 4.47,
+ "loop_seam_diff": 1.75,
  "frames": 3010,
  "frame_flashes_at": [],
  "min_mean_luma": 26.7,
@@ -32,7 +32,6 @@
  "overall_wpm": 158,
  "errors": [],
  "warnings": [
-  "check pronunciation of: [('nonstop', 'non stop')] (script -> heard)",
-  "last frame differs from first (mean abs diff 4.47): the loop will jump"
+  "check pronunciation of: [('nonstop', 'non stop')] (script -> heard)"
  ]
 }
