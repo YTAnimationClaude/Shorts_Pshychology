@@ -138,3 +138,33 @@ export function triangle(g, x, y, size, ang, color, alpha = 1) {
   g.beginPath(); g.moveTo(size * 0.62, 0); g.lineTo(-size * 0.38, size * 0.5); g.lineTo(-size * 0.38, -size * 0.5); g.closePath(); g.fill();
   g.restore();
 }
+
+// A point-light walking hen (11 dots), side view facing right, in a box about 260 x 220 px at scale 1, origin at the
+// feet centre. Head bobs with the step (a hen's head holds then thrusts), legs alternate.
+export function henPose(phase) {
+  const p = ((phase % 1) + 1) % 1, TAU2 = Math.PI * 2;
+  const thrust = sstep(((p * 2) % 1 - 0.55) / 0.3);            // head hold then quick thrust, twice per cycle
+  const hx = 92 + 30 * thrust - 15, hy = -225 + 4 * Math.sin(TAU2 * p * 2);
+  const body = -3 * Math.abs(Math.sin(TAU2 * p));
+  const legX = (ph) => 36 * Math.sin(TAU2 * ph), legLift = (ph) => Math.max(0, Math.cos(TAU2 * ph)) * 22;
+  const pts = [
+    [hx, hy], [hx - 28, hy + 52],                                // head, neck
+    [5, -170 + body], [-75, -165 + body], [-130, -215 + body],   // back, rump, tail
+    [80, -125 + body], [-5, -95 + body],                         // breast, belly
+    [legX(p) * 0.5 + 5, -50 + body], [legX(p + 0.5) * 0.5 + 5, -50 + body],          // knees
+    [legX(p) + 5, -legLift(p)], [legX(p + 0.5) + 5, -legLift(p + 0.5)],               // feet
+  ];
+  return pts;
+}
+export function drawHen(g, t, { cx, cy, scale = 1, alpha = 1, invert = false, scramble = null, color = C.paper, r = 9 } = {}) {
+  const pts = henPose(t * 1.1);
+  const out = pts.map(([x, y], i) => {
+    let X = x, Y = y;
+    if (scramble) { const s = scramble[i]; X = s[0] + (x - HEN_MEAN[i][0]); Y = s[1] + (y - HEN_MEAN[i][1]); }
+    if (invert) Y = -110 * 2 - Y;
+    return [cx + X * scale, cy + Y * scale];
+  });
+  drawDots(g, out, { r, alpha, color });
+}
+const HEN_MEAN = (() => { const m = henPose(0).map(() => [0, 0]); for (let k = 0; k < 40; k++) henPose(k / 40).forEach(([x, y], i) => { m[i][0] += x / 40; m[i][1] += y / 40; }); return m; })();
+export function henScramble(seed) { const R = prng(seed); return HEN_MEAN.map(() => [-130 + R() * 260, -230 + R() * 230]); }
