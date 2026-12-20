@@ -1,0 +1,165 @@
+{
+ "transcript": {
+  "script_words": 1265,
+  "heard_words": 1250,
+  "match": 0.9614,
+  "diffs": [
+   {
+    "script": "ten",
+    "heard": "10",
+    "context": "four in the next"
+   },
+   {
+    "script": "by",
+    "heard": "buy",
+    "context": "count backwards out loud"
+   },
+   {
+    "script": "what",
+    "heard": "-",
+    "context": "eighty nine go stop"
+   },
+   {
+    "script": "kay eff are",
+    "heard": "k f r",
+    "context": "three letters say them"
+   },
+   {
+    "script": "say",
+    "heard": "save",
+    "context": "time when they're gone"
+   },
+   {
+    "script": "nineteen fifty six",
+    "heard": "1956",
+    "context": "tricks you use in"
+   },
+   {
+    "script": "spaced",
+    "heard": "space",
+    "context": "the same order just"
+   },
+   {
+    "script": "they're",
+    "heard": "there are",
+    "context": "same letters but now"
+   },
+   {
+    "script": "s f",
+    "heard": "sf",
+    "context": "a student known as"
+   },
+   {
+    "script": "digit span",
+    "heard": "digits spanned",
+    "context": "as s f practiced"
+   },
+   {
+    "script": "after",
+    "heard": "for",
+    "context": "record for the mile"
+   },
+   {
+    "script": "bee gee vee pee tee dee",
+    "heard": "b g v p t d",
+    "context": "first set out loud"
+   },
+   {
+    "script": "aitch em ex el ess jay",
+    "heard": "h m x l s j",
+    "context": "go what were they"
+   },
+   {
+    "script": "eighteen",
+    "heard": "18",
+    "context": "held three letters for"
+   },
+   {
+    "script": "five hundred and seventy two",
+    "heard": "572",
+    "context": "threes out loud from"
+   },
+   {
+    "script": "are kay tee",
+    "heard": "r k t",
+    "context": "go stop the letters"
+   },
+   {
+    "script": "four hundred and sixty one",
+    "heard": "461",
+    "context": "round read them from"
+   },
+   {
+    "script": "eff tee kay",
+    "heard": "f t k",
+    "context": "go stop the letters"
+   },
+   {
+    "script": "are",
+    "heard": "r",
+    "context": "even have said an"
+   },
+   {
+    "script": "nineteen fifty nine",
+    "heard": "1959",
+    "context": "are from before in"
+   },
+   {
+    "script": "eighteen",
+    "heard": "18",
+    "context": "round after round after"
+   },
+   {
+    "script": "eighteen",
+    "heard": "18",
+    "context": "no forgetting even after"
+   },
+   {
+    "script": "s f",
+    "heard": "sf",
+    "context": "to everyday thinking even"
+   },
+   {
+    "script": "seventy nine",
+    "heard": "79",
+    "context": "even s f with"
+   }
+  ]
+ },
+ "file": {
+  "path": "/home/user/Shorts_Pshychology/longform/long-working-memory/out/long-working-memory.mp4",
+  "size_mb": 166.7,
+  "duration": 680.666667,
+  "streams": [
+   {
+    "codec_name": "h264",
+    "width": 1920,
+    "height": 1080,
+    "pix_fmt": "yuv420p",
+    "color_range": "tv",
+    "color_space": "bt709",
+    "r_frame_rate": "60/1"
+   },
+   {
+    "codec_name": "aac",
+    "sample_rate": "48000",
+    "channels": 2,
+    "r_frame_rate": "0/0"
+   }
+  ]
+ },
+ "loudness": {
+  "lufs": -14.09,
+  "true_peak": -0.98,
+  "lra": 7.2
+ },
+ "flash": {
+  "frames": 40840,
+  "fps": 60.0,
+  "large_luminance_transitions": 0,
+  "max_opposing_changes_in_1s": 0,
+  "at": 0.0,
+  "pass": true,
+  "transition_times": []
+ }
+}
