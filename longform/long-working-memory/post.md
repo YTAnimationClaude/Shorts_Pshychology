@@ -10,7 +10,12 @@
 Memory test: how many things can your mind hold at once? Four quick tests on your own brain: digits, letters, colored squares and a round where your inner voice is jammed. Watch seven, the famous number, turn into about four once the tricks are taken away, and find out why the warm-up you aced at the start gets much harder at the end.
 
 CHAPTERS
-{chapters}
+0:00 A memory test
+1:12 How many digits?
+3:04 Twelve letters, four things
+4:48 Did one change?
+6:25 Your inner voice
+8:37 The warm-up, again
 
 #psychology #memory #brain
 
