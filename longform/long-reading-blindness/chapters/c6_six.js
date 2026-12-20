@@ -137,7 +137,7 @@ export default function build(ctx) {
   ctx.sfx('thud', cue('s4:always') - 0.1, { gain: 0.4 });
   const lAl = label(world, 'NOT ALWAYS', { x: 1290, y: 760, size: 64, color: C.coral, cls: 't-display' }); fx.in(tl, lAl, cue('s4:always') - 0.05);
   lobe2.lookTo(tl, cue('s4:and'), -1, 0.2); lobe2.surprise(tl, cue('s4:always'), 0.4);
-  const S5 = cue('s5') - 0.5;
+  const S5 = cue('s5:can') - 0.6;
   [ck, lAl, lobe2].forEach((n) => fx.out(tl, n, S5));
 
   // ------------------------------------------------------------ s5: the frame-0 echo, held to the end
