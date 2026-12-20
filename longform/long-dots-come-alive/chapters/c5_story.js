@@ -89,15 +89,15 @@ export default function build(ctx) {
   const q = headline(ui, 'What *happened*?', { x: 960, y: 170, size: 100 });
   fx.in(tl, q, cue('s2') - 0.1); fx.out(tl, q, cue('s2:bully') - 0.3);
   const [bx, by] = BT.at(FREEZE), [sx, sy] = ST.at(FREEZE), [cx, cy] = CI.at(FREEZE);
-  const lb = label(ui, 'A BULLY', { x: bx + 40, y: by - 150, size: 72, color: C.coral, cls: 't-display' });
+  const lb = label(ui, 'A BULLY', { x: 700, y: by + 140, size: 72, color: C.coral, cls: 't-display' });
   const ll = label(ui, 'THE LITTLE ONES', { x: (sx + cx) / 2 - 60, y: Math.min(sy, cy) - 150, size: 60, color: C.coral, cls: 't-display' });
   const lg = label(ui, 'GOT AWAY', { x: 360, y: 820, size: 60, color: C.coral, cls: 't-display' });
   fx.in(tl, lb, cue('s2:bully') - 0.15); fx.in(tl, ll, cue('s2:little') - 0.15); fx.in(tl, lg, cue('s2:away') - 0.15);
   const notalone = label(ui, "YOU'RE NOT ALONE", { x: 960, y: 170, size: 72, color: C.paper, cls: 't-display' });
   fx.in(tl, notalone, cue('s2:alone') - 0.15); fx.out(tl, notalone, cue('s2:draw') - 0.3);
   fx.out(tl, lb, cue('s2:drew') - 0.25); fx.out(tl, ll, cue('s2:drew') - 0.2); fx.out(tl, lg, cue('s2:drew') - 0.2);
-  const ld = label(ui, 'A BIG TRIANGLE', { x: bx + 40, y: by - 150, size: 64, color: C.cyan, cls: 't-display' });
-  const lf = label(ui, 'MOVING FAST', { x: bx + 40, y: by + 140, size: 56, color: C.cyan, cls: 't-display' });
+  const ld = label(ui, 'A BIG TRIANGLE', { x: 680, y: by + 140, size: 56, color: C.cyan, cls: 't-display' });
+  const lf = label(ui, 'MOVING FAST', { x: 680, y: by + 215, size: 52, color: C.cyan, cls: 't-display' });
   const ls = label(ui, 'TWO SMALLER SHAPES', { x: (sx + cx) / 2 - 40, y: Math.min(sy, cy) - 150, size: 56, color: C.cyan, cls: 't-display' });
   fx.in(tl, ld, cue('s2:big#2') - 0.15); fx.in(tl, lf, cue('s2:fast') - 0.15); fx.in(tl, ls, cue('s2:smaller') - 0.15);
   [ld, lf, ls].forEach((n) => fx.out(tl, n, S2_OUT));

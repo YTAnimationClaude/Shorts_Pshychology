@@ -14,7 +14,7 @@ ch.append({"id": "c1_dots", "title": "Twelve dots become a person", "lead": 0.35
  S("h2", "There. A person, walking. You saw it in a moment, and now you can't unsee it."),
  S("h3", "Watch. I'll freeze it.", pause=0.3),
  S("h4", "Frozen, it's twelve dots again. A random scatter. Let them move, and the person comes right back.", pause=0.2),
- S("h5", "Nothing on the screen draws a body. No lines, no head, no legs. Your brain builds the whole person from the way the dots move. And in the next ten minutes, I'll show you how far that goes. You'll read moods in these dots, see a push where nothing touches, and watch three shapes act out a story.", music="explain"),
+ S("h5", "Nothing on the screen draws a body. No lines, no head, no legs. Your brain builds the whole person from the way the dots move. And in the next few minutes, I'll show you how far that goes. You'll read moods in these dots, see a push where nothing touches, and watch three shapes act out a story.", music="explain"),
  S("h6", "But first, a little scene to remember. Watch me.", pause=0.2, music="tension"),
  H("scene", 7.0),
  S("h7", "Remember that. At the very end, you'll see it again, and it will show you something you've been doing the whole time.", pause=0.3, music="calm"),
@@ -31,7 +31,7 @@ ch.append({"id": "c2_read", "title": "Toward you or away?", "music": "stare", "b
  S("r4", "Your brain picked an answer, and it didn't ask you. One idea researchers have put forward is that someone coming toward you matters more than someone leaving, so toward is the safer guess.", pause=0.3),
  S("m1", "Test two. Two walkers, side by side. Which one is happy, and which one is sad?", pause=0.2, music="stare"),
  H("hold2", 3.5),
- S("m2", "Most people pick the bouncy one on the left as happy, and the slow, heavy one on the right as sad. There are no faces here. Only the bounce, the swing of the arms, and the speed.", music="explain"),
+ S("m2", "You probably picked the bouncy one on the left as happy, and the slow, heavy one on the right as sad. There are no faces here. Only the bounce, the swing of the arms, and the speed.", music="explain"),
  S("m3", "Real studies find the same thing. Shown point-light walkers and dancers, people name emotions like happiness, sadness and anger from the dots alone, well above chance."),
  S("m4", "Some studies go further. Asked whether a point-light walker is a man or a woman, people get it right more often than a coin flip, about two times in three. That's real, but far from perfect. Your brain reads a lot from motion, and it isn't always right.", pause=0.3, music="calm"),
 ]})
@@ -47,7 +47,7 @@ ch.append({"id": "c3_hidden", "title": "Find the hidden person", "music": "stare
  S("u5", "Now watch this. I'll take the twelve dots, and move each one to a random place, keeping its exact motion."),
  S("u6", "Every dot still swings and bobs like a joint. But the person is gone. Your brain doesn't recognize the moves one at a time. It needs the whole pattern, in the right places, and the right way up.", pause=0.3),
  S("n1", "So where does this come from? In one study, babies just two days old were shown two dot animations. One was a walking hen. The other was the same dots, moving at random. The newborns looked longer at the hen. And they looked longer at it upright than upside down."),
- S("n2", "Newly hatched chicks, with no experience of anything, also prefer a walking hen made of dots. One leading idea is that brains come with a head start for spotting living things that move.", pause=0.3, music="calm"),
+ S("n2", "Newly hatched chicks that had never seen anything also prefer a walking hen made of dots. One leading idea is that brains come with a head start for spotting living things that move.", pause=0.3, music="calm"),
 ]})
 
 # ---------------------------------------------------------------- 4. the push that isn't there: launching with and without a pause (test 4), Michotte, babies

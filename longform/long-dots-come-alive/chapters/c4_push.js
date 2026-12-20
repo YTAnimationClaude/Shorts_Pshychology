@@ -132,6 +132,7 @@ export default function build(ctx) {
     svg('path', { d: 'M226 560 Q236 478 300 478 Q364 478 374 560 Q340 520 300 522 Q260 520 226 560 Z', fill: '#A3EFFF' }));
   const bl = label(baby, '6 MONTHS OLD', { x: 300, y: 850, size: 60, color: C.cyan, cls: 't-display' });
   gsap.set(baby, { autoAlpha: 0 }); tl.to(baby, { autoAlpha: 1, duration: 0.35 }, cue('p5') - 0.2);
+  gsap.set(bl, { autoAlpha: 0 }); fx.in(tl, bl, cue('p5:sixmontholds') - 0.1);
   const cA = card(world, { x: 900, y: 560, w: 520, h: 360, fill: C.ink3, rim: 'rgba(120,140,255,.35)', radius: 30 });
   const cB = card(world, { x: 1480, y: 560, w: 520, h: 360, fill: C.ink3, rim: 'rgba(120,140,255,.35)', radius: 30 });
   fx.in(tl, cA, cue('p5:push') - 0.2); fx.in(tl, cB, cue('p5:backwards') - 0.3);

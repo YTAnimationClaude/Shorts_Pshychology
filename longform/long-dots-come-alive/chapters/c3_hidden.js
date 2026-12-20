@@ -83,13 +83,11 @@ export default function build(ctx) {
   const bars = el('div', 'abs', { left: '1220px', top: '60px', width: '600px', height: '170px' }); ui.appendChild(bars);
   const b1 = el('div', 'abs', { left: '0px', top: '20px', width: '520px', height: '44px', borderRadius: '22px', background: C.sun, transformOrigin: '0 50%' });
   const b2 = el('div', 'abs', { left: '0px', top: '104px', width: '150px', height: '44px', borderRadius: '22px', background: C.coral, transformOrigin: '0 50%' });
-  bars.append(b1, b2);
-  const lb1 = label(ui, 'UPRIGHT', { x: 1060, y: 102, size: 52, color: C.sun, cls: 't-display' });
-  const lb2 = label(ui, 'UPSIDE DOWN', { x: 1020, y: 186, size: 52, color: C.coral, cls: 't-display' });
+  const lb1 = label(ui, 'UPRIGHT: EASIER', { x: 1480, y: 100, size: 52, color: C.sun, cls: 't-display' });
+  const lb2 = label(ui, 'UPSIDE DOWN: MUCH HARDER', { x: 1480, y: 176, size: 52, color: C.coral, cls: 't-display' });
   gsap.set([bars, lb1, lb2], { autoAlpha: 0 });
-  tl.to([bars, lb1, lb2], { autoAlpha: 1, duration: 0.25 }, cue('u4:upright') - 0.2);
-  tl.fromTo(b1, { scaleX: 0 }, { scaleX: 1, duration: 0.6, ease: 'power3.out', immediateRender: false }, cue('u4:upright') - 0.1);
-  tl.fromTo(b2, { scaleX: 0 }, { scaleX: 1, duration: 0.6, ease: 'power3.out', immediateRender: false }, cue('u4:upsidedown') - 0.1);
+  tl.to([bars, lb1], { autoAlpha: 1, duration: 0.25 }, cue('u4:upright') - 0.2);
+  gsap.set(lb2, { autoAlpha: 0 }); fx.in(tl, lb2, cue('u4:upsidedown') - 0.15);
   tl.to([bars, lb1, lb2], { autoAlpha: 0, duration: 0.25 }, SOLO - 0.1);
   const alone = label(ui, 'ON ITS OWN, UPSIDE DOWN', { x: 960, y: 130, size: 64, color: C.coral, cls: 't-display' });
   fx.in(tl, alone, cue('u4:own') - 0.15); fx.out(tl, alone, SOLO_OUT);
@@ -115,7 +113,7 @@ export default function build(ctx) {
     svg('path', { d: 'M226 560 Q236 478 300 478 Q364 478 374 560 Q340 520 300 522 Q260 520 226 560 Z', fill: '#A3EFFF' }));
   const bl = label(baby, '2 DAYS OLD', { x: 300, y: 850, size: 60, color: C.cyan, cls: 't-display' });
   gsap.set(baby, { autoAlpha: 0 }); tl.to(baby, { autoAlpha: 1, duration: 0.35 }, cue('n1:babies') - 0.2);
-  const whence = headline(ui, 'Where does it *come from*?', { x: 960, y: 130, size: 96 });
+  const whence = headline(ui, 'Where does it *come* *from*?', { x: 960, y: 130, size: 96 });
   fx.in(tl, whence, cue('n1') - 0.1); fx.out(tl, whence, cue('n1:animations') - 0.3); gsap.set(bl, { autoAlpha: 0 }); fx.in(tl, bl, cue('n1:two') - 0.1);
   const cardA = card(world, { x: 900, y: 520, w: 520, h: 460, fill: C.ink3, rim: 'rgba(120,140,255,.35)', radius: 30 });
   const cardB = card(world, { x: 1490, y: 520, w: 520, h: 460, fill: C.ink3, rim: 'rgba(120,140,255,.35)', radius: 30 });

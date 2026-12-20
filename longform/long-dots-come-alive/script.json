@@ -35,7 +35,7 @@
     },
     {
      "id": "h5",
-     "say": "Nothing on the screen draws a body. No lines, no head, no legs. Your brain builds the whole person from the way the dots move. And in the next ten minutes, I'll show you how far that goes. You'll read moods in these dots, see a push where nothing touches, and watch three shapes act out a story.",
+     "say": "Nothing on the screen draws a body. No lines, no head, no legs. Your brain builds the whole person from the way the dots move. And in the next few minutes, I'll show you how far that goes. You'll read moods in these dots, see a push where nothing touches, and watch three shapes act out a story.",
      "music": "explain"
     },
     {
@@ -106,7 +106,7 @@
     },
     {
      "id": "m2",
-     "say": "Most people pick the bouncy one on the left as happy, and the slow, heavy one on the right as sad. There are no faces here. Only the bounce, the swing of the arms, and the speed.",
+     "say": "You probably picked the bouncy one on the left as happy, and the slow, heavy one on the right as sad. There are no faces here. Only the bounce, the swing of the arms, and the speed.",
      "music": "explain"
     },
     {
@@ -170,7 +170,7 @@
     },
     {
      "id": "n2",
-     "say": "Newly hatched chicks, with no experience of anything, also prefer a walking hen made of dots. One leading idea is that brains come with a head start for spotting living things that move.",
+     "say": "Newly hatched chicks that had never seen anything also prefer a walking hen made of dots. One leading idea is that brains come with a head start for spotting living things that move.",
      "pause": 0.3,
      "music": "calm"
     }
