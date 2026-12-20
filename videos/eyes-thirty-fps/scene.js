@@ -66,10 +66,10 @@ export default function build(ctx) {
     const unit = label(L, 'FPS', { x: 140, y: y + 46, size: 28, color: C.cyan, cls: 't-mono' });
     return { s, ball, num, unit, r, y };
   });
-  // Same motion for all three (constant speed, bouncing), an integer number of round trips per video so the loop is seamless;
+  // Same motion for all three (a smooth back-and-forth sweep), an integer number of round trips per video so the loop is seamless;
   // each ball only takes a new position 15, 30 or 60 times a second (every 4th, 2nd or every frame of the 60 fps final).
   const K = Math.max(1, Math.round(END / 1.5)), P = END / K;
-  const posAt = (tt) => { const u = ((tt / P) % 1 + 1) % 1; const tri = u < 0.5 ? 2 * u : 2 - 2 * u; return X0 + (X1 - X0) * tri; };
+  const posAt = (tt) => { const u = ((tt / P) % 1 + 1) % 1; const tri = (1 - Math.cos(2 * Math.PI * u)) / 2; return X0 + (X1 - X0) * tri; };
   ctx.onFrame((t) => {
     for (const ln of lanes) {
       const tq = ln.r >= 60 ? t : Math.floor(t * ln.r + 1e-6) / ln.r;
@@ -77,6 +77,7 @@ export default function build(ctx) {
     }
   });
   const laneNodes = lanes.flatMap((l) => [l.s, l.num, l.unit]);
+  const laneY0 = laneNodes.map((n) => +gsap.getProperty(n, 'y') || 0);
 
   // ---------------------------------------------------------- 1 hook
   const H1Y = 262;
@@ -302,7 +303,7 @@ export default function build(ctx) {
   for (const n of [k1, film2, tv, n24, n30, fps24, fps30]) fx.out(tl, n, tClr);
   fx.out(tl, lobe, tClr + 0.05);
   ctx.sfx('swish', tClr, { gain: 0.5 });
-  for (const n of laneNodes) tl.fromTo(n, { autoAlpha: 0 }, { autoAlpha: 1, scale: 1, duration: 0.35, ease: 'power2.out', immediateRender: false }, tClr + 0.2);
+  laneNodes.forEach((n, i) => tl.fromTo(n, { autoAlpha: 0, scale: 0.92, y: laneY0[i] + 18 }, { autoAlpha: 1, scale: 1, y: laneY0[i], duration: 0.35, ease: 'power2.out', immediateRender: false }, tClr + 0.2));
   tl.set(h1, { y: H1Y, scale: 0.9 }, END - 0.6);
   tl.to(h1, { autoAlpha: 1, scale: 1, duration: 0.35, ease: ctx.EASE.in }, END - 0.55);
 }
