@@ -1,0 +1,135 @@
+{
+ "transcript": {
+  "script_words": 1388,
+  "heard_words": 1383,
+  "match": 0.9845,
+  "diffs": [
+   {
+    "script": "twelve",
+    "heard": "12",
+    "context": "these"
+   },
+   {
+    "script": "twelve",
+    "heard": "12",
+    "context": "freeze it frozen it's"
+   },
+   {
+    "script": "nineteen seventies",
+    "heard": "1970s",
+    "context": "display in the early"
+   },
+   {
+    "script": "in",
+    "heard": "and",
+    "context": "a second about four"
+   },
+   {
+    "script": "too",
+    "heard": "to",
+    "context": "for you that's common"
+   },
+   {
+    "script": "walker's",
+    "heard": "walkers",
+    "context": "like one of the"
+   },
+   {
+    "script": "walker's",
+    "heard": "walkers",
+    "context": "difference is that the"
+   },
+   {
+    "script": "twelve",
+    "heard": "12",
+    "context": "this i'll take the"
+   },
+   {
+    "script": "four",
+    "heard": "for",
+    "context": "things that move test"
+   },
+   {
+    "script": "nineteen forties",
+    "heard": "1940s",
+    "context": "showed this in the"
+   },
+   {
+    "script": "five",
+    "heard": "5",
+    "context": "bigger a mind test"
+   },
+   {
+    "script": "nineteen forty four",
+    "heard": "1944",
+    "context": "two smaller shapes in"
+   },
+   {
+    "script": "simmel",
+    "heard": "zimmel",
+    "context": "fritz heider and marianne"
+   },
+   {
+    "script": "thirty three",
+    "heard": "33",
+    "context": "to describe what happened"
+   },
+   {
+    "script": "thirty four",
+    "heard": "34",
+    "context": "happened thirty three of"
+   },
+   {
+    "script": "six",
+    "heard": "6",
+    "context": "for a goal test"
+   },
+   {
+    "script": "wolfpack",
+    "heard": "wolf pack",
+    "context": "researchers called it the"
+   },
+   {
+    "script": "twelve",
+    "heard": "12",
+    "context": "it to the dots"
+   }
+  ]
+ },
+ "file": {
+  "path": "/home/user/Shorts_Pshychology/longform/long-dots-come-alive/out/long-dots-come-alive.mp4",
+  "size_mb": 180.4,
+  "duration": 590.616667,
+  "streams": [
+   {
+    "codec_name": "h264",
+    "width": 1920,
+    "height": 1080,
+    "pix_fmt": "yuv420p",
+    "color_range": "tv",
+    "color_space": "bt709",
+    "r_frame_rate": "60/1"
+   },
+   {
+    "codec_name": "aac",
+    "sample_rate": "48000",
+    "channels": 2,
+    "r_frame_rate": "0/0"
+   }
+  ]
+ },
+ "loudness": {
+  "lufs": -14.07,
+  "true_peak": -0.74,
+  "lra": 5.3
+ },
+ "flash": {
+  "frames": 35437,
+  "fps": 60.0,
+  "large_luminance_transitions": 0,
+  "max_opposing_changes_in_1s": 0,
+  "at": 0.0,
+  "pass": true,
+  "transition_times": []
+ }
+}

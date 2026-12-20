@@ -1,0 +1,572 @@
+1
+00:00:00,350 --> 00:00:04,100
+These twelve dots are just dots. Nothing joins them.
+
+2
+00:00:04,470 --> 00:00:06,340
+Now watch what happens when they move.
+
+3
+00:00:09,380 --> 00:00:13,340
+There. A person, walking. You saw it in a moment,
+
+4
+00:00:13,360 --> 00:00:15,890
+and now you can't unsee it.
+
+5
+00:00:15,940 --> 00:00:17,690
+Watch. I'll freeze it.
+
+6
+00:00:18,300 --> 00:00:21,550
+Frozen, it's twelve dots again. A random scatter.
+
+7
+00:00:21,960 --> 00:00:24,750
+Let them move, and the person comes right back.
+
+8
+00:00:25,120 --> 00:00:28,150
+Nothing on the screen draws a body. No lines,
+
+9
+00:00:28,220 --> 00:00:32,940
+no head, no legs. Your brain builds the whole person from the way the
+
+10
+00:00:32,960 --> 00:00:36,860
+dots move. And in the next few minutes, I'll show you how far that
+
+11
+00:00:36,880 --> 00:00:41,790
+goes. You'll read moods in these dots, see a push where nothing touches,
+
+12
+00:00:41,870 --> 00:00:44,470
+and watch three shapes act out a story.
+
+13
+00:00:44,820 --> 00:00:48,210
+But first, a little scene to remember. Watch me.
+
+14
+00:00:55,435 --> 00:00:58,515
+Remember that. At the very end, you'll see it again,
+
+15
+00:00:58,535 --> 00:01:01,805
+and it will show you something you've been doing the whole time.
+
+16
+00:01:02,355 --> 00:01:05,245
+This kind of picture is called a point-light display.
+
+17
+00:01:05,875 --> 00:01:10,035
+In the early nineteen seventies, the Swedish psychologist Gunnar Johansson
+
+18
+00:01:10,055 --> 00:01:13,315
+put small lights on the joints of people dressed in black,
+
+19
+00:01:13,335 --> 00:01:16,865
+and filmed them in the dark. Head, shoulders,
+
+20
+00:01:17,115 --> 00:01:20,625
+elbows, wrists, hips, knees and ankles.
+
+21
+00:01:21,055 --> 00:01:23,605
+A still frame looked like random lights.
+
+22
+00:01:23,735 --> 00:01:27,285
+But as soon as the film ran, viewers saw a person.
+
+23
+00:01:27,815 --> 00:01:31,915
+In a later study, every viewer saw a moving person in a glimpse of
+
+24
+00:01:31,935 --> 00:01:36,205
+just a fifth of a second. About four in ten saw one in a tenth.
+
+25
+00:01:37,340 --> 00:01:42,070
+So you can see a person. But how much can you read from a few dots?
+
+26
+00:01:43,040 --> 00:01:46,550
+Test one. Here's a walker, seen from the front.
+
+27
+00:01:46,960 --> 00:01:49,750
+Is it walking toward you, or away from you?
+
+28
+00:01:49,960 --> 00:01:50,810
+Decide now.
+
+29
+00:01:55,090 --> 00:01:59,645
+Most people say toward. In studies of walkers like this one,
+
+30
+00:01:59,775 --> 00:02:02,765
+viewers saw them facing toward them most of the time,
+
+31
+00:02:02,895 --> 00:02:04,645
+roughly three times out of four.
+
+32
+00:02:05,035 --> 00:02:09,365
+But look closely. This walker has no front and no back.
+
+33
+00:02:09,675 --> 00:02:12,205
+The dots are flat, with no depth at all.
+
+34
+00:02:12,535 --> 00:02:16,535
+A walker coming toward you and a walker going away would draw exactly
+
+35
+00:02:16,555 --> 00:02:21,175
+the same picture, dot for dot. Try to see it walking away from you.
+
+36
+00:02:21,195 --> 00:02:25,405
+For some people, it flips. If it never did for you,
+
+37
+00:02:25,435 --> 00:02:26,485
+that's common too.
+
+38
+00:02:26,835 --> 00:02:29,685
+Your brain picked an answer, and it didn't ask you.
+
+39
+00:02:30,095 --> 00:02:33,495
+One idea researchers have put forward is that someone coming toward
+
+40
+00:02:33,515 --> 00:02:37,895
+you matters more than someone leaving, so toward is the safer guess.
+
+41
+00:02:37,915 --> 00:02:43,575
+Test two. Two walkers, side by side. Which one is happy,
+
+42
+00:02:43,595 --> 00:02:45,105
+and which one is sad?
+
+43
+00:02:48,930 --> 00:02:52,260
+You probably picked the bouncy one on the left as happy,
+
+44
+00:02:52,390 --> 00:02:55,400
+and the slow, heavy one on the right as sad.
+
+45
+00:02:55,910 --> 00:02:58,460
+There are no faces here. Only the bounce,
+
+46
+00:02:58,630 --> 00:03:00,600
+the swing of the arms, and the speed.
+
+47
+00:03:01,310 --> 00:03:05,680
+Real studies find the same thing. Shown point-light walkers and dancers,
+
+48
+00:03:05,910 --> 00:03:10,050
+people name emotions like happiness, sadness and anger from the dots
+
+49
+00:03:10,070 --> 00:03:12,060
+alone, well above chance.
+
+50
+00:03:12,650 --> 00:03:16,510
+Some studies go further. Asked whether a point-light walker is a man
+
+51
+00:03:16,530 --> 00:03:20,280
+or a woman, people get it right more often than a coin flip,
+
+52
+00:03:20,430 --> 00:03:24,860
+about two times in three. That's real, but far from perfect.
+
+53
+00:03:25,230 --> 00:03:28,900
+Your brain reads a lot from motion, and it isn't always right.
+
+54
+00:03:30,010 --> 00:03:33,460
+Test three. Somewhere in this cloud of dots,
+
+55
+00:03:33,590 --> 00:03:36,080
+a person is walking. Find them.
+
+56
+00:03:41,345 --> 00:03:46,260
+Found them? Here. Every dot in this cloud moves exactly like one of
+
+57
+00:03:46,280 --> 00:03:49,880
+the walker's joints. The only difference is that the walker's dots
+
+58
+00:03:49,900 --> 00:03:51,270
+are in the right places.
+
+59
+00:03:51,880 --> 00:03:55,170
+Now the same cloud, upside down. Find the person.
+
+60
+00:04:00,545 --> 00:04:04,525
+Here. Much harder, right? If you found it anyway,
+
+61
+00:04:04,635 --> 00:04:09,075
+well spotted. In studies like this, people find an upright walker hidden
+
+62
+00:04:09,095 --> 00:04:12,685
+in moving dots far more easily than an upside-down one.
+
+63
+00:04:13,035 --> 00:04:16,855
+Even on its own, an upside-down walker is much harder to see as a
+
+64
+00:04:16,875 --> 00:04:17,445
+person.
+
+65
+00:04:17,855 --> 00:04:20,315
+Now watch this. I'll take the twelve dots,
+
+66
+00:04:20,335 --> 00:04:24,545
+and move each one to a random place, keeping its exact motion.
+
+67
+00:04:25,015 --> 00:04:28,005
+Every dot still swings and bobs like a joint.
+
+68
+00:04:28,175 --> 00:04:32,475
+But the person is gone. Your brain doesn't recognize the moves one
+
+69
+00:04:32,495 --> 00:04:35,975
+at a time. It needs the whole pattern, in the right places,
+
+70
+00:04:35,995 --> 00:04:37,545
+and the right way up.
+
+71
+00:04:38,015 --> 00:04:41,345
+So where does this come from? In one study,
+
+72
+00:04:41,415 --> 00:04:44,805
+babies just two days old were shown two dot animations.
+
+73
+00:04:45,215 --> 00:04:48,575
+One was a walking hen. The other was the same dots,
+
+74
+00:04:48,595 --> 00:04:52,505
+moving at random. The newborns looked longer at the hen.
+
+75
+00:04:52,855 --> 00:04:55,985
+And they looked longer at it upright than upside down.
+
+76
+00:04:56,280 --> 00:05:00,405
+Newly hatched chicks that had never seen anything also prefer a walking
+
+77
+00:05:00,425 --> 00:05:04,725
+hen made of dots. One leading idea is that brains come with a head
+
+78
+00:05:04,745 --> 00:05:07,315
+start for spotting living things that move.
+
+79
+00:05:08,500 --> 00:05:12,250
+Test four. Two discs. Watch the yellow one.
+
+80
+00:05:15,725 --> 00:05:17,915
+Did the yellow disc push the white one?
+
+81
+00:05:18,345 --> 00:05:22,215
+Most people say yes. It hits, and the other one gets knocked away.
+
+82
+00:05:22,685 --> 00:05:25,435
+Now watch again, with one small change.
+
+83
+00:05:29,675 --> 00:05:35,140
+Push, or not? This time, most people see two separate movements.
+
+84
+00:05:35,550 --> 00:05:39,060
+The yellow disc stops, and then the white one leaves on its own.
+
+85
+00:05:39,470 --> 00:05:42,440
+The only change was a pause of half a second.
+
+86
+00:05:42,730 --> 00:05:45,760
+Nothing touched anything. These are pixels.
+
+87
+00:05:46,290 --> 00:05:50,140
+But your brain doesn't see two movements and work out a cause later.
+
+88
+00:05:50,330 --> 00:05:53,500
+It sees the push directly, the way it sees a color.
+
+89
+00:05:54,050 --> 00:05:57,750
+The Belgian psychologist Albert Michotte showed this in the nineteen
+
+90
+00:05:57,770 --> 00:06:02,290
+forties. In his studies, even a pause of less than a tenth of a second
+
+91
+00:06:02,310 --> 00:06:07,170
+weakened the push. Later studies disagree on exactly how long a pause
+
+92
+00:06:07,190 --> 00:06:10,460
+it survives, but a long pause breaks it.
+
+93
+00:06:10,910 --> 00:06:13,700
+Babies seem to see it too. In one study,
+
+94
+00:06:13,770 --> 00:06:17,480
+six-month-olds watched a push, and were then shown it played backwards.
+
+95
+00:06:17,850 --> 00:06:21,980
+They looked longer, as if pusher and pushed had swapped roles.
+
+96
+00:06:22,530 --> 00:06:25,760
+Babies who had watched the version with a pause reacted less.
+
+97
+00:06:26,210 --> 00:06:30,080
+So your brain adds causes to motion. Next,
+
+98
+00:06:30,110 --> 00:06:32,560
+it adds something bigger. A mind.
+
+99
+00:06:33,740 --> 00:06:38,430
+Test five. A short film. Two triangles, a circle,
+
+100
+00:06:38,520 --> 00:06:42,840
+and a box with a door. Just watch, and then sum it up to yourself in
+
+101
+00:06:42,860 --> 00:06:43,850
+one sentence.
+
+102
+00:07:08,300 --> 00:07:11,680
+So what happened? If you said something like,
+
+103
+00:07:11,700 --> 00:07:14,830
+a big bully cornered the little ones, and they got away,
+
+104
+00:07:15,020 --> 00:07:17,850
+you're not alone. I didn't draw a bully.
+
+105
+00:07:18,180 --> 00:07:22,590
+I drew a big triangle, moving fast, toward two smaller shapes.
+
+106
+00:07:23,260 --> 00:07:27,040
+In nineteen forty-four, Fritz Heider and Marianne Simmel showed a
+
+107
+00:07:27,060 --> 00:07:30,900
+film like this to students. In the group simply asked to describe
+
+108
+00:07:30,920 --> 00:07:35,020
+what happened, thirty-three of thirty-four told a story about living
+
+109
+00:07:35,040 --> 00:07:38,950
+beings. Only one described shapes moving around.
+
+110
+00:07:39,520 --> 00:07:42,600
+Researchers have since made dozens of new animations like it,
+
+111
+00:07:42,620 --> 00:07:45,150
+and people still tell stories about them.
+
+112
+00:07:45,580 --> 00:07:49,170
+So what makes a shape look alive? A few things.
+
+113
+00:07:49,420 --> 00:07:52,710
+It starts moving by itself. It speeds up,
+
+114
+00:07:52,860 --> 00:07:55,930
+slows down and turns, with nothing hitting it.
+
+115
+00:07:56,120 --> 00:07:58,510
+And it seems to head for a goal.
+
+116
+00:07:58,765 --> 00:08:03,905
+Test six. Watch the yellow disc. The darts around it move completely
+
+117
+00:08:03,925 --> 00:08:06,935
+at random. Do they look like they're after it?
+
+118
+00:08:10,725 --> 00:08:14,535
+To most people, they look like a pack, closing in.
+
+119
+00:08:15,105 --> 00:08:18,975
+Now the same random moves, but every dart points sideways.
+
+120
+00:08:19,445 --> 00:08:23,275
+The hunt is gone. All that changed is where they point.
+
+121
+00:08:23,925 --> 00:08:27,965
+In one study, people steering a disc of their own kept away from darts
+
+122
+00:08:27,985 --> 00:08:31,275
+that pointed at them, even though the darts moved at random.
+
+123
+00:08:31,685 --> 00:08:34,195
+The researchers called it the wolfpack effect.
+
+124
+00:08:35,395 --> 00:08:39,435
+So here's what's going on. One leading idea is that your brain sorts
+
+125
+00:08:39,455 --> 00:08:42,515
+motion into two kinds. Things that get pushed,
+
+126
+00:08:42,535 --> 00:08:46,815
+and things that move by themselves. Whatever moves by itself gets
+
+127
+00:08:46,835 --> 00:08:50,655
+treated as alive. And anything alive gets goals,
+
+128
+00:08:50,675 --> 00:08:51,965
+moods and plans.
+
+129
+00:08:52,415 --> 00:08:56,055
+It's fast, it's automatic, and knowing the trick doesn't switch it
+
+130
+00:08:56,075 --> 00:09:00,165
+off. You know these are pixels. You still see a person.
+
+131
+00:09:00,635 --> 00:09:02,885
+Which brings me back to the scene from the start.
+
+132
+00:09:03,175 --> 00:09:06,955
+Watch it again. But this time, I'll take away everything that made
+
+133
+00:09:06,975 --> 00:09:07,645
+it me.
+
+134
+00:09:14,980 --> 00:09:19,660
+A circle, a triangle and a rectangle. The circle jumps back,
+
+135
+00:09:19,770 --> 00:09:22,580
+slides behind the rectangle, and edges out again.
+
+136
+00:09:22,770 --> 00:09:25,690
+And you still saw someone get scared, hide,
+
+137
+00:09:25,710 --> 00:09:26,360
+and peek.
+
+138
+00:09:26,830 --> 00:09:30,550
+I don't have a face. I'm a shape with two dots for eyes,
+
+139
+00:09:30,570 --> 00:09:34,140
+and the way I move. Everything else, the nerves,
+
+140
+00:09:34,170 --> 00:09:37,960
+the curiosity, the mood, you've been adding the whole video.
+
+141
+00:09:38,330 --> 00:09:41,560
+Your brain did it to me, the same way it did it to the dots.
+
+142
+00:09:41,950 --> 00:09:45,080
+Twelve dots. Freeze them, and they're nothing.
+
+143
+00:09:45,990 --> 00:09:49,400
+Let them move, and your brain can't help seeing someone.
+
