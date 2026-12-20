@@ -34,3 +34,37 @@ Confidence: high that try-it beats experiment (19 vs 9, almost no overlap); medi
 5. The board: all 83 `new` ideas re-ranked in the mix's order (try-it, try-it, other), visual and body illusions first, others with a live test next (tip-of-the-tongue, scrambled words, thousands-of-pictures, 30 fps, moon illusion ...), experiments without a live test last. None dropped.
 
 **Next run should check:** whether Actions billing was fixed and the held videos went up; whether try-its keep getting the test audience and whether the "other" videos with a live test do better than those without; the aggressive-hooks videos (2026-12-16 on) at 2 days and older, try-it against try-it; the 14:00 and 22:00 slots with more data; whether titles now equal the hook; whether any Short breaks past about 1,400 (then study what it did differently).
+
+## 2026-12-20
+
+**Data.** GitHub Actions works again: `ideas/youtube_uploads.sh` ran at 02:25 UTC. Snapshot `research/metrics/2026-12-20.tsv` (58 public Shorts, 15 scheduled), views at the same age `research/metrics/2026-12-20-views-by-age.tsv` (`ideas/metrics_history.py`). Still public counts only (no retention, swipe-away, impressions or click-through: the owner would add the YouTube Analytics scope when reconnecting the channel).
+
+**The shape is unchanged.** Still no Short above about 1,420 views (count-the-bounces 1,416): each gets YouTube's test audience (about 900 to 1,400, almost all within 24 hours) or is cut off early. Top since the last run: dominant-eye-test 1,152, shepard-tone 1,019, smile-feel-happier 992, aristotle-illusion 982, hand-twist-wrong-finger 938 (1 day old), more-than-five-senses 913 (9 hours). Bottom: upside-down-glasses 7, deja-vu-layout 67, swearing-ice-water 97, liking-gap 124, train-window-moving 164 (1 hour), peripheral-drift-wheels 174, funny-bone-pinky 293. Likes are about 1 per 100 views (wake-before-alarm 2.5, nose-blind 3.0 the best); comments 0 to 5. Not enough to rank on.
+
+**What the data say (Shorts 1.5 days or older unless noted):**
+| Since 2026-12-12 | n | Median views | 600 or more |
+|---|---|---|---|
+| try-it | 17 | about 1,000 | 14 |
+| myth-or-real with a live test (all time) | 4 | 975 | 4 (multitasking 1,056, memory span 957, pen in the teeth 992, touch your nose 913) |
+| myth-or-real without one (all time) | 3 | 434 | 0 (10 percent 121, left-right 434, goldfish 529) |
+| why-you | 9 | 195 | 1 (wake-before-alarm 895) |
+| experiment | 7 | 238 | 1 (rubber hand 1,107, which the viewer can feel) |
+Before 2026-12-12 why-you was 5 of 5 over 700, so the collapse is new (it began with the "Your brain…" hooks and 5 uploads a day on the same day, so the cause cannot be separated); experiments were weak from the start. Confidence: high that why-you and experiments without a live test now miss the test audience; medium that myth-or-real with a live test matches try-it (n=4, all 4 in the band).
+- **Titles.** Try-its titled with what to do ("Stare at the white dot. The yellow dots vanish", "Count how often the white shapes bounce"): 16 Shorts, median about 1,080, none under 828. Try-its titled with the "Your brain/eyes…" claim alone: 13, median 938, 4 under 600 (count-the-fs 62, peripheral-drift 174, kohnstamm 552, head-shake 582). In the same weeks (12-12 to 12-15) instruction titles 1,044 (n=7, lowest 828) against claim titles 938 (n=4, one at 62). Medium-low confidence (small n, dates overlap with the 5-a-day change), but one direction throughout; the change keeps the owner's claim first.
+- Try-it views at the same age fell from a median of 1,209 at 72 hours (to 2026-12-11, n=9) to about 1,024 (since, n=11): the test audience per Short is about 15 percent smaller since 5 uploads a day and the claim-only hooks began (2026-12-12). Not separable; daily total views are higher with 5 a day.
+- "Aggressive hooks" (2026-12-16): try-its since then 552 to 1,152, like the week before; no visible gain or loss. Hedges ("can", "may", "probably") made no visible difference.
+- Slots: try-it medians 18:00 1,163 (n=6), 22:00 1,085, 02:00 1,078, 10:00 1,044, 14:00 1,000 (pulled down by kohnstamm): no change.
+- Length: every Short so far 41 to 55 s; nothing to compare. Replays count as Short views, and nothing has broken the ceiling in 58 tries, so length is the one untested lever.
+- Long videos on the same channel show 0 to 104 views (`longform/`, its own learner); noted, not acted on here.
+
+**The owner's points.** No new owner note, feedback, keep or drop on the board since 2026-12-18 (the only note is still the goldfish one, "The hook should be actually the title!!"); no chat rule for Shorts since then (the 2026-12-18 one moved the learner to every 2 days and is in force). Sharpened the goldfish rule: the title is still the spoken hook word for word, now the claim plus the first instruction (`ideas/FEEDBACK_LOG.md`).
+
+**The agents' record.** No build failed, restarted or left an `error` since 2026-12-18; 8 builds on 2026-12-19 and 5 started 2026-12-20 02:25. All slots to 2026-12-23 02:00 hold a video. Every custom thumbnail since the start is refused (the channel is not phone-verified); that needs the owner, not the agents. The round's summary started a why-you build (stubbed-toe-rub) this morning under the old mix; it is left to finish.
+
+**Changes made:**
+1. **The mix** (`CLAUDE.md` "What a video is"; `docs/SCRIPT_GUIDE.md` "The four formats"; `ideas/AUTOMATION.md` check step 4, refill steps 3 and 4, build step 3): three in four try-it; the fourth a myth-or-real answered by a live test in the video, or a why-you or experiment rebuilt as a live test (then built as try-it); why-you and experiment without a live test are not made (a build of one closes as "cannot be made"). Replaces the 2026-12-18 two-in-three mix.
+2. **Claim, then the action** (`CLAUDE.md` hook bullet; `docs/SCRIPT_GUIDE.md` "Hooks", "Titles and post texts"; `ideas/AUTOMATION.md` build steps 3 and 6, refill step 3; `ideas/IDEA_BOARD.md` `title`): in a try-it or a myth with a live test, the second spoken line is the first instruction (2 to 6 words) and the title is both lines word for word, under 60 characters.
+3. **Length test** (`CLAUDE.md` length bullet; `docs/SCRIPT_GUIDE.md` "Targets"; `ideas/IDEA_BOARD.md` `length_test`; `tools/check.py` checks 70–90 words when `"length_test": "short"`; self-test passed): cards marked `length_test: "short"` (every other try-it, 10 marked) are made at 28–36 s.
+4. **The board:** 14 experiment cards without a live test dropped (`dropped_by: "learn"`, reason written); thousands-of-pictures and hand-map-stubby rebuilt as try-it; all 56 waiting ideas re-ranked: 22 try-its with the one myth that has a live test (photographic-memory-check) at rank 4, then the 33 why-you and myth cards without a live test (kept, ranked last, `why` says so); claim-plus-action titles written on the top 10. With 56 waiting, refill (at 50 or fewer) comes within about two days and writes the new mix.
+
+**Next run should check:** the short Shorts (`length_test` in `script.json`) against the normal ones at the same age: views at 24 and 72 hours and likes per 100 views; if a short one passes 1,420, study it; the claim-plus-action titles against claim-only titles in try-it; photographic-memory-check and any new myth with a live test; whether refill wrote about three in four try-its; whether the dropped formats should come back (only with new evidence, e.g. retention data).

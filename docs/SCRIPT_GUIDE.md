@@ -5,13 +5,14 @@ Evidence for these rules: `research/01-viral-formats-and-algorithm.md`.
 ## Targets
 
 - 100–135 spoken words, 35–50 s, never over 59 s.
+- **Length test (learn, 2026-12-20).** Every Short so far ran 41 to 55 s and none passed about 1,420 views; replays count as views on Shorts, and a shorter Short is watched to the end and replayed more often. So when the idea on the board carries `length_test: "short"` (the learner marks every other try-it), make it **28–36 s, 70–90 spoken words**: the same structure, one mechanism beat instead of three, no second example, holds as short as the effect allows, and put `"length_test": "short"` in `script.json` (`./short check` then checks those targets). Every other video stays at 35–50 s. The learner compares the two groups at the same age and keeps or ends the test.
 - About 170 words per minute overall, slower on the hook and the payoff line.
 - Second person, present tense, American spelling (the voice is American). Sentences of 4–12 words. One idea per sentence.
 - Read it aloud in your head: if a sentence needs a breath in the middle, split it.
 
-## The four formats (the mix: two in three are try-it)
+## The four formats (the mix: three in four are try-it)
 
-**The mix (learn, 2026-12-18).** Upload order: try-it, try-it, other, repeating (never three try-its in a row, never two others in a row); the other slot alternates `why-you` and `myth-or-real`; an `experiment` takes it only when the viewer runs it live. The evidence, every Short to 2026-12-17 at 1.5 days or older: try-it n=19, median 1,066 views, 1 under 600; experiment n=9, median 256, 7 under 600 (only the two the viewer could feel, self-tickle and rubber hand, reached 1,000); why-you n=8, median 898, but all 3 since 2026-12-12 under 200; myth-or-real n=4, median 737, and the two with a live test (multitasking 1,056, memory span 957) beat the two without (10 percent 121, goldfish 516). No Short has yet passed about 1,400 views (YouTube's test audience); the formats differ in whether they get that audience at all.
+**The mix (learn, 2026-12-20).** Three uploads in four are `try-it`. The fourth is a `myth-or-real` that the viewer answers with a live test inside the video, or a `why-you` or `experiment` rebuilt as a live test in the first 10 seconds (it is then built and labelled `try-it`); when no such idea waits, another try-it. `why-you` and `experiment` without a live test are not made. The evidence, Shorts since 2026-12-12 at 1.5 days or older (`research/OPTIMIZE_LOG.md`, 2026-12-20): why-you n=9, median 195 views, 1 over 600 (wake-before-alarm 895); experiment n=7, median 238, 1 over 600 (rubber hand, which the viewer can feel); myth-or-real with a live test 4 of 4 at 900 or more (multitasking 1,056, memory span 957, pen in the teeth 992, touch your nose 913), without one 121, 434 and 529; try-it median about 1,000, 3 of 17 under 600. Before 2026-12-12 why-you did well (5 of 5 over 700), so it is paused, not banned: the learner looks again when the channel's audience changes. No Short has yet passed about 1,420 views (YouTube's test audience); the formats differ in whether they get that audience at all. (Replaces the 2026-12-18 mix: two in three try-it, the other alternating why-you and myth-or-real.)
 
 **A live test in every Short.** Whatever the format, the viewer does something to their own eyes, ears, body or memory within the first 10 seconds where the topic allows (a myth checked by a quick test, a why-you that recreates the moment on screen, an experiment the viewer joins). Ideas that cannot give one are ranked last.
 
@@ -32,7 +33,7 @@ Evidence for these rules: `research/01-viral-formats-and-algorithm.md`.
 4. What later replications found (say so when the classic story is overstated)
 5. The takeaway line that reframes the opening scene (loop)
 
-**3. `myth-or-real`** — a popular "psychology fact", checked.
+**3. `myth-or-real`** — a popular "psychology fact", checked, **by a test the viewer does in the video** (learn, 2026-12-20: the 4 with one all reached 900 views or more, the 3 without stayed under 530). The test comes right after "Real or myth?" ("Close your eyes and touch your nose.") and its result is part of the answer.
 1. The hook: the claim as stakes for the viewer's brain, without saying whether it is true ("Your brain has a famous 90 percent nobody can find.")
 2. The claim the way people share it, then "Real or myth?" with a 1-second beat for the viewer to guess
 3. Where it came from
@@ -72,6 +73,8 @@ Do:
 - True and hedged where the effect is not universal ("most brains", "will probably").
 - The instruction or the scene comes in the second line.
 - Frame 0 already shows the stimulus or scene, and its text hook says the same as the spoken hook. **The YouTube title is the spoken hook, word for word** (owner's note, 2026-12-09: "The hook should be actually the title!!"; learn, 2026-12-18): write the hook to fit 60 characters and use it unchanged as the title.
+
+**Claim, then the action (learn, 2026-12-20).** In a try-it, and in a myth-or-real with a live test, the second spoken line is the viewer's first instruction, 2 to 6 words ("Cross your arms.", "Stare at the white dot.", "Hold a pen between your teeth."), and **the title is the two lines together, word for word**, under 60 characters: "Your brain will move the wrong finger. Cross your arms." The frame-0 text shows the claim; the instruction joins it as it is spoken. The evidence: the Shorts titled with what to do ("Stare at the white dot. The yellow dots vanish", "Count how often the white shapes bounce", "Hold a pen between your teeth. Are you happier?") all reached 828 views or more (16 try-its, median about 1,080), while 4 of the 13 try-its titled with the claim alone stayed under 600 (62, 174, 552, 582). The claim still comes first (owner, 2026-12-12); the action tells the scrolling viewer there is something to do right now. Write the claim in 4 to 8 words so the pair fits.
 
 Examples, one per format: try-it "Your brain is about to delete three dots you're looking at."; experiment "Your brain lets a random number make your decisions."; myth-or-real "Your brain has a famous 90 percent nobody can find."; why-you "In a new bed, half your brain refuses to sleep."
 
@@ -113,7 +116,7 @@ End on the payoff line. The final line or half-line should make sense when follo
 
 ## Titles and post texts (`post.md`)
 
-- **The title is the spoken hook, word for word** (owner, 2026-12-09; see "Hooks"), under 60 characters, ideally about 40, promising only what the video shows. **No emojis in titles** (owner, 2026-12-04) and no hashtags in the title.
+- **The title is the spoken hook, word for word** (owner, 2026-12-09; see "Hooks"); in a try-it or a myth-or-real with a live test, the claim and the first instruction together (learn, 2026-12-20; "Hooks", "Claim, then the action"), under 60 characters, ideally about 40, promising only what the video shows. **No emojis in titles** (owner, 2026-12-04) and no hashtags in the title.
 - Description (owner's edit of the first video, 2026-12-05): one or two sentences that tell what happens, then one hashtag line. No "Sources:" block, no disclaimer line, no tags. Sources stay in `sources.md` (and the `## Description` section of `post.md` may still list them: `./short kit` leaves them out of the upload).
 - 0–3 hashtags, specific ones (`#psychology #illusion`).
 - Tags (`## Tags`, comma-separated): 5–8 phrases people search for, including the effect's name. The hub sends them as YouTube tags.
