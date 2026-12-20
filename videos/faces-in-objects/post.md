@@ -2,7 +2,7 @@
 Your brain fakes faces all over your house. Spot the faces.
 
 ## Description
-A socket, a house, a car and a sink all seem to stare back at you, and when you pick man or woman, most people say man. It's called face pareidolia.
+A socket, a house, a car and a sink all seem to stare back at you, and then you have one second to pick: man or woman? It's called face pareidolia.
 
 Sources:
 Wardle, Paranjape, Taubert & Baker (2022), PNAS 119(5), e2117413119. https://doi.org/10.1073/pnas.2117413119
