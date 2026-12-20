@@ -2,13 +2,19 @@
   "slug": "faces-in-objects",
   "topic": "Face pareidolia: faces in everyday objects, and most people see them as male",
   "format": "try-it",
-  "title": "Your brain fakes faces all over your house",
+  "title": "Your brain fakes faces all over your house. Spot the faces.",
   "beats": [
     {
       "id": "hook",
       "say": "Your brain fakes faces all over your house.",
       "captions": "off",
       "pause": 0.25
+    },
+    {
+      "id": "spot",
+      "say": "Spot the faces.",
+      "captions": "off",
+      "pause": 0.15
     },
     {
       "id": "list",

@@ -2,6 +2,7 @@
 // Storyboard (stage x 70–1010, y 290–1200; captions ~1300):
 //  1 hook     frame 0: "YOUR BRAIN FAKES FACES ALL OVER YOUR HOUSE" (captions off); a big wall socket fills the stage:
 //             two slots and a round hole = a shocked face.
+//  1b spot     "SPOT THE FACES" replaces the hook headline (captions off; learn 2026-12-20: claim, then the action).
 //  2 list     "A socket. A house. A car. A sink.": the socket shrinks into the top-left tile of a 2x2 grid;
 //             a house (windows + door), a car (headlights + grille) and a sink (taps + drain) pop in, one per word.
 //  3 stare    "Every one of them is looking at you.": each tile bumps in turn.
@@ -238,7 +239,13 @@ export default function build(ctx) {
 
   // ------------------------------------------------------------ hook headline (frame 0)
   const h0 = headline(T, 'YOUR BRAIN *FAKES* *FACES*\nALL OVER YOUR HOUSE', { y: 236, size: 70 });
-  fx.out(tl, h0, tSock - 0.05);
+  const tSpot = cue('spot') - 0.1;
+  const hSp = headline(T, 'SPOT THE *FACES*', { y: 236, size: 92 });
+  gsap.set(hSp, { autoAlpha: 0 });
+  fx.out(tl, h0, tSpot - 0.1);
+  fx.words(tl, hSp, tSpot, { stagger: 0.1 });
+  ctx.sfx('pop', tSpot, { gain: 0.35 });
+  fx.out(tl, hSp, tSock - 0.05);
   ctx.sfx('whoosh', tSock, { gain: 0.5 });
   [1, 2, 3].forEach((k) => ctx.sfx('pop', tPop[k], { gain: 0.45, pitch: 1 + k * 0.1 }));
 

@@ -1,5 +1,5 @@
 ## Title
-Your brain fakes faces all over your house
+Your brain fakes faces all over your house. Spot the faces.
 
 ## Description
 A socket, a house, a car and a sink all seem to stare back at you, and when you pick man or woman, most people say man. It's called face pareidolia.
