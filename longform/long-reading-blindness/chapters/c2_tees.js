@@ -86,7 +86,7 @@ export default function build(ctx) {
   const line = svg('path', { d: 'M600 840 C800 820 1000 700 1320 560', stroke: C.coral, 'stroke-width': 12, fill: 'none', 'stroke-linecap': 'round' });
   ch.append(axes, line); gsap.set([axes], { opacity: 0 }); gsap.set(line, { opacity: 1 });
   tl.to(axes, { opacity: 1, duration: 0.25 }, cue('t4:later') - 0.1); fx.draw(tl, line, cue('t4:common') - 0.2, 1.0);
-  const lx = label(world, 'MORE COMMON →', { x: 1150, y: 930, size: 48, color: C.cyan, cls: 't-mono' });
+  const lx = label(world, 'MORE COMMON →', { x: 1150, y: 908, size: 48, color: C.cyan, cls: 't-mono' });
   const ly = label(world, 'MISSED MORE', { x: 1530, y: 560, size: 48, color: C.coral, cls: 't-mono' });
   fx.in(tl, lx, cue('t4:common') - 0.1); fx.in(tl, ly, cue('t4:slipped') - 0.1);
   [ch, lx, ly].forEach((n) => fx.out(tl, n, cue('t5') - 0.3));
@@ -132,7 +132,7 @@ export default function build(ctx) {
     g.restore();
   });
   const l79 = label(world, '7 TO 9 LETTERS', { x: 960, y: 700, size: 56, color: C.cyan, cls: 't-mono' });
-  const lq = label(world, 'A QUARTER SECOND', { x: 960, y: 790, size: 56, color: C.cyan, cls: 't-mono' });
+  const lq = label(world, 'A QUARTER OF A SECOND', { x: 960, y: 790, size: 56, color: C.cyan, cls: 't-mono' });
   fx.in(tl, l79, cue('t5:seven') - 0.1); fx.in(tl, lq, cue('t5:quarter') - 0.1);
   fx.out(tl, l79, cue('t5:short') - 0.3); fx.out(tl, lq, cue('t5:short') - 0.3);
   const kSk = keyPhrase(world, '*Skipped*', { x: 960, y: 760, size: 130 });

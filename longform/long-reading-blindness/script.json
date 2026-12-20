@@ -31,7 +31,7 @@
     },
     {
      "id": "h3",
-     "say": "Every sign says one word twice. The the. A a. The the. Nothing was hidden. The extra word sits right there, at the start of a line, and most people read straight past it.",
+     "say": "Every sign says one word twice. The the. A a. The the. Nothing was hidden. The extra word sits right there, at the start of a line, and many people read straight past it.",
      "music": "explain",
      "pause": 0.3
     },
@@ -84,12 +84,12 @@
     },
     {
      "id": "t5",
-     "say": "Here's why. Your eyes don't glide along a line. They jump, about seven to nine letters at a time, and stop for about a quarter of a second. Short, common words are often skipped completely. Your brain picks them up from the corner of your eye, before your eyes get there, and grabs them as one familiar shape, not as letters.",
+     "say": "Here's why. Your eyes don't glide along a line. They jump, about seven to nine letters at a time, and stop for about a quarter of a second. Short, common words are often skipped completely. Your brain picks them up from the corner of your eye, before your eyes get there. One leading idea: it grabs them as one familiar shape, not as letters.",
      "pause": 0.2
     },
     {
      "id": "t6",
-     "say": "In one study, readers' eyes skipped over a the about as often when it made no sense in the sentence as when it did. Your brain sees the shape of the and moves on.",
+     "say": "In one study, readers' eyes skipped over a the about as often when it made no sense in the sentence as when it did. Your brain seems to see the shape of the and move on.",
      "pause": 0.3
     },
     {
@@ -176,7 +176,7 @@
     },
     {
      "id": "w3",
-     "say": "Hard, right? For most people, only a few letters on either side of the dot are sharp. The rest is a blur of shapes. Yet when you read normally, the whole line feels clear.",
+     "say": "Harder than you expected? For most people, only a few letters on either side of the dot are sharp. The rest is a blur of shapes. Yet when you read normally, the whole line feels clear.",
      "music": "explain",
      "pause": 0.3
     },
@@ -197,11 +197,11 @@
     },
     {
      "id": "w7",
-     "say": "Which raises a tempting idea. If you could stretch that window, could you take in a whole page at a glance? That's what speed-reading courses and apps promise."
+     "say": "Which raises a tempting idea. If you could stretch that window, could you take in a whole page at a glance? Some speed-reading courses promise something like that."
     },
     {
      "id": "w8",
-     "say": "In twenty sixteen, a team of reading scientists reviewed the evidence. You can go faster, but you understand less. Doubling or tripling your speed and still understanding as much is very unlikely. What speed reading mostly trains is skimming.",
+     "say": "In twenty sixteen, a team of reading scientists reviewed the evidence. You can go faster, but you understand less. Doubling or tripling your speed and still understanding as much is unlikely. What speed reading mostly trains is skimming.",
      "pause": 0.3
     },
     {
@@ -268,7 +268,7 @@
     },
     {
      "id": "g8",
-     "say": "Your brain fixed the sentence, but kept a piece of its first, wrong reading. The psychologist Fernanda Ferreira calls this good-enough reading. Your brain builds a meaning that's good enough to move on, not a perfect one.",
+     "say": "Your brain fixed the sentence, but kept a piece of its first, wrong reading. The psychologist Fernanda Ferreira calls this good-enough processing. Your brain builds a meaning that's good enough to move on, not a perfect one.",
      "pause": 0.2
     },
     {
@@ -303,7 +303,7 @@
     },
     {
      "id": "s4",
-     "say": "That's not a flaw. A brain that checked every letter would read at a crawl. Yours bets on what's probably there, and it's right almost all the time. Almost.",
+     "say": "That's not a flaw. A brain that checked every letter would read at a crawl. Yours bets on what's probably there, and most of the time, it's right. Not always.",
      "pause": 0.4
     },
     {

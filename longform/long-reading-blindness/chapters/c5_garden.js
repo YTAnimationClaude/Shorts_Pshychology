@@ -126,7 +126,7 @@ export default function build(ctx) {
   panelOut(cue('g7:but') - 0.2);
   fx.pulse(tl, yes, cue('g7:yes') - 0.1, { scale: 1.2, dur: 0.4 });
   tl.to(yes.lastChild, { color: C.coral, duration: 0.2 }, cue('g7:yes') - 0.1);
-  const lMany = label(world, 'MANY READERS', { x: 800, y: 950, size: 48, color: C.coral, cls: 't-mono' }); fx.in(tl, lMany, cue('g7:many') - 0.1);
+  const lMany = label(world, 'MANY READERS', { x: 800, y: 908, size: 48, color: C.coral, cls: 't-mono' }); fx.in(tl, lMany, cue('g7:many') - 0.1);
   const G7b = cue('g7:again') + 0.2;
   [q, yes, no, lMany].forEach((n) => fx.out(tl, n, G7b));
   // the two readings: Anna dressed herself / the baby played
@@ -154,7 +154,7 @@ export default function build(ctx) {
   const kFix = keyPhrase(world, 'Kept the _wrong_ piece', { x: 960, y: 300, size: 110 });
   fx.in(tl, kFix, cue('g8') - 0.1); fx.out(tl, kFix, cue('g8:fernanda') - 0.35);
   const lFF = label(world, 'FERNANDA FERREIRA', { x: 960, y: 200, size: 56, color: C.cyan, cls: 't-mono' }); fx.in(tl, lFF, cue('g8:fernanda') - 0.1);
-  const kGE = keyPhrase(world, '*Good-enough* reading', { x: 960, y: 340, size: 130 }); fx.in(tl, kGE, cue('g8:goodenough') - 0.15);
+  const kGE = keyPhrase(world, '*Good-enough* processing', { x: 960, y: 340, size: 130 }); fx.in(tl, kGE, cue('g8:goodenough') - 0.15);
   const cP = chip(world, 'PERFECT', { x: 640, y: 640, w: 460, h: 140, size: 84, color: '#8A90A8' });
   const cG = chip(world, 'GOOD ENOUGH', { x: 1280, y: 640, w: 560, h: 140, size: 84, color: C.sun });
   fx.in(tl, cG, cue('g8:move') - 0.4); fx.in(tl, cP, cue('g8:perfect') - 0.2);

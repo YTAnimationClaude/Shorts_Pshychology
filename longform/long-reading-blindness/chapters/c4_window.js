@@ -24,19 +24,23 @@ export default function build(ctx) {
   const lc = canvas2d(stim);
   const IN = cue('w1:dot') - 0.15, SHARP = cue('w3:few') - 0.15, CLEAR = cue('w3:yet') - 0.1, OUT = cue('w4') - 0.4;
   const FX = LX + (FIXI + 0.5) * CW, FY = 540;
+  const LASTI = LINE.indexOf('walrus'), LASTIN = cue('w2:last') - 0.1;   // the last word appears only once the eyes are on the dot
   ctx.onFrame((t) => {
     const g = lc.g; g.clearRect(0, 0, 1920, 1080);
     if (t < IN || t > OUT + 0.3) return;
     const a = clamp((t - IN) / 0.25) * (1 - clamp((t - OUT) / 0.3));
     const blur = sstep((t - SHARP) / 0.5) * (1 - sstep((t - CLEAR) / 0.5));
     g.save(); g.globalAlpha = a; g.font = `600 ${FS}px JBMono`; g.textBaseline = 'middle'; g.textAlign = 'center';
+    const lastA = clamp((t - LASTIN) / 0.3);
     for (let i = 0; i < LINE.length; i++) {
+      if (i >= LASTI && lastA <= 0) continue;
+      g.globalAlpha = a * (i >= LASTI ? lastA : 1);
       const d = Math.abs(i - FIXI), x = LX + (i + 0.5) * CW;
       const k = blur * clamp((d - 4) / 6);
       g.filter = k > 0.02 ? `blur(${(k * 7).toFixed(1)}px)` : 'none';
       g.fillStyle = `rgba(244,241,234,${1 - 0.45 * k})`; g.fillText(LINE[i], x, FY);
     }
-    g.filter = 'none';
+    g.filter = 'none'; g.globalAlpha = a;
     g.fillStyle = C.sun; g.beginPath(); g.arc(FX, FY - 62, 13, 0, Math.PI * 2); g.fill();
     if (blur > 0.01) {   // the sharp-zone bracket
       g.globalAlpha = a * blur; g.strokeStyle = C.sun; g.lineWidth = 6; g.lineJoin = 'round';
@@ -51,7 +55,7 @@ export default function build(ctx) {
   const lBlur2 = label(stim, 'BLUR', { x: 300, y: FY + 130, size: 56, color: C.mute || '#8A90A8', cls: 't-display' });
   fx.in(tl, lSharp, cue('w3:sharp') - 0.1); fx.in(tl, lBlur, cue('w3:blur') - 0.1); fx.in(tl, lBlur2, cue('w3:blur') - 0.05);
   [lSharp, lBlur, lBlur2].forEach((n) => fx.out(tl, n, CLEAR));
-  const kHard = keyPhrase(stim, 'Hard?', { x: 960, y: 300, size: 110 }); fx.in(tl, kHard, cue('w3') - 0.1); fx.out(tl, kHard, cue('w3:most') + 0.4);
+  const kHard = keyPhrase(stim, 'Harder than *expected*?', { x: 960, y: 300, size: 110 }); fx.in(tl, kHard, cue('w3') - 0.1); fx.out(tl, kHard, cue('w3:most') + 0.4);
   const kClear = keyPhrase(stim, 'Feels *clear*', { x: 960, y: 300, size: 110 }); fx.in(tl, kClear, cue('w3:clear') - 0.4); fx.out(tl, kClear, OUT);
 
   // ------------------------------------------------------------ w4-w5: the moving window
@@ -65,7 +69,7 @@ export default function build(ctx) {
   const DX0 = 960 - (DEMO.length * CW) / 2, DY = 520;
   const junk = (ch, i) => (ch === ' ' ? ' ' : ch === '.' ? '.' : 'xmnrsvzuo'[i % 9]);
   const wc = canvas2d(world);
-  const W0 = cue('w4:only') - 0.2, JK = cue('w4:junk') - 0.2, MV = cue('w4:window#2') - 0.1, SL = cue('w5:small') - 0.2, WI = cue('w5:wider') - 0.2, SP = cue('w5:point#2') - 0.3, WEND = cue('w6') - 0.4;
+  const W0 = cue('w4:only') - 0.2, JK = cue('w4:junk') - 0.2, MV = cue('w4:window#2') - 0.1, SL = cue('w5:small') - 0.2, WI = cue('w5:wider') - 0.2, SP = cue('w5:point#2') - 0.3, WEND = cue('w6:english') - 0.5;
   // gaze positions (char indices), one jump every 0.4 s from MV
   const GZ = [2, 9, 16, 23, 30, 37, 44];
   const gazeAt = (t, t0) => { if (t < t0) return GZ[0]; const k = Math.floor((t - t0) / 0.4); return GZ[k % GZ.length]; };
@@ -152,6 +156,7 @@ export default function build(ctx) {
   const pgs = svgLayer(page, { w: 560, h: 680 });
   for (let i = 0; i < 11; i++) pgs.appendChild(svg('rect', { x: 50, y: 60 + i * 54, width: i === 10 ? 260 : 460, height: 20, rx: 10, fill: '#CFC9BC' }));
   fx.in(tl, page, cue('w7:stretch') - 0.2);
+  const kTi = keyPhrase(world, 'A *tempting* idea', { x: 960, y: 480, size: 110 }); fx.in(tl, kTi, cue('w7') - 0.1); fx.out(tl, kTi, cue('w7:stretch') - 0.45);
   const big = el('div', 'abs', { left: '320px', top: '180px', width: '600px', height: '720px', borderRadius: '30px', border: `7px solid ${C.sun}`, background: 'rgba(255,210,63,.08)' }); world.appendChild(big);
   gsap.set(big, { autoAlpha: 0, scale: 0.3, transformOrigin: '50% 50%' });
   tl.to(big, { autoAlpha: 1, scale: 1, duration: 0.7, ease: 'power3.out' }, cue('w7:whole') - 0.2);
@@ -159,9 +164,9 @@ export default function build(ctx) {
   const phone = box(world, 1360, 540, 320, 600); const phs = svgLayer(phone, { w: 320, h: 600 });
   phs.append(svg('rect', { x: 10, y: 10, width: 300, height: 580, rx: 44, fill: '#1A2246' }), svg('rect', { x: 30, y: 60, width: 260, height: 470, rx: 18, fill: C.ink }));
   phone.appendChild(el('div', 't-display abs', { left: 0, top: '262px', width: '320px', textAlign: 'center', fontSize: '64px', color: C.paper }, 'FASTER'));
-  fx.in(tl, phone, cue('w7:apps') - 0.2);
+  fx.in(tl, phone, cue('w7:promise') - 0.2);
   const lSR = label(world, 'SPEED READING', { x: 1360, y: 900, size: 56, color: C.cyan, cls: 't-mono' }); fx.in(tl, lSR, cue('w7:speedreading') - 0.1);
-  ctx.sfx('pop', cue('w7:apps') - 0.2, { gain: 0.35 });
+  ctx.sfx('pop', cue('w7:promise') - 0.2, { gain: 0.35 });
   const W8 = cue('w8') - 0.35;
   [page, big, qm, phone, lSR].forEach((n) => fx.out(tl, n, W8));
 
@@ -185,7 +190,7 @@ export default function build(ctx) {
   const x23 = chip(world, '2× OR 3×', { x: 960, y: 430, w: 600, h: 150, size: 96, color: C.sun });
   fx.in(tl, x23, cue('w8:doubling') - 0.15);
   const unl = label(world, 'SAME UNDERSTANDING?', { x: 960, y: 580, size: 60, color: C.paper, cls: 't-display' }); fx.in(tl, unl, cue('w8:understanding') - 0.1);
-  const vu = label(world, 'VERY UNLIKELY', { x: 960, y: 680, size: 72, color: C.coral, cls: 't-display' }); fx.in(tl, vu, cue('w8:unlikely') - 0.1);
+  const vu = label(world, 'UNLIKELY', { x: 960, y: 680, size: 72, color: C.coral, cls: 't-display' }); fx.in(tl, vu, cue('w8:unlikely') - 0.1);
   ctx.sfx('thud', cue('w8:unlikely') - 0.1, { gain: 0.4 });
   const kSkim = keyPhrase(world, 'Mostly *skimming*', { x: 960, y: 850, size: 110 }); fx.in(tl, kSkim, cue('w8:skimming') - 0.2);
   const W9 = cue('w9') - 0.35;

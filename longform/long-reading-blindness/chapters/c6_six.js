@@ -101,7 +101,7 @@ export default function build(ctx) {
 
   // ------------------------------------------------------------ s4: not a flaw
   const kFl = keyPhrase(world, 'Not a _flaw_', { x: 760, y: 200, size: 110 });
-  fx.in(tl, kFl, cue('s4') - 0.05); fx.out(tl, kFl, cue('s4:almost') - 0.3);
+  fx.in(tl, kFl, cue('s4') - 0.05); fx.out(tl, kFl, cue('s4:and') - 0.3);
   // two bars: every letter (crawls) vs your brain (bets)
   const BX = 300, BW = 900;
   const bar = (y, col, lab) => {
@@ -133,10 +133,10 @@ export default function build(ctx) {
   tl.to(ck, { autoAlpha: 1, duration: 0.2 }, cue('s4:and') - 0.1);
   gsap.set(marks, { opacity: 0 });
   tl.to(marks.slice(0, 11), { opacity: 1, duration: 0.12, stagger: 0.12 }, cue('s4:and'));
-  tl.to(marks[11], { opacity: 1, duration: 0.15 }, cue('s4:almost#2') - 0.1);
-  ctx.sfx('thud', cue('s4:almost#2') - 0.1, { gain: 0.4 });
-  const lAl = label(world, 'ALMOST', { x: 1290, y: 760, size: 64, color: C.coral, cls: 't-display' }); fx.in(tl, lAl, cue('s4:almost#2') - 0.05);
-  lobe2.lookTo(tl, cue('s4:and'), -1, 0.2); lobe2.surprise(tl, cue('s4:almost#2'), 0.4);
+  tl.to(marks[11], { opacity: 1, duration: 0.15 }, cue('s4:always') - 0.1);
+  ctx.sfx('thud', cue('s4:always') - 0.1, { gain: 0.4 });
+  const lAl = label(world, 'NOT ALWAYS', { x: 1290, y: 760, size: 64, color: C.coral, cls: 't-display' }); fx.in(tl, lAl, cue('s4:always') - 0.05);
+  lobe2.lookTo(tl, cue('s4:and'), -1, 0.2); lobe2.surprise(tl, cue('s4:always'), 0.4);
   const S5 = cue('s5') - 0.5;
   [ck, lAl, lobe2].forEach((n) => fx.out(tl, n, S5));
 
