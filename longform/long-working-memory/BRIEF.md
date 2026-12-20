@@ -20,3 +20,10 @@ Lobe (the narrator) proves to the viewer that their short-term memory holds abou
 ## Every "you will see X" claim
 - Squares trial 1: the left square changes cyan → orange; trial 2: no change; trial 3: the top-right square changes coral → blue; trial 4: the bottom-right square changes blue → coral. Checked on stills.
 - The thumbnail (`chapters/thumb1.js`): "MEMORY TEST: ONLY 4 FIT" over the four filled places and a coral 9 tipping out; backed in the first 15 s (h1).
+
+## After the paid take (2026-12-20)
+`tools/tts.py --engine elevenlabs` (free, cached) must be followed by `python3 fix_voice.py` (venv python) and `python3 fix_timing.py`:
+beat ids w1..w5 triggered tts.py's DRM word-list cutting, and e3/e4 had no silence between them, so the answers
+"K, F, R" and "R, K, T" came right after the question with the recall pause after them. fix_voice.py moves each answer
+after its silence (track length unchanged); fix_timing.py re-times w1-w5 and e4 from the paid alignment. Lesson for
+the next video: never name beats w1, w2, ... (reserved for word lists in longform/tools/tts.py).
