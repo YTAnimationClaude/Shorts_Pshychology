@@ -3,6 +3,7 @@
 import { C, el } from '/engine/js/core.js';
 import { background, label, keyPhrase, headline, fx, Lobe, stamp, svgLayer } from '/engine/js/kit.js';
 import { thing, hidden, tray } from './lib/common.js';
+import { noMouth } from './lib/common.js';
 
 export const PARADE = ['car', 'house', 'grater', 'backpack', 'box', 'washer', 'purse', 'tap', 'switchplate', 'speaker', 'mailbox', 'radio'];
 export const LAMPS = { x: 470, y: 560, s: 1.0 };
@@ -66,7 +67,7 @@ export default function build(ctx) {
   fx.out(tl, st, cue('h4:stays') - 0.1);
   tl.to(grid, { autoAlpha: 0, duration: 0.3 }, cue('h4:stays') - 0.1);
   const lamps = hidden(back, 'lamps', LAMPS.x, LAMPS.y, LAMPS.s, 0.6); fx.fadeIn(tl, lamps, cue('h4:stays'), 0.6);
-  const lobe = Lobe(world, { x: 1420, y: 560, size: 330 }); lobe.idle(ctx); fx.in(tl, lobe, cue('h4:stays') + 0.1);
+  const lobe = noMouth(Lobe(world, { x: 1420, y: 560, size: 330 })); lobe.idle(ctx); fx.in(tl, lobe, cue('h4:stays') + 0.1);
   lobe.blink(tl, cue('h4:never') - 0.3); lobe.lookTo(tl, cue('h4:never'), 0, 0.2);
   const hp = headline(ui, 'I WILL NEVER DRAW\nA SINGLE *FACE*', { x: 1420, y: 210, size: 84, width: 900 }); fx.words(tl, hp, cue('h4:never') - 0.15, { stagger: 0.05 });
   fx.out(tl, hp, cue('h4:counting') - 0.25);

@@ -3,6 +3,7 @@
 import { C, el, svg } from '/engine/js/core.js';
 import { background, label, keyPhrase, headline, fx, Lobe, figure, svgLayer, arrow, card, tag } from '/engine/js/kit.js';
 import { thing, hidden, tray } from './lib/common.js';
+import { noMouth } from './lib/common.js';
 
 export const MOODS = [['box', { o: true }, 'SURPRISED'], ['backpack', {}, 'HAPPY'], ['toaster', { angry: true }, 'ANGRY'], ['cupboard', { frown: 1 }, 'SAD']];
 export const FRAMES = { x: 470, y: 560, s: 1.0 };
@@ -89,7 +90,7 @@ export default function build(ctx) {
   for (const n of [car, lAng, lFr, lShape]) fx.out(tl, n, cue('m7') - 0.1);
 
   // ---------------------------------------------------------------- m7: bridge: man or woman? (the tap)
-  const lobe = Lobe(world, { x: 1500, y: 620, size: 280 }); lobe.idle(ctx); fx.in(tl, lobe, cue('m7') + 0.05);
+  const lobe = noMouth(Lobe(world, { x: 1500, y: 620, size: 280 })); lobe.idle(ctx); fx.in(tl, lobe, cue('m7') + 0.05);
   const kpN = keyPhrase(ui, 'A face. A *mood*.', { x: 1300, y: 900, size: 76 }); fx.in(tl, kpN, cue('m7:face') - 0.15); fx.out(tl, kpN, cue('m7:Next') - 0.15);
   lobe.lookTo(tl, cue('m7:Next'), -0.8, 0.1);
   const tap = thing(world, 'tap', 1050, 480, 380); fx.in(tl, tap, cue('m7:this') - 0.25); ctx.sfx('pop', cue('m7:this') - 0.2, { gain: 0.45 });

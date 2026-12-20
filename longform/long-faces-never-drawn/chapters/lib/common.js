@@ -35,3 +35,6 @@ export function tray(parent, { x = 960, y = 520, w = 1500, h = 760, fill = '#141
   const n = el('div', '', { width: w + 'px', height: h + 'px', background: fill, borderRadius: radius + 'px', boxShadow: '0 30px 60px rgba(2,4,14,.45), inset 3px 3px 0 rgba(120,140,255,.18)' });
   parent.appendChild(n); place(n, x, y); return n;
 }
+
+// Lobe without the lowest brain fold, which reads as a smile: the video says Lobe has "no nose, no mouth".
+export function noMouth(lobe) { const folds = lobe.inner && lobe.inner.children[1]; if (folds && folds.lastChild) folds.lastChild.remove(); return lobe; }

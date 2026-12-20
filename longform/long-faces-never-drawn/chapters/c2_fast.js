@@ -3,6 +3,7 @@
 import { C, el, svg } from '/engine/js/core.js';
 import { background, label, keyPhrase, headline, fx, Lobe, figure, svgLayer, arrow, card } from '/engine/js/kit.js';
 import { thing, hidden, tray } from './lib/common.js';
+import { noMouth } from './lib/common.js';
 import { P } from './lib/things.js';
 
 export const SCAN = [['car', { c: '#C9574A', d: '#9C3F35' }], ['house', { c2: '#BFD4E8', c: '#94AFC9', r: '#4F7BD9', r2: '#3559A8' }], ['toaster', {}], ['kettle', {}]];
@@ -106,7 +107,7 @@ export default function build(ctx) {
   // ---------------------------------------------------------------- f8: why (hidden face 2: two clocks over a drawer)
   const F8 = cue('f8');
   const clocks = hidden(back, 'clocks', CLOCKS.x, CLOCKS.y, CLOCKS.s, 0.6); fx.fadeIn(tl, clocks, F8 - 0.1, 0.6);
-  const lobe = Lobe(world, { x: 1420, y: 600, size: 300 }); lobe.idle(ctx); fx.in(tl, lobe, F8 + 0.1);
+  const lobe = noMouth(Lobe(world, { x: 1420, y: 600, size: 300 })); lobe.idle(ctx); fx.in(tl, lobe, F8 + 0.1);
   lobe.squint(tl, cue('f8:mistake') - 0.2, 0.6);
   const cost = [['MISS A REAL FACE', 'f8:missing', C.coral, 420], ['SEE ONE IN A SOCKET', 'f8:Seeing', C.cyan, 70]].map(([t, c, col, w], i) => {
     const y = 170 + i * 150;
