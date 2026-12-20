@@ -1,0 +1,25 @@
+{
+  "slug": "attentional-blink",
+  "topic": "Attentional blink: after you spot one target in a fast letter stream, a second target within about half a second is often missed",
+  "format": "try-it",
+  "title": "Your brain goes blind right after it spots something",
+  "beats": [
+    {"id": "hook", "say": "Your brain goes blind right after it spots something.", "captions": "off", "pause": 0.3},
+    {"id": "rule", "say": "Two letters will turn yellow. Catch both.", "captions": "off", "pause": 0.15},
+    {"id": "ready", "say": "Eyes on the center.", "captions": "quiet", "pause": 0.1},
+    {"id": "stream", "hold": 2.4},
+    {"id": "ask", "say": "What were they?", "captions": "off", "pause": 0.8},
+    {"id": "first", "say": "The first was easy. The second? Lots of people never saw it.", "emph": ["never"], "pause": 0.2},
+    {"id": "slow", "say": "Here it is, slowed down.", "captions": "quiet"},
+    {"id": "replay", "hold": 1.0},
+    {"id": "there", "say": "Less than a third of a second later.", "captions": "quiet", "pause": 0.25},
+    {"id": "name", "say": "It's called the attentional blink.", "captions": "off", "pause": 0.2},
+    {"id": "work", "say": "Spotting the first letter takes work.", "emph": ["work"], "pause": 0.1},
+    {"id": "lock", "say": "For about half a second, your brain is locking it into memory.", "emph": ["memory"], "pause": 0.1},
+    {"id": "gap", "say": "Anything new in that gap barely gets in.", "emph": ["barely"], "pause": 0.2},
+    {"id": "study", "say": "In one study, people missed the second target up to half the time.", "emph": ["half"], "pause": 0.2},
+    {"id": "apart", "say": "Space them a full second apart, and you catch both.", "emph": ["both"], "pause": 0.25},
+    {"id": "line", "say": "Your eyes saw that letter. Your brain was still busy.", "captions": "off", "pause": 0.25},
+    {"id": "loop", "say": "Catch both this time."}
+  ]
+}
