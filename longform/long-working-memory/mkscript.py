@@ -105,7 +105,7 @@ ch.append({"id": "c6_crowd", "title": "The warm-up, again", "tail": 1.3, "music"
  S("e5", "From four hundred and sixty-one, by threes. Go.", tts="From four hundred and sixty-one, by threes. Go."),
  H("count3", 18.0),
  S("e6", "Stop. The letters?", pause=2.6, music="silence"),
- S("e7", "F, T, K. Harder this time? For many people, the letters from earlier rounds get in the way. You might even have said a K or an R from before.", tts="Eff, tee, kay. Harder this time? For many people, the letters from earlier rounds get in the way. You might even have said a kay or an are from before.", music="finale"),
+ S("e7", "F, T, K. Harder this time? For many people, the letters from earlier rounds get in the way. You might even have said an R from before.", tts="Eff, tee, kay. Harder this time? For many people, the letters from earlier rounds get in the way. You might even have said an are from before.", music="finale"),
  S("e8", "In nineteen fifty-nine, two researchers ran this exact kind of task, round after round. After eighteen seconds of counting, people recalled the letters only about one time in ten. It looked like memories simply fade in seconds."),
  S("e9", "Then another team looked at the very first round on its own. Almost no forgetting, even after eighteen seconds. The forgetting came in later rounds. Time wasn't erasing the letters. Old letters were crowding out the new ones."),
  S("e10", "That's why your first try worked. Your four places were empty. By the third round, they were full of old letters."),
