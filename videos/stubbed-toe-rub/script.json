@@ -1,0 +1,121 @@
+{
+  "slug": "stubbed-toe-rub",
+  "topic": "Rubbing a stubbed toe: touch signals help close a pain gate in the spine (gate control theory)",
+  "format": "why-you",
+  "title": "Your brain blocks pain every time you rub it.",
+  "beats": [
+    {
+      "id": "hook",
+      "say": "Your brain blocks pain every time you rub it.",
+      "captions": "off",
+      "pause": 0.2
+    },
+    {
+      "id": "moment",
+      "say": "You stub your toe. Your hand grabs it and rubs.",
+      "emph": [
+        "rubs"
+      ],
+      "pause": 0.25
+    },
+    {
+      "id": "test",
+      "say": "Try it now. Pinch the back of your hand, gently.",
+      "captions": "off",
+      "pause": 0.1
+    },
+    {
+      "id": "pinch",
+      "hold": 1.3
+    },
+    {
+      "id": "rub",
+      "say": "Now rub the skin next to the pinch.",
+      "captions": "off",
+      "pause": 0.1
+    },
+    {
+      "id": "rubbing",
+      "hold": 1.3
+    },
+    {
+      "id": "dull",
+      "say": "For many people, the sting dulls a little.",
+      "emph": [
+        "dulls"
+      ],
+      "pause": 0.25
+    },
+    {
+      "id": "why",
+      "say": "So why does rubbing work?",
+      "captions": "off",
+      "pause": 0.2
+    },
+    {
+      "id": "two",
+      "say": "Two kinds of signals race up your nerves to your spine.",
+      "emph": [
+        "spine"
+      ],
+      "pause": 0.15
+    },
+    {
+      "id": "pain",
+      "say": "Pain travels on thin, slow fibers.",
+      "emph": [
+        "Pain"
+      ],
+      "pause": 0.1
+    },
+    {
+      "id": "touch",
+      "say": "Touch travels on thick, fast ones.",
+      "emph": [
+        "Touch"
+      ],
+      "pause": 0.15
+    },
+    {
+      "id": "gate",
+      "say": "One leading idea: in your spine, they meet at a gate.",
+      "emph": [
+        "gate"
+      ],
+      "pause": 0.15
+    },
+    {
+      "id": "crowd",
+      "say": "Touch signals crowd in and help close it. Less pain gets through.",
+      "emph": [
+        "close",
+        "Less"
+      ],
+      "pause": 0.2
+    },
+    {
+      "id": "study",
+      "say": "In one study, touch around a sore spot lowered the pain people felt.",
+      "emph": [
+        "lowered"
+      ],
+      "pause": 0.25
+    },
+    {
+      "id": "name",
+      "say": "It's called the gate control theory.",
+      "captions": "off",
+      "pause": 0.25
+    },
+    {
+      "id": "line",
+      "say": "That grab isn't just comfort.",
+      "captions": "off",
+      "pause": 0.15
+    },
+    {
+      "id": "loop",
+      "say": "It works, because..."
+    }
+  ]
+}
