@@ -78,7 +78,7 @@ export default function build(ctx) {
   ctx.sfx('shimmer', cue('e7:earlier'), { gain: 0.3 });
   const gw = label(top, 'EARLIER ROUNDS GET IN THE WAY', { x: 960, y: 140, size: 56, color: C.coral, weight: 800 });
   fx.in(tl, gw, cue('e7:earlier') - 0.1);
-  tl.to(ghosts[2], { x: 960 - 70 + 330, y: 540 - 75 - 140, scale: 1.25, background: C.coral, duration: 0.5, ease: 'power3.inOut' }, cue('e7:R') - 0.3);
+  tl.to(ghosts[2], { x: 960 - 70 + 480, y: 540 - 75 - 110, scale: 1.25, background: C.coral, duration: 0.5, ease: 'power3.inOut' }, cue('e7:R') - 0.3);
   ctx.sfx('thud', cue('e7:R'), { gain: 0.4 });
   for (const n of [gw, ...R3]) fx.out(tl, n, cue('e8') - 0.3); hide(OLD, cue('e8') - 0.3, 0.25);
 

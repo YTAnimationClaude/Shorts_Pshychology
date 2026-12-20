@@ -72,7 +72,12 @@
     },
     {
      "id": "d3",
-     "say": "Check. Now seven."
+     "say": "Check.",
+     "pause": 1.8
+    },
+    {
+     "id": "d3n",
+     "say": "Now seven."
     },
     {
      "id": "dig7",
@@ -85,7 +90,12 @@
     },
     {
      "id": "d5",
-     "say": "Check. Now nine."
+     "say": "Check.",
+     "pause": 1.8
+    },
+    {
+     "id": "d5n",
+     "say": "Now nine."
     },
     {
      "id": "dig9",
@@ -97,8 +107,13 @@
      "pause": 4.6
     },
     {
+     "id": "d6c",
+     "say": "Check.",
+     "pause": 2.0
+    },
+    {
      "id": "d7",
-     "say": "Check. Most people find five easy, start to wobble around seven, and lose nine somewhere in the middle. For most adults, the edge falls somewhere around six to eight digits. If nine was easy for you, hold that thought. You may already be using a trick.",
+     "say": "Most people find five easy, start to wobble around seven, and lose nine somewhere in the middle. For most adults, the edge falls somewhere around six to eight digits. If nine was easy for you, hold that thought. You may already be using a trick.",
      "music": "explain"
     },
     {

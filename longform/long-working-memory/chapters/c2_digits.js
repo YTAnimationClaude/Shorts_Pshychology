@@ -80,9 +80,9 @@ export default function build(ctx) {
     fx.out(tl, ck, Z);
     return slots;
   };
-  round(5, 'dig5', 'd2', 'd3', ctx.beat('dig7').s - 0.1, cue('d1:five'));
-  round(7, 'dig7', 'd4', 'd5', ctx.beat('dig9').s - 0.1, cue('d3:seven'));
-  round(9, 'dig9', 'd6', 'd7', cue('d7:five') - 0.3, cue('d5:nine'));
+  round(5, 'dig5', 'd2', 'd3', ctx.beat('d3n').s + 0.1, cue('d1:five'));
+  round(7, 'dig7', 'd4', 'd5', ctx.beat('d5n').s + 0.1, cue('d3n:seven'));
+  round(9, 'dig9', 'd6', 'd6c', cue('d7:five') - 0.3, cue('d5n:nine'));
 
   // ------------------------------------------------------------ d7: easy / wobble / lost
   const rows = [[5, 'EASY', C.mint, 'd7:five'], [7, 'WOBBLE', C.sun, 'd7:wobble'], [9, 'LOST', C.coral, 'd7:lose']];
@@ -129,7 +129,7 @@ export default function build(ctx) {
   const pt = el('div', 't-display abs', { left: '50px', top: '60px', width: '540px', fontSize: '62px', lineHeight: '1.02', color: C.ink }, 'THE MAGICAL NUMBER SEVEN, PLUS OR MINUS TWO');
   pap.appendChild(pt);
   for (let i = 0; i < 7; i++) pap.appendChild(el('div', 'abs', { left: '50px', top: 380 + i * 46 + 'px', width: (i % 3 === 2 ? 360 : 540) + 'px', height: '16px', borderRadius: '8px', background: '#CFC9BC' }));
-  fx.in(tl, pap, cue('d9:famous') - 0.25); ctx.sfx('swish', cue('d9:famous') - 0.2, { gain: 0.4 });
+  fx.in(tl, pap, cue('d9') - 0.1); ctx.sfx('swish', cue('d9') - 0.15, { gain: 0.4 });
   const gm = label(top, 'GEORGE MILLER', { x: 700, y: 950, size: 56, color: C.cyan, weight: 800 });
   fx.in(tl, gm, cue('d9:George') - 0.15);
   const seven = el('div', 't-display abs', { left: '0px', top: '0px', width: '700px', textAlign: 'center', fontSize: '300px', lineHeight: '1', color: C.sun }, '7 ± 2');
