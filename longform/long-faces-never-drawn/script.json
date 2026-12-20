@@ -1,0 +1,328 @@
+{
+ "slug": "long-faces-never-drawn",
+ "voice": {
+  "speed": 0.9,
+  "gap": 0.34
+ },
+ "chapters": [
+  {
+   "id": "c1_count",
+   "title": "Count the faces",
+   "lead": 0.35,
+   "music": "intro",
+   "beats": [
+    {
+     "id": "h1",
+     "say": "This is a wall socket. Two slots and a hole. And you just saw a face.",
+     "music": "stare"
+    },
+    {
+     "id": "h2",
+     "say": "You couldn't help it. Now, count. Every time you see a face, put up a finger. Twelve objects. Ready.",
+     "pause": 0.2
+    },
+    {
+     "id": "p1",
+     "hold": 12.4
+    },
+    {
+     "id": "h3",
+     "say": "How many fingers? For most people, nearly all twelve. A car. A house. A cheese grater. Every one of them looked back at you. If you counted fewer, that's fine. Some of these work better on some people than on others.",
+     "music": "explain",
+     "pause": 0.3
+    },
+    {
+     "id": "h4",
+     "say": "Here's the strange part. None of those was a face. Not one. And that stays true for the whole video. I will never draw a single face. Keep counting anyway. At the end, I'll show you how many faces you saw, and where you found them.",
+     "pause": 0.4
+    },
+    {
+     "id": "h5",
+     "say": "Seeing faces in things has a name. Pareidolia. It isn't a glitch in a few odd brains. It's your face detector, doing what it does all day. In the next ten minutes, objects will show you moods, a gender, and eyes that follow you around the room."
+    },
+    {
+     "id": "h6",
+     "say": "But first. How fast does your brain decide that a socket has a face?",
+     "music": "calm"
+    }
+   ]
+  },
+  {
+   "id": "c2_fast",
+   "title": "Faster than a thought",
+   "music": "explain",
+   "beats": [
+    {
+     "id": "f1",
+     "say": "In one brain-scanning study, people looked at objects like these while sensors over their heads tracked their brain activity."
+    },
+    {
+     "id": "f2",
+     "say": "About a sixth of a second after a face-like object appeared, a brain area that responds to faces became active. At about the same moment it does for real faces.",
+     "pause": 0.3
+    },
+    {
+     "id": "f3",
+     "say": "So the face comes first. Your brain sees it before you've had time to think. A moment later, you know it's a socket. But by then, the face is already there. And you can't unsee it.",
+     "pause": 0.3
+    },
+    {
+     "id": "f4",
+     "say": "Try this. Which of these two looks more like a face?",
+     "music": "stare"
+    },
+    {
+     "id": "w1",
+     "hold": 3.0
+    },
+    {
+     "id": "f5",
+     "say": "Most people pick the one on the left. Two on top, one below. That's almost the whole recipe. If both looked a bit like faces to you, that's not wrong. They're the same three dots.",
+     "music": "explain",
+     "pause": 0.2
+    },
+    {
+     "id": "f6",
+     "say": "And you may have had it from your first days. In studies of newborn babies, they turned their eyes further to follow a simple pattern like a face than the same pieces scrambled."
+    },
+    {
+     "id": "f7",
+     "say": "Monkeys see faces in things too. In one study, five rhesus monkeys looked longer at objects that people see faces in than at similar objects without one. And their eyes went to the same places yours did: the parts that look like eyes and a mouth, much as they look at a real monkey face.",
+     "pause": 0.3
+    },
+    {
+     "id": "f8",
+     "say": "Why build a brain that makes this mistake? One leading idea: missing a real face could cost you a lot. A friend, a rival, someone watching you. Seeing a face in a socket costs you almost nothing. So the detector is set to fire early, and often. It would rather be wrong in the safe direction.",
+     "pause": 0.3
+    },
+    {
+     "id": "f9",
+     "say": "And it doesn't stop at face. It goes on to read what that face is feeling.",
+     "music": "calm"
+    }
+   ]
+  },
+  {
+   "id": "c3_mood",
+   "title": "What mood is it in?",
+   "music": "explain",
+   "beats": [
+    {
+     "id": "m1",
+     "say": "Quick. What mood is each one in? Say it out loud.",
+     "music": "stare"
+    },
+    {
+     "id": "w2",
+     "hold": 6.4
+    },
+    {
+     "id": "m2",
+     "say": "Surprised. Happy. Angry. Sad. Did you get most of them? Most people do, and fast. These are objects, and you still read them like faces.",
+     "music": "explain",
+     "pause": 0.3
+    },
+    {
+     "id": "m3",
+     "say": "Watch this. Same socket. I'll only turn its slots a little."
+    },
+    {
+     "id": "w3",
+     "hold": 3.4
+    },
+    {
+     "id": "m4",
+     "say": "Two small turns, and the whole mood changes. Nothing else moved. The slots work like eyebrows. Tilt them in, and it looks angry. Tilt them up, and it looks worried.",
+     "pause": 0.3
+    },
+    {
+     "id": "m5",
+     "say": "Researchers tested whether the brain reads these moods the way it reads real ones. When you judge a face's mood, the face you saw just before pulls your answer a little toward its own mood. They found that same pull between object faces and human faces, in both directions."
+    },
+    {
+     "id": "m6",
+     "say": "Their conclusion was that the brain doesn't throw these faces out as mistakes. It reads their mood with much the same machinery it uses on people.",
+     "pause": 0.4
+    },
+    {
+     "id": "m6b",
+     "say": "It isn't only sockets. In one study, people marked eyes, a nose and a mouth on pictures of car fronts, and about a third of them saw a face in at least nine cars out of ten. They also rated how angry or friendly each car looked, and its shape predicted their answers, much as a face's shape does.",
+     "pause": 0.3
+    },
+    {
+     "id": "m7",
+     "say": "So your brain gives these objects a face, and a mood. Next, it gives them something nobody planned. Is this one a man, or a woman?",
+     "music": "tension"
+    }
+   ]
+  },
+  {
+   "id": "c4_gender",
+   "title": "Man or woman?",
+   "music": "explain",
+   "beats": [
+    {
+     "id": "g1",
+     "say": "Next test. For each face, say man or woman. Go with your first answer, and keep count of how many you call a man.",
+     "music": "stare"
+    },
+    {
+     "id": "w4",
+     "hold": 8.4
+    },
+    {
+     "id": "g2",
+     "say": "How many men? If you're like most people, most of them. And there's nothing male about a tap.",
+     "music": "explain",
+     "pause": 0.3
+    },
+    {
+     "id": "g3",
+     "say": "In one study, researchers showed two hundred and fifty-six object faces like these to more than three thousand eight hundred adults online. For each one, people chose man, woman, or neither. The object faces were called male about four times as often as female."
+    },
+    {
+     "id": "g4",
+     "say": "It wasn't the objects. When pictures of similar objects had no face in them, people called them male and female about equally. And it wasn't who was looking. Women and men both showed the bias."
+    },
+    {
+     "id": "g5",
+     "say": "In a later study, children as young as about five did it too.",
+     "pause": 0.3
+    },
+    {
+     "id": "g5b",
+     "say": "Now look at them again, and try to see each one as a woman. For many people, that takes a little effort. The first answer came by itself.",
+     "pause": 0.3
+    },
+    {
+     "id": "g6",
+     "say": "Why? Nobody knows for sure. One idea is that a face with very little detail gets the brain's default label. And for most people, that default seems to be male. If yours came out differently, that's fine. This is an average, not a rule.",
+     "pause": 0.4
+    },
+    {
+     "id": "g7",
+     "say": "So far, these faces have just sat there. Now one of them is going to look at you. And it won't stop.",
+     "music": "tension"
+    }
+   ]
+  },
+  {
+   "id": "c5_eyes",
+   "title": "Eyes that follow you",
+   "music": "explain",
+   "beats": [
+    {
+     "id": "e1",
+     "say": "This is a pizza. Two olive slices and a pepper. Look at it straight on. It's looking at you.",
+     "music": "stare"
+    },
+    {
+     "id": "e2",
+     "say": "Now move. Lean your head to the left. Then to the right. Or tilt your phone."
+    },
+    {
+     "id": "w5",
+     "hold": 5.0
+    },
+    {
+     "id": "e3",
+     "say": "It followed you, didn't it? For most people, those eyes keep pointing right at them, wherever they are.",
+     "music": "explain",
+     "pause": 0.3
+    },
+    {
+     "id": "e4",
+     "say": "Now this one. A second pizza, with the olive holes off to one side. Move again.",
+     "music": "stare"
+    },
+    {
+     "id": "w6",
+     "hold": 4.0
+    },
+    {
+     "id": "e5",
+     "say": "This one never looks at you. Wherever you go, it keeps looking past you.",
+     "music": "explain",
+     "pause": 0.3
+    },
+    {
+     "id": "e6",
+     "say": "Here's why. A flat picture doesn't turn when you move. Seen from the side, the whole picture just gets squeezed, eyes and all. So eyes that point straight out of it still point straight out, at you, from anywhere. And eyes that point to the side keep pointing to the side. Painters have used this for centuries. A portrait looking straight out meets the eyes of every visitor in the room, wherever they stand.",
+     "pause": 0.3
+    },
+    {
+     "id": "e7",
+     "say": "This is called the Mona Lisa effect. People say her eyes follow you around the room. Two researchers tested that. Twenty-four people judged where the Mona Lisa is looking. On average, about fifteen degrees to their right. Past them.",
+     "pause": 0.3
+    },
+    {
+     "id": "e8",
+     "say": "The effect is real. Earlier research found it works when a picture's eyes point within about five degrees of straight ahead. The Mona Lisa's don't. The painting it's named after doesn't show it.",
+     "pause": 0.4
+    },
+    {
+     "id": "e9",
+     "say": "Which leaves one last count. Yours.",
+     "music": "calm"
+    }
+   ]
+  },
+  {
+   "id": "c6_count",
+   "title": "Every face you saw",
+   "music": "explain",
+   "tail": 1.3,
+   "beats": [
+    {
+     "id": "r1",
+     "say": "One more test, and this one is yours. Look away from the screen, around the room you're in. Ten seconds. Find one face that isn't there.",
+     "music": "stare"
+    },
+    {
+     "id": "w7",
+     "hold": 8.0
+    },
+    {
+     "id": "r2",
+     "say": "Found one? Most people do. A light switch. A bag. A cupboard. Once you start looking, they're everywhere.",
+     "music": "explain",
+     "pause": 0.4
+    },
+    {
+     "id": "k1",
+     "say": "And on this screen? At the start, I made you a promise. I would never draw a single face. So let's count what you saw anyway.",
+     "music": "finale"
+    },
+    {
+     "id": "k2",
+     "say": "The socket. The twelve in the line-up. The four in the brain scan, and the dots. The four moods. Six men or women. Two pizzas.",
+     "pause": 0.2
+    },
+    {
+     "id": "k3",
+     "say": "And five more you probably never counted. Two lamps over a sofa. Two clocks over a drawer. Two frames over a radiator. Two jars on a shelf. And an oven, behind the pizza.",
+     "pause": 0.3
+    },
+    {
+     "id": "k4",
+     "say": "Thirty-five faces. I drew none of them. Every one was a socket, a car, a pizza, a few dots. Your brain did the rest.",
+     "pause": 0.4
+    },
+    {
+     "id": "k5",
+     "say": "Even me. Look closely. A blob with two eyes. No nose. No mouth. And you've been reading my face this whole time.",
+     "pause": 0.4
+    },
+    {
+     "id": "k6",
+     "say": "That's your face detector. Fast, sure of itself, and happy to be wrong. Better a face in a socket than a face you missed.",
+     "pause": 0.5
+    },
+    {
+     "id": "k7",
+     "say": "This is a wall socket. Two slots and a hole."
+    }
+   ]
+  }
+ ]
+}
