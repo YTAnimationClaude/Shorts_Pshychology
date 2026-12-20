@@ -1,0 +1,30 @@
+{
+ "file": "videos/hand-turn-left-right/out/final.mp4",
+ "width": 1080,
+ "height": 1920,
+ "fps": 60.0,
+ "duration": 47.23,
+ "size_mb": 18.2,
+ "vcodec": "h264",
+ "pix_fmt": "yuv420p",
+ "acodec": "aac",
+ "lufs": -13.9,
+ "true_peak_db": -1.5,
+ "transcript_match": 1.0,
+ "transcript_diffs": [],
+ "contact_sheet": "videos/hand-turn-left-right/out/qa-final.png",
+ "loop_seam_diff": 1.16,
+ "frames": 2834,
+ "frame_flashes_at": [],
+ "min_mean_luma": 22.4,
+ "dense_sheet": "videos/hand-turn-left-right/out/qa-final-dense.png",
+ "audio_balance": {
+  "voice_db": -16.6,
+  "music_sfx_under_voice_db": -36.0,
+  "music_in_holds_db": -28.1,
+  "sfx_peak_db": -14.6
+ },
+ "overall_wpm": 156,
+ "errors": [],
+ "warnings": []
+}
