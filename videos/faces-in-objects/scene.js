@@ -365,15 +365,15 @@ export default function build(ctx) {
   for (const n of [kN, hNm]) fx.out(tl, n, tDet - 0.2);
   const kD = kicker(T, 'YOUR FACE DETECTOR', { y: 318 });
   gsap.set(kD, { autoAlpha: 0 });
-  fx.in(tl, kD, cue('detect:detector') - 0.15);
+  fx.in(tl, kD, tDet - 0.05);
   const det = makeDetector(S);
   const detTrk = track({ x: 540, y: 490, s: 0.7, o: 0 }, [
-    ...popSeg(cue('detect:detector') - 0.15, 540, 490, 1),
+    ...popSeg(tDet - 0.02, 540, 490, 1),
     { t0: tIdea - 0.2, t1: tIdea + 0.02, to: { o: 0 }, ease: easeIn },
     ...popSeg(tMale - 0.05, 540, 610, 1.35),
     ...outSeg(tLine - 0.2),
   ]);
-  ctx.sfx('pop', cue('detect:detector') - 0.15, { gain: 0.45 });
+  ctx.sfx('pop', tDet - 0.02, { gain: 0.45 });
   const lit = (n, at) => tl.set(n, { attr: { fill: C.cyan } }, at);
   lit(det.e1, cue('detect:eyes') - 0.12); lit(det.e2, cue('detect:eyes') - 0.02); lit(det.m, cue('detect:mouth') - 0.1);
   ctx.sfx('tick', cue('detect:eyes') - 0.12, { gain: 0.4 });
@@ -420,17 +420,17 @@ export default function build(ctx) {
   const vR = headline(T, 'HARMLESS', { x: 780, y: 820, size: 66, width: 400, color: C.mint });
   const ideaNodes = [pL, pR, lL, lR, pawn, sockWrap, vL, vR];
   gsap.set(ideaNodes, { autoAlpha: 0 });
-  fx.in(tl, pL, cue('idea:missing') - 0.15);
-  fx.in(tl, lL, cue('idea:missing') - 0.1);
-  fx.in(tl, pawn, cue('idea:real') - 0.1);
+  fx.in(tl, pL, tIdea + 0.02);
+  fx.in(tl, lL, tIdea + 0.08);
+  fx.in(tl, pawn, cue('idea:missing') - 0.1);
   fx.in(tl, vL, cue('idea:costs') - 0.1);
-  fx.in(tl, pR, cue('idea:seeing') - 0.15);
-  fx.in(tl, lR, cue('idea:seeing') - 0.1);
+  fx.in(tl, pR, cue('idea:face') - 0.1);
+  fx.in(tl, lR, cue('idea:face') - 0.04);
   fx.in(tl, sockWrap, cue('idea:fake') - 0.1, { y: 0 });
   fx.in(tl, vR, cue('idea:one#2') - 0.05);
-  ctx.sfx('pop', cue('idea:missing') - 0.15, { gain: 0.4 });
+  ctx.sfx('pop', tIdea + 0.02, { gain: 0.4 });
   ctx.sfx('thud', cue('idea:costs') - 0.1, { gain: 0.6 });
-  ctx.sfx('pop', cue('idea:seeing') - 0.15, { gain: 0.4, pitch: 1.1 });
+  ctx.sfx('pop', cue('idea:face') - 0.1, { gain: 0.4, pitch: 1.1 });
   ctx.sfx('ding', cue('idea:one#2') - 0.05, { gain: 0.45 });
   lobe.lookTo(tl, cue('idea:missing'), -0.9, -0.8, 0.25);
   lobe.lookTo(tl, cue('idea:seeing'), 0.9, -0.8, 0.25);
