@@ -5,7 +5,7 @@ import { background, label, keyPhrase, headline, fx, Lobe, figure, tag } from '/
 import { thing, hidden, tray } from './lib/common.js';
 import { noMouth } from './lib/common.js';
 
-export const SIX = [['tap', {}], ['kettle', {}], ['cupboard', { c: '#5FA37A', d: '#437A59' }], ['radio', { c: '#8B5E9E', d: '#674477' }], ['house', { c: '#BFD8B8', c2: '#D6E6CF', r: '#2F8F8A', r2: '#226C68' }], ['mailbox', { c: '#4F7BD9', d: '#3559A8' }]];
+export const SIX = [['tap', { c: '#E8C77A', d: '#B08A3E' }], ['kettle', { c: '#C9574A', d: '#9C3F35' }], ['cupboard', { c: '#5FA37A', d: '#437A59' }], ['radio', { c: '#8B5E9E', d: '#674477' }], ['house', { c: '#BFD8B8', c2: '#D6E6CF', r: '#2F8F8A', r2: '#226C68' }], ['mailbox', { c: '#4F7BD9', d: '#3559A8' }]];
 export const JARS = { x: 470, y: 560, s: 1.0 };
 
 export default function build(ctx) {

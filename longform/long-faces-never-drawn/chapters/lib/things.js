@@ -85,13 +85,14 @@ const K = {
     rr(g, -24, 56, 48, 26, 13, P.steelL);
   },
   tap(g, o) {
+    const L = o.c || P.steelL, D = o.d || P.steel2;
     shadow(g, 146, 150);
-    rr(g, -150, 30, 300, 116, 30, P.steel2); rr(g, -150, 30, 294, 110, 30, P.steelL);
-    ell(g, 0, 88, 96, 28, P.steel2); ell(g, 0, 92, 84, 20, '#5E6A82');
-    rr(g, -130, -60, 260, 40, 16, P.steel2);
-    circ(g, -86, -96, 34, P.steel2); circ(g, -86, -100, 27, P.steelL); circ(g, -86, -100, 9, P.blue);
-    circ(g, 86, -96, 34, P.steel2); circ(g, 86, -100, 27, P.steelL); circ(g, 86, -100, 9, P.red);
-    rr(g, -16, -96, 32, 64, 12, P.steel2); rr(g, -14, -40, 28, 36, 10, P.steel2);
+    rr(g, -150, 30, 300, 116, 30, D); rr(g, -150, 30, 294, 110, 30, L);
+    ell(g, 0, 88, 96, 28, D); ell(g, 0, 92, 84, 20, '#5E6A82');
+    rr(g, -130, -60, 260, 40, 16, D);
+    circ(g, -86, -96, 34, D); circ(g, -86, -100, 27, L); circ(g, -86, -100, 9, P.blue);
+    circ(g, 86, -96, 34, D); circ(g, 86, -100, 27, L); circ(g, 86, -100, 9, P.red);
+    rr(g, -16, -96, 32, 64, 12, D); rr(g, -14, -40, 28, 36, 10, D);
   },
   switchplate(g, o) {
     rr(g, -110, -150, 220, 300, 26, P.paper2); rr(g, -110, -150, 214, 294, 26, P.paper);
@@ -123,8 +124,8 @@ const K = {
   kettle(g, o) {
     shadow(g, 140, 140);
     arcStroke(g, 0, -60, 90, Math.PI * 1.1, Math.PI * 1.9, 18, P.ink);
-    g.strokeStyle = P.steel2; g.lineWidth = 26; g.beginPath(); g.moveTo(120, 40); g.quadraticCurveTo(150, 0, 170, -30); g.stroke();
-    poly(g, [[-100, -70], [100, -70], [130, 140], [-130, 140]], P.steel2); poly(g, [[-100, -74], [96, -74], [124, 136], [-130, 136]], P.steel);
+    g.strokeStyle = (o.d || P.steel2); g.lineWidth = 26; g.beginPath(); g.moveTo(120, 40); g.quadraticCurveTo(150, 0, 170, -30); g.stroke();
+    poly(g, [[-100, -70], [100, -70], [130, 140], [-130, 140]], (o.d || P.steel2)); poly(g, [[-100, -74], [96, -74], [124, 136], [-130, 136]], (o.c || P.steel));
     rr(g, -40, -96, 80, 30, 14, P.ink);
     circ(g, -44, -10, 16, P.ink); circ(g, 44, -10, 16, P.ink);
     rr(g, -40, 60, 80, 20, 10, P.ink);

@@ -93,7 +93,7 @@ export default function build(ctx) {
   const lobe = noMouth(Lobe(world, { x: 1500, y: 620, size: 280 })); lobe.idle(ctx); fx.in(tl, lobe, cue('m7') + 0.05);
   const kpN = keyPhrase(ui, 'A face. A *mood*.', { x: 1300, y: 900, size: 76 }); fx.in(tl, kpN, cue('m7:face') - 0.15); fx.out(tl, kpN, cue('m7:Next') - 0.15);
   lobe.lookTo(tl, cue('m7:Next'), -0.8, 0.1);
-  const tap = thing(world, 'tap', 1050, 480, 380); fx.in(tl, tap, cue('m7:this') - 0.25); ctx.sfx('pop', cue('m7:this') - 0.2, { gain: 0.45 });
+  const tap = thing(world, 'tap', 1050, 480, 380, { c: '#E8C77A', d: '#B08A3E' }); fx.in(tl, tap, cue('m7:this') - 0.25); ctx.sfx('pop', cue('m7:this') - 0.2, { gain: 0.45 });
   const lMan = label(ui, 'MAN?', { x: 880, y: 170, size: 88, color: C.paper, cls: 't-display' }), lWoman = label(ui, 'WOMAN?', { x: 1240, y: 170, size: 88, color: C.paper, cls: 't-display' });
   fx.in(tl, lMan, cue('m7:man') - 0.1); fx.in(tl, lWoman, cue('m7:woman') - 0.1);
   lobe.surprise(tl, cue('m7:woman'), 0.5);
