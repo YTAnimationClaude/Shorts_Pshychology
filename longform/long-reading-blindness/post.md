@@ -10,7 +10,12 @@
 Can you read this? Six reading tests you run on your own eyes show how your brain reads ahead of them: doubled words you never see, letters you skip in the most common word, a scrambled paragraph you can still read, the small window your eyes really take in, and sentences that trick you into a meaning that was never on the page. And while you watch, the text on screen hides six mistakes of its own. How many will you find?
 
 CHAPTERS
-(times from the final voice, step 10)
+0:00 Can you read this?
+1:25 Count every T
+3:09 Scrambled letters
+4:37 How much your eyes really see
+6:35 Sentences that trick you
+8:20 How many did you find?
 
 #psychology #brain #canyoureadthis
 
