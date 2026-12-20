@@ -30,7 +30,7 @@ export default function build(ctx) {
   // walker view per section
   const view = (t) => {
     // h5 previews: walker moves left and shrinks; back for j1
-    const a = sstep((t - (cue('h5:far') - 0.4)) / 0.7) * (1 - sstep((t - (cue('h6') - 0.6)) / 0.5));
+    const a = sstep((t - (cue('h5:far') - 0.4)) / 0.7) * (t < SC_OUT ? 1 : 0);
     const b = sstep((t - (cue('j1') - 0.2)) / 0.6);
     return { cx: 960 - 560 * a - 330 * b, cy: 930 - 40 * a, scale: 330 - 110 * a - 20 * b, yaw: 28 };
   };
