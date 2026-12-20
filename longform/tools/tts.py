@@ -192,7 +192,7 @@ def cut_paid(st, fake, cache_dir):
             return max(c, key=lambda r: min(r[1], hi) - max(r[0], lo)) if c else None
         ids = [b["id"] for b, _ in parts]; cuts = [None] * (len(parts) + 1)
         cuts[0] = max(0.0, t_first - 0.05); cuts[-1] = min(len(audio) / SR, t_last + 0.10)
-        isw = [bool(re.fullmatch(r"w\d+", x)) for x in ids]
+        isw = [bool(re.fullmatch(r"w\d+", x)) and len(split_words(b.get("tts", b["say"]))) <= 3 for (b, _), x in zip(parts, ids)]   # a word list: beats w1, w2 ... of one to three words each (video 1), not any beat named w<n>
         for k in range(1, len(parts)):
             if isw[k - 1] and isw[k]: continue             # inside the word list: handled below
             sa, sb = parts[k - 1][1], parts[k][1]
