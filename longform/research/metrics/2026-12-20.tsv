@@ -1,0 +1,10 @@
+# long videos, ideas/youtube_uploads.sh run 2026-12-20 ~12:20Z (hub working again). views_at_24h/72h from earlier snapshots where known (2026-12-18.tsv).
+slug	folder	id	release_utc	slot_cet	wd	length	area	made	voice	stats_at	age_h	views	likes	comments	views_per_day	views_at_24h	views_at_72h	title
+false-memory	video	9-c0_saEBkM	2026-12-09T11:45:35Z	12:45	Wed	PT9M49S	memory	hand	elevenlabs	2026-12-20T12:20Z	265	0	0	0	0.0	0	0	This Video Will Plant a False Memory in Your Brain
+read-your-mind	video2	Jb_XT4JVbyg	2026-12-10T11:05:30Z	12:05	Thu	PT10M36S	decisions	hand	elevenlabs	2026-12-20T12:20Z	241	105	0	1	10.4	8	68	This Video Will Read Your Mind
+see-colors	video3	OZPLQjUT7Yc	2026-12-10T23:57:15Z	00:57	Fri	PT11M27S	perception	hand	elevenlabs	2026-12-20T12:20Z	228	4	0	0	0.4	0	0	This Video Will Make You See Colors That Aren't There
+see-the-past	video4	F3C3pqAOqjE	2026-12-11T18:00:03Z	19:00	Fri	PT9M40S	time/perception	hand	elevenlabs	2026-12-20T12:20Z	210	0	0	0	0.0	0	0	You're Seeing the Past Right Now. I Can Prove It
+long-hands-wired	long-hands-wired	A9t66gKXeoI	2026-12-18T19:00:12Z	20:00	Fri	PT10M4S	body	auto	elevenlabs	2026-12-20T12:20Z	41	8	0	0	4.6			Your Body Won't Let You Do This. Try It
+long-gradual-change	long-gradual-change	WsiN9Y98Izg	2026-12-19T07:00:35Z	08:00	Sat	PT9M24S	attention	auto	elevenlabs	2026-12-20T12:20Z	29	0	0	0	0.0			Attention Test: This Video Changes While You Watch
+long-big-numbers	long-big-numbers	hi6k8TGcxmo	2026-12-19T19:00:08Z	20:00	Sat	PT9M35S	decisions	auto	elevenlabs	2026-12-20T12:20Z	17	5	0	0	5.0			How Big Is a Billion? You Can't Imagine It. I'll Prove It
+long-look-and-miss	long-look-and-miss	nvPTXbHSRMM	2026-12-20T07:00:14Z	08:00	Sun	PT9M35S	attention	auto	elevenlabs	2026-12-20T12:20Z	5	0	0	0	0.0			Find the Odd One Out. Your Eyes Will Miss It
