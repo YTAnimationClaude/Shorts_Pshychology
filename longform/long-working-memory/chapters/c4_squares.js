@@ -10,7 +10,7 @@ import { kit, places, chip, cross, check } from './lib/wm.js';
 const S = 110;
 const PAL = { coral: '#FF5A4E', sun: '#FFD23F', cyan: '#3DDCFF', mint: '#35E0A1', violet: '#8B7BFF', paper: '#F4F1EA', blue: '#2F6BFF', orange: '#FF9A2E' };
 const TRIALS = [
-  { hold: 'sq2', next: 'q4:Now', pos: [[760, 500], [1160, 500]], mem: ['cyan', 'sun'], test: ['mint', 'sun'], ch: 0, reveal: 'q4' },
+  { hold: 'sq2', next: 'q4:Now', pos: [[760, 500], [1160, 500]], mem: ['cyan', 'sun'], test: ['orange', 'sun'], ch: 0, reveal: 'q4' },
   { hold: 'sq4', next: 'q6:Six', pos: [[780, 380], [1150, 410], [800, 650], [1130, 640]], mem: ['coral', 'cyan', 'violet', 'sun'], test: ['coral', 'cyan', 'violet', 'sun'], ch: -1, reveal: 'q6' },
   { hold: 'sq6', next: 'q8:Now', pos: [[700, 360], [980, 320], [1240, 400], [690, 640], [960, 600], [1230, 680]], mem: ['sun', 'mint', 'coral', 'cyan', 'violet', 'paper'], test: ['sun', 'mint', 'blue', 'cyan', 'violet', 'paper'], ch: 2, reveal: 'q8' },
   { hold: 'sq8', next: 'q11', pos: [[660, 330], [920, 290], [1210, 340], [600, 540], [1300, 520], [700, 740], [980, 700], [1240, 760]], mem: ['violet', 'sun', 'cyan', 'mint', 'coral', 'paper', 'orange', 'blue'], test: ['violet', 'sun', 'cyan', 'mint', 'coral', 'paper', 'orange', 'coral'], ch: 7, reveal: 'q10' },
@@ -44,7 +44,7 @@ export default function build(ctx) {
     const cd = card(demo, { x, y: 470, w: 380, h: 300, fill: C.ink3, rim: 'rgba(120,140,255,.35)', radius: 28 });
     const s = svgLayer(cd, { w: 380, h: 300 });
     cols.forEach((c, i) => s.appendChild(svg('rect', { x: 60 + (i % 3) * 95, y: 70 + Math.floor(i / 3) * 95, width: 70, height: 70, rx: 10, fill: PAL[c] })));
-    const l = label(demo, txt, { x, y: 680, size: 50, color: C.cyan, weight: 800 });
+    const l = label(demo, txt, { x, y: 680, size: 42, color: C.cyan, weight: 800 });
     return [cd, l];
   };
   const d1 = mini(470, ['sun', 'cyan', 'coral', 'mint', 'violet'], '0.5 SECONDS');
@@ -111,7 +111,7 @@ export default function build(ctx) {
   const xs8 = (n) => X0 + ((n - 1) / 7) * (X1 - X0);
   cs.appendChild(svg('path', { d: `M${X0} ${YT - 50} L${X0} ${Y0} L${X1 + 40} ${Y0}`, fill: 'none', stroke: 'rgba(244,241,234,.55)', 'stroke-width': 6, 'stroke-linecap': 'round', 'stroke-linejoin': 'round' }));
   const gl = svg('line', { x1: X0, y1: YG, x2: X1 + 20, y2: YG, stroke: C.coral, 'stroke-width': 6, 'stroke-dasharray': '18 14', 'stroke-linecap': 'round' }); cs.appendChild(gl);
-  const acc = (n) => (n <= 3 ? 0.97 - 0.01 * (n - 1) : 0.95 - 0.43 * (1 - Math.exp(-(n - 3) / 2.2)));
+  const acc = (n) => (n <= 3 ? 0.97 - 0.01 * (n - 1) : 0.95 - 0.30 * (1 - Math.exp(-(n - 3) / 2.2)));
   let d = ''; for (let i = 0; i <= 70; i++) { const n = 1 + (i / 70) * 7; const y = YG - (acc(n) - 0.5) * 2 * (YG - YT); d += (i ? 'L' : 'M') + xs8(n).toFixed(1) + ' ' + y.toFixed(1); }
   const cv = svg('path', { d, fill: 'none', stroke: C.sun, 'stroke-width': 12, 'stroke-linecap': 'round' }); cs.appendChild(cv);
   for (const n of [1, 2, 3, 4, 6, 8]) { cs.appendChild(svg('rect', { x: xs8(n) - 4, y: Y0 - 14, width: 8, height: 28, rx: 4, fill: C.paper })); label(CH, String(n), { x: xs8(n), y: Y0 + 56, size: 52, color: C.paper, weight: 800 }); }

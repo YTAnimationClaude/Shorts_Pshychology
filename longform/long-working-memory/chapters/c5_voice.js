@@ -157,12 +157,12 @@ export default function build(ctx) {
   const RV = tileRow(world, ['HMXLSJ'], { cx: 960, y: 420, s: 150, gap: 20, fill: C.sun });
   gsap.set(RV, { autoAlpha: 0 });
   ['H', 'M', 'X', 'L', 'S', 'J'].forEach((L, i) => { fx.in(tl, RV[i], cue('v10:' + L) - 0.12, { dur: 0.25 }); ctx.sfx('tick', cue('v10:' + L), { gain: 0.3, pitch: i }); });
-  RV.forEach((n, i) => tl.to(n, { y: `+=${[60, -20, 90, 10, 70, -10][i]}`, rotation: [-14, 9, -6, 16, -10, 12][i], duration: 0.5, ease: 'power2.in' }, cue('v10:apart') - 0.1));
-  ctx.sfx('drop', cue('v10:apart'), { gain: 0.4 });
+  RV.forEach((n, i) => tl.to(n, { y: `+=${[60, -20, 90, 10, 70, -10][i]}`, rotation: [-14, 9, -6, 16, -10, 12][i], duration: 0.5, ease: 'power2.in' }, cue('v10:harder') - 0.1));
+  ctx.sfx('drop', cue('v10:harder'), { gain: 0.4 });
   for (const n of RV) fx.out(tl, n, cue('v10:In') - 0.3);
   const BASE = 820;
   const bar = (x, h, col, txt) => { const b = el('div', 'abs', { left: x - 130 + 'px', top: BASE - h + 'px', width: '260px', height: h + 'px', background: col, borderRadius: '20px 20px 0 0', transformOrigin: '50% 100%' }); world.appendChild(b); gsap.set(b, { scaleY: 0 }); const l = label(world, txt, { x, y: BASE + 56, size: 50, color: col, weight: 800 }); gsap.set(l, { autoAlpha: 0 }); return [b, l]; };
-  const [bn, ln] = bar(720, 420, C.paper, 'QUIET'), [bt2, lt] = bar(1200, 230, C.coral, 'SAYING "THE"');
+  const [bn, ln] = bar(720, 420, C.paper, 'QUIET'), [bt2, lt] = bar(1200, 300, C.coral, 'SAYING "THE"');
   tl.to(bn, { scaleY: 1, duration: 0.5, ease: 'power3.out' }, cue('v10:experiments') - 0.2); fx.in(tl, ln, cue('v10:experiments') - 0.1);
   tl.to(bt2, { scaleY: 1, duration: 0.5, ease: 'power3.out' }, cue('v10:cuts') - 0.2); fx.in(tl, lt, cue('v10:cuts') - 0.1); ctx.sfx('thud', cue('v10:cuts'), { gain: 0.4 });
   const ho = label(top, 'HOW MUCH PEOPLE CAN HOLD', { x: 960, y: 200, size: 56, color: C.cyan, weight: 800 });

@@ -37,7 +37,7 @@ export default function build(ctx) {
   // "fill it up until it spills": the fifth item falls out
   tl.to(extra, { y: '+=520', rotation: 70, autoAlpha: 0, duration: 0.7, ease: 'power2.in' }, cue('h1:spills') - 0.1);
   ctx.sfx('drop', cue('h1:spills'), { gain: 0.4 });
-  lobe.lookTo(tl, cue('h1:spills'), 0.2, 1); lobe.squint(tl, cue('h1:prove') - 0.1, 0.9, 0.5);
+  lobe.lookTo(tl, cue('h1:spills'), 0.2, 1); lobe.squint(tl, cue('h1:see') - 0.1, 0.9, 0.5);
   const pv = keyPhrase(top, 'On _your_ brain', { x: 860, y: 905, size: 92 });
   fx.in(tl, pv, cue('h1:own') - 0.2);
   for (const n of [hd, pv, lobe]) fx.out(tl, n, cue('w1') - 0.35);

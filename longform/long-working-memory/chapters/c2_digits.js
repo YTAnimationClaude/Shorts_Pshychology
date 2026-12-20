@@ -164,7 +164,7 @@ export default function build(ctx) {
   fx.in(tl, tr1, cue('d10:twice') - 0.2); fx.in(tl, tr2, cue('d10:twice') - 0.05); ctx.sfx('pop', cue('d10:twice') - 0.15, { gain: 0.4 });
   const lobe3 = Lobe(world, { x: 960, y: 760, size: 200 }); lobe3.idle(ctx, { amp: 5 }); lobe3.look(-0.5, -0.8);
   fx.in(tl, lobe3, cue('d10:without') - 0.2); lobe3.surprise(tl, cue('d10:noticing'), 0.4);
-  tl.to(tr2, { autoAlpha: 0.3, duration: 0.3 }, cue('d10:first') - 0.2);
+  tl.to(tr2, { autoAlpha: 0, duration: 0.3 }, cue('d10:first') - 0.2);
   tl.to(tr1, { scale: 1.2, x: 960, duration: 0.5, ease: 'power3.inOut' }, cue('d10:first') - 0.2);
   lobe3.lookTo(tl, cue('d10:first'), 0, -1);
 }

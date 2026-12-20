@@ -13,7 +13,7 @@
    "beats": [
     {
      "id": "h1",
-     "say": "This is a memory test. And here's the claim. Your mind can hold about four things at once. Not seven. About four. In the next ten minutes, you'll fill it up until it spills, and I'll prove it on your own brain."
+     "say": "This is a memory test. And here's the claim. Your mind can hold about four things at once. Not seven. About four. In the next ten minutes, you'll fill it up until it spills, and you'll see the limit on your own brain."
     },
     {
      "id": "w1",
@@ -126,7 +126,7 @@
     },
     {
      "id": "d10",
-     "say": "But seven isn't the size of your memory. Miller himself treated it as a rough figure, not a fixed limit. Seven is what you get when you cheat. And you just cheated twice, without noticing. Let me show you the first trick.",
+     "say": "But seven isn't the size of your memory. Miller himself treated it as a rough figure, not a fixed limit. Seven is what you get when you cheat. And you probably cheated twice, without noticing. Let me show you the first trick.",
      "pause": 0.3,
      "music": "calm"
     }
@@ -166,7 +166,7 @@
     },
     {
      "id": "k5",
-     "say": "Psychologists call these chunks. Your memory doesn't count letters or digits. It counts chunks. And anything you already know can become one. A word. A date. A phone number you've dialed a hundred times."
+     "say": "Psychologists call these chunks. By this account, your memory counts chunks, not letters or digits. And anything you already know can become one. A word. A date. A phone number you've dialed a hundred times."
     },
     {
      "id": "k6",
@@ -329,13 +329,13 @@
     },
     {
      "id": "v10",
-     "say": "H, M, X, L, S, J. For most people, that one fell apart. In experiments like this, saying something irrelevant out loud cuts how much people can hold. If yours survived, you may have pictured the letters instead. That's a different store, and it's small too.",
-     "tts": "Aitch, em, ex, el, ess, jay. For most people, that one fell apart. In experiments like this, saying something irrelevant out loud cuts how much people can hold. If yours survived, you may have pictured the letters instead. That's a different store, and it's small too.",
+     "say": "H, M, X, L, S, J. For many people, that one was much harder. In experiments like this, saying something irrelevant out loud cuts how much people can hold. If yours survived, you may have pictured the letters instead. That's a different store, and it's small too.",
+     "tts": "Aitch, em, ex, el, ess, jay. For many people, that one was much harder. In experiments like this, saying something irrelevant out loud cuts how much people can hold. If yours survived, you may have pictured the letters instead. That's a different store, and it's small too.",
      "music": "explain"
     },
     {
      "id": "v11",
-     "say": "The loop also explains a strange result. In one classic study, people remembered more short words than long ones, from lists of the same size. Long words take longer to say, so fewer of them fit in the loop.",
+     "say": "The loop also explains a strange result. In one classic study, people remembered more short words than long ones, from lists of the same size. Long words take longer to say, and in the loop model, that means fewer of them fit.",
      "pause": 0.3,
      "music": "calm"
     }
@@ -349,7 +349,7 @@
    "beats": [
     {
      "id": "e1",
-     "say": "So here's the picture. About four things, without tricks. More with chunks and your inner voice. And now, the warm-up. You held three letters for eighteen seconds, easily. Let's do it again. Same rules.",
+     "say": "So here's the picture. About four things, without tricks. More with chunks and your inner voice. And now, the warm-up. Most likely, you held three letters for eighteen seconds, easily. Let's do it again. Same rules.",
      "music": "stare"
     },
     {
@@ -406,11 +406,11 @@
     },
     {
      "id": "e9",
-     "say": "Then another team looked at the very first round on its own. Almost no forgetting, even after eighteen seconds. The forgetting came in later rounds. Time wasn't erasing the letters. Old letters were crowding out the new ones."
+     "say": "Then another team looked at the very first round on its own. Almost no forgetting, even after eighteen seconds. The forgetting came in later rounds. Time alone wasn't erasing the letters. Old letters were crowding out the new ones."
     },
     {
      "id": "e10",
-     "say": "That's why your first try worked. Your four places were empty. By the third round, they were full of old letters."
+     "say": "That's one reason your first try was easy. Nothing old was in the way. By the third round, old letters were competing with the new ones."
     },
     {
      "id": "e11",
@@ -419,7 +419,7 @@
     },
     {
      "id": "e12",
-     "say": "So this was a memory test. And it passed. Your mind holds about four things. Not seven. About four. The trick is what you put in each one.",
+     "say": "So that was the memory test. By one leading estimate, your mind holds about four things. Not seven. About four. The trick is what you put in each one.",
      "pause": 0.4
     }
    ]

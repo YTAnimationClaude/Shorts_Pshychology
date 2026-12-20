@@ -2,7 +2,7 @@
 // the warm-up recalled; lets2 R K T, count2 from 572; e3 stop + think; e4 R K T; lets3 F T K, count3 from 461;
 // e6 stop + think (silence); e7 F T K, old letters (K F R, R K T) crowd in, the R intrudes; e8 two researchers, recall
 // falls to about 1 in 10 at 18 s ("memories fade?"); e9 another team: round 1 has almost no forgetting, later rounds
-// drop; not time: crowding; e10 the four places empty at try 1, full of old letters by round 3; e11 brain training:
+// drop; not time alone: crowding; e10 nothing old at try 1, old letters in the way by round 3; e11 brain training:
 // better at the game, little evidence it spreads; SF 79 digits / letters ordinary; bigger chunks, same 4 places;
 // e12 the ending = frame 0 (four places, "Your mind holds about 4 things", the coral 9 tipping out).
 import { C, el, svg } from '/engine/js/core.js';
@@ -132,9 +132,9 @@ export default function build(ctx) {
   tl.to([clk, xx], { autoAlpha: 0, duration: 0.25 }, cue('e9:Old') - 0.3);
   const cr = keyPhrase(top, 'Old letters _crowd_ out new ones', { x: 960, y: 820, size: 88 });
   fx.in(tl, cr, cue('e9:crowding') - 0.25); fx.out(tl, cr, cue('e10') - 0.3);
-  const P1 = places(world, { cx: 960, cy: 470, s: 200, gap: 40 });
-  gsap.set(P1.root, { autoAlpha: 0 }); show(P1.root, cue('e9:Old') - 0.2, 0.3);
-  const oldL = ['K', 'F', 'R', 'T'].map((ch, i) => { const n = item(world, { t: ch, color: C.coral }, { x: P1.slots[i].x, y: 470, s: 160 }); gsap.set(n, { autoAlpha: 0 }); return n; });
+  // old letters as loose tiles (interference, not full slots); a new Q is knocked away
+  const oldPos = [[620, 420, -10], [820, 520, 8], [1100, 430, -6], [1300, 530, 12]];
+  const oldL = ['K', 'F', 'R', 'T'].map((ch, i) => { const [x, y, r] = oldPos[i]; const n = item(world, { t: ch, color: C.coral }, { x, y, s: 160 }); gsap.set(n, { autoAlpha: 0, rotation: r }); return n; });
   oldL.forEach((n, i) => fx.in(tl, n, cue('e9:Old') + i * 0.12, { dur: 0.3 }));
   const nw = item(world, { t: 'Q', color: C.sun }, { x: 960, y: 170, s: 150 }); gsap.set(nw, { autoAlpha: 0 });
   tl.to(nw, { autoAlpha: 1, duration: 0.2 }, cue('e9:new') - 0.3);
@@ -143,16 +143,28 @@ export default function build(ctx) {
   ctx.sfx('pop', cue('e9:new') + 0.25, { gain: 0.4 });
   oldL.forEach((n) => tl.to(n, { autoAlpha: 0, duration: 0.2 }, cue('e10') - 0.3));
 
-  // ------------------------------------------------------------ e10: empty at try 1; full by round 3
-  const t1 = chip(top, 'TRY 1: EMPTY', { x: 960, y: 760, size: 64, color: C.mint });
-  fx.in(tl, t1, cue('e10:empty') - 0.25); fx.out(tl, t1, cue('e10:By') - 0.3);
-  const ms = svgLayer(top); const ok = check(ms, 1460, 250, { s: 1.0 }); gsap.set(ok, { autoAlpha: 0 });
-  tl.set(ok, { autoAlpha: 1 }, cue('e10:worked') - 0.1); fx.draw(tl, ok, cue('e10:worked') - 0.1, 0.3); tl.to(ok, { autoAlpha: 0, duration: 0.2 }, cue('e10:By') - 0.3);
-  const full = ['K', 'F', 'R', 'T'].map((ch, i) => { const n = item(world, { t: ch, color: 'rgba(255,90,78,.75)' }, { x: P1.slots[i].x, y: 470, s: 160 }); gsap.set(n, { autoAlpha: 0 }); return n; });
-  full.forEach((n, i) => fx.in(tl, n, cue('e10:full') - 0.2 + i * 0.1, { dur: 0.3 }));
-  const r3c = chip(top, 'ROUND 3: FULL OF OLD LETTERS', { x: 960, y: 760, size: 60, color: C.coral });
-  fx.in(tl, r3c, cue('e10:third') - 0.15);
-  for (const n of [r3c, ...full]) fx.out(tl, n, cue('e11') - 0.3); hide(P1.root, cue('e11') - 0.3, 0.25);
+  // ------------------------------------------------------------ e10: try 1, nothing old in the way; round 3, old letters compete
+  const A1 = tileRow(world, ['KFR'], { cx: 960, y: 470, s: 170, gap: 26, fill: C.sun });
+  gsap.set(A1, { autoAlpha: 0 }); popTiles(ctx, A1, cue('e10') - 0.1, 0.06);
+  const t1 = chip(top, 'TRY 1: NOTHING OLD', { x: 960, y: 760, size: 64, color: C.mint });
+  fx.in(tl, t1, cue('e10:Nothing') - 0.2);
+  const ms = svgLayer(top); const ok = check(ms, 1420, 300, { s: 1.0 }); gsap.set(ok, { autoAlpha: 0 });
+  tl.set(ok, { autoAlpha: 1 }, cue('e10:easy') - 0.1); fx.draw(tl, ok, cue('e10:easy') - 0.1, 0.3);
+  for (const n of [t1, ok, ...A1]) tl.to(n, { autoAlpha: 0, duration: 0.2 }, cue('e10:By') - 0.3);
+  const A3 = tileRow(world, ['FTK'], { cx: 960, y: 470, s: 170, gap: 26, fill: C.sun });
+  gsap.set(A3, { autoAlpha: 0 }); popTiles(ctx, A3, cue('e10:third') - 0.2, 0.06);
+  const r3c = chip(top, 'ROUND 3: OLD LETTERS IN THE WAY', { x: 960, y: 800, size: 60, color: C.coral });
+  fx.in(tl, r3c, cue('e10:third') - 0.1);
+  const crowd = 'KFRRKT'.split('').map((ch, i) => {
+    const x = [470, 640, 1290, 1460, 380, 1540][i], y = [290, 630, 280, 630, 540, 500][i];
+    const n = el('div', 't-display abs', { left: '0px', top: '0px', width: '120px', height: '130px', lineHeight: '130px', textAlign: 'center', fontSize: '86px', color: C.paper, background: 'rgba(255,90,78,.45)', borderRadius: '20px' }, ch);
+    world.appendChild(n); gsap.set(n, { x: x - 60, y: y - 65, autoAlpha: 0, rotation: [-12, 9, 7, -10, 14, -8][i] });
+    tl.to(n, { autoAlpha: 1, duration: 0.25 }, cue('e10:competing') - 0.2 + i * 0.07);
+    tl.to(n, { x: `+=${(960 - x) * 0.08}`, duration: 0.9, ease: 'sine.inOut', yoyo: true, repeat: 1 }, cue('e10:competing') + 0.1);
+    return n;
+  });
+  ctx.sfx('shimmer', cue('e10:competing'), { gain: 0.3 });
+  for (const n of [r3c, ...A3, ...crowd]) fx.out(tl, n, cue('e11') - 0.3);
 
   // ------------------------------------------------------------ e11: brain training myth-check; SF; bigger chunks
   const q47 = keyPhrase(top, 'Train *4* into _7_?', { x: 960, y: 250, size: 120 });
@@ -188,13 +200,11 @@ export default function build(ctx) {
   const fhd = headline(top, 'Your mind holds\nabout *4* things', { x: 96 + 760, y: 265, size: 132, width: 1600, align: 'left' });
   fx.words(tl, fhd, cue('e12:mind') - 0.2, { stagger: 0.07 });
   const mt = tag(ui, 'Memory test'); gsap.set(mt, { autoAlpha: 0 }); show(mt, cue('e12') - 0.1, 0.3);
-  const ps = stamp(top, 'Passed', { x: 1600, y: 230, size: 110, color: C.mint, rotate: -8 });
-  fx.stamp(tl, ps, cue('e12:passed') - 0.1); ctx.sfx('thud', cue('e12:passed') + 0.05, { gain: 0.4 }); fx.out(tl, ps, cue('e12:Not') - 0.3);
   const n7 = stamp(top, 'Not 7', { x: 1600, y: 230, size: 110, color: C.coral, rotate: -8 });
   fx.stamp(tl, n7, cue('e12:Not') - 0.05); ctx.sfx('thud', cue('e12:Not') + 0.1, { gain: 0.45 });
   fx.pulse(tl, fhd.words[2], cue('e12:About#2') - 0.05, { scale: 1.25, dur: 0.4 });
   const lobe = Lobe(world, { x: 1650, y: 800, size: 200 }); lobe.idle(ctx, { amp: 5 }); lobe.look(-0.6, -0.9); lobe.lid(0.3);
-  fx.in(tl, lobe, cue('e12') - 0.1); lobe.blink(tl, cue('e12:passed')); lobe.lookTo(tl, cue('e12:trick') - 0.1, -0.9, 0.1);
+  fx.in(tl, lobe, cue('e12') - 0.1); lobe.blink(tl, cue('e12:estimate')); lobe.lookTo(tl, cue('e12:trick') - 0.1, -0.9, 0.1);
   ctx.onFrame((t) => gsap.set(extra, { rotation: 18 + Math.sin(t * 2.4) * 7 }));
   const ea = keyPhrase(top, 'What you put in *each* *one*', { x: 860, y: 905, size: 88 });
   fx.in(tl, ea, cue('e12:trick') - 0.2);

@@ -76,7 +76,7 @@ export default function build(ctx) {
   const ck = headline(top, '*Chunks*', { x: 960, y: 300, size: 200, width: 1200 });
   fx.in(tl, ck, cue('k5:chunks') - 0.2); ctx.sfx('ding', cue('k5:chunks'), { gain: 0.4 });
   const nc = label(top, 'NOT LETTERS OR DIGITS', { x: 960, y: 470, size: 60, color: C.cyan, weight: 800 });
-  fx.in(tl, nc, cue("k5:doesn't") - 0.15); fx.out(tl, nc, cue('k5:anything') - 0.3);
+  fx.in(tl, nc, cue('k5:counts') - 0.15); fx.out(tl, nc, cue('k5:anything') - 0.3);
   tl.to(ck, { y: '-=110', scale: 0.6, duration: 0.5, ease: 'power3.inOut' }, cue('k5:anything') - 0.3);
   const ex = [['A WORD', 'k5:word'], ['A DATE', 'k5:date'], ['A PHONE NUMBER', 'k5:phone']];
   const exN = [];

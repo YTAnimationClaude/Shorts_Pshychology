@@ -18,5 +18,5 @@ Lobe (the narrator) proves to the viewer that their short-term memory holds abou
 - No full-screen flashes anywhere.
 
 ## Every "you will see X" claim
-- Squares trial 1: the left square changes cyan → mint; trial 2: no change; trial 3: the top-right square changes coral → blue; trial 4: the bottom-right square changes blue → coral. Checked on stills.
+- Squares trial 1: the left square changes cyan → orange; trial 2: no change; trial 3: the top-right square changes coral → blue; trial 4: the bottom-right square changes blue → coral. Checked on stills.
 - The thumbnail (`chapters/thumb1.js`): "MEMORY TEST: ONLY 4 FIT" over the four filled places and a coral 9 tipping out; backed in the first 15 s (h1).

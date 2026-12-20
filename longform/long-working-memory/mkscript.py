@@ -13,7 +13,7 @@ ch = []
 
 # ---------------------------------------------------------------- 1. the claim, and the warm-up round (the open loop)
 ch.append({"id": "c1_warmup", "title": "A memory test", "lead": 0.35, "music": "intro", "beats": [
- S("h1", "This is a memory test. And here's the claim. Your mind can hold about four things at once. Not seven. About four. In the next ten minutes, you'll fill it up until it spills, and I'll prove it on your own brain."),
+ S("h1", "This is a memory test. And here's the claim. Your mind can hold about four things at once. Not seven. About four. In the next ten minutes, you'll fill it up until it spills, and you'll see the limit on your own brain."),
  S("w1", "Let's start with a warm-up. Three letters. Read them once.", music="stare"),
  H("lets1", 3.0),
  S("w2", "Now keep them in your head, and count backwards out loud, by threes, from three hundred and eighty-nine. Go.", tts="Now keep them in your head, and count backwards out loud, by threes, from three hundred and eighty-nine. Go."),
@@ -40,7 +40,7 @@ ch.append({"id": "c2_digits", "title": "How many digits?", "music": "stare", "be
  S("d7", "Most people find five easy, start to wobble around seven, and lose nine somewhere in the middle. For most adults, the edge falls somewhere around six to eight digits. If nine was easy for you, hold that thought. You may already be using a trick.", music="explain"),
  S("d8", "This isn't a score. The number moves with the kind of items, and with the tricks you use."),
  S("d9", "In nineteen fifty-six, the psychologist George Miller wrote a famous paper about this limit. He called it the magical number seven, plus or minus two. And seven stuck. It's in textbooks, and it's still the number most people know."),
- S("d10", "But seven isn't the size of your memory. Miller himself treated it as a rough figure, not a fixed limit. Seven is what you get when you cheat. And you just cheated twice, without noticing. Let me show you the first trick.", pause=0.3, music="calm"),
+ S("d10", "But seven isn't the size of your memory. Miller himself treated it as a rough figure, not a fixed limit. Seven is what you get when you cheat. And you probably cheated twice, without noticing. Let me show you the first trick.", pause=0.3, music="calm"),
 ]})
 
 # ---------------------------------------------------------------- 3. test 2: chunking, and the runner who reached about 80 digits
@@ -51,7 +51,7 @@ ch.append({"id": "c3_chunks", "title": "Twelve letters, four things", "music": "
  S("k3", "Most people lose the end, or the middle. Now, the same twelve letters, in the same order. Just spaced differently.", music="explain"),
  H("ltr2", 4.0),
  S("k4", "F B I, D N A, U S A, C I A. Easy, right? Same letters. But now they're four things, not twelve.", tts="F, B, I. D, N, A. U, S, A. C, I, A. Easy, right? Same letters. But now they're four things, not twelve."),
- S("k5", "Psychologists call these chunks. Your memory doesn't count letters or digits. It counts chunks. And anything you already know can become one. A word. A date. A phone number you've dialed a hundred times."),
+ S("k5", "Psychologists call these chunks. By this account, your memory counts chunks, not letters or digits. And anything you already know can become one. A word. A date. A phone number you've dialed a hundred times."),
  S("k6", "If seven digits felt fine, you probably did this without trying. Seven two nine became one rhythm, five one eight another."),
  S("k7", "Now, how far can it go? In one study, a student known as S F practiced digit span for about an hour, a few times a week. He was a keen runner. And he started hearing digits as running times. Three, four, nine, two? Three minutes, forty-nine point two seconds. Close to a world record for the mile.", tts="Now, how far can it go? In one study, a student known as S. F. practiced digit span for about an hour, a few times a week. He was a keen runner. And he started hearing digits as running times. Three, four, nine, two? Three minutes, forty-nine point two seconds. Close to a world record for the mile.", music="calm"),
  S("k8", "After more than two hundred and thirty hours of practice, his span went from seven digits to seventy-nine.", tts="After more than two hundred and thirty hours of practice, his span went from seven digits to seventy-nine."),
@@ -92,13 +92,13 @@ ch.append({"id": "c5_voice", "title": "Your inner voice", "music": "stare", "bea
  S("v8", "Let's jam the loop. Six more letters. This time, while they're on screen, say the word the, out loud, over and over. The, the, the. Don't stop until I say go.", music="stare"),
  H("th6", 5.0),
  S("v9", "Go. What were they?", pause=3.0),
- S("v10", "H, M, X, L, S, J. For most people, that one fell apart. In experiments like this, saying something irrelevant out loud cuts how much people can hold. If yours survived, you may have pictured the letters instead. That's a different store, and it's small too.", tts="Aitch, em, ex, el, ess, jay. For most people, that one fell apart. In experiments like this, saying something irrelevant out loud cuts how much people can hold. If yours survived, you may have pictured the letters instead. That's a different store, and it's small too.", music="explain"),
- S("v11", "The loop also explains a strange result. In one classic study, people remembered more short words than long ones, from lists of the same size. Long words take longer to say, so fewer of them fit in the loop.", pause=0.3, music="calm"),
+ S("v10", "H, M, X, L, S, J. For many people, that one was much harder. In experiments like this, saying something irrelevant out loud cuts how much people can hold. If yours survived, you may have pictured the letters instead. That's a different store, and it's small too.", tts="Aitch, em, ex, el, ess, jay. For many people, that one was much harder. In experiments like this, saying something irrelevant out loud cuts how much people can hold. If yours survived, you may have pictured the letters instead. That's a different store, and it's small too.", music="explain"),
+ S("v11", "The loop also explains a strange result. In one classic study, people remembered more short words than long ones, from lists of the same size. Long words take longer to say, and in the loop model, that means fewer of them fit.", pause=0.3, music="calm"),
 ]})
 
 # ---------------------------------------------------------------- 6. the warm-up again: interference, the myth-check, the ending (open loop paid off)
 ch.append({"id": "c6_crowd", "title": "The warm-up, again", "tail": 1.3, "music": "explain", "beats": [
- S("e1", "So here's the picture. About four things, without tricks. More with chunks and your inner voice. And now, the warm-up. You held three letters for eighteen seconds, easily. Let's do it again. Same rules.", music="stare"),
+ S("e1", "So here's the picture. About four things, without tricks. More with chunks and your inner voice. And now, the warm-up. Most likely, you held three letters for eighteen seconds, easily. Let's do it again. Same rules.", music="stare"),
  H("lets2", 3.0),
  S("e2", "Count backwards by threes, out loud, from five hundred and seventy-two. Go.", tts="Count backwards by threes, out loud, from five hundred and seventy-two. Go."),
  H("count2", 18.0),
@@ -110,10 +110,10 @@ ch.append({"id": "c6_crowd", "title": "The warm-up, again", "tail": 1.3, "music"
  S("e6", "Stop. The letters?", pause=2.6, music="silence"),
  S("e7", "F, T, K. Harder this time? For many people, the letters from earlier rounds get in the way. You might even have said an R from before.", tts="Eff, tee, kay. Harder this time? For many people, the letters from earlier rounds get in the way. You might even have said an are from before.", music="finale"),
  S("e8", "In nineteen fifty-nine, two researchers ran this exact kind of task, round after round. After eighteen seconds of counting, people recalled the letters only about one time in ten. It looked like memories simply fade in seconds."),
- S("e9", "Then another team looked at the very first round on its own. Almost no forgetting, even after eighteen seconds. The forgetting came in later rounds. Time wasn't erasing the letters. Old letters were crowding out the new ones."),
- S("e10", "That's why your first try worked. Your four places were empty. By the third round, they were full of old letters."),
+ S("e9", "Then another team looked at the very first round on its own. Almost no forgetting, even after eighteen seconds. The forgetting came in later rounds. Time alone wasn't erasing the letters. Old letters were crowding out the new ones."),
+ S("e10", "That's one reason your first try was easy. Nothing old was in the way. By the third round, old letters were competing with the new ones."),
  S("e11", "And can you train four into seven? Brain training games mostly make you better at the games. A large review found little evidence that it spreads to everyday thinking. Even S F, with seventy-nine digits, had an ordinary span for letters. What grows is the size of the chunks, not the number of places.", tts="And can you train four into seven? Brain training games mostly make you better at the games. A large review found little evidence that it spreads to everyday thinking. Even S. F., with seventy-nine digits, had an ordinary span for letters. What grows is the size of the chunks, not the number of places."),
- S("e12", "So this was a memory test. And it passed. Your mind holds about four things. Not seven. About four. The trick is what you put in each one.", pause=0.4),
+ S("e12", "So that was the memory test. By one leading estimate, your mind holds about four things. Not seven. About four. The trick is what you put in each one.", pause=0.4),
 ]})
 
 json.dump({"slug": "long-working-memory", "voice": {"speed": 0.9, "gap": 0.34}, "chapters": ch}, open(Path(__file__).parent / "script.json", "w"), indent=1)
