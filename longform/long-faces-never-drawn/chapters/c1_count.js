@@ -81,7 +81,7 @@ export default function build(ctx) {
   const lPar = label(ui, 'seeing faces in things', { x: 1420, y: 285, size: 50, color: C.cyan }); fx.in(tl, lPar, cue('h5:Pareidolia') + 0.25);
   lobe.surprise(tl, cue('h5:Pareidolia'), 0.6);
   fx.out(tl, hPar, cue('h5:glitch') - 0.1); fx.out(tl, lPar, cue('h5:glitch') - 0.1);
-  const kpGl = keyPhrase(ui, 'Not a *glitch*', { x: 1420, y: 900, size: 76 }); fx.in(tl, kpGl, cue('h5:glitch') - 0.2); fx.out(tl, kpGl, cue('h5:detector') - 0.35);
+  const kpGl = keyPhrase(ui, 'Not a *glitch*', { x: 1420, y: 900, size: 76 }); fx.in(tl, kpGl, cue('h5:glitch') - 0.2); fx.out(tl, kpGl, cue('h5:detector') - 0.5);
   const kpDet = keyPhrase(ui, 'Your *face* *detector*', { x: 1420, y: 900, size: 76 }); fx.in(tl, kpDet, cue('h5:detector') - 0.2);
   fx.out(tl, kpDet, cue('h5:next') - 0.1);
   lobe.lookTo(tl, cue('h5:next'), 0, -0.4);

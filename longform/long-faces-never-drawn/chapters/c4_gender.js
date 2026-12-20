@@ -37,8 +37,8 @@ export default function build(ctx) {
   const G2 = cue('g2');
   const grid = el('div', 'abs', { left: 0, top: 0, width: '1920px', height: '1080px' }); world.appendChild(grid);
   const cells = SIX.map(([k, o], i) => { const n = thing(grid, k, 560 + (i % 3) * 400, 320 + Math.floor(i / 3) * 330, 250, o); fx.in(tl, n, G2 + 0.05 + i * 0.06, { dur: 0.3 }); return n; });
-  const kpHow = keyPhrase(ui, 'How many *men*?', { x: 960, y: 900 }); fx.in(tl, kpHow, G2 + 0.1); fx.out(tl, kpHow, cue('g2:most') - 0.2);
-  const kpMost = keyPhrase(ui, 'Most say *man*', { x: 960, y: 900 }); fx.in(tl, kpMost, cue('g2:most') - 0.1); fx.out(tl, kpMost, cue('g2:nothing') - 0.2);
+  const kpHow = keyPhrase(ui, 'How many *men*?', { x: 960, y: 900 }); fx.in(tl, kpHow, G2 + 0.1); fx.out(tl, kpHow, cue('g2:most') - 0.45);
+  const kpMost = keyPhrase(ui, 'Most say *man*', { x: 960, y: 900 }); fx.in(tl, kpMost, cue('g2:most') - 0.1); fx.out(tl, kpMost, cue('g2:nothing') - 0.55);
   fx.pulse(tl, cells[0], cue('g2:tap') - 0.15);
   const kpTap = keyPhrase(ui, 'Nothing male about a *tap*', { x: 960, y: 900, size: 76 }); fx.in(tl, kpTap, cue('g2:nothing') - 0.1);
   tl.to(grid, { autoAlpha: 0, duration: 0.3 }, cue('g3') - 0.1); fx.out(tl, kpTap, cue('g3') - 0.1);
@@ -61,7 +61,7 @@ export default function build(ctx) {
 
   // ---------------------------------------------------------------- g4: not the objects, not who was looking
   const G4 = cue('g4');
-  const kpNo = keyPhrase(ui, 'Not the *objects*', { x: 960, y: 900 }); fx.in(tl, kpNo, G4 + 0.1); fx.out(tl, kpNo, cue('g4:looking') - 0.3);
+  const kpNo = keyPhrase(ui, 'Not the *objects*', { x: 960, y: 900 }); fx.in(tl, kpNo, G4 + 0.1); fx.out(tl, kpNo, cue('g4:looking') - 0.5);
   const kpWho = keyPhrase(ui, 'Not *who* looked', { x: 960, y: 900 }); fx.in(tl, kpWho, cue('g4:looking') - 0.2); fx.out(tl, kpWho, cue('g5') - 0.1);
   const plainA = thing(world, 'toaster', 560, 360, 300, { plain: true }); fx.in(tl, plainA, cue('g4:pictures') - 0.2);
   const lNoFace = label(ui, 'NO FACE', { x: 560, y: 560, size: 52, color: C.cyan, cls: 't-mono' }); fx.in(tl, lNoFace, cue('g4:no') - 0.1);
@@ -82,7 +82,7 @@ export default function build(ctx) {
   const G5b = cue('g5b');
   const grid2 = el('div', 'abs', { left: 0, top: 0, width: '1920px', height: '1080px' }); world.appendChild(grid2);
   SIX.forEach(([k, o], i) => { const n = thing(grid2, k, 560 + (i % 3) * 400, 320 + Math.floor(i / 3) * 330, 250, o); fx.in(tl, n, G5b + 0.05 + i * 0.05, { dur: 0.3 }); });
-  const kpTry = keyPhrase(ui, 'Try: *woman*', { x: 960, y: 900 }); fx.in(tl, kpTry, cue('g5b:woman') - 0.15); fx.out(tl, kpTry, cue('g5b:effort') - 0.3);
+  const kpTry = keyPhrase(ui, 'Try: *woman*', { x: 960, y: 900 }); fx.in(tl, kpTry, cue('g5b:woman') - 0.15); fx.out(tl, kpTry, cue('g5b:effort') - 0.45);
   const kpEff = keyPhrase(ui, 'Takes *effort*', { x: 960, y: 900 }); fx.in(tl, kpEff, cue('g5b:effort') - 0.15);
   tl.to(grid2, { autoAlpha: 0, duration: 0.3 }, cue('g6') - 0.1); fx.out(tl, kpEff, cue('g6') - 0.1);
 

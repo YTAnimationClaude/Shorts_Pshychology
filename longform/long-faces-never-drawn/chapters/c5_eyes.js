@@ -45,7 +45,7 @@ export default function build(ctx) {
   tl.to(pzA, { scaleX: 0.5, duration: 0.8, ease: 'power2.inOut' }, cue('e6:squeezed') - 0.5);
   tl.to(pzA, { scaleX: 1, duration: 0.6, ease: 'power2.inOut' }, cue('e6:straight') - 0.5);
   const lFlat = label(ui, "A FLAT PICTURE DOESN'T TURN", { x: 960, y: 120, size: 56, color: C.cyan, cls: 't-mono' }); fx.in(tl, lFlat, cue('e6:flat') - 0.1);
-  fx.out(tl, lFlat, cue('e6:squeezed') - 0.4);
+  fx.out(tl, lFlat, cue('e6:squeezed') - 0.6);
   const lSq = label(ui, 'SEEN FROM THE SIDE: SQUEEZED', { x: 960, y: 120, size: 56, color: C.cyan, cls: 't-mono' }); fx.in(tl, lSq, cue('e6:squeezed') - 0.3); fx.out(tl, lSq, cue('e6:straight') - 0.3);
   // three viewers, a sun arrow to each
   const vx = [460, 960, 1460], viewers = vx.map((x) => figure(world, { x, y: 850, size: 170, color: '#C9C2B4' }));
@@ -87,7 +87,7 @@ export default function build(ctx) {
   tl.to(cone, { opacity: 0.55, duration: 0.3 }, cue('e8:five') - 0.3);
   const l5 = label(ui, 'WITHIN ABOUT 5\u00b0', { x: PX - dx5 - 280, y: 560, size: 52, color: C.sun, cls: 't-display' }); fx.in(tl, l5, cue('e8:five') - 0.1);
   const kpR = keyPhrase(ui, 'The effect is *real*', { x: 520, y: 740, size: 64 });
-  fx.in(tl, kpR, cue('e8:real') - 0.15); fx.out(tl, kpR, cue('e8:painting') - 0.3);
+  fx.in(tl, kpR, cue('e8:real') - 0.15); fx.out(tl, kpR, cue('e8:painting') - 0.5);
   const kpW = keyPhrase(ui, 'Not the *Mona* *Lisa*', { x: 520, y: 740, size: 64 });
   fx.in(tl, kpW, cue('e8:painting') - 0.15);
   for (const n of [paint, lPaint, you, lYou, gaze, l15, cone, l5, kpW]) fx.out(tl, n, cue('e9') - 0.1);

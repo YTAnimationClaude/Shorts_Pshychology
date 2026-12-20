@@ -20,7 +20,7 @@ export default function build(ctx) {
   const tg = tag(ui, 'Test: your room'); fx.fadeIn(tl, tg, 0.2, 0.3); fx.fadeOut(tl, tg, cue('k1') - 0.2, 0.25);
   const lobe = noMouth(Lobe(world, { x: 960, y: 470, size: 300 })); lobe.idle(ctx); fx.in(tl, lobe, 0.3);
   lobe.lookTo(tl, cue('r1:away') - 0.1, -0.9, 0); lobe.lookTo(tl, cue('r1:room') - 0.1, 0.9, -0.2);
-  const kpA = keyPhrase(ui, 'Look *around* you', { x: 960, y: 880, size: 80 }); fx.in(tl, kpA, cue('r1:Look') - 0.15); fx.out(tl, kpA, cue('r1:Find') - 0.2);
+  const kpA = keyPhrase(ui, 'Look *around* you', { x: 960, y: 880, size: 80 }); fx.in(tl, kpA, cue('r1:Look') - 0.15); fx.out(tl, kpA, cue('r1:Find') - 0.4);
   const kpF = keyPhrase(ui, 'Find *one* face', { x: 960, y: 880, size: 80 }); fx.in(tl, kpF, cue('r1:Find') - 0.1);
   const R0 = cue('r1:seconds'), RE = ctx.beat('w7').e;
   const ring = thinkRing(ui, { x: 960, y: 180, r: 70 }); fx.in(tl, ring, R0 - 0.2); ring.run(tl, R0, RE - R0);
@@ -79,7 +79,7 @@ export default function build(ctx) {
 
   // ---------------------------------------------------------------- k6: the detector
   const kd = [['FAST', 'k6:Fast'], ['SURE OF ITSELF', 'k6:sure'], ['HAPPY TO BE WRONG', 'k6:happy']].map(([t, c], i) => { const n = label(ui, t, { x: 1420, y: 300 + i * 130, size: 72, color: i === 2 ? C.sun : C.paper, cls: 't-display' }); fx.in(tl, n, cue(c) - 0.15); return n; });
-  for (const n of kd) fx.out(tl, n, cue('k6:Better') - 0.2);
+  for (const n of kd) fx.out(tl, n, cue('k6:Better') - 0.4);
   const kpB = keyPhrase(ui, 'Better *safe*', { x: 1420, y: 520, size: 96 }); fx.in(tl, kpB, cue('k6:Better') - 0.1);
   lobe.squint(tl, cue('k6:wrong') - 0.1, 0.6);
   fx.out(tl, kpB, cue('k7') - 0.1); tl.to(lobe, { autoAlpha: 0, duration: 0.25 }, cue('k7') - 0.15);

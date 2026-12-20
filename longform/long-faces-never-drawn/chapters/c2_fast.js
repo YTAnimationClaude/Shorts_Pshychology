@@ -121,7 +121,7 @@ export default function build(ctx) {
   lobe.lookTo(tl, cue('f8:missing'), 0, -0.6);
   for (const n of [...cost, lCost, lCheap]) fx.out(tl, n, cue('f8:detector') - 0.25);
   const kpE = keyPhrase(ui, 'Fire *early*', { x: 1420, y: 900, size: 84 }); fx.in(tl, kpE, cue('f8:early') - 0.15);
-  fx.out(tl, kpE, cue('f8:wrong') - 0.3);
+  fx.out(tl, kpE, cue('f8:wrong') - 0.4);
   const kpS = keyPhrase(ui, 'Wrong, *but* *safe*', { x: 1420, y: 900, size: 76 }); fx.in(tl, kpS, cue('f8:wrong') - 0.1); fx.out(tl, kpS, cue('f9') - 0.1);
   lobe.blink(tl, cue('f8:fire') + 0.3); lobe.lookTo(tl, cue('f8:safe'), 0, 0);
 
