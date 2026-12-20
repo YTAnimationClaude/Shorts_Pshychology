@@ -9,8 +9,12 @@
 ## Description
 Faces in objects: count every face you see in a wall socket, a car, a house and a pizza, read their moods, call them man or woman, and watch a pizza's eyes follow you around the room. Why your brain finds faces in things (pareidolia) faster than you can think, what most people get, and the Mona Lisa myth. One promise: this video never draws a single face. Keep count.
 
-CHAPTERS
-(from the final voice)
+0:00 Count the faces
+1:19 Faster than a thought
+3:02 What mood is it in?
+4:40 Man or woman?
+6:13 Eyes that follow you
+7:52 Every face you saw
 
 #psychology #brain #pareidolia
 
