@@ -1,0 +1,91 @@
+{
+  "slug": "faces-in-objects",
+  "topic": "Face pareidolia: faces in everyday objects, and most people see them as male",
+  "format": "try-it",
+  "title": "Your brain fakes faces all over your house",
+  "beats": [
+    {
+      "id": "hook",
+      "say": "Your brain fakes faces all over your house.",
+      "captions": "off",
+      "pause": 0.25
+    },
+    {
+      "id": "list",
+      "say": "A socket. A house. A car. A sink.",
+      "pause": 0.15
+    },
+    {
+      "id": "stare",
+      "say": "Every one of them is looking at you.",
+      "pause": 0.1
+    },
+    {
+      "id": "mood",
+      "say": "That one even looks shocked.",
+      "pause": 0.3
+    },
+    {
+      "id": "ask",
+      "say": "Now pick fast. Man or woman?",
+      "captions": "quiet"
+    },
+    {
+      "id": "pick",
+      "hold": 1.6
+    },
+    {
+      "id": "reveal",
+      "say": "Most people say man.",
+      "captions": "off",
+      "pause": 0.2
+    },
+    {
+      "id": "nocue",
+      "say": "No hair. No jaw. Still a man.",
+      "emph": [
+        "man"
+      ],
+      "pause": 0.2
+    },
+    {
+      "id": "study",
+      "say": "In one study of thousands of people, object faces were seen as male far more than female.",
+      "pause": 0.3
+    },
+    {
+      "id": "name",
+      "say": "It's called face pareidolia.",
+      "captions": "off",
+      "pause": 0.3
+    },
+    {
+      "id": "detect",
+      "say": "Your brain runs a face detector that fires on anything with two eyes and a mouth.",
+      "pause": 0.2
+    },
+    {
+      "id": "idea",
+      "say": "One leading idea: missing a real face costs more than seeing a fake one.",
+      "pause": 0.2
+    },
+    {
+      "id": "male",
+      "say": "And when there are no clues, it seems to guess male.",
+      "emph": [
+        "male"
+      ],
+      "pause": 0.3
+    },
+    {
+      "id": "line",
+      "say": "Nothing in your house is watching you. Your brain drew every face.",
+      "captions": "off",
+      "pause": 0.25
+    },
+    {
+      "id": "loop",
+      "say": "Look around."
+    }
+  ]
+}
