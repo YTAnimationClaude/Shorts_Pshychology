@@ -1,0 +1,127 @@
+{
+ "transcript": {
+  "script_words": 1367,
+  "heard_words": 1360,
+  "match": 0.985,
+  "diffs": [
+   {
+    "script": "a a",
+    "heard": "uh uh",
+    "context": "word twice the the"
+   },
+   {
+    "script": "fifty one",
+    "heard": "51",
+    "context": "one eye tracking study"
+   },
+   {
+    "script": "ten",
+    "heard": "10",
+    "context": "there in the next"
+   },
+   {
+    "script": "twenty",
+    "heard": "20",
+    "context": "single one you have"
+   },
+   {
+    "script": "thirty three",
+    "heard": "33",
+    "context": "you get there are"
+   },
+   {
+    "script": "nineteen seventies",
+    "heard": "1970s",
+    "context": "letter effect in the"
+   },
+   {
+    "script": "readers'",
+    "heard": "readers",
+    "context": "letters in one study"
+   },
+   {
+    "script": "the",
+    "heard": "th",
+    "context": "eyes skipped over a"
+   },
+   {
+    "script": "two thousand three",
+    "heard": "2003",
+    "context": "spread by email in"
+   },
+   {
+    "script": "rayner",
+    "heard": "raynor",
+    "context": "the reading scientist keith"
+   },
+   {
+    "script": "readers'",
+    "heard": "readers",
+    "context": "and his colleagues tracked"
+   },
+   {
+    "script": "nineteen seventies",
+    "heard": "1970s",
+    "context": "feels clear in the"
+   },
+   {
+    "script": "rayner",
+    "heard": "raynor",
+    "context": "george mcconkie and keith"
+   },
+   {
+    "script": "fifteen",
+    "heard": "15",
+    "context": "reader really uses about"
+   },
+   {
+    "script": "twenty sixteen",
+    "heard": "2016",
+    "context": "something like that in"
+   },
+   {
+    "script": "lyn",
+    "heard": "lynn",
+    "context": "classic eye tracking study"
+   }
+  ]
+ },
+ "file": {
+  "path": "/home/user/Shorts_Pshychology/longform/long-reading-blindness/out/long-reading-blindness.mp4",
+  "size_mb": 139.4,
+  "duration": 562.133333,
+  "streams": [
+   {
+    "codec_name": "h264",
+    "width": 1920,
+    "height": 1080,
+    "pix_fmt": "yuv420p",
+    "color_range": "tv",
+    "color_space": "bt709",
+    "r_frame_rate": "60/1"
+   },
+   {
+    "codec_name": "aac",
+    "sample_rate": "48000",
+    "channels": 2,
+    "r_frame_rate": "0/0"
+   }
+  ]
+ },
+ "loudness": {
+  "lufs": -14.04,
+  "true_peak": -1.04,
+  "lra": 4.8
+ },
+ "flash": {
+  "frames": 33728,
+  "fps": 60.0,
+  "large_luminance_transitions": 1,
+  "max_opposing_changes_in_1s": 0,
+  "at": 0.0,
+  "pass": true,
+  "transition_times": [
+   126.82
+  ]
+ }
+}

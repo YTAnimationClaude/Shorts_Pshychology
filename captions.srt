@@ -1,0 +1,596 @@
+1
+00:00:00,350 --> 00:00:03,495
+Can you read these? Read all three out loud.
+
+2
+00:00:03,785 --> 00:00:04,195
+Go.
+
+3
+00:00:08,475 --> 00:00:11,705
+Paris in the spring. Once in a lifetime.
+
+4
+00:00:11,725 --> 00:00:15,425
+A bird in the hand. Now read them again,
+
+5
+00:00:15,445 --> 00:00:18,115
+slowly, one word at a time.
+
+6
+00:00:21,830 --> 00:00:26,200
+Every sign says one word twice. The the.
+
+7
+00:00:26,550 --> 00:00:32,990
+A a. The the. Nothing was hidden. The extra word sits right there,
+
+8
+00:00:33,010 --> 00:00:36,940
+at the start of a line, and many people read straight past it.
+
+9
+00:00:37,250 --> 00:00:39,520
+So here's a test that runs in the background.
+
+10
+00:00:39,950 --> 00:00:43,490
+Over the next few minutes, the words on screen will hide six more
+
+11
+00:00:43,510 --> 00:00:47,320
+mistakes. Five doubled words, and one missing word.
+
+12
+00:00:47,650 --> 00:00:51,140
+I won't point at them. Keep count. At the end of the video,
+
+13
+00:00:51,170 --> 00:00:52,520
+I'll show you every one.
+
+14
+00:00:53,050 --> 00:00:55,800
+This isn't a party trick that only works on signs.
+
+15
+00:00:56,290 --> 00:01:00,270
+In one eye-tracking study, fifty-one students read sentences and looked
+
+16
+00:01:00,290 --> 00:01:04,220
+for mistakes. When a small word like the was doubled,
+
+17
+00:01:04,290 --> 00:01:08,130
+they missed it about half the time. When a bigger word was doubled,
+
+18
+00:01:08,150 --> 00:01:11,330
+they usually caught it. And it wasn't just that their eyes skipped
+
+19
+00:01:11,350 --> 00:01:14,560
+it. Even when their eyes landed on both copies,
+
+20
+00:01:14,590 --> 00:01:15,880
+they often missed it.
+
+21
+00:01:16,055 --> 00:01:18,850
+Your brain doesn't read every word you look at.
+
+22
+00:01:19,040 --> 00:01:22,560
+It reads what it expects to be there. In the next ten minutes,
+
+23
+00:01:22,580 --> 00:01:24,650
+I'll prove it on you five more ways.
+
+24
+00:01:25,820 --> 00:01:29,865
+Test two. Count every letter T in this text.
+
+25
+00:01:30,455 --> 00:01:34,445
+Capital or small, every single one. You have twenty seconds.
+
+26
+00:01:34,735 --> 00:01:35,145
+Go.
+
+27
+00:01:55,450 --> 00:01:57,500
+Stop. How many did you get?
+
+28
+00:01:58,590 --> 00:02:02,220
+There are thirty-three. Many people come up short,
+
+29
+00:02:02,350 --> 00:02:05,780
+and the ones they miss tend to hide in one little word.
+
+30
+00:02:06,190 --> 00:02:06,660
+The.
+
+31
+00:02:06,970 --> 00:02:10,990
+It's called the missing-letter effect. In the nineteen seventies,
+
+32
+00:02:11,010 --> 00:02:15,190
+the psychologist Alice Healy had people circle every T in a page
+
+33
+00:02:15,210 --> 00:02:19,310
+of prose. They missed it in the word the more often than in other
+
+34
+00:02:19,330 --> 00:02:23,190
+words. And in a later test, the more common a word was,
+
+35
+00:02:23,210 --> 00:02:25,440
+the more often its letters slipped by.
+
+36
+00:02:25,830 --> 00:02:29,240
+Here's why. Your eyes don't glide along a line.
+
+37
+00:02:29,430 --> 00:02:32,270
+They jump, about seven to nine letters at a time,
+
+38
+00:02:32,290 --> 00:02:34,860
+and stop for about a quarter of a second.
+
+39
+00:02:35,390 --> 00:02:38,160
+Short, common words are often skipped completely.
+
+40
+00:02:38,610 --> 00:02:40,910
+Your brain picks them up from the corner of your eye,
+
+41
+00:02:40,930 --> 00:02:44,240
+before your eyes get there. One leading idea:
+
+42
+00:02:44,430 --> 00:02:48,180
+it grabs them as one familiar shape, not as letters.
+
+43
+00:02:48,660 --> 00:02:53,120
+In one study, readers' eyes skipped over a the about as often when
+
+44
+00:02:53,140 --> 00:02:55,930
+it made no sense in the sentence as when it did.
+
+45
+00:02:56,420 --> 00:02:59,770
+Your brain seems to see the shape of the and move on.
+
+46
+00:03:00,180 --> 00:03:04,080
+So your brain skims the little words. But surely it reads the big
+
+47
+00:03:04,100 --> 00:03:08,340
+ones letter by letter? Let's test that, with the most famous paragraph
+
+48
+00:03:08,360 --> 00:03:09,350
+on the internet.
+
+49
+00:03:10,480 --> 00:03:12,820
+Test three. Read this.
+
+50
+00:03:19,215 --> 00:03:22,425
+Most people can read that, and it feels almost easy.
+
+51
+00:03:23,055 --> 00:03:26,005
+When a version of this spread by email in two thousand three,
+
+52
+00:03:26,335 --> 00:03:30,075
+it said a study at Cambridge University had proved the order of letters
+
+53
+00:03:30,095 --> 00:03:31,165
+doesn't matter.
+
+54
+00:03:31,595 --> 00:03:32,865
+Now read this one.
+
+55
+00:03:38,165 --> 00:03:42,600
+Much harder. Same idea, but now the first letters moved.
+
+56
+00:03:43,170 --> 00:03:45,840
+And that's the first crack in the famous claim.
+
+57
+00:03:46,310 --> 00:03:49,180
+The second: there was no Cambridge study.
+
+58
+00:03:49,450 --> 00:03:51,710
+A researcher at Cambridge went looking for it,
+
+59
+00:03:51,730 --> 00:03:53,000
+and found nothing.
+
+60
+00:03:53,490 --> 00:03:56,610
+And the order does matter. In one study,
+
+61
+00:03:56,630 --> 00:04:00,090
+the reading scientist Keith Rayner and his colleagues tracked readers'
+
+62
+00:04:00,110 --> 00:04:04,330
+eyes on jumbled sentences. Jumbling the middle letters slowed reading
+
+63
+00:04:04,350 --> 00:04:07,150
+by about a tenth. Jumbling the last letters,
+
+64
+00:04:07,170 --> 00:04:10,050
+by about a quarter. Jumbling the first letters,
+
+65
+00:04:10,070 --> 00:04:11,700
+by more than a third.
+
+66
+00:04:12,250 --> 00:04:15,330
+So your brain doesn't read a word strictly letter by letter,
+
+67
+00:04:15,350 --> 00:04:19,140
+in order. It keeps a rough sense of which letters are there,
+
+68
+00:04:19,170 --> 00:04:21,840
+gives the first and last ones extra weight,
+
+69
+00:04:21,990 --> 00:04:24,040
+and lets the sentence fill in the rest.
+
+70
+00:04:24,510 --> 00:04:28,020
+Look how many short words in that paragraph weren't jumbled at all.
+
+71
+00:04:28,285 --> 00:04:31,795
+It's doing the work. It just hides the work from you.
+
+72
+00:04:31,865 --> 00:04:35,205
+And it's doing something even stranger with the spot your eyes are
+
+73
+00:04:35,225 --> 00:04:36,915
+pointing at, right now.
+
+74
+00:04:37,995 --> 00:04:42,695
+Test four. Look at the yellow dot. Keep your eyes right on it,
+
+75
+00:04:42,715 --> 00:04:44,065
+and don't move them.
+
+76
+00:04:47,315 --> 00:04:51,325
+Without moving your eyes, try to read the last word on the line.
+
+77
+00:04:55,650 --> 00:04:58,700
+Harder than you expected? For most people,
+
+78
+00:04:58,730 --> 00:05:01,840
+only a few letters on either side of the dot are sharp.
+
+79
+00:05:02,090 --> 00:05:05,960
+The rest is a blur of shapes. Yet when you read normally,
+
+80
+00:05:06,050 --> 00:05:07,760
+the whole line feels clear.
+
+81
+00:05:08,590 --> 00:05:12,150
+In the nineteen seventies, George McConkie and Keith Rayner tested
+
+82
+00:05:12,170 --> 00:05:16,150
+this with a clever trick. People read on a screen that tracked their
+
+83
+00:05:16,170 --> 00:05:20,310
+eyes. Only a small window of text around where they were looking was
+
+84
+00:05:20,330 --> 00:05:24,010
+real. Everything outside it was turned into junk letters,
+
+85
+00:05:24,030 --> 00:05:26,380
+and the window moved with every glance.
+
+86
+00:05:27,030 --> 00:05:29,840
+When the window was small, reading slowed down.
+
+87
+00:05:30,250 --> 00:05:34,480
+Make it wider and wider, and at some point it stops mattering.
+
+88
+00:05:34,810 --> 00:05:37,840
+That point shows how much a reader really uses:
+
+89
+00:05:38,190 --> 00:05:41,240
+about fifteen letters to the right of where the eyes land,
+
+90
+00:05:41,310 --> 00:05:43,220
+and only about four to the left.
+
+91
+00:05:43,605 --> 00:05:46,795
+It's lopsided because English runs left to right.
+
+92
+00:05:47,165 --> 00:05:49,975
+In readers of Hebrew, which runs right to left,
+
+93
+00:05:50,105 --> 00:05:54,185
+the window leans the other way. Your brain is always peeking ahead
+
+94
+00:05:54,205 --> 00:05:57,575
+at the next word. That's how it could skip the the.
+
+95
+00:05:57,765 --> 00:06:00,055
+It had already read it, in the preview.
+
+96
+00:06:00,565 --> 00:06:04,755
+Which raises a tempting idea. If you could stretch that window,
+
+97
+00:06:04,945 --> 00:06:07,195
+could you take in a whole page at a glance?
+
+98
+00:06:07,705 --> 00:06:10,695
+Some speed-reading courses promise something like that.
+
+99
+00:06:10,825 --> 00:06:15,035
+In twenty sixteen, a team of reading scientists reviewed the evidence.
+
+100
+00:06:15,505 --> 00:06:18,695
+You can go faster, but you understand less.
+
+101
+00:06:19,285 --> 00:06:22,925
+Doubling or tripling your speed and still understanding as much is
+
+102
+00:06:22,945 --> 00:06:26,955
+unlikely. What speed reading mostly trains is skimming.
+
+103
+00:06:27,485 --> 00:06:30,695
+And speed isn't the only place your brain cuts corners.
+
+104
+00:06:31,145 --> 00:06:34,725
+Sometimes it reads every single word and still gets the sentence
+
+105
+00:06:34,745 --> 00:06:35,295
+wrong.
+
+106
+00:06:36,345 --> 00:06:39,770
+Test five. Read this sentence, once.
+
+107
+00:06:43,275 --> 00:06:47,245
+Did it break? Many people read the old man as a person,
+
+108
+00:06:47,335 --> 00:06:50,665
+then hit the boat and stall. Read it this way.
+
+109
+00:06:51,035 --> 00:06:54,445
+The old, meaning old people, man the boat.
+
+110
+00:06:54,715 --> 00:06:55,685
+They crew it.
+
+111
+00:06:55,720 --> 00:06:56,845
+Try this one.
+
+112
+00:07:00,610 --> 00:07:04,420
+It means, the horse that was raced past the barn fell down.
+
+113
+00:07:04,990 --> 00:07:07,010
+These are called garden-path sentences,
+
+114
+00:07:07,030 --> 00:07:09,660
+because they lead you up the garden path.
+
+115
+00:07:10,070 --> 00:07:12,540
+Your brain doesn't wait for the end of a sentence.
+
+116
+00:07:12,710 --> 00:07:16,130
+It picks a meaning word by word, and when the sentence turns,
+
+117
+00:07:16,150 --> 00:07:17,600
+it has to back up.
+
+118
+00:07:17,870 --> 00:07:21,360
+You can watch it happen. In a classic eye-tracking study,
+
+119
+00:07:21,510 --> 00:07:25,220
+Lyn Frazier and Keith Rayner had people read sentences like these.
+
+120
+00:07:25,530 --> 00:07:27,780
+At the word where the first reading broke,
+
+121
+00:07:27,910 --> 00:07:31,420
+the eyes often jumped back to the part that had led them astray.
+
+122
+00:07:32,010 --> 00:07:34,880
+Last one. Read it, then answer the question.
+
+123
+00:07:40,260 --> 00:07:43,970
+If you said yes, you're with many readers in one study.
+
+124
+00:07:44,420 --> 00:07:47,550
+But read it again. Anna dressed herself.
+
+125
+00:07:48,040 --> 00:07:52,220
+The baby played in the crib. The sentence never says Anna dressed
+
+126
+00:07:52,240 --> 00:07:57,370
+the baby. With a comma after dressed, far fewer people made that mistake.
+
+127
+00:07:57,760 --> 00:08:01,120
+Your brain fixed the sentence, but kept a piece of its first,
+
+128
+00:08:01,140 --> 00:08:05,840
+wrong reading. The psychologist Fernanda Ferreira calls this good-enough
+
+129
+00:08:05,860 --> 00:08:09,520
+processing. Your brain builds a meaning that's good enough to move
+
+130
+00:08:09,540 --> 00:08:11,350
+on, not a perfect one.
+
+131
+00:08:11,760 --> 00:08:15,680
+Most of the time, good enough is great. It's what lets you read fast.
+
+132
+00:08:15,700 --> 00:08:19,330
+But it means some of what you read was never on the page.
+
+133
+00:08:20,510 --> 00:08:23,040
+Which brings me back to the test that's been running.
+
+134
+00:08:23,350 --> 00:08:27,620
+In the few minutes after the signs, the words on screen hid six mistakes.
+
+135
+00:08:28,090 --> 00:08:29,260
+How many did you find?
+
+136
+00:08:30,710 --> 00:08:35,580
+Here they are. One. The the, split across two lines.
+
+137
+00:08:35,910 --> 00:08:44,480
+Two. It it. Three. In in. Four. A a. Five, a missing word.
+
+138
+00:08:44,650 --> 00:08:48,160
+Your eyes jump across page. There should have been a the.
+
+139
+00:08:48,430 --> 00:08:50,500
+And six. Of of.
+
+140
+00:08:50,870 --> 00:08:54,160
+If you found all six, you read like a proofreader.
+
+141
+00:08:54,530 --> 00:08:58,710
+If you found fewer, or none, your brain did exactly what this whole
+
+142
+00:08:58,730 --> 00:09:01,780
+video is about. It read ahead of your eyes,
+
+143
+00:09:01,870 --> 00:09:03,890
+skipped the little words, filled the gaps,
+
+144
+00:09:03,910 --> 00:09:06,540
+and handed you a sentence that was good enough.
+
+145
+00:09:06,810 --> 00:09:08,140
+Not the one on the screen.
+
+146
+00:09:08,570 --> 00:09:12,310
+That's not a flaw. A brain that checked every letter would read at
+
+147
+00:09:12,330 --> 00:09:15,600
+a crawl. Yours bets on what's probably there,
+
+148
+00:09:15,670 --> 00:09:18,290
+and most of the time, it's right. Not always.
+
+149
+00:09:18,310 --> 00:09:20,800
+So. Can you read these?
+
