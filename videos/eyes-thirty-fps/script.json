@@ -1,0 +1,109 @@
+{
+  "slug": "eyes-thirty-fps",
+  "topic": "The myth that eyes can't see more than 30 frames a second, checked live with balls at 15, 30 and 60 updates a second",
+  "format": "myth-or-real",
+  "title": "Your eyes can't see past 30 frames a second.",
+  "beats": [
+    {
+      "id": "hook",
+      "say": "Your eyes can't see past 30 frames a second.",
+      "captions": "off",
+      "pause": 0.15
+    },
+    {
+      "id": "flag",
+      "say": "That's what gamers get told.",
+      "emph": [
+        "gamers"
+      ],
+      "pause": 0.05
+    },
+    {
+      "id": "guess",
+      "say": "Real or myth?",
+      "captions": "off",
+      "pause": 0.1
+    },
+    {
+      "id": "test",
+      "say": "Watch the three balls: 15, 30 and 60 frames a second.",
+      "captions": "quiet"
+    },
+    {
+      "id": "stare",
+      "hold": 2.2
+    },
+    {
+      "id": "same",
+      "say": "If your eyes stopped at 30, the bottom two would look the same.",
+      "emph": [
+        "same"
+      ],
+      "pause": 0.1
+    },
+    {
+      "id": "seen",
+      "say": "Most people see the 60 glide, while the 30 stutters.",
+      "emph": [
+        "glide",
+        "stutters"
+      ],
+      "pause": 0.2
+    },
+    {
+      "id": "verdict",
+      "say": "It's a myth.",
+      "captions": "off",
+      "pause": 0.25
+    },
+    {
+      "id": "noframes",
+      "say": "Your eyes don't take frames at all. They gather light nonstop.",
+      "emph": [
+        "frames",
+        "nonstop"
+      ],
+      "pause": 0.15
+    },
+    {
+      "id": "steady",
+      "say": "A plain light blinking 60 to 90 times a second looks steady.",
+      "emph": [
+        "steady"
+      ],
+      "pause": 0.1
+    },
+    {
+      "id": "edges",
+      "say": "But in one study, people still spotted flicker at 500 a second, on sharp edges.",
+      "emph": [
+        "500"
+      ],
+      "pause": 0.25
+    },
+    {
+      "id": "origin",
+      "say": "So where did 30 come from? Film and TV.",
+      "emph": [
+        "Film",
+        "TV"
+      ],
+      "pause": 0.1
+    },
+    {
+      "id": "enough",
+      "say": "24 and 30 were picked as just smooth enough to fool you.",
+      "emph": [
+        "enough"
+      ],
+      "pause": 0.15
+    },
+    {
+      "id": "loop",
+      "say": "That's a limit of the screen, not your eyes. And still, people say:",
+      "emph": [
+        "screen"
+      ]
+    }
+  ]
+}
