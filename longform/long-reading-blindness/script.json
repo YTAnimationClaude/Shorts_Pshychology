@@ -37,7 +37,7 @@
     },
     {
      "id": "h4",
-     "say": "So here's a test that runs in the background. Over the next two minutes, the words on screen will hide six more mistakes. Five doubled words, and one missing word. I won't point at them. Keep count. At the end of the video, I'll show you every one.",
+     "say": "So here's a test that runs in the background. Over the next few minutes, the words on screen will hide six more mistakes. Five doubled words, and one missing word. I won't point at them. Keep count. At the end of the video, I'll show you every one.",
      "pause": 0.4
     },
     {
@@ -286,13 +286,13 @@
    "beats": [
     {
      "id": "s1",
-     "say": "Which brings me back to the test that's been running. In the two minutes after the signs, the words on screen hid six mistakes. How many did you find?",
+     "say": "Which brings me back to the test that's been running. In the few minutes after the signs, the words on screen hid six mistakes. How many did you find?",
      "pause": 1.0,
      "music": "tension"
     },
     {
      "id": "s2",
-     "say": "Here they are. One. The the, split across two lines. Two. It it. Three. In in. Four. A a. Five. Of of. And six, a missing word. Your eyes jump across page. There should have been a the.",
+     "say": "Here they are. One. The the, split across two lines. Two. It it. Three. In in. Four. A a. Five, a missing word. Your eyes jump across page. There should have been a the. And six. Of of.",
      "music": "finale",
      "pause": 0.4
     },

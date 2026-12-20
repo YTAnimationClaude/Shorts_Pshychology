@@ -14,7 +14,7 @@ ch.append({"id": "c1_signs", "title": "Can you read this?", "lead": 0.35, "music
  S("h2", "Paris in the spring. Once in a lifetime. A bird in the hand. Now read them again, slowly, one word at a time.", pause=0.1),
  H("r2", 3.5),
  S("h3", "Every sign says one word twice. The the. A a. The the. Nothing was hidden. The extra word sits right there, at the start of a line, and most people read straight past it.", music="explain", pause=0.3),
- S("h4", "So here's a test that runs in the background. Over the next two minutes, the words on screen will hide six more mistakes. Five doubled words, and one missing word. I won't point at them. Keep count. At the end of the video, I'll show you every one.", pause=0.4),
+ S("h4", "So here's a test that runs in the background. Over the next few minutes, the words on screen will hide six more mistakes. Five doubled words, and one missing word. I won't point at them. Keep count. At the end of the video, I'll show you every one.", pause=0.4),
  S("h5", "This isn't a party trick that only works on signs. In one eye-tracking study, fifty-one students read sentences and looked for mistakes. When a small word like the was doubled, they missed it about half the time. When a bigger word was doubled, they usually caught it. And it wasn't just that their eyes skipped it. Even when their eyes landed on both copies, they often missed it.", pause=0.3),
  S("h6", "Your brain doesn't read every word you look at. It reads what it expects to be there. In the next ten minutes, I'll prove it on you five more ways.", music="calm"),
 ]})
@@ -77,8 +77,8 @@ ch.append({"id": "c5_garden", "title": "Sentences that trip you", "music": "expl
 
 # ---------------------------------------------------------------- 6. the six hidden mistakes, ending
 ch.append({"id": "c6_six", "title": "The six mistakes", "tail": 1.3, "music": "explain", "beats": [
- S("s1", "Which brings me back to the test that's been running. In the two minutes after the signs, the words on screen hid six mistakes. How many did you find?", pause=1.0, music="tension"),
- S("s2", "Here they are. One. The the, split across two lines. Two. It it. Three. In in. Four. A a. Five. Of of. And six, a missing word. Your eyes jump across page. There should have been a the.", music="finale", pause=0.4),
+ S("s1", "Which brings me back to the test that's been running. In the few minutes after the signs, the words on screen hid six mistakes. How many did you find?", pause=1.0, music="tension"),
+ S("s2", "Here they are. One. The the, split across two lines. Two. It it. Three. In in. Four. A a. Five, a missing word. Your eyes jump across page. There should have been a the. And six. Of of.", music="finale", pause=0.4),
  S("s3", "If you found all six, you read like a proofreader. If you found fewer, or none, your brain did exactly what this whole video is about. It read ahead of your eyes, skipped the little words, filled the gaps, and handed you a sentence that was good enough. Not the one on the screen.", pause=0.3),
  S("s4", "That's not a flaw. A brain that checked every letter would read at a crawl. Yours bets on what's probably there, and it's right almost all the time. Almost.", pause=0.4),
  S("s5", "So. Can you read these?"),
