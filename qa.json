@@ -1,0 +1,70 @@
+{
+ "transcript": {
+  "script_words": 1388,
+  "heard_words": 1380,
+  "match": 0.9928,
+  "diffs": [
+   {
+    "script": "two hundred and fifty six",
+    "heard": "256",
+    "context": "one study researchers showed"
+   },
+   {
+    "script": "three thousand eight hundred",
+    "heard": "3 800",
+    "context": "these to more than"
+   },
+   {
+    "script": "fifteen",
+    "heard": "15",
+    "context": "looking on average about"
+   },
+   {
+    "script": "line up",
+    "heard": "lineup",
+    "context": "the twelve in the"
+   },
+   {
+    "script": "every one",
+    "heard": "everyone",
+    "context": "drew none of them"
+   }
+  ]
+ },
+ "file": {
+  "path": "/home/user/Shorts_Pshychology/longform/long-faces-never-drawn/out/long-faces-never-drawn.mp4",
+  "size_mb": 147.7,
+  "duration": 562.916667,
+  "streams": [
+   {
+    "codec_name": "h264",
+    "width": 1920,
+    "height": 1080,
+    "pix_fmt": "yuv420p",
+    "color_range": "tv",
+    "color_space": "bt709",
+    "r_frame_rate": "60/1"
+   },
+   {
+    "codec_name": "aac",
+    "sample_rate": "48000",
+    "channels": 2,
+    "r_frame_rate": "0/0"
+   }
+  ]
+ },
+ "loudness": {
+  "lufs": -14.03,
+  "true_peak": -1.12,
+  "lra": 4.2
+ },
+ "flash": {
+  "frames": 33775,
+  "fps": 60.0,
+  "large_luminance_transitions": 0,
+  "max_opposing_changes_in_1s": 0,
+  "at": 0.0,
+  "pass": true,
+  "transition_times": []
+ }
+}
