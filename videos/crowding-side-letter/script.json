@@ -1,0 +1,21 @@
+{
+  "slug": "crowding-side-letter",
+  "topic": "Visual crowding: a letter you can read in side vision turns into a jumble when neighbors stand next to it",
+  "format": "try-it",
+  "length_test": "short",
+  "title": "Your brain will scramble this letter. Stare at the cross.",
+  "beats": [
+    { "id": "hook", "say": "Your brain will scramble this letter.", "captions": "off", "pause": 0.25 },
+    { "id": "look", "say": "Stare at the cross.", "captions": "quiet", "pause": 0.2 },
+    { "id": "lone", "say": "Don't move your eyes. You can still read that letter, right?", "captions": "quiet", "pause": 0.3 },
+    { "id": "hold1", "hold": 0.9 },
+    { "id": "now", "say": "Keep staring. Now read the middle letter.", "captions": "quiet", "pause": 0.2 },
+    { "id": "hold2", "hold": 2.2 },
+    { "id": "jumble", "say": "Just a jumble of lines?", "captions": "quiet", "pause": 0.4 },
+    { "id": "check", "say": "Now look right at it.", "captions": "quiet", "pause": 0.35 },
+    { "id": "same", "say": "Same letter. Same size. Same spot.", "captions": "off", "pause": 0.2 },
+    { "id": "name", "say": "It's called crowding.", "captions": "off", "pause": 0.15 },
+    { "id": "why", "say": "Off to the side, your brain merges everything in a wide patch, so close neighbors melt together.", "emph": ["merges", "melt"], "pause": 0.2 },
+    { "id": "line", "say": "That's why you can only read where you look.", "captions": "off" }
+  ]
+}
