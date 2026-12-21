@@ -302,17 +302,14 @@ export default function build(ctx) {
   const bassLine = svg('path', { d: '', fill: 'none', stroke: C.coral, 'stroke-width': 9, 'stroke-linecap': 'round' });
   phoneG.appendChild(bassLine);
   { let d = ''; for (let k = 0; k <= 40; k++) d += (k ? 'L' : 'M') + (420 + 240 * k / 40).toFixed(1) + ' ' + (1010 - 14 * Math.sin(2 * Math.PI * 1.5 * k / 40)).toFixed(1); bassLine.setAttribute('d', d); }
-  const bassL = label(L, 'BASS', { x: 540, y: 1075, size: 60, color: C.coral, cls: 't-display' });
-  gsap.set([phoneG, bassLine, bassL], { autoAlpha: 0 });
+  gsap.set([phoneG, bassLine], { autoAlpha: 0 });
   tl.fromTo(phoneG, { autoAlpha: 0, scale: 0.85, svgOrigin: '540 780' }, { autoAlpha: 1, scale: 1, duration: 0.4, ease: 'back.out(1.6)', immediateRender: false }, tBass - 0.05);
   ctx.sfx('pop', tBass, { gain: 0.5 });
   tl.to(bassLine, { autoAlpha: 1, duration: 0.2 }, cue('bass:bass') - 0.15);
-  fx.in(tl, bassL, cue('bass:bass') - 0.1);
   ctx.sfx('thud', cue('bass:bass') - 0.05, { gain: 0.8 });
 
   // ---------------------------------------------------------- phase 10: the line
   tl.to(phoneG, { scale: 0.8, duration: 0.35, ease: 'power3.inOut' }, tLine - 0.1);
-  fx.out(tl, bassL, tLine - 0.1);
   const h6 = headline(L, 'YOUR PHONE NEVER\nPLAYED THAT NOTE', { y: 330, size: 76 });
   const h7 = headline(L, 'YOUR BRAIN _DID_', { y: 1150, size: 100 });
   gsap.set([h6, h7], { autoAlpha: 0 });
