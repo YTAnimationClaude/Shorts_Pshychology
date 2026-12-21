@@ -39,7 +39,7 @@
     {
       "id": "test",
       "say": "Test yours. What letter was in the center?",
-      "captions": "quiet"
+      "captions": "off"
     },
     {
       "id": "recall",
