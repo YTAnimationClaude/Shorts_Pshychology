@@ -1,0 +1,22 @@
+{
+  "slug": "nostril-takes-turns",
+  "topic": "The nasal cycle: one nostril carries most of the airflow while the other rests, and they swap every few hours",
+  "format": "try-it",
+  "length_test": "short",
+  "title": "Your brain switched off half your nose. Close one nostril.",
+  "beats": [
+    { "id": "hook", "say": "Your brain switched off half your nose.", "captions": "off", "emph": ["half"], "pause": 0.2 },
+    { "id": "instr", "say": "Close one nostril.", "captions": "off", "pause": 0.1 },
+    { "id": "sniff", "say": "Sniff. Now the other side.", "captions": "off", "pause": 0.1 },
+    { "id": "feel", "hold": 1.6 },
+    { "id": "result", "say": "For most people, one side flows easier.", "emph": ["easier"], "pause": 0.2 },
+    { "id": "swell", "say": "Your nervous system swells the tissue inside one side,", "emph": ["swells"], "pause": 0.05 },
+    { "id": "shrink", "say": "and shrinks it on the other.", "emph": ["shrinks"], "pause": 0.15 },
+    { "id": "name", "say": "It's called the nasal cycle.", "captions": "off", "pause": 0.15 },
+    { "id": "swap", "say": "Every few hours, the sides swap.", "emph": ["swap"], "pause": 0.1 },
+    { "id": "rest", "say": "One leading idea: the blocked side gets to rest.", "emph": ["rest"], "pause": 0.15 },
+    { "id": "study", "say": "In one study, each nostril even smelled some scents differently.", "emph": ["differently"], "pause": 0.2 },
+    { "id": "line", "say": "You've breathed in shifts your whole life.", "captions": "off", "pause": 0.2 },
+    { "id": "loop", "say": "And right now," }
+  ]
+}
