@@ -1,0 +1,131 @@
+{
+  "slug": "photographic-memory-check",
+  "topic": "Photographic memory: can your brain snap a page like a camera?",
+  "format": "myth-or-real",
+  "title": "Your memory gets 2 seconds to photograph this. Memorize it.",
+  "beats": [
+    {
+      "id": "hook",
+      "say": "Your memory gets 2 seconds to photograph this.",
+      "captions": "off",
+      "pause": 0.1
+    },
+    {
+      "id": "go",
+      "say": "Memorize it.",
+      "captions": "off"
+    },
+    {
+      "id": "look",
+      "hold": 2.0
+    },
+    {
+      "id": "claim",
+      "say": "Some people say they read pages back like a photo.",
+      "emph": [
+        "photo"
+      ],
+      "pause": 0.1
+    },
+    {
+      "id": "guess",
+      "say": "Real or myth?",
+      "captions": "off"
+    },
+    {
+      "id": "think",
+      "hold": 0.9
+    },
+    {
+      "id": "test",
+      "say": "Test yours. What letter was in the center?",
+      "captions": "quiet"
+    },
+    {
+      "id": "recall",
+      "hold": 1.5
+    },
+    {
+      "id": "answer",
+      "say": "It was K.",
+      "captions": "off",
+      "pause": 0.1
+    },
+    {
+      "id": "readoff",
+      "say": "A photo in your head would just show it.",
+      "emph": [
+        "photo"
+      ],
+      "pause": 0.2
+    },
+    {
+      "id": "verdict",
+      "say": "It's a myth.",
+      "captions": "off",
+      "pause": 0.25
+    },
+    {
+      "id": "case",
+      "say": "The famous case was one woman, never tested again.",
+      "emph": [
+        "never"
+      ],
+      "pause": 0.1
+    },
+    {
+      "id": "kids",
+      "say": "Some kids briefly keep a vivid image after it's gone.",
+      "emph": [
+        "kids"
+      ],
+      "pause": 0.05
+    },
+    {
+      "id": "fuzzy",
+      "say": "But it fades, and it's too fuzzy to read from.",
+      "emph": [
+        "fades",
+        "fuzzy"
+      ],
+      "pause": 0.15
+    },
+    {
+      "id": "adults",
+      "say": "No adult has clearly passed a strict test.",
+      "emph": [
+        "adult"
+      ],
+      "pause": 0.2
+    },
+    {
+      "id": "champs",
+      "say": "Memory champions train it, with a route in their head.",
+      "emph": [
+        "train"
+      ],
+      "pause": 0.05
+    },
+    {
+      "id": "scans",
+      "say": "In one study, their brains looked ordinary.",
+      "emph": [
+        "ordinary"
+      ],
+      "pause": 0.2
+    },
+    {
+      "id": "real",
+      "say": "Your memory keeps the meaning, not the pixels.",
+      "captions": "off",
+      "pause": 0.3
+    },
+    {
+      "id": "loop",
+      "say": "So here's your second try.",
+      "emph": [
+        "second"
+      ]
+    }
+  ]
+}

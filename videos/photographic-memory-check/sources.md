@@ -1,0 +1,19 @@
+# Sources — "Your memory gets 2 seconds to photograph this."
+
+Format: myth-or-real, with a live test (the viewer memorizes a 5 × 5 page of letters for about 2 seconds, then is asked which letter was in the centre). Status of the claim: a myth. Photographic memory in the popular sense (reading a page back from a mental picture) has never been shown in an adult under controlled conditions. Eidetic imagery, a vivid image that lingers for a short while after a picture is removed, was reported in a small share of children (a few percent in most surveys); it fades and is not detailed or accurate enough to read from. The one famous adult case (Stromeyer and Psotka's subject, who was said to fuse two random-dot stereograms from memory) was never retested. Superior memorizers use learned strategies, chiefly the method of loci, and in one brain-imaging study their brains showed no structural difference from controls. Written from the channel's research notes (automatic flow, no web verification).
+
+| Claim (as worded in the script) | Source | DOI | Status | Checked |
+|---|---|---|---|---|
+| "Some people say they read pages back like a photo. Real or myth?" (the popular claim, stated as it is shared) | The popular claim; Haber, R. N. (1979). Twenty years of haunting eidetic imagery: Where's the ghost? *Behavioral and Brain Sciences*, 2(4), 583–594 (with commentary to 629). | 10.1017/S0140525X00064992 | myth | Written from the channel's research notes (automatic flow, no web verification). |
+| "Test yours. What letter was in the center? It was K. A photo in your head would just show it." (the live test: a 25-letter page seen for about 2 seconds; a true mental photograph would let the viewer read any letter back) | Demonstration drawn for this video; Haber (1979), as above (the reading-back test used for eidetic claims). | 10.1017/S0140525X00064992 | demonstration | as above |
+| "It's a myth. The famous case was one woman, never tested again." (Stromeyer and Psotka reported one adult who fused two random-dot stereograms seen at different times; she declined further testing and the result was never replicated) | Stromeyer, C. F., & Psotka, J. (1970). The detailed texture of eidetic images. *Nature*, 225, 346–349; Haber (1979), as above. | 10.1038/225346a0 | one case, never replicated | as above |
+| "Some kids briefly keep a vivid image after it's gone. But it fades, and it's too fuzzy to read from." (eidetic imagery is reported in a small share of children; the image lasts from seconds to a few minutes, fades in parts, and eidetic children recall details no better than other children) | Haber (1979), as above. | 10.1017/S0140525X00064992 | robust (review) | as above |
+| "No adult has clearly passed a strict test." (no adult claimant has passed a controlled test of reading back unfamiliar material from a mental image) | Haber (1979), as above. | 10.1017/S0140525X00064992 | robust (review) | as above |
+| "Memory champions train it, with a route in their head. In one study, their brains looked ordinary." (ten superior memorizers had normal cognitive ability and no structural brain differences from controls; nine of ten used the method of loci, placing items along an imagined route) | Maguire, E. A., Valentine, E. R., Wilding, J. M., & Kapur, N. (2003). Routes to remembering: The brains behind superior memory. *Nature Neuroscience*, 6(1), 90–95. | 10.1038/nn988 | one-study (the script says "in one study") | as above |
+| "Your memory keeps the meaning, not the pixels." (summary: memory stores what things mean and how they fit, rather than a picture-like copy, as the rows above show) | Haber (1979); Maguire et al. (2003), as above. | — | summary | as above |
+
+Notes
+
+- The page of letters only appears and disappears with a short fade; nothing flashes.
+- No advice about training memory, no health claims; the video only checks the claim.
+- All graphics were drawn for this video.
