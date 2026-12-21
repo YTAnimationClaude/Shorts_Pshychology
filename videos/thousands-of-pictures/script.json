@@ -1,0 +1,27 @@
+{
+  "slug": "thousands-of-pictures",
+  "topic": "Visual long-term memory: one glance at an object leaves a detailed memory",
+  "format": "try-it",
+  "title": "Your memory secretly saves everything you see. Watch these.",
+  "beats": [
+    { "id": "hook",   "say": "Your memory secretly saves everything you see.", "captions": "off", "pause": 0.1 },
+    { "id": "instr",  "say": "Watch these.", "captions": "off", "pause": 0.05 },
+    { "id": "stream", "hold": 4.6 },
+    { "id": "ask",    "say": "Which one did you see?", "captions": "quiet" },
+    { "id": "p1",     "hold": 1.3 },
+    { "id": "ask2",   "say": "And here?", "captions": "quiet" },
+    { "id": "p2",     "hold": 1.2 },
+    { "id": "ask3",   "say": "Last one.", "captions": "quiet" },
+    { "id": "p3",     "hold": 1.2 },
+    { "id": "reveal", "say": "Most people get all three right, without even trying.", "emph": ["three"], "pause": 0.1 },
+    { "id": "state",  "say": "Same objects. You still knew which version.", "captions": "off", "pause": 0.15 },
+    { "id": "study",  "say": "In one study, people saw 2,500 objects, once each, for three seconds.", "emph": ["2,500"] },
+    { "id": "hours",  "say": "Over five hours.", "pause": 0.1 },
+    { "id": "test",   "say": "Then they picked the old one, even beside the same object in a new state.", "emph": ["state"], "pause": 0.1 },
+    { "id": "result", "say": "They got about nine in ten right.", "emph": ["nine"], "pause": 0.2 },
+    { "id": "mech",   "say": "Your memory for pictures holds far more detail than it feels like.", "emph": ["detail"], "pause": 0.1 },
+    { "id": "recall", "say": "Recalling a picture is hard. Spotting it again is easy.", "emph": ["easy"], "pause": 0.2 },
+    { "id": "line",   "say": "You could never list them all.", "captions": "off", "pause": 0.1 },
+    { "id": "loop",   "say": "And still," }
+  ]
+}
