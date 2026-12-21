@@ -1,0 +1,45 @@
+{
+ "file": "videos/photographic-memory-check/out/final.mp4",
+ "width": 1080,
+ "height": 1920,
+ "fps": 60.0,
+ "duration": 45.23,
+ "size_mb": 17.5,
+ "vcodec": "h264",
+ "pix_fmt": "yuv420p",
+ "acodec": "aac",
+ "lufs": -14.0,
+ "true_peak_db": -1.5,
+ "transcript_match": 0.969,
+ "transcript_diffs": [
+  [
+   "2",
+   "two"
+  ],
+  [
+   "tested",
+   "test it"
+  ],
+  [
+   "route",
+   "root"
+  ]
+ ],
+ "contact_sheet": "videos/photographic-memory-check/out/qa-final.png",
+ "loop_seam_diff": 1.05,
+ "frames": 2714,
+ "frame_flashes_at": [],
+ "min_mean_luma": 27.1,
+ "dense_sheet": "videos/photographic-memory-check/out/qa-final-dense.png",
+ "audio_balance": {
+  "voice_db": -16.6,
+  "music_sfx_under_voice_db": -34.7,
+  "music_in_holds_db": -29.4,
+  "sfx_peak_db": -11.1
+ },
+ "overall_wpm": 162,
+ "errors": [],
+ "warnings": [
+  "check pronunciation of: [('2', 'two'), ('tested', 'test it'), ('route', 'root')] (script -> heard)"
+ ]
+}
