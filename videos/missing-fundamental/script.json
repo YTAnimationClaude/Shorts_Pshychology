@@ -1,0 +1,23 @@
+{
+  "slug": "missing-fundamental",
+  "topic": "Missing fundamental: your brain hears a low note that is not in the sound",
+  "format": "try-it",
+  "title": "Your brain fakes a note your phone can't play. Sound on.",
+  "beats": [
+    { "id": "hook", "say": "Your brain fakes a note your phone can't play.", "captions": "off", "pause": 0.2 },
+    { "id": "sound", "say": "Sound on. Hear this low note.", "captions": "quiet", "pause": 0.1 },
+    { "id": "listen", "hold": 2.2, "music": "off" },
+    { "id": "strip", "say": "Now I'll remove the lowest tones.", "captions": "quiet", "music": "off", "pause": 0.1 },
+    { "id": "stripped", "hold": 3.4, "music": "off" },
+    { "id": "gone", "say": "That low note isn't in the sound anymore.", "captions": "off", "pause": 0.2 },
+    { "id": "proof", "say": "This is the lowest tone left.", "pause": 1.05, "music": "off" },
+    { "id": "higher", "say": "Way higher than what you heard.", "emph": ["higher"], "pause": 0.2 },
+    { "id": "name", "say": "It's called the missing fundamental.", "captions": "off", "pause": 0.2 },
+    { "id": "stack", "say": "Every note is a stack of tones, evenly spaced.", "emph": ["evenly"], "pause": 0.1 },
+    { "id": "gap", "say": "And the gap between them is the low note.", "emph": ["gap"], "pause": 0.1 },
+    { "id": "brain", "say": "Your brain reads the gaps and fills in the missing note.", "emph": ["fills"], "pause": 0.15 },
+    { "id": "cells", "say": "Some monkey brain cells fire for that note even when it's gone.", "emph": ["fire"], "pause": 0.15 },
+    { "id": "bass", "say": "It's how a tiny phone speaker still sounds like it has bass.", "emph": ["bass"], "pause": 0.2 },
+    { "id": "line", "say": "Your phone never played that note. Your brain did.", "captions": "off", "pause": 0.3 }
+  ]
+}

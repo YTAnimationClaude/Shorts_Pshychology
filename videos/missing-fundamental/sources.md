@@ -1,0 +1,17 @@
+# Sources — Missing fundamental: your brain hears a low note that is not in the sound
+
+Format: try-it. Status of the effect: robust auditory demonstration, known for well over a century and reproduced in every hearing lab (B7-type demo: the viewer hears it for themselves). Written from what the automatic build knows (owner, 2026-12-05: no fact-checking in the automatic flow).
+
+| Claim (as worded in the script) | Source | DOI | Status | Checked |
+|---|---|---|---|---|
+| "Your brain fakes a note your phone can't play." / "Hear this low note." / "Now I'll remove the lowest tones." / "That low note isn't in the sound anymore." (a complex tone keeps its low pitch when its fundamental and lowest harmonics are removed: residue or virtual pitch) | Schouten, J. F. (1940). The residue and the mechanism of hearing. *Proceedings of the Koninklijke Nederlandse Akademie van Wetenschappen*, 43, 991–999; Oxenham, A. J. (2012). Pitch perception. *Journal of Neuroscience*, 32(39), 13335–13338. | 10.1523/JNEUROSCI.3815-12.2012 | robust | Automatic flow: written from the build's knowledge, not re-verified. |
+| "This is the lowest tone left." / "Way higher than what you heard." (the last tone plays harmonics 4 to 10 of 110 Hz; its lowest component, 440 Hz, is played alone as a pure tone, two octaves above the heard pitch) | Synthesis in `tools/sfx.py` (`harm`, `sine`). | — | by construction | Checked in the build: the spectrum of `harm(4)` has no energy at 110, 220 or 330 Hz. |
+| "It's called the missing fundamental." "Every note is a stack of tones, evenly spaced." "And the gap between them is the low note." "Your brain reads the gaps and fills in the missing note." (harmonics are integer multiples of the fundamental, so their spacing equals it; pitch is computed from the pattern of harmonics, one leading account) | Oxenham (2012), as above; Plack, C. J., & Oxenham, A. J. (2005). The psychophysics of pitch. In *Pitch: Neural Coding and Perception* (Springer Handbook of Auditory Research, vol. 24), 7–55. | 10.1007/0-387-28958-5_2 | robust (phenomenon); mechanism debated in detail (place vs timing codes) | Automatic flow: written from the build's knowledge, not re-verified. |
+| "Some monkey brain cells fire for that note even when it's gone." (pitch-selective neurons near the low-frequency border of primary auditory cortex in marmosets respond to missing-fundamental complexes as to the pure tone of the same pitch) | Bendor, D., & Wang, X. (2005). The neuronal representation of pitch in primate auditory cortex. *Nature*, 436, 1161–1165. | 10.1038/nature03867 | one-study (marmosets), widely cited | Automatic flow: written from the build's knowledge, not re-verified. |
+| "It's how a tiny phone speaker still sounds like it has bass." (small speakers barely reproduce frequencies below a few hundred hertz; the bass line is heard through the residue pitch of the higher harmonics, which "virtual bass" audio processing exploits) | Oxenham (2012), as above. | 10.1523/JNEUROSCI.3815-12.2012 | robust (general principle) | Automatic flow: written from the build's knowledge, not re-verified. |
+
+Notes
+
+- Every tone is synthesised for this video (`harm` and `sine` in `tools/sfx.py`): A2 = 110 Hz, harmonics 1–10 at equal level, Schroeder phases, 0.85 s notes; the stripped notes start at harmonic 2, 3 and 4. Nothing licensed.
+- The music bed is switched off while the tones play (`"music": "off"` on those beats) so no other pitch competes with them.
+- No flicker: nothing flashes.

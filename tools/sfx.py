@@ -2,7 +2,7 @@
 is nothing to license and nothing for Content ID to claim.
 
 SFX names usable from scene.js via ctx.sfx(name, at, {gain, pan, pitch}):
-  pop  tick  whoosh  swish  rise  thud  brake  ding  drop  wipe  shimmer  crunch  shepard
+  pop  tick  whoosh  swish  rise  thud  brake  ding  drop  wipe  shimmer  crunch  shepard  harm  sine
 `pitch` is in semitones. All functions return stereo float32 arrays at 48 kHz.
 """
 import numpy as np
@@ -112,10 +112,25 @@ def shepard(pitch=0, rng=None):
     return x * _env(len(t), 0.012, 0.07) * (1 - 0.35 * t / d)
 
 
-SFX = dict(pop=pop, tick=tick, whoosh=whoosh, swish=swish, rise=rise, thud=thud, brake=brake, ding=ding, drop=drop, wipe=wipe, shimmer=shimmer, crunch=crunch, shepard=shepard)
+def harm(pitch=1, rng=None):
+    """one 0.85 s note of A2 (110 Hz) built from harmonics `pitch`..10 only (equal loudness):
+    pitch=1 is the full note; pitch=4 has no 110, 220 or 330 Hz at all, yet most listeners still
+    hear the same low A (the missing fundamental). Schroeder phases keep the waveform smooth."""
+    d = 0.85; t = _t(d); x = np.zeros(len(t)); lo = max(1, int(round(pitch)))
+    for n in range(lo, 11):
+        x += np.sin(2 * np.pi * 110 * n * t + np.pi * n * (n - 1) / 10)
+    return x * _env(len(t), 0.03, 0.14)
+
+def sine(pitch=0, rng=None):
+    """one 0.85 s pure tone at 440 Hz * 2**(pitch/12): no harmonics, nothing for the brain to fill in."""
+    d = 0.85; t = _t(d)
+    return np.sin(2 * np.pi * 440 * 2 ** (pitch / 12) * t) * _env(len(t), 0.03, 0.14)
+
+
+SFX = dict(pop=pop, tick=tick, whoosh=whoosh, swish=swish, rise=rise, thud=thud, brake=brake, ding=ding, drop=drop, wipe=wipe, shimmer=shimmer, crunch=crunch, shepard=shepard, harm=harm, sine=sine)
 # Peak level (dBFS) each effect is normalised to before the SFX bus gain: broadband noise
 # sounds much louder than a tone at the same peak, so sweeps sit lower.
-LEVEL = dict(pop=-7, tick=-9, whoosh=-13, swish=-15, rise=-15, thud=-5, brake=-11, ding=-9, drop=-9, wipe=-13, shimmer=-13, crunch=-8, shepard=-8)
+LEVEL = dict(pop=-7, tick=-9, whoosh=-13, swish=-15, rise=-15, thud=-5, brake=-11, ding=-9, drop=-9, wipe=-13, shimmer=-13, crunch=-8, shepard=-8, harm=-7, sine=-11)
 
 
 def render_sfx(events, duration, seed=1):
